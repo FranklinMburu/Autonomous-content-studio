@@ -65,7 +65,116 @@ DEAD = set()
 STATS = {"calls": 0, "429": 0}
 
 
+GROQ_API = "https://api.groq.com/openai/v1"
+GROQ = {"max_images": int(os.environ.get("CLIPS_GROQ_MAX_IMAGES", "0") or 0), "extra": {"reasoning_format": "hidden"}}
+
+
+def groq_get(path, body=None, timeout=120):
+    k = os.environ.get("GROQ_API_KEY")
+    if not k:
+        sys.exit("GROQ_API_KEY is not set")
+    req = urllib.request.Request(f"{GROQ_API}{path}", data=json.dumps(body).encode() if body is not None else None,
+                                 headers={"Content-Type": "application/json", "Authorization": f"Bearer {k}",
+                                          "User-Agent": "clips-judge/1.0"})
+    return json.load(urllib.request.urlopen(req, timeout=timeout))
+
+
+def groq_call(model, parts, want_json=True, tries=6):
+    """29 Nov (Clipping Lab #2): the judge on Groq's free tier (its own allowance, not Hidden Reasons' Gemini quota).
+    Same parts as call(): text and inline JPEG images become one OpenAI-style user message."""
+    content = []
+    for p in parts:
+        if "text" in p:
+            content.append({"type": "text", "text": p["text"]})
+        elif "inline_data" in p and p["inline_data"].get("mime_type", "").startswith("image/"):
+            content.append({"type": "image_url", "image_url": {"url": f"data:{p['inline_data']['mime_type']};base64,{p['inline_data']['data']}"}})
+    msg = [{"role": "user", "content": content}]
+    for i in range(tries):
+        body = {"model": model, "messages": msg, "temperature": 0.2, "max_completion_tokens": 1500, **GROQ["extra"]}
+        try:
+            STATS["calls"] += 1
+            d = groq_get("/chat/completions", body, timeout=180)
+            txt = (d.get("choices") or [{}])[0].get("message", {}).get("content") or ""
+            txt = re.sub(r"<think>.*?</think>", "", txt, flags=re.S).strip()
+            txt = re.sub(r"^```(?:json)?\s*|\s*```$", "", txt)
+            if not want_json:
+                return txt
+            try:
+                return json.loads(txt)
+            except json.JSONDecodeError:
+                m = re.search(r"(\[.*\]|\{.*\})", txt, re.S)
+                if m:
+                    return json.loads(m.group(1))
+                raise
+        except urllib.error.HTTPError as e:
+            full = e.read().decode()
+            if e.code == 429:
+                STATS["429"] += 1
+                wait = float(e.headers.get("retry-after") or 10 * (i + 1))
+                if STATS["429"] <= 3 or "per day" in full.lower() or "tokens per day" in full.lower():
+                    print(f"[groq] 429 on {model} (wait {wait:.0f} s): {' '.join(full.split())[:300]}", flush=True)
+                if "per day" in full.lower() and wait > 300:
+                    print("[groq] daily limit reached: stopping this model", flush=True)
+                    return None
+                time.sleep(min(120, wait + 1))
+                continue
+            if e.code == 400 and "reasoning" in full.lower() and GROQ["extra"]:     # model without reasoning options
+                GROQ["extra"] = {}
+                continue
+            print(f"[groq] error {e.code} on {model}: {' '.join(full.split())[:300]}", flush=True)
+            if e.code in (500, 502, 503):
+                time.sleep(10 * (i + 1))
+                continue
+            return None
+        except (KeyError, IndexError, json.JSONDecodeError, TimeoutError, urllib.error.URLError) as ex:
+            STATS["bad"] = STATS.get("bad", 0) + 1
+            if STATS["bad"] <= 3:
+                print(f"[groq] bad answer from {model}: {type(ex).__name__}: {str(ex)[:200]}", flush=True)
+            time.sleep(3)
+    return None
+
+
+def groq_pick(video=None):
+    """List Groq's models, choose the vision judge (CLIPS_JUDGE_MODEL=groq:<id>, else a known multimodal family), prove
+    it sees an image, and find how many images one request takes (Groq documents a small cap). Prints what it found."""
+    ids = sorted(m["id"] for m in groq_get("/models").get("data", []) if m.get("active", True))
+    print("[groq] models:", ", ".join(ids), flush=True)
+    want = os.environ.get("CLIPS_JUDGE_MODEL", "").removeprefix("groq:")
+    prefs = [want] if want else []
+    prefs += [i for i in ids if "qwen3.8" in i] + [i for i in ids if "llama-4" in i] + [i for i in ids if "vl" in i.lower() or "vision" in i]
+    tmp = Path(tempfile.mkdtemp())
+    if video:
+        subprocess.run(["ffmpeg", "-v", "error", "-i", video, "-vf", "fps=1/300,scale=284:160", "-frames:v", "12", "-q:v", "6",
+                        str(tmp / "p%02d.jpg")], check=False)
+    frames = sorted(tmp.glob("p*.jpg"))
+    img = lambda f: {"inline_data": {"mime_type": "image/jpeg", "data": base64.b64encode(f.read_bytes()).decode()}}
+    for mid in [p for p in dict.fromkeys(prefs) if p in ids]:
+        if not frames:
+            return "groq:" + mid
+        r = groq_call(mid, [{"text": 'Describe this frame in 5 words. Return JSON {"what": "..."}'}, img(frames[0])], tries=2)
+        print(f"[groq] {mid} 1 image ->", r, flush=True)
+        if not r:
+            continue
+        cap = GROQ["max_images"] or 0
+        if not cap:
+            for n in (12, 8, 5, 3):
+                if n > len(frames):
+                    continue
+                r = groq_call(mid, [{"text": f'Describe each of these {n} frames in 3 words. Return JSON {{"what": [...]}}'}] +
+                              [img(f) for f in frames[:n]], tries=1)
+                print(f"[groq] {mid} {n} images ->", str(r)[:160], flush=True)
+                if r:
+                    cap = n
+                    break
+            GROQ["max_images"] = cap or 1
+        print(f"[groq] judge model {mid}, up to {GROQ['max_images']} images per request", flush=True)
+        return "groq:" + mid
+    raise SystemExit("[groq] no vision model on Groq answered")
+
+
 def call(model, parts, want_json=True, tries=6):
+    if model.startswith("groq:"):
+        return groq_call(model[5:], parts, want_json, tries)
     if model in DEAD:
         model = next((m for m in FALLBACK if m not in DEAD), None)
         if model is None:
@@ -191,7 +300,14 @@ def eyes(a):
 
 
 def judge(a):
-    model = a.model or pick_model()
+    # 29 Nov (Clipping Lab #2): CLIPS_JUDGE_MODEL=groq[:<id>] puts the judge on Groq's free tier (own allowance, seconds
+    # per call). Groq takes images, not mp4 or sound: it gets evenly spaced frames of t +- WIN and the transcript of the
+    # whole span, like the Gemma frames judge of PR #168. Prompt, window and the global ranking are unchanged.
+    jm = os.environ.get("CLIPS_JUDGE_MODEL", "")
+    model = a.model or (groq_pick(a.video) if jm.startswith("groq") else pick_model())
+    frames_mode = model.startswith("groq:")
+    print(f"[judge] model {model}" + (f" (up to {GROQ['max_images']} frames + transcript, no sound)" if frames_mode else ""), flush=True)
+    t_start = time.time()
     cands = json.loads(Path(a.cands).read_text())
     words = json.loads(Path(a.words).read_text())["words"] if a.words and Path(a.words).exists() else []
     seen = json.loads(Path(a.eyes).read_text())["moments"] if a.eyes and Path(a.eyes).exists() else []
@@ -203,9 +319,11 @@ def judge(a):
         blocks = []
         for c in batch:
             t = c["t"]
-            said = " ".join(w["w"] for w in words if t - 60 <= w["start"] <= t + 30)[:900]
-            saw = "; ".join(f"{m['t']:.0f}s {m['what']}" for m in seen if t - 60 <= m["t"] <= t + 30)[:500]
-            blocks.append(f"MOMENT t={t}\nSAID (t-60..t+30): {said or '-'}\nSEEN: {saw or '-'}")
+            W_ = int(os.environ.get("CLIPS_JUDGE_WIN", "75"))
+            lo, hi = (t - W_, t + W_) if (watch and frames_mode) else (t - 60, t + 30)
+            said = " ".join(w["w"] for w in words if lo <= w["start"] <= hi)[:1600 if (watch and frames_mode) else 900]
+            saw = "; ".join(f"{m['t']:.0f}s {m['what']}" for m in seen if lo <= m["t"] <= hi)[:600 if (watch and frames_mode) else 500]
+            blocks.append(f"MOMENT t={t}\nSAID (t{lo - t:+.0f}..t{hi - t:+.0f}): {said or '-'}\nSEEN: {saw or '-'}")
         who = f"The streamer is {a.streamer}: name him in titles (fans' name), never 'the streamer'.\n" if getattr(a, "streamer", None) else ""
         parts = [{"text": f"You are the best clip-channel editor alive. {TASTE}\n{RUBRIC}\n{who}\n" + "\n\n".join(blocks)}]
         if watch:   # SliceQ / clipit lesson: let the judge watch and hear the moment, not only read it
@@ -214,8 +332,26 @@ def judge(a):
             t = batch[0]["t"]
             WIN = int(os.environ.get("CLIPS_JUDGE_WIN", "75"))
             a0 = max(0, t - WIN)
+            if frames_mode:
+                nimg = max(1, min(GROQ["max_images"] or 5, 50))
+                fstep = 2 * WIN / nimg
+                tmp = Path(tempfile.mkdtemp())
+                subprocess.run(["ffmpeg", "-v", "error", "-ss", str(a0 + fstep / 2), "-t", str(2 * WIN), "-i", a.video, "-vf",
+                                f"fps=1/{fstep:.3f},scale=284:160", "-frames:v", str(nimg), "-q:v", "6", str(tmp / "f%03d.jpg")], check=False)
+                frames = sorted(tmp.glob("f*.jpg"))
+                parts[0]["text"] += (f"\n\nBelow are {len(frames)} low-quality frames spread over {a0} s to {a0 + 2 * WIN} s of the stream "
+                                     f"(t={t} is {t - a0} s in), each labelled with its stream time; there is no sound: the words above "
+                                     "are what was said over the whole span and SEEN lists what a viewer noted. The best moment may be "
+                                     "anywhere in this span, not only at t. Judge the STRONGEST moment; never name a person who is not "
+                                     "clearly named in the words. Return only a JSON list with one entry {\"t\", \"score\", \"kind\", "
+                                     f"\"title\", \"why\", \"peak\"}}, where peak is the stream time in seconds (between {a0} and "
+                                     f"{a0 + 2 * WIN}) of its payoff.")
+                for k, f in enumerate(frames):
+                    parts += [{"text": f"frame at t={a0 + fstep / 2 + k * fstep:.0f}"},
+                              {"inline_data": {"mime_type": "image/jpeg", "data": base64.b64encode(f.read_bytes()).decode()}}]
             clip = Path(tempfile.mkdtemp()) / "m.mp4"
-            subprocess.run(["ffmpeg", "-v", "error", "-y", "-ss", str(a0), "-t", str(2 * WIN), "-i", a.video, "-ss", str(a0), "-t", str(2 * WIN),
+            if not frames_mode:
+              subprocess.run(["ffmpeg", "-v", "error", "-y", "-ss", str(a0), "-t", str(2 * WIN), "-i", a.video, "-ss", str(a0), "-t", str(2 * WIN),
                             "-i", a.audio, "-map", "0:v:0", "-map", "1:a:0", "-vf", "fps=2,scale=284:160", "-c:v", "libx264",
                             "-crf", "34", "-preset", "veryfast", "-ac", "1", "-ar", "16000", "-c:a", "aac", "-b:a", "32k", str(clip)],
                            check=False)
@@ -227,6 +363,10 @@ def judge(a):
                                      f"{a0} and {a0 + 2 * WIN}) where that moment's payoff happens.")
                 parts.append({"inline_data": {"mime_type": "video/mp4", "data": base64.b64encode(clip.read_bytes()).decode()}})
         r = call(model, parts) or []
+        if len(batch) == 1:   # 29 Nov: some models leave out "t"; it is the one candidate sent
+            for m in (r if isinstance(r, list) else [r]):
+                if isinstance(m, dict) and "score" in m and "t" not in m:
+                    m["t"] = batch[0]["t"]
         got = [{k: m.get(k) for k in ("t", "score", "kind", "title", "why", "peak")}
                for m in (r if isinstance(r, list) else r.get("moments", [r] if isinstance(r, dict) else []))
                if isinstance(m, dict) and "t" in m]
@@ -249,6 +389,8 @@ def judge(a):
             out.extend(got)
             if k % 10 == 0 or k * step >= len(cands):
                 print(f"[judge] {min(len(cands), k * step)}/{len(cands)}" + (" (watched)" if watch else ""), flush=True)
+    print(f"[judge] {model}: {len(out)} answers for {len(cands)} candidates in {(time.time() - t_start) / 60:.1f} min; "
+          f"calls {STATS['calls']}, 429s {STATS['429']}", flush=True)
     # Global ranking pass (Hooky): the model orders the best candidates against each other, which is steadier than
     # separate 0-10 scores. The rank becomes the final score; the per-moment score stays as "score_alone".
     top = sorted([m for m in out if isinstance(m.get("score"), (int, float))], key=lambda m: -m["score"])[:30]

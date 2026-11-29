@@ -20,6 +20,7 @@ env:
   TW_CHANNELS: "kaicenat,plaqueboymax,lacy,fanum,dukedennis"
   STREAMER: "Kai Cenat"
   KEY_RUN: "43327666336"     # the run whose answer key still had all 10 fan clips (they age out of Twitch's 30-day list)
+  JUDGE_MODEL: ""           # 29 Nov: "groq" (or groq:<model id>) = the judge on Groq's free tier instead of Gemini; needs REJUDGE=1
   NO_AI: ""                 # "1" = zero AI calls: stop instead of running the eyes or the judge when saved answers are missing
 
 jobs:
@@ -206,6 +207,9 @@ jobs:
       - name: Recall test (signals, then the AI judge)
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          GROQ_API_KEY: ${{ env.JUDGE_MODEL != '' && secrets.GROQ_API_KEY || '' }}
+          CLIPS_JUDGE_MODEL: ${{ env.JUDGE_MODEL }}
+          CLIPS_JUDGE_PARALLEL: ${{ env.JUDGE_MODEL != '' && '2' || '3' }}
         run: |
           cd repo
           A="--key ../key/twitch.json --audio ../key/audio.m4a --video ../key/low.mp4 --words ../key/words.json --chat ../key/chat.json --eyes ../key/eyes.json --top 20"
