@@ -1,0 +1,118 @@
+{
+ "title": "Why Farnsworth Removed Every Moving Part",
+ "channel": "Hidden Reasons",
+ "topic": "Why the 1927 \"Philo Farnsworth\" built the first fully electronic television camera (San Francisco, 1927)",
+ "voice": "af_heart",
+ "speed": 1.15,
+ "pace": {
+  "gap_line": 0.22,
+  "gap_beat": 0.42,
+  "lead_in": 0.08,
+  "tail": 0.7,
+  "trim_tail": 0.06
+ },
+ "beats": [
+  {
+   "lines": [
+    "Philo Farnsworth lit a glass slide with a blinding arc lamp."
+   ],
+   "feel": "curiosity with tension"
+  },
+  {
+   "lines": [
+    "Other inventors used spinning disks and mirrors.",
+    "Farnsworth wanted television with no moving parts.",
+    "His backers kept asking when his invention would pay."
+   ],
+   "feel": "doubt and mounting pressure"
+  },
+  {
+   "lines": [
+    "On September seventh, 1927, Farnsworth's camera tube sent one straight line.",
+    "The receiver sat in another room of his San Francisco lab.",
+    "The design was weak in dim light, so the arc lamp had to blaze."
+   ],
+   "feel": "tense anticipation"
+  },
+  {
+   "lines": [
+    "In 1928, Farnsworth showed the press a dollar sign.",
+    "His backers wanted money.",
+    "By 1929, Farnsworth removed the motor-generator, and his system had no mechanical parts.",
+    "Farnsworth sent the first live human images, including his wife Pem with her eyes closed."
+   ],
+   "feel": "determination and hard-won progress"
+  },
+  {
+   "lines": [
+    "You see, an electron beam scanned the screen again and again, rebuilding the picture.",
+    "The real reason: mechanical television had limits, and electronic scanning could send a better image."
+   ],
+   "feel": "recognition"
+  },
+  {
+   "lines": [
+    "Farnsworth's image dissector camera tube scanned the picture electronically.",
+    "It sent signals to a receiver that scanned the picture again.",
+    "A beam of electrons, tiny particles, redrew it on a glowing screen."
+   ],
+   "feel": "awe"
+  },
+  {
+   "lines": [
+    "Yet endless legal fights with RCA left him very little money.",
+    "Every television set sold used at least six of his patents.",
+    "The man who showed a dollar sign earned very little."
+   ],
+   "feel": "bitter surprise"
+  }
+ ],
+ "claims": [
+  {
+   "claim": "On September 7, 1927, Farnsworth's image dissector camera tube transmitted its first image, a simple straight line, to a receiver in another room of his laboratory at 202 Green Street in San Francisco.",
+   "url": "https://en.wikipedia.org/wiki/Philo_Farnsworth"
+  },
+  {
+   "claim": "The source of the image was a glass slide backlit by an arc lamp, and an extremely bright source was required because of the low light sensitivity of the design.",
+   "url": "https://en.wikipedia.org/wiki/Philo_Farnsworth"
+  },
+  {
+   "claim": "Farnsworth's contribution was to take out the moving parts and make the system entirely electronic, using electronic scanning in both the pickup and display devices.",
+   "url": "https://en.wikipedia.org/wiki/Philo_Farnsworth"
+  },
+  {
+   "claim": "A patent attorney explained to Farnsworth the limitations of mechanical systems and that an all-electronic scanning system could produce a superior image for transmission to a receiving device.",
+   "url": "https://en.wikipedia.org/wiki/Philo_Farnsworth"
+  },
+  {
+   "claim": "When Farnsworth demonstrated the system to the press in 1928, the first image shown was a dollar sign because his backers had demanded to know when they would see dollars from the invention.",
+   "url": "https://en.wikipedia.org/wiki/Philo_Farnsworth"
+  },
+  {
+   "claim": "In 1929, Farnsworth eliminated the motor-generator so the system had no mechanical parts, and he transmitted the first live human images, including a 3.5 inch image of his wife Pem with her eyes closed, possibly due to the bright lighting required.",
+   "url": "https://en.wikipedia.org/wiki/Philo_Farnsworth"
+  },
+  {
+   "claim": "A cathode ray tube directs a beam of electrons at a phosphor-coated screen that generates light when hit, and the screen area is scanned repeatedly in a fixed raster pattern.",
+   "url": "https://en.wikipedia.org/wiki/Cathode_ray_tube"
+  },
+  {
+   "claim": "Endless legal wrangling with RCA over patent rights left Farnsworth very little financial reward for his television patents, even though every television set sold utilized at least six of his basic patents.",
+   "url": "https://openalex.org/W584637160"
+  }
+ ],
+ "key_words": [
+  "Farnsworth",
+  "arc",
+  "lamp",
+  "backers",
+  "straight",
+  "line",
+  "dollar",
+  "sign",
+  "motor-generator",
+  "electrons",
+  "screen",
+  "RCA"
+ ]
+}
