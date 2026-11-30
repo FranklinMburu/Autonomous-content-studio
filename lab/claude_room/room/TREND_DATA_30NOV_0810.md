@@ -1,0 +1,8 @@
+# YouTube search, captured 30 Nov 2026 ~08:10 Nairobi (GTA 6 day 13). 10 queries, filter "uploaded today" (YouTube mixes in recent days). Shorts only, views at capture.
+TOP: "Kai's GTA VI Ending!" 130K | "Hidden Vice City Car Location in GTA 6!" 123K | money glitch Shorts 34-43K ("Double Your Loot Bag Forever", "Nick Eh 30's Money Glitch Backfired", "You need to do this Money Glitch") | "I Went Back to GTA: Vice City in GTA 6" 34K | "Rockstar Actually Thought of This" 29K | "GTA 6 Has Some Hidden Secrets" 29K | "3 Secrets & Easter Eggs" 25K | "Best Secrets On One Map" 24K.
+STREAMERS: Speed still the only streamer who pulls (27K "Speed Need one Dollor", 22K first time, 21K bridge, 17K pool boy, 11K "Lost 52 HOURS"); Kai's ending 130K (a late ending edit, not a new moment); xQc/Lacy/Kai new clips 5-900.
+COMPARISONS: GTA 6 vs 5 down to 14-20K (detail comparison 20K).
+Pattern: secret car/location and loot-bag money glitches lead; the streamer wave is Speed-only; the Kai ending edit shows a big name's peak moment can still pull 2 weeks on when the edit is good, but our own ending clip (k04) has 4 views.
+Note: the search regex in older runs read "N views"; YouTube now writes "130 thousand views" in Shorts accessibility text, so match "thousand|million" too.
+
+OUR CHANNEL (Studio, 08:05): 26 Shorts. Old ones flat: secrets1b 1,354; parrot 1,281; Kai settings 1,220; kai-R3 1,046; agent00 jail 85; iguana 49; list-R1 26; n3on-R7 23. New today from ANOTHER uploader (not this loop): "Grandma chased Dom over a scooter" public, 14 views; 5 Kai reaction clips scheduled 30 Nov (girlfriend left/blamed chat, Lucia fled cops, 67 HOURS ending, WASH HANDS button, Niko Bellic).
