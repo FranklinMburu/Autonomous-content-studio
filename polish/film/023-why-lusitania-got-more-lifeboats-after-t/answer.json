@@ -5,8 +5,8 @@
    {
     "feel": "dread",
     "lines": [
-     "A sailor heaved at a lifeboat that would not swing free.",
-     "Lusitania was leaning too far to lower it."
+     "A sailor tried to lower a lifeboat off Lusitania.",
+     "The ship's severe listing made it impossible."
     ]
    },
    {
@@ -116,8 +116,8 @@
    }
   ],
   "key_words": [
-   "heaved#1",
-   "leaning#1",
+   "lower#1",
+   "severe#1",
    "largest#1",
    "sixteen#1",
    "nearby#1",
@@ -145,8 +145,8 @@
    "officer": "a 35 year old British ship officer, slim, a long tanned face, a thin black pencil moustache, black hair parted in the middle, wearing a white uniform jacket with gold buttons and a white peaked cap, 1910s"
   },
   "key_words": [
-   "heaved#1",
-   "leaning#1",
+   "lower#1",
+   "severe#1",
    "largest#1",
    "sixteen#1",
    "nearby#1",
@@ -168,17 +168,10 @@
     "name": "hook",
     "at": 0,
     "who": "sailor",
-    "prompt": "medium shot, a sailor heaving with both hands at a wooden lifeboat stuck against the side of a steeply tilted ocean liner, he is {sailor}, grey sea spray, overcast daylight",
-    "check": "Is a sailor pushing a lifeboat?",
+    "prompt": "medium shot, a sailor hauling hard on the davit ropes of a wooden lifeboat that hangs crooked against the side of a steeply tilted ocean liner, he is {sailor}, grey sea spray, overcast daylight",
+    "check": "Is a sailor pulling on lifeboat ropes?",
     "clip": true,
-    "motion": "he strains and heaves against the boat, slow camera push in"
-   },
-   {
-    "name": "stuck",
-    "at": "would#1",
-    "prompt": "close-up of a wooden lifeboat jammed against the riveted black hull of a tilted liner, its ropes pulled tight, grey sea spray",
-    "check": "Is a lifeboat pressed against a ship hull?",
-    "move": "up"
+    "motion": "he hauls on the ropes but the boat does not move, slow camera push in"
    },
    {
     "name": "list",
@@ -186,15 +179,14 @@
     "prompt": "low angle, a huge black-hulled ocean liner leaning steeply to one side, wooden lifeboats swinging inward against her tilted hull, grey sea, overcast 1915 daylight",
     "check": "Is a large ship leaning to one side?",
     "move": "push",
-    "hit": "leaning#1"
+    "hit": "severe#1"
    },
    {
-    "name": "rail",
-    "at": "far#1",
-    "prompt": "medium shot, frightened passengers in coats and hats clinging to the rail of a steeply sloping ship deck, 1915, grey overcast light",
-    "check": "Are people clinging to a ship rail?",
-    "clip": true,
-    "motion": "they grip the rail tighter as the deck tilts, slow camera push in"
+    "name": "stuck",
+    "at": "severe#1",
+    "prompt": "close-up of a wooden lifeboat jammed against the riveted black hull of a tilted liner, its ropes pulled tight, grey sea spray",
+    "check": "Is a lifeboat pressed against a ship hull?",
+    "move": "up"
    },
    {
     "name": "launch",
@@ -219,6 +211,14 @@
     "check": "Are people climbing a gangway?",
     "clip": true,
     "motion": "the passengers step slowly up the gangway, slow camera push in"
+   },
+   {
+    "name": "cabins",
+    "at": "carry#1",
+    "prompt": "wide shot, stewards carrying luggage along a long polished wooden corridor of first-class cabins inside a grand ocean liner, warm lamp light, 1900s",
+    "check": "Are men carrying luggage along a corridor?",
+    "clip": true,
+    "motion": "the stewards walk away down the corridor, slow camera push in"
    },
    {
     "name": "stokers",
@@ -441,6 +441,13 @@
     "check": "Is a man floating in a life belt?",
     "clip": true,
     "motion": "the water rocks him gently, slow camera push in"
+   },
+   {
+    "name": "shore",
+    "at": "1,197#1",
+    "prompt": "wide shot, fishermen pulling an empty wooden lifeboat up onto a grey pebble beach on the Irish coast, women watching in shawls, overcast light, 1915",
+    "check": "Are men pulling a boat onto a beach?",
+    "move": "left"
    },
    {
     "name": "hospital",
