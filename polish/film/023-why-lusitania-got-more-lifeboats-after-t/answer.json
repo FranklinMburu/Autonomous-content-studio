@@ -1,0 +1,495 @@
+{
+ "script": {
+  "title": "Why Lusitania Got More Lifeboats After Titanic",
+  "beats": [
+   {
+    "feel": "dread",
+    "lines": [
+     "A sailor heaved at a lifeboat that would not swing free.",
+     "Lusitania was leaning too far to lower it."
+    ]
+   },
+   {
+    "feel": "pride",
+    "lines": [
+     "In 1906, Lusitania was the world's largest passenger ship.",
+     "She was designed to carry 2,198 passengers and 827 crew."
+    ]
+   },
+   {
+    "feel": "confidence",
+    "lines": [
+     "And she obeyed the law.",
+     "Board of Trade rules required sixteen lifeboats, for about 1,000 people.",
+     "Owners believed that in busy shipping lanes, help would always be nearby."
+    ]
+   },
+   {
+    "feel": "shock",
+    "lines": [
+     "Then, in 1912, Titanic struck an iceberg and sank.",
+     "Approximately 1,500 of the 2,208 people aboard died."
+    ]
+   },
+   {
+    "feel": "determination",
+    "lines": [
+     "So Cunard added six more wooden boats, hung ready to lower.",
+     "Cunard also stored 26 collapsible boats.",
+     "Each had a hollow wooden bottom and canvas sides, and needed assembly before use."
+    ]
+   },
+   {
+    "feel": "recognition",
+    "lines": [
+     "You see, it's like folding chairs at a party.",
+     "Fine, until everyone needs a seat at once."
+    ]
+   },
+   {
+    "feel": "horror",
+    "lines": [
+     "On 7 May 1915, a German submarine torpedoed Lusitania off Ireland.",
+     "She sank in about 18 minutes.",
+     "There was no time to assemble the collapsibles.",
+     "Only six of several dozen lifeboats and rafts were lowered.",
+     "Of 1,960 people on board, 1,197 died."
+    ]
+   },
+   {
+    "feel": "surprise",
+    "lines": [
+     "In 1916, Britannic sank with every boat already hung ready.",
+     "Her crew lowered them swiftly, saving nearly all on board.",
+     "But Britannic took nearly three times as long to sink."
+    ]
+   }
+  ],
+  "claims": [
+   {
+    "claim": "The ship's severe listing made it impossible for lifeboats on the port side of the vessel to be lowered.",
+    "url": "https://en.wikipedia.org/wiki/RMS_Lusitania"
+   },
+   {
+    "claim": "RMS Lusitania was a British ocean liner launched by the Cunard Line in 1906; she was the world's largest passenger ship until the completion of the Mauretania.",
+    "url": "https://en.wikipedia.org/wiki/RMS_Lusitania"
+   },
+   {
+    "claim": "She was designed to carry 2,198 passengers and 827 crew members.",
+    "url": "https://en.wikipedia.org/wiki/RMS_Lusitania"
+   },
+   {
+    "claim": "As built, the ship conformed fully with Board of Trade safety regulations which required sixteen lifeboats with a capacity of about 1,000 people.",
+    "url": "https://en.wikipedia.org/wiki/RMS_Lusitania"
+   },
+   {
+    "claim": "The belief was that in busy shipping lanes help would always be nearby.",
+    "url": "https://en.wikipedia.org/wiki/RMS_Lusitania"
+   },
+   {
+    "claim": "Titanic sank on 15 April 1912 after striking an iceberg; of the 2,208 passengers and crew aboard, approximately 1,500 died.",
+    "url": "https://en.wikipedia.org/wiki/Titanic"
+   },
+   {
+    "claim": "After the Titanic sank, Lusitania was equipped with an additional six clinker-built wooden boats under davits; the rest of the lifeboat accommodations were supplemented with 26 collapsible lifeboats.",
+    "url": "https://en.wikipedia.org/wiki/RMS_Lusitania"
+   },
+   {
+    "claim": "The collapsibles were built with hollow wooden bottoms and canvas sides, and needed assembly in the event they had to be used.",
+    "url": "https://en.wikipedia.org/wiki/RMS_Lusitania"
+   },
+   {
+    "claim": "The German submarine U-20 hit her with a torpedo on 7 May 1915 off the Old Head of Kinsale, Ireland, leading to her sinking about 18 minutes later.",
+    "url": "https://en.wikipedia.org/wiki/RMS_Lusitania"
+   },
+   {
+    "claim": "There was not sufficient time to assemble collapsible boats or life-rafts.",
+    "url": "https://en.wikipedia.org/wiki/RMS_Lusitania"
+   },
+   {
+    "claim": "Only six of several dozen lifeboats and rafts were successfully lowered; there were 763 survivors out of the 1,960 people on board, while 1,197 perished.",
+    "url": "https://en.wikipedia.org/wiki/RMS_Lusitania"
+   },
+   {
+    "claim": "When Britannic sank in 1916, the already davited boats were swiftly lowered saving nearly all on board, but the ship took nearly three times as long to sink as Lusitania.",
+    "url": "https://en.wikipedia.org/wiki/RMS_Lusitania"
+   }
+  ],
+  "key_words": [
+   "heaved#1",
+   "leaning#1",
+   "largest#1",
+   "sixteen#1",
+   "nearby#1",
+   "iceberg#1",
+   "1,500#1",
+   "six#1",
+   "26#1",
+   "assembly#1",
+   "folding#1",
+   "torpedoed#1",
+   "18#1",
+   "1,197#1",
+   "britannic#1",
+   "three#1"
+  ]
+ },
+ "film": {
+  "era": "1910s",
+  "cast": {
+   "sailor": "a 23 year old Irish sailor, stocky build, a freckled square face, short straw blond hair, clean shaven, wearing a cream cable-knit wool jumper, a navy peaked cap and dark canvas trousers, 1910s",
+   "inspector": "a 55 year old British government inspector, short and round, a pink clean-shaven face, small silver pince-nez glasses, slicked silver hair, wearing a black morning coat with a lilac silk cravat, 1900s",
+   "owner": "a 50 year old Scottish shipping line owner, tall and broad, a trimmed full auburn beard, wavy auburn hair, wearing a pale dove grey frock coat over a sky blue waistcoat and a gold watch chain, 1900s",
+   "carpenter": "a 41 year old English boat carpenter, wiry build, a weathered olive face, a bald head, a short black goatee, wearing a blue and white striped shirt with rolled sleeves under a rust brown leather apron, 1910s",
+   "host": "a 45 year old English hostess, plump, a rosy round face, grey curls pinned up under a wide straw hat with silk flowers, wearing a lavender summer dress with a white lace collar, 1910s",
+   "officer": "a 35 year old British ship officer, slim, a long tanned face, a thin black pencil moustache, black hair parted in the middle, wearing a white uniform jacket with gold buttons and a white peaked cap, 1910s"
+  },
+  "key_words": [
+   "heaved#1",
+   "leaning#1",
+   "largest#1",
+   "sixteen#1",
+   "nearby#1",
+   "iceberg#1",
+   "1,500#1",
+   "six#1",
+   "26#1",
+   "assembly#1",
+   "folding#1",
+   "torpedoed#1",
+   "18#1",
+   "1,197#1",
+   "britannic#1",
+   "three#1"
+  ],
+  "music": "tense",
+  "shots": [
+   {
+    "name": "hook",
+    "at": 0,
+    "who": "sailor",
+    "prompt": "medium shot, a sailor heaving with both hands at a wooden lifeboat stuck against the side of a steeply tilted ocean liner, he is {sailor}, grey sea spray, overcast daylight",
+    "check": "Is a sailor pushing a lifeboat?",
+    "clip": true,
+    "motion": "he strains and heaves against the boat, slow camera push in"
+   },
+   {
+    "name": "stuck",
+    "at": "would#1",
+    "prompt": "close-up of a wooden lifeboat jammed against the riveted black hull of a tilted liner, its ropes pulled tight, grey sea spray",
+    "check": "Is a lifeboat pressed against a ship hull?",
+    "move": "up"
+   },
+   {
+    "name": "list",
+    "at": "lusitania#1",
+    "prompt": "low angle, a huge black-hulled ocean liner leaning steeply to one side, wooden lifeboats swinging inward against her tilted hull, grey sea, overcast 1915 daylight",
+    "check": "Is a large ship leaning to one side?",
+    "move": "push",
+    "hit": "leaning#1"
+   },
+   {
+    "name": "rail",
+    "at": "far#1",
+    "prompt": "medium shot, frightened passengers in coats and hats clinging to the rail of a steeply sloping ship deck, 1915, grey overcast light",
+    "check": "Are people clinging to a ship rail?",
+    "clip": true,
+    "motion": "they grip the rail tighter as the deck tilts, slow camera push in"
+   },
+   {
+    "name": "launch",
+    "at": "in#1",
+    "prompt": "wide shot of a massive four-funnel ocean liner with a black hull and red funnels steaming across a calm sunlit sea, 1900s, bright golden morning light",
+    "check": "Is there a large ocean liner on the sea?",
+    "move": "right",
+    "xfade": true
+   },
+   {
+    "name": "crowd",
+    "at": "largest#1",
+    "prompt": "wide shot, a cheering crowd in hats waving handkerchiefs on a stone quay beside the towering black hull of a giant liner, 1900s, sunny day",
+    "check": "Is a crowd waving beside a giant ship?",
+    "clip": true,
+    "motion": "the crowd waves hats and handkerchiefs, slow camera pull back"
+   },
+   {
+    "name": "gangway",
+    "at": "she#1",
+    "prompt": "medium shot, passengers in long coats and hats climbing a steep wooden gangway up into a giant liner, 1900s harbour, warm morning light",
+    "check": "Are people climbing a gangway?",
+    "clip": true,
+    "motion": "the passengers step slowly up the gangway, slow camera push in"
+   },
+   {
+    "name": "stokers",
+    "at": "827#1",
+    "prompt": "medium shot, sweating ship stokers shovelling coal into glowing furnace doors deep in a ship's boiler room, orange fire glow",
+    "check": "Are men shovelling coal into a furnace?",
+    "clip": true,
+    "motion": "a stoker swings his shovel into the fire, slow camera push in"
+   },
+   {
+    "name": "stamp",
+    "at": "obeyed#1",
+    "who": "inspector",
+    "prompt": "close-up, an inspector pressing a heavy brass stamp onto a sheet of paper on a dark oak desk, he is {inspector}, 1900s government office, warm lamp light",
+    "check": "Is a man pressing a stamp onto paper?",
+    "clip": true,
+    "motion": "he presses the stamp down firmly, slow camera push in"
+   },
+   {
+    "name": "count",
+    "at": "board#1",
+    "who": "inspector",
+    "prompt": "medium shot, an inspector pointing along a row of white wooden lifeboats on a ship deck, he is {inspector}, 1900s liner boat deck, bright sea daylight",
+    "check": "Is a man pointing at lifeboats?",
+    "clip": true,
+    "motion": "he points along the row and nods, slow camera pan right"
+   },
+   {
+    "name": "rowboats",
+    "at": "lifeboats#1",
+    "prompt": "high angle wide shot of a long liner deck with a short row of white wooden lifeboats hanging along the rail, wide empty deck around them, calm blue sea",
+    "check": "Are there lifeboats along a ship deck?",
+    "move": "down"
+   },
+   {
+    "name": "owner",
+    "at": "owners#1",
+    "who": "owner",
+    "prompt": "medium shot, a shipping owner leaning back in a leather chair and smiling at a big window over a harbour full of steamships, he is {owner}, 1900s office, golden light",
+    "check": "Is a man leaning back in a chair?",
+    "clip": true,
+    "motion": "he leans back and smiles, slow camera push in",
+    "xfade": true
+   },
+   {
+    "name": "lanes",
+    "at": "busy#1",
+    "prompt": "wide shot of a busy ocean shipping lane crowded with steamships and smoke trails under a bright blue sky, 1900s",
+    "check": "Are there many steamships at sea?",
+    "clip": true,
+    "motion": "smoke drifts from the funnels as the ships sail, slow camera pan left"
+   },
+   {
+    "name": "help",
+    "at": "help#1",
+    "prompt": "wide shot, a steamship racing across a calm sea toward a distant liner on the horizon, black smoke streaming, 1900s, late afternoon light",
+    "check": "Is a steamship sailing across the sea?",
+    "clip": true,
+    "motion": "the steamship ploughs forward through the waves, slow camera push in"
+   },
+   {
+    "name": "night",
+    "at": "then#1",
+    "prompt": "wide shot, a giant four-funnel liner with glowing portholes gliding through a black calm sea on a starry night, 1912",
+    "check": "Is a large ship sailing at night?",
+    "xfade": true,
+    "clip": true,
+    "motion": "the liner glides forward and smoke drifts, slow camera push in"
+   },
+   {
+    "name": "iceberg",
+    "at": "iceberg#1",
+    "prompt": "close-up, a towering white iceberg scraping along the dark steel hull of a liner, ice chunks falling into black water, cold moonlight",
+    "check": "Is an iceberg against a ship hull?",
+    "move": "up",
+    "hit": "iceberg#1"
+   },
+   {
+    "name": "sinking",
+    "at": "approximately#1",
+    "prompt": "wide shot, a giant liner sinking bow first into a black night sea, her stern lifted high, small lifeboats rowing away, cold starlight",
+    "check": "Is a large ship sinking at night?",
+    "clip": true,
+    "motion": "the stern rises slowly higher, slow camera push in"
+   },
+   {
+    "name": "water",
+    "at": "2,208#1",
+    "prompt": "close-up of a white cork life ring and broken wooden deck chairs floating on a freezing black sea at night, cold moonlight",
+    "check": "Is a life ring floating on the sea?",
+    "move": "down"
+   },
+   {
+    "name": "carpenter",
+    "at": "so#1",
+    "who": "carpenter",
+    "prompt": "medium shot, a boat carpenter planing the curved wooden hull of a new lifeboat in a shipyard shed, he is {carpenter}, 1910s, dusty sunbeams",
+    "check": "Is a man planing a wooden boat?",
+    "clip": true,
+    "motion": "he pushes the plane along the hull, curls of wood fall, slow camera push in",
+    "xfade": true
+   },
+   {
+    "name": "hung",
+    "at": "hung#1",
+    "prompt": "low angle, a long row of new wooden lifeboats hanging from curved steel davits along the high rail of a black-hulled liner, bright morning sky",
+    "check": "Are lifeboats hanging from a ship?",
+    "move": "up"
+   },
+   {
+    "name": "stack",
+    "at": "cunard#2",
+    "prompt": "medium shot, dockworkers in flat caps carrying a flat folded boat onto a liner deck beneath hanging lifeboats, 1910s, grey morning light",
+    "check": "Are men carrying a flat folded boat?",
+    "clip": true,
+    "motion": "the workers lower the flat boat onto the deck, slow camera push in"
+   },
+   {
+    "name": "bottom",
+    "at": "each#1",
+    "prompt": "close-up of a flat wooden boat bottom with folded canvas sides lying on a ship's wooden deck, coiled ropes beside it, soft grey daylight",
+    "check": "Is there a flat wooden boat with canvas sides?",
+    "move": "push"
+   },
+   {
+    "name": "assemble",
+    "at": "canvas#1",
+    "prompt": "medium shot, two sailors kneeling on a ship deck lifting up the canvas side of a half-built folding boat, 1910s, overcast daylight",
+    "check": "Are two men lifting a canvas boat side?",
+    "clip": true,
+    "motion": "they pull the canvas side upright, slow camera push in"
+   },
+   {
+    "name": "chair",
+    "at": "you#1",
+    "who": "host",
+    "prompt": "medium shot, a hostess unfolding a wooden folding chair on a sunny garden lawn at a party, she is {host}, 1910s English garden, warm afternoon light",
+    "check": "Is a woman unfolding a chair?",
+    "clip": true,
+    "motion": "she pulls the chair open, slow camera push in",
+    "xfade": true
+   },
+   {
+    "name": "party",
+    "at": "party#1",
+    "prompt": "wide shot, a busy garden party on a green lawn with long white tables and guests in summer hats laughing, 1910s England, warm afternoon sun",
+    "check": "Is there a garden party on a lawn?",
+    "move": "right"
+   },
+   {
+    "name": "guests",
+    "at": "everyone#1",
+    "prompt": "wide shot, party guests in summer hats crowding around a stack of folded wooden chairs leaning on a garden wall, 1910s, warm afternoon light",
+    "check": "Is a crowd around folded chairs?",
+    "clip": true,
+    "motion": "the guests reach toward the chairs, slow camera pull back"
+   },
+   {
+    "name": "uboat",
+    "at": "on#1",
+    "prompt": "low angle, a grey submarine cruising low through a choppy green sea, its tower cutting the waves, cold hazy afternoon light, 1915",
+    "check": "Is a submarine in the sea?",
+    "move": "push",
+    "xfade": true
+   },
+   {
+    "name": "torpedo",
+    "at": "torpedoed#1",
+    "prompt": "underwater close-up, a torpedo speeding through dark green water trailing a stream of bubbles, dim light from above",
+    "check": "Is a torpedo moving through water?",
+    "clip": true,
+    "motion": "the torpedo rushes forward, bubbles stream past, slow camera push in",
+    "hit": "torpedoed#1"
+   },
+   {
+    "name": "sank",
+    "at": "she#3",
+    "prompt": "wide shot, a huge black-hulled liner sinking bow first and leaning hard to one side off a green Irish coast, smoke and steam rising, afternoon light",
+    "check": "Is a large ship sinking?",
+    "clip": true,
+    "motion": "the ship slides lower into the sea, slow camera pull back",
+    "hit": "sank#2"
+   },
+   {
+    "name": "struggle",
+    "at": "there#1",
+    "prompt": "medium shot, two sailors struggling to lift a flat canvas folding boat on a steeply tilted wet deck, 1915, grey spray and smoke",
+    "check": "Are two men struggling with a flat boat?",
+    "clip": true,
+    "motion": "they heave at the canvas boat and slip, slow camera push in"
+   },
+   {
+    "name": "slide",
+    "at": "assemble#1",
+    "prompt": "close-up of a flat canvas folding boat sliding down a steeply tilted wet wooden deck, ropes trailing, grey spray and smoke, 1915",
+    "check": "Is a flat canvas boat on a tilted deck?",
+    "move": "down"
+   },
+   {
+    "name": "rowing",
+    "at": "only#1",
+    "prompt": "wide shot, one crowded wooden lifeboat rowing away across a grey sea from the tilted hull of a sinking liner, overcast daylight",
+    "check": "Is a crowded lifeboat rowing away?",
+    "clip": true,
+    "motion": "the oars dip and the boat moves slowly, slow camera push in"
+   },
+   {
+    "name": "raft",
+    "at": "rafts#1",
+    "prompt": "medium shot, soaked survivors clinging to a small wooden raft in a cold grey sea, wreckage floating around them, overcast light, 1915",
+    "check": "Are people clinging to a raft?",
+    "clip": true,
+    "motion": "the raft bobs on the waves, slow camera push in"
+   },
+   {
+    "name": "lifebelt",
+    "at": "of#4",
+    "who": "sailor",
+    "prompt": "close-up, a young sailor in a white cork life belt floating in cold grey water among wooden debris, eyes closed, he is {sailor}, overcast light",
+    "check": "Is a man floating in a life belt?",
+    "clip": true,
+    "motion": "the water rocks him gently, slow camera push in"
+   },
+   {
+    "name": "hospital",
+    "at": "in#5",
+    "prompt": "wide shot, a giant white hospital ship listing in a calm blue sea between rocky islands, 1916, bright sunlight",
+    "check": "Is a large white ship on the sea?",
+    "move": "push",
+    "xfade": true
+   },
+   {
+    "name": "ready",
+    "at": "boat#1",
+    "prompt": "close-up of white wooden lifeboats hanging ready from curved steel davits along a white ship's rail, bright blue sky behind",
+    "check": "Are lifeboats hanging from davits?",
+    "move": "left"
+   },
+   {
+    "name": "lower",
+    "at": "her#1",
+    "who": "officer",
+    "prompt": "medium shot, a ship officer pulling a rope as a lifeboat full of nurses swings down beside a white hull, he is {officer}, 1916, bright sunlight",
+    "check": "Is a man pulling a rope beside a lifeboat?",
+    "clip": true,
+    "motion": "he pulls the rope hand over hand, slow camera push in"
+   },
+   {
+    "name": "saved",
+    "at": "saving#1",
+    "prompt": "medium shot, nurses in white caps and grey dresses rowing a full lifeboat across calm blue water, 1916, bright sunlight",
+    "check": "Are women rowing a lifeboat?",
+    "clip": true,
+    "motion": "they pull the oars together, slow camera push in"
+   },
+   {
+    "name": "slow",
+    "at": "but#1",
+    "prompt": "wide shot, a giant white ship slowly settling bow first into a calm blue sea, lifeboats spread across the water around her, hazy sunlight",
+    "check": "Is a large ship sinking slowly?",
+    "move": "pull"
+   },
+   {
+    "name": "watch",
+    "at": "times#1",
+    "prompt": "extreme close-up of a brass pocket watch lying open in an officer's palm, its hands ticking, bright sea light",
+    "check": "Is there an open pocket watch?",
+    "clip": true,
+    "motion": "the second hand ticks forward, slow camera push in",
+    "hit": "times#1"
+   }
+  ]
+ }
+}
