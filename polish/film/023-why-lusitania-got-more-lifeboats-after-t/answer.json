@@ -5,8 +5,7 @@
    {
     "feel": "dread",
     "lines": [
-     "A sailor tried to lower a lifeboat off Lusitania.",
-     "The ship's severe listing made it impossible."
+     "Lusitania's severe listing made it impossible to lower her port-side lifeboats."
     ]
    },
    {
@@ -168,22 +167,14 @@
     "name": "hook",
     "at": 0,
     "who": "sailor",
-    "prompt": "medium shot, a sailor hauling hard on the davit ropes of a wooden lifeboat that hangs crooked against the side of a steeply tilted ocean liner, he is {sailor}, grey sea spray, overcast daylight",
-    "check": "Is a sailor pulling on lifeboat ropes?",
+    "prompt": "medium shot, sailors hauling hard on the ropes of a wooden lifeboat that hangs crooked against the side of a steeply tilted ocean liner, one of them is {sailor}, grey sea spray, overcast daylight",
+    "check": "Are sailors pulling on lifeboat ropes?",
     "clip": true,
     "motion": "he hauls on the ropes but the boat does not move, slow camera push in"
    },
    {
-    "name": "list",
-    "at": "lusitania#1",
-    "prompt": "low angle, a huge black-hulled ocean liner leaning steeply to one side, wooden lifeboats swinging inward against her tilted hull, grey sea, overcast 1915 daylight",
-    "check": "Is a large ship leaning to one side?",
-    "move": "push",
-    "hit": "severe#1"
-   },
-   {
     "name": "stuck",
-    "at": "severe#1",
+    "at": "impossible#1",
     "prompt": "close-up of a wooden lifeboat jammed against the riveted black hull of a tilted liner, its ropes pulled tight, grey sea spray",
     "check": "Is a lifeboat pressed against a ship hull?",
     "move": "up"
@@ -248,7 +239,7 @@
    },
    {
     "name": "rowboats",
-    "at": "lifeboats#1",
+    "at": "lifeboats#2",
     "prompt": "high angle wide shot of a long liner deck with a short row of white wooden lifeboats hanging along the rail, wide empty deck around them, calm blue sea",
     "check": "Are there lifeboats along a ship deck?",
     "move": "down"
@@ -444,7 +435,7 @@
    },
    {
     "name": "shore",
-    "at": "1,197#1",
+    "at": "board#2",
     "prompt": "wide shot, fishermen pulling an empty wooden lifeboat up onto a grey pebble beach on the Irish coast, women watching in shawls, overcast light, 1915",
     "check": "Are men pulling a boat onto a beach?",
     "move": "left"
@@ -466,7 +457,7 @@
    },
    {
     "name": "lower",
-    "at": "her#1",
+    "at": "her#2",
     "who": "officer",
     "prompt": "medium shot, a ship officer pulling a rope as a lifeboat full of nurses swings down beside a white hull, he is {officer}, 1916, bright sunlight",
     "check": "Is a man pulling a rope beside a lifeboat?",
