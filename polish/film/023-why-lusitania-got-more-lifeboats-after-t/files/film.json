@@ -1,0 +1,354 @@
+{
+ "era": "1910s",
+ "cast": {
+  "sailor": "a 27 year old English sailor, lean and wiry, a sun darkened square jawed face, short black hair, clean shaven, wearing a navy blue wool jumper over a white collarless shirt and dark trousers, 1910s",
+  "captain": "a 46 year old British sea captain, tall and broad, a weathered ruddy face with a thick grey moustache, short grey hair, wearing a dark navy double-breasted coat with brass buttons over a white shirt and black tie, 1910s",
+  "designer": "a 38 year old British ship designer, slim, a narrow pale face with round wire spectacles, neat brown hair parted to one side, wearing a brown tweed three-piece suit with a mustard waistcoat, 1910s",
+  "official": "a 55 year old British Board of Trade inspector, portly, a jowly pale face with white mutton-chop sideburns, balding with grey hair at the sides, wearing a black frock coat over a dark green waistcoat, 1910s",
+  "passenger": "a 34 year old English woman passenger, slender, a pale oval face with dark tired eyes, dark auburn hair under a wide-brimmed brown hat, wearing a teal travelling dress with a cream collar and a grey coat, 1910s",
+  "steward": "a 29 year old English ship steward, sturdy, a round freckled face with short brown hair, wearing a white double-breasted steward jacket with brass buttons and black trousers, 1910s"
+ },
+ "music": "sad",
+ "key_words": [
+  "tilt#1",
+  "blocked#1",
+  "Most#1",
+  "died#1",
+  "law#1",
+  "sixteen#1",
+  "thousand#1",
+  "Yet#1",
+  "four#1",
+  "Titanic#1",
+  "sank#1",
+  "Cunard#1",
+  "clinker-built#1",
+  "added#1",
+  "twenty-two#1",
+  "davits#1",
+  "exits#1",
+  "original#1",
+  "carry#1",
+  "rescue#1",
+  "collapsible#1",
+  "assembly#1",
+  "time#1",
+  "German#1",
+  "torpedo#1",
+  "struck#1",
+  "Ireland#1",
+  "minutes#1",
+  "Only#1",
+  "Britannic#1",
+  "nearly#1",
+  "three#1",
+  "launch#1",
+  "them#1"
+ ],
+ "shots": [
+  {
+   "name": "hook",
+   "at": 0,
+   "who": "sailor",
+   "clip": true,
+   "prompt": "medium shot, a sailor lowering a wooden lifeboat on a rope over the rail of a 1910s ocean liner, he is {sailor}, grey morning sea light, white wake below",
+   "motion": "he lowers the lifeboat slowly on the rope, the ship rocks, slow camera push in",
+   "check": "Is a sailor lowering a lifeboat?"
+  },
+  {
+   "name": "tilt",
+   "at": "tilt#1",
+   "hit": "tilt#1",
+   "move": "push",
+   "prompt": "low angle, a huge 1910s ocean liner listing steeply to one side with wooden lifeboats hanging sideways from davits above churning green sea, grey morning light",
+   "check": "Is the ship tilted with lifeboats hanging sideways?"
+  },
+  {
+   "name": "lost",
+   "at": "Most#1",
+   "who": "passenger",
+   "clip": true,
+   "prompt": "close-up, a woman in a teal travelling dress and grey coat wearing a white life belt, treading water among floating wooden debris, she is {passenger}, cold grey sea light",
+   "motion": "she grips a floating plank and treads water, waves splash her face, slow camera push in",
+   "check": "Is a woman in a life belt in the water?"
+  },
+  {
+   "name": "lusitania_sailing",
+   "at": "Lusitania#1",
+   "move": "push",
+   "xfade": true,
+   "prompt": "wide shot of a massive four-funnel grand ocean liner sailing steadily across calm blue ocean water under bright golden sunlight, 1910s",
+   "check": "Is there a grand ocean liner on the ocean?"
+  },
+  {
+   "name": "board_rules",
+   "at": "Board#1",
+   "who": "official",
+   "clip": true,
+   "prompt": "medium shot, an inspector pressing a round brass stamp onto a blank cream sheet of paper on a mahogany desk, he is {official}, brass desk lamp, warm room light",
+   "motion": "he stamps the paper firmly, lamp light flickers, slow camera push in",
+   "check": "Is a man stamping a paper?"
+  },
+  {
+   "name": "sixteen_boats",
+   "at": "lifeboats#1",
+   "who": "steward",
+   "clip": true,
+   "prompt": "medium shot, a ship steward checking wooden lifeboats neatly lined up under canvas covers on a wooden deck, he is {steward}, morning light",
+   "motion": "he adjusts a rope on the cover, slow camera push in",
+   "check": "Is a man beside wooden lifeboats?"
+  },
+  {
+   "name": "thousand_passengers",
+   "at": "thousand#1",
+   "who": "passenger",
+   "clip": true,
+   "prompt": "medium close-up, a woman passenger in a grey coat leaning against a wooden deck railing looking at the sea, she is {passenger}, ocean breeze",
+   "motion": "she pulls her collar close as breeze moves her hair, slow camera push in",
+   "check": "Is a woman leaning against a deck railing?"
+  },
+  {
+   "name": "fewer_boats",
+   "at": "carried#1",
+   "who": "designer",
+   "clip": true,
+   "prompt": "medium shot, a ship designer unrolling a large paper ship plan on a long wooden table, he is {designer}, warm studio light",
+   "motion": "he unrolls the paper plan smoothly, slow camera push in",
+   "check": "Is a man unrolling a paper plan?"
+  },
+  {
+   "name": "titanic_comparison",
+   "at": "Titanic#1",
+   "move": "left",
+   "prompt": "high angle wide shot of a giant ocean liner's upper deck with a long row of wooden lifeboats under grey sky, cold ocean waters, 1912",
+   "check": "Is this a high angle view of a ship deck with lifeboats?"
+  },
+  {
+   "name": "titanic",
+   "at": "Titanic#2",
+   "clip": true,
+   "prompt": "wide shot, a huge four-funneled ocean liner sinking by the bow in a black night sea, smoke pouring from her funnels, cold moonlight",
+   "motion": "the liner tilts and settles lower into the water, smoke drifts, slow camera push in",
+   "check": "Is a large ocean liner sinking in the sea?"
+  },
+  {
+   "name": "death_toll",
+   "at": "About#2",
+   "move": "push",
+   "prompt": "wide shot, dark night sea waves churning around scattered floating debris and a lone life belt, cold moonlight",
+   "check": "Is there floating debris on a dark sea?"
+  },
+  {
+   "name": "death",
+   "at": "died#2",
+   "who": "sailor",
+   "clip": true,
+   "hit": "died#2",
+   "prompt": "close-up, a man's face half submerged in cold dark seawater, eyes closed, he is {sailor}, night sea, cold moonlight",
+   "motion": "the water ripples over his face, slow camera push in",
+   "check": "Is a man's face in the water?"
+  },
+  {
+   "name": "wooden",
+   "at": "wooden#1",
+   "who": "sailor",
+   "clip": true,
+   "prompt": "medium shot, a sailor lowering a newly built varnished wooden lifeboat from a steel davit onto the boat deck, he is {sailor}, 1915 liner deck, daylight",
+   "motion": "he lowers the boat slightly and steadies the rope, slow camera push in",
+   "check": "Is a man lowering a wooden lifeboat?"
+  },
+  {
+   "name": "planks",
+   "at": "overlapping#1",
+   "move": "left",
+   "prompt": "extreme close-up of overlapping wooden planks forming the hull of a lifeboat, varnished brown wood, dock daylight",
+   "check": "Do wooden planks overlap?"
+  },
+  {
+   "name": "twentytwo",
+   "at": "twenty-two#1",
+   "move": "right",
+   "prompt": "wide shot, a huge four-funneled ocean liner with rows of wooden lifeboats hanging under curved steel davits along the upper deck, calm sea, morning light",
+   "check": "Are lifeboats hanging under davits along a ship?"
+  },
+  {
+   "name": "davits",
+   "at": "You#1",
+   "who": "designer",
+   "clip": true,
+   "xfade": true,
+   "prompt": "medium shot, a man pointing up at rows of lifeboats hanging from davits along the side of a huge white ocean liner, he is {designer}, a 1910s dock, bright sea daylight",
+   "motion": "he raises his arm and points at the boats, slow camera push in",
+   "check": "Is a man pointing at lifeboats on a ship?"
+  },
+  {
+   "name": "escapestair",
+   "at": "building#1",
+   "clip": true,
+   "prompt": "medium shot, a workman in a brown cap climbing a new metal fire escape staircase bolted to a charred brick building wall, a 1910s London street, grey daylight",
+   "motion": "he climbs one step and grips the iron rail, slow camera push in",
+   "check": "Is a man climbing a metal fire escape?"
+  },
+  {
+   "name": "plan",
+   "at": "The#3",
+   "who": "designer",
+   "clip": true,
+   "xfade": true,
+   "prompt": "medium shot, a ship designer pointing at a large ship cross-section plan on a drafting table, he is {designer}, 1910s ship design office, daylight from tall windows",
+   "motion": "he taps the plan with one finger, slow camera push in",
+   "check": "Is a man pointing at a ship plan?"
+  },
+  {
+   "name": "originalboats",
+   "at": "original#1",
+   "who": "sailor",
+   "clip": true,
+   "prompt": "medium shot, a sailor gripping a davit rope beside small wooden lifeboats slung above a white ship deck, he is {sailor}, 1910s, grey overcast sea light",
+   "motion": "he pulls the rope taut and looks up, slow camera push in",
+   "check": "Is a sailor holding a rope beside lifeboats?"
+  },
+  {
+   "name": "crowd",
+   "at": "everyone#1",
+   "move": "right",
+   "prompt": "medium wide shot, a crowd of passengers in hats and coats crowding a ship deck and looking up at bare steel davits, 1910s, grey daylight",
+   "check": "Is a crowd of people on a ship deck?"
+  },
+  {
+   "name": "rescue",
+   "at": "rescue#1",
+   "who": "captain",
+   "clip": true,
+   "prompt": "medium shot, a sea captain holding a brass telescope to his eye and scanning the horizon from the bridge wing, he is {captain}, 1910s, cold grey morning light",
+   "motion": "he lowers the telescope slightly and looks again, slow camera push in",
+   "check": "Is a man looking through a telescope?"
+  },
+  {
+   "name": "storage",
+   "at": "Cunard#3",
+   "move": "push",
+   "prompt": "wide shot of a ship storage bay with tall stacks of folded canvas lifeboat bundles tied with rope, 1910s, dim lamp light",
+   "check": "Are there stacks of folded canvas boats?"
+  },
+  {
+   "name": "collapsible",
+   "at": "collapsible#1",
+   "who": "steward",
+   "clip": true,
+   "prompt": "close-up, a ship steward lifting a heavy folded canvas lifeboat bundle tied with rope, he is {steward}, 1910s ship storage bay, dim lamp light",
+   "motion": "he hoists the canvas bundle onto his shoulder, slow camera push in",
+   "check": "Is a man lifting a folded canvas bundle?"
+  },
+  {
+   "name": "assembly",
+   "at": "assembly#1",
+   "clip": true,
+   "prompt": "medium shot, two sailors in navy blue wool jumpers kneeling on a wet deck pulling apart a half unfolded canvas lifeboat, 1910s, stormy grey light",
+   "motion": "the sailors tug the canvas frame open, slow camera push in",
+   "check": "Are two sailors unfolding a canvas boat?"
+  },
+  {
+   "name": "nowatch",
+   "at": "no#1",
+   "clip": true,
+   "prompt": "extreme close-up of a man's hands holding an open gold pocket watch above a half unfolded canvas lifeboat on a wet deck, 1910s, stormy grey light",
+   "motion": "the watch swings slightly in his hands, slow camera push in",
+   "check": "Is there an open pocket watch?"
+  },
+  {
+   "name": "uboat",
+   "at": "On#3",
+   "xfade": true,
+   "move": "push",
+   "prompt": "low angle, a grey German U-boat submarine riding low in a choppy dark green sea, conning tower and deck gun visible, cold overcast dawn light",
+   "check": "Is a submarine in the sea?"
+  },
+  {
+   "name": "bridge",
+   "at": "1915#1",
+   "who": "captain",
+   "clip": true,
+   "prompt": "medium shot, a sea captain gripping the rail at the bridge window of a large ocean liner, looking out over a grey sea, he is {captain}, cold morning light",
+   "motion": "he grips the rail and turns his head, slow camera push in",
+   "check": "Is a man at a ship's bridge window?"
+  },
+  {
+   "name": "torpedo",
+   "at": "torpedo#1",
+   "clip": true,
+   "hit": "torpedo#1",
+   "prompt": "underwater close-up, a torpedo speeding through dark green water trailing a stream of bubbles, cold dim light from above",
+   "motion": "the torpedo rushes forward and bubbles stream past, slow camera push in",
+   "check": "Is a torpedo moving through water?"
+  },
+  {
+   "name": "tilt_27",
+   "at": "sank#2",
+   "who": "passenger",
+   "clip": true,
+   "hit": "sank#2",
+   "prompt": "medium shot, a woman passenger gripping a rail on the steeply tilted deck of a sinking liner, grey sea far below, she is {passenger}, overcast daylight",
+   "motion": "she grips the rail and slides slightly, slow camera push in",
+   "check": "Is a woman gripping a rail on a tilted deck?"
+  },
+  {
+   "name": "rafts",
+   "at": "Only#1",
+   "move": "push",
+   "prompt": "close-up, two small canvas rafts bobbing in cold grey sea water with the tilted white hull of a sinking liner looming behind, overcast light",
+   "check": "Are there small rafts floating in the sea?"
+  },
+  {
+   "name": "lifeboat",
+   "at": "lowered#2",
+   "who": "sailor",
+   "clip": true,
+   "prompt": "medium shot, a sailor pulling a rope to swing a wooden lifeboat down from a davit on the tilted deck of a sinking liner, he is {sailor}, grey smoke and spray, dim daylight",
+   "motion": "he pulls the rope and the lifeboat swings lower, slow camera push in",
+   "check": "Is a sailor lowering a lifeboat?"
+  },
+  {
+   "name": "davits_29",
+   "at": "Yet#2",
+   "xfade": true,
+   "move": "push",
+   "prompt": "wide shot, a huge white ocean liner steaming on a calm blue sea, rows of wooden lifeboats hanging from curved steel davits along her rail, bright hazy morning light",
+   "check": "Are lifeboats hanging along the side of a ship?"
+  },
+  {
+   "name": "saved",
+   "at": "saved#1",
+   "clip": true,
+   "prompt": "medium shot of many passengers in dark coats and hats climbing down a rope ladder into a wooden lifeboat floating on calm water beside a white ship hull, bright morning light",
+   "motion": "the passengers climb down into the boat and it rocks gently, slow camera push in",
+   "check": "Are people climbing into a lifeboat?"
+  },
+  {
+   "name": "bridge_31",
+   "at": "1916#1",
+   "who": "captain",
+   "clip": true,
+   "prompt": "medium shot, a sea captain standing at the bridge windows of a large liner, lifting binoculars to his eyes and watching the sea, he is {captain}, bright morning light",
+   "motion": "he raises the binoculars and scans the horizon, slow camera push in",
+   "check": "Is a man looking through binoculars?"
+  },
+  {
+   "name": "sinking",
+   "at": "long#1",
+   "move": "down",
+   "prompt": "wide shot, a huge white ocean liner tilted steeply by the stern and sinking slowly into calm blue water, wooden lifeboats still hanging from davits above the waves, hazy daylight",
+   "check": "Is a large ship tilted and sinking?"
+  },
+  {
+   "name": "launch",
+   "at": "launch#1",
+   "who": "sailor",
+   "clip": true,
+   "hit": "launch#1",
+   "prompt": "medium shot, a sailor pulling a hanging rope as a wooden lifeboat full of passengers swings down from a steel davit over calm water, he is {sailor}, bright morning light",
+   "motion": "he pulls the rope and the boat swings lower, slow camera push in",
+   "check": "Is a man pulling a rope beside a lifeboat?"
+  }
+ ]
+}

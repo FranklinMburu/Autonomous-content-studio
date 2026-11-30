@@ -1,0 +1,117 @@
+{
+ "title": "Why Lusitania Got More Lifeboats After Titanic",
+ "channel": "Hidden Reasons",
+ "topic": "Why the 1916 \"Lusitania\" was equipped with extra lifeboats after the Titanic disaster (Atlantic Ocean, 1915)",
+ "voice": "af_heart",
+ "speed": 1.15,
+ "pace": {
+  "gap_line": 0.22,
+  "gap_beat": 0.42,
+  "lead_in": 0.08,
+  "tail": 0.7,
+  "trim_tail": 0.06
+ },
+ "beats": [
+  {
+   "feel": "curiosity",
+   "lines": [
+    "A sailor lowered a lifeboat, but Lusitania's tilt blocked the port-side boats.",
+    "Most people aboard died."
+   ]
+  },
+  {
+   "feel": "doubt",
+   "lines": [
+    "Lusitania already obeyed the law.",
+    "Board of Trade rules required sixteen lifeboats.",
+    "Those boats held about one thousand people.",
+    "Yet Lusitania carried four fewer boats than Titanic would carry in 1912."
+   ]
+  },
+  {
+   "feel": "urgency",
+   "lines": [
+    "Titanic sank in 1912. About fifteen hundred people died.",
+    "Cunard added six clinker-built wooden boats, meaning boats made of overlapping planks.",
+    "Lusitania now had twenty-two boats rigged under davits."
+   ]
+  },
+  {
+   "feel": "recognition",
+   "lines": [
+    "You see, it's like adding fire exits to a building after a fire."
+   ]
+  },
+  {
+   "feel": "clarity",
+   "lines": [
+    "The real reason: Lusitania's original boats could not carry everyone aboard.",
+    "Cunard had counted on a rescue ship always being nearby.",
+    "Cunard also stored twenty-six collapsible boats on board.",
+    "Each one needed assembly, and there was no time to do it."
+   ]
+  },
+  {
+   "feel": "dread",
+   "lines": [
+    "On seven May 1915, a German U-boat torpedo struck Lusitania off Ireland.",
+    "She sank about eighteen minutes later.",
+    "Only six of several dozen boats and rafts were lowered."
+   ]
+  },
+  {
+   "feel": "surprise",
+   "lines": [
+    "Yet the same davit boats saved nearly everyone on Britannic in 1916.",
+    "Britannic took nearly three times as long to sink, giving the crew time to launch them."
+   ]
+  }
+ ],
+ "claims": [
+  {
+   "claim": "After the Titanic sank, Lusitania and Mauretania were equipped with an additional six clinker-built wooden boats under davits, making for a total of 22 boats rigged in davits.",
+   "url": "https://en.wikipedia.org/wiki/RMS_Lusitania"
+  },
+  {
+   "claim": "Lusitania conformed fully with Board of Trade safety regulations, which required sixteen lifeboats with a capacity of about 1,000 people.",
+   "url": "https://en.wikipedia.org/wiki/RMS_Lusitania"
+  },
+  {
+   "claim": "Lusitania did not carry enough lifeboats for all aboard, carrying four lifeboats fewer than Titanic would carry in 1912, because of the belief that help would always be nearby in busy shipping lanes.",
+   "url": "https://en.wikipedia.org/wiki/RMS_Lusitania"
+  },
+  {
+   "claim": "Lusitania's lifeboat accommodations were supplemented with 26 collapsible lifeboats, built with hollow wooden bottoms and canvas sides that needed assembly before use.",
+   "url": "https://en.wikipedia.org/wiki/RMS_Lusitania"
+  },
+  {
+   "claim": "There was not sufficient time to assemble the collapsible boats or life-rafts, and the ship's severe listing made it impossible for lifeboats on the port side to be lowered.",
+   "url": "https://en.wikipedia.org/wiki/RMS_Lusitania"
+  },
+  {
+   "claim": "The German submarine U-20 torpedoed Lusitania on 7 May 1915 off the Old Head of Kinsale, Ireland; she sank about 18 minutes later, and only six of several dozen lifeboats and rafts were successfully lowered, with 1,197 of 1,960 people perishing.",
+   "url": "https://en.wikipedia.org/wiki/RMS_Lusitania"
+  },
+  {
+   "claim": "When Britannic sank in 1916, the already davited boats were swiftly lowered saving nearly all on board, but she took nearly three times as long to sink as Lusitania, giving the crew more time to evacuate passengers.",
+   "url": "https://en.wikipedia.org/wiki/RMS_Lusitania"
+  },
+  {
+   "claim": "Titanic sank in the early hours of 15 April 1912, and approximately 1,500 of the 2,208 passengers and crew aboard died.",
+   "url": "https://en.wikipedia.org/wiki/Titanic"
+  }
+ ],
+ "key_words": [
+  "davits",
+  "lifeboats",
+  "Lusitania",
+  "Titanic",
+  "Cunard",
+  "collapsible",
+  "Britannic",
+  "rescue",
+  "torpedo",
+  "sank",
+  "tilt"
+ ]
+}
