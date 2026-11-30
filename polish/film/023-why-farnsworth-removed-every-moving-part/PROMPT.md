@@ -74,8 +74,6 @@ Return JSON only: {"era": "...", "cast": {...}, "key_words": [...], "music": "<o
            {"name": ..., "at": ..., "prompt": ..., "check": "Is ...?", "move": "push"}, ...]}
 
 CHANNEL MEMORY (earlier videos; do not reuse these looks for new people, avoid these exact scenes):
-- 016-why-the-killer-mould-came-from-downstair: cast fleming = a 47 year old Scottish doctor, short and compact, a broad pale face with a flattened nose, wavy sandy grey hair swept back, clean shaven, pale blue eyes, a long white lab coat over a brown tweed waistcoat and a dark green bow tie, 1920s; latouche = a 38 year old Irish scientist, very tall and gangly, a long freckled face, curly ginger hair, clean shaven, thick round horn-rimmed glasses, a mustard yellow knitted cardigan under an open white lab coat, 1920s; chemist = a 45 year old English chemist, heavy build, a bald head with dark side hair, a bushy black moustache, a long brown rubber apron over a white shirt with rolled sleeves, 1930s; professor = a 65 year old English professor, gaunt, a long white walrus moustache, bald with white side hair, a black tailcoat and a grey silk waistcoat, 1930s; boy = a 9 year old English boy, messy dark brown hair, a round rosy face, striped blue and white cotton pyjamas, 1920s
-  scenes: close-up, a man smearing a wire loop across a round glass dish on a la | close-up of a messy stack of round glass dishes left on a wooden lab b | medium shot, a man putting on a brown hat and coat by a laboratory doo | medium shot, a man rolling up his white lab coat sleeves beside a crow | wide shot of a red brick hospital building on a busy London street, ho | medium shot, a man shoving piles of papers and dirty glassware aside o | close-up, a hand setting a round glass dish on top of a wobbly stack o | wide shot of a quiet empty laboratory corner, a wooden bench under a t | medium shot, a man stepping through a laboratory door carrying a leath | close-up, a man holding a round glass dish up to the window and squint | extreme close-up of a round glass dish with a fuzzy white and blue-gre | extreme close-up of a clear empty ring around a fuzzy mould patch in a
 - 017-lavoisier-oxygen-and-a-sealed-wine-bottl: cast lavoisier = a 31 year old French chemist, tall and slim, a smooth oval face with a long straight nose and dark arched eyebrows, a white powdered wig tied back with a black silk ribbon, clean shaven, wearing a sky blue silk coat with silver buttons over a white lace jabot, 1770s; priestley = a 41 year old English minister and chemist, short and plump, a round pink face with a double chin and small dark eyes, a short grey curled wig, wearing a plain black wool coat with white clerical neck bands, 1770s; elder = a 60 year old French chemist, thin and stooped, a long wrinkled face with a pointed chin, a tall white powdered wig, wearing a mustard yellow brocade coat with brown cuffs, 1770s; rebel = a 29 year old French revolutionary, lean, a sharp sun-darkened face with a short black beard, a red wool cap with a blue white and red rosette, a striped brown and cream waistcoat over a loose white shirt, 1790s; marie = a 37 year old French woman, slender, a pale oval face with large dark brown eyes, dark brown hair in loose curls under a black lace cap, wearing a black silk mourning gown with a white muslin fichu, 1790s; teacher = a 45 year old French science teacher, a broad friendly face, short curly grey hair, a neat grey beard, round tortoiseshell glasses, wearing a teal knitted cardigan over a white shirt, 2020s
   scenes: close-up, a chemist pressing a glass stopper into a round glass flask  | close-up of a sealed round glass flask sitting over the glowing red co | medium shot, an old chemist pointing at a candle flame and lecturing,  | close-up of thick grey smoke curling up from burning logs in a stone f | medium close-up, a chemist frowning at a small porcelain dish burning  | wide shot, a chemist stoking a brick furnace under a row of sealed gla | extreme close-up of dull grey lumps of metal glowing hot inside a seal | medium shot, a chemist lowering a sealed glass flask onto the pan of a | extreme close-up of a red wax seal around a glass stopper on the neck  | close-up of a powdery grey-white crust coating metal lumps at the bott | close-up, a chemist raising his eyebrows in surprise as a brass balanc | medium shot, a plump man stepping down from a black horse carriage ont
 - 004-why-brunelleschi-built-a-wooden-dome-mod: cast hero = a 42 year old Florentine architect with a lean weathered face, dark brown hair greying at the temples, a short trimmed brown beard, wearing a deep crimson wool robe over a dark green tunic and a black felt cap, 1420s; donatello = a 31 year old Florentine sculptor with a lean sun tanned face, thick curly black hair, clean shaven, wearing a short brown leather work apron over an olive green tunic and dark hose, 1420s; nanni = a 52 year old Florentine stone mason with a broad sun darkened face, a full grey beard and thinning grey hair, wearing a dusty blue grey wool tunic with a wide leather belt and a canvas apron, 1420s; patron = a 58 year old Florentine city official with a broad ruddy face, a trimmed grey beard, short grey hair under a red cap, wearing a dark blue brocade gown with a black fur collar, 1420s; mason = a 36 year old bricklayer with a soot smudged tan face, short dark hair and a stubble beard, wearing a faded ochre linen shirt with rolled sleeves and a red sash, 1420s; visitor = a 29 year old museum visitor with shoulder length dark brown hair, wearing a modern teal jacket and black trousers, today
@@ -98,6 +96,8 @@ CHANNEL MEMORY (earlier videos; do not reuse these looks for new people, avoid t
   scenes: medium shot, a tall bearded man leaning over a large paper plan, drawi | medium shot, a portly man in a black frock coat standing at a green be | wide shot, a wooden barge loaded with dark barrels drifting down the T | close-up, dark brown sewage gushing from a large brick sewer outlet in | medium shot, a portly man raising his hand and shaking his head while  | medium shot, a soot-blackened man leaning on a shovel beside a half-du | medium shot, a bearded man in a navy frock coat standing beside a tabl | wide shot, the Thames river in London under a white hazy heatwave sun, | close-up, a sweating man wiping his brow with his forearm, he is {labo | close-up of dark brown sewage and floating refuse churning in the mudd | medium shot, a thin newspaper reporter writing furiously with a quill  | medium shot, a worried woman pressing a cloth over her nose and mouth,
 - 022-why-boston-s-1919-molasses-flood-changed: cast nurse = a 29 year old American nurse, sturdy build, a round freckled face with tired brown eyes, auburn hair pinned in a bun under a white cotton cap, clean shaven, wearing a white cotton dress with a starched white apron and dark blue bloomers, 1919; doctor = a 44 year old American doctor, lean build, a long pale face with a dark moustache, short black hair greying at the temples, round wire spectacles, wearing a black three-piece suit with a white shirt and a dark tie, 1919; worker = a 33 year old American tank worker, stocky and muscular, a sunburnt round face, a thick messy brown beard, short dark hair under a flat cap, wearing a faded brown wool shirt with rolled sleeves and a leather belt, 1919; inspector = a 52 year old Boston building inspector, tall and thin, a long lined face, short grey hair, a neat grey moustache, wearing a dark charcoal three-piece suit with a black bow tie, 1919; architect = a 38 year old American architect, slender, a smooth oval face with dark eyes, black hair slicked back, clean shaven, wearing a navy blue suit with a white shirt and a patterned tie, 1919; modern = a 34 year old modern man, average build, a friendly round face with short dark hair and light stubble, wearing a grey hoodie and blue jeans, today
   scenes: medium shot, a nurse diving chest deep into thick dark molasses in a f | close-up, a nurse standing waist deep in thick dark molasses reaching  | medium shot, a brick apartment building leaning off its stone foundati | wide shot, a towering riveted steel tank rising above a Boston industr | medium shot, a stocky worker in a brown wool shirt looking up at the h | close-up, the riveted steel tank wall buckling and tearing open as dar | wide shot, a towering dark molasses wave surging down a Boston street  | medium shot, a dark molasses wave crushing into the lower floor of a b | medium shot, a streetcar tilting off its tracks as thick dark molasses | medium shot, exhausted rescuers in dark coats standing in a street bur | medium close-up, a motionless body coated head to toe in thick dark br | close-up, a rescuer's hand wiping thick brown molasses from a pale lif
+- 023-why-lusitania-got-more-lifeboats-after-t: cast sailor = a 23 year old Irish sailor, stocky build, a freckled square face, short straw blond hair, clean shaven, wearing a cream cable-knit wool jumper, a navy peaked cap and dark canvas trousers, 1910s; inspector = a 55 year old British government inspector, short and round, a pink clean-shaven face, small silver pince-nez glasses, slicked silver hair, wearing a black morning coat with a lilac silk cravat, 1900s; owner = a 50 year old Scottish shipping line owner, tall and broad, a trimmed full auburn beard, wavy auburn hair, wearing a pale dove grey frock coat over a sky blue waistcoat and a gold watch chain, 1900s; carpenter = a 41 year old English boat carpenter, wiry build, a weathered olive face, a bald head, a short black goatee, wearing a blue and white striped shirt with rolled sleeves under a rust brown leather apron, 1910s; host = a 45 year old English hostess, plump, a rosy round face, grey curls pinned up under a wide straw hat with silk flowers, wearing a lavender summer dress with a white lace collar, 1910s; officer = a 35 year old British ship officer, slim, a long tanned face, a thin black pencil moustache, black hair parted in the middle, wearing a white uniform jacket with gold buttons and a white peaked cap, 1910s
+  scenes: medium shot, sailors hauling hard on the ropes of a wooden lifeboat th | close-up of a wooden lifeboat jammed against the riveted black hull of | wide shot of a massive four-funnel ocean liner with a black hull and r | wide shot, a cheering crowd in hats waving handkerchiefs on a stone qu | medium shot, passengers in long coats and hats climbing a steep wooden | wide shot, stewards carrying luggage along a long polished wooden corr | medium shot, sweating ship stokers shovelling coal into glowing furnac | close-up, an inspector pressing a heavy brass stamp onto a sheet of pa | medium shot, an inspector pointing along a row of white wooden lifeboa | high angle wide shot of a long liner deck with a short row of white wo | medium shot, a shipping owner leaning back in a leather chair and smil | wide shot of a busy ocean shipping lane crowded with steamships and sm
 
 PROBLEMS FOUND BY THE CHECKS
 - film.json is missing: write it
@@ -127,18 +127,18 @@ WORD LIST OF THE DRAFT NARRATION (start time, WORD#N)
 3.07s arc#1
 3.32s lamp#1
 4.06s Other#1
-4.29s inventors#1
+4.28s inventors#1
 4.86s used#1
-5.09s spinning#1
+5.08s spinning#1
 5.41s disks#1
-5.79s and#1
+5.78s and#1
 5.91s mirrors#1
 6.66s Farnsworth#2
 7.29s wanted#1
 7.56s television#1
 8.31s with#2
 8.51s no#1
-8.74s moving#1
+8.73s moving#1
 9.06s parts#1
 9.74s His#1
 9.94s backers#1
@@ -162,15 +162,15 @@ WORD LIST OF THE DRAFT NARRATION (start time, WORD#N)
 17.45s line#1
 18.04s The#1
 18.14s receiver#1
-18.72s sat#1
-19.02s in#1
+18.71s sat#1
+19.01s in#1
 19.09s another#1
 19.44s room#1
-19.77s of#1
+19.76s of#1
 19.84s his#3
-19.97s San#1
-20.12s Francisco#1
-20.67s lab#1
+19.96s San#1
+20.11s Francisco#1
+20.66s lab#1
 21.26s The#2
 21.36s design#1
 21.76s was#1
@@ -179,7 +179,7 @@ WORD LIST OF THE DRAFT NARRATION (start time, WORD#N)
 22.34s dim#1
 22.54s light#1
 23.06s so#1
-23.19s the#3
+23.18s the#3
 23.31s arc#2
 23.56s lamp#2
 23.81s had#1
@@ -227,42 +227,42 @@ WORD LIST OF THE DRAFT NARRATION (start time, WORD#N)
 40.28s eyes#1
 40.61s closed#1
 41.53s You#1
-41.71s see#1
+41.70s see#1
 42.08s an#1
 42.18s electron#1
 42.76s beam#1
 43.08s scanned#1
 43.38s the#7
 43.48s screen#1
-43.81s again#1
-44.06s and#3
+43.80s again#1
+44.05s and#3
 44.16s again#2
 44.76s rebuilding#1
 45.23s the#8
 45.33s picture#1
-46.02s The#9
+46.01s The#9
 46.16s real#1
-46.47s reason:#1
+46.46s reason:#1
 47.24s mechanical#2
-47.87s television#2
+47.86s television#2
 48.44s had#3
 48.64s limits#1
-49.27s and#4
+49.26s and#4
 49.39s electronic#1
-49.97s scanning#1
+49.96s scanning#1
 50.44s could#1
 50.64s send#1
 50.81s a#4
 50.89s better#1
 51.19s image#1
 52.08s Farnsworth's#2
-52.71s image#2
+52.70s image#2
 53.03s dissector#1
 53.58s camera#2
 53.93s tube#2
-54.56s scanned#2
-54.86s the#10
-54.96s picture#2
+54.55s scanned#2
+54.85s the#10
+54.95s picture#2
 55.38s electronically#1
 56.35s It#1
 56.48s sent#3
@@ -288,37 +288,37 @@ WORD LIST OF THE DRAFT NARRATION (start time, WORD#N)
 62.40s glowing#1
 62.78s screen#2
 63.60s Yet#1
-63.88s endless#1
-64.28s legal#1
-64.63s fights#1
-64.93s with#4
-65.08s RCA#1
+63.87s endless#1
+64.27s legal#1
+64.62s fights#1
+64.92s with#4
+65.07s RCA#1
 65.95s left#1
-66.18s him#1
+66.17s him#1
 66.40s very#1
-66.68s little#1
-66.88s money#2
-67.44s Every#1
-67.74s television#3
-68.29s set#1
-68.64s sold#1
-68.97s used#2
-69.22s at#1
-69.29s least#1
-69.57s six#1
-69.77s of#3
-69.84s his#7
-69.99s patents#1
-70.72s The#12
-70.82s man#1
-71.07s who#1
-71.22s showed#2
+66.67s little#1
+66.87s money#2
+67.43s Every#1
+67.73s television#3
+68.28s set#1
+68.63s sold#1
+68.96s used#2
+69.21s at#1
+69.28s least#1
+69.56s six#1
+69.76s of#3
+69.83s his#7
+69.98s patents#1
+70.71s The#12
+70.81s man#1
+71.06s who#1
+71.21s showed#2
 71.39s a#8
-71.47s dollar#2
-71.79s sign#2
-72.29s earned#1
-72.49s very#2
-72.77s little#2
+71.46s dollar#2
+71.78s sign#2
+72.28s earned#1
+72.48s very#2
+72.76s little#2
 
 DRAFT film.json
 (none yet)
