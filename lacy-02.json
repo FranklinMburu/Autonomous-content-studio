@@ -1,0 +1,40 @@
+{
+ "off": 1795999412,
+ "a": 1795999412,
+ "b": 1795999469,
+ "views": 882,
+ "fan_titles": [
+  "631: Lacy uninstalling VALORANT",
+  "251: brim"
+ ],
+ "fan_clip": "https://www.twitch.tv/lacy/clip/FunnyTawdryStorkImGlitch-X6R0xPBqgdO4YLFO",
+ "file": "lacy-02.mp4",
+ "section_start_in_vod": 1795999412,
+ "section_end_in_vod": 1795999469,
+ "fan_moment_in_section": 0,
+ "vod_page": "https://www.twitch.tv/lacy/clips",
+ "stream_title": "fan clips",
+ "streamer_channel": "lacy",
+ "words": [
+  {
+   "w": "They're",
+   "s": 33.78,
+   "e": 33.98
+  },
+  {
+   "w": "fucking",
+   "s": 33.98,
+   "e": 34.34
+  },
+  {
+   "w": "c",
+   "s": 34.34,
+   "e": 34.56
+  },
+  {
+   "w": "-",
+   "s": 34.56,
+   "e": 34.56
+  }
+ ]
+}
