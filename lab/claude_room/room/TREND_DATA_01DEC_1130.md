@@ -1,0 +1,8 @@
+# YouTube search, captured 1 Dec 2026 ~11:30 Nairobi (GTA 6 day 14, second look). 12 queries, filter "uploaded today", Shorts only.
+TOP: **Agent00 "Used EVERY Cheat in GTA 6! 😭" 1.0M/14h** (707K at 07:30) | "How to win Ishowspeed in GTA6😯" 353K/14h | "Money Glitch Patched in Update 1.003" 50K | "Secret Ferrari Spawn Location" 47K | "Rockstar Really Thought of Everything" 39K | "GTA 6 Cheats are insane" 39K | "Speed Offered Them GTA 6… They Just Wanted Him ❤️" 27K | "MONEY GLITCH AFTER PATCH" 25K | "Speed did the first backflip" 21K | "This Cheat Breaks GTA 6" 20K.
+STREAMERS: Speed is the only streamer lane with volume: his 52-hour finish and bad ending (4.5-5.5K), "Speed DELETED his 98% save" 16K, "Worst nightmare came true" 16K, "After 52 HOURS" 8.8K. Agent00 cheat copies keep coming ("Who Gave Agent00 Cheat Codes" 11K). Kai 3.4K. Dom's own channel "Chat TROLLED Me" 11K.
+WAVES: (1) cheat codes (Agent00 + "how the 61 cheats work" 8.3K, gold .50 pistol codes 10K in 3 h), (2) money glitch after patch 1.003 (8 of top 40), (3) secret locations (Ferrari spawn 47K, cult room $67,200).
+Pattern: utility (codes, glitch, spawn location) and one streamer doing what every player wants to try. Speed's ending is spoiler territory (skip).
+
+OUR CHANNEL (Studio, 11:25): 26 Shorts, no upload since 30 Nov. Franklin's 30 Nov six, change since 07:25: Grandma/Dom 3,060 (+84); WASH HANDS 1,598 (+129); 67 HOURS 1,415 (+19); girlfriend 1,253 (+8); Niko 1,240 (+1); Lucia cops 1,226 (+5). Old Shorts unchanged (secrets1b 1,354; parrot 1,281; settings 1,220; kai-R3 1,046; others 1-85).
+FOOTAGE STATE: laptop helper silent since 25 Nov 16:26 UTC (6 days; clips-jobs queue empty), so no YouTube/Speed footage; Twitch checked at 07:45 today (f6-*): streamers off GTA 6.
