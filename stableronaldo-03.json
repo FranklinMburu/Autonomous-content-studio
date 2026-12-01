@@ -1,0 +1,49 @@
+{
+ "off": 1795996658,
+ "a": 1795996658,
+ "b": 1795996665,
+ "views": 724,
+ "fan_titles": [
+  "724: AIGHT BET"
+ ],
+ "fan_clip": "https://www.twitch.tv/stableronaldo/clip/DrabHilariousHamsterNomNom-x00gdZsvoigfs6Xa",
+ "file": "stableronaldo-03.mp4",
+ "section_start_in_vod": 1795996658,
+ "section_end_in_vod": 1795996665,
+ "fan_moment_in_section": 0,
+ "vod_page": "https://www.twitch.tv/stableronaldo/clips",
+ "stream_title": "fan clips",
+ "streamer_channel": "stableronaldo",
+ "words": [
+  {
+   "w": "Should",
+   "s": 0.27,
+   "e": 0.73
+  },
+  {
+   "w": "I",
+   "s": 0.73,
+   "e": 0.81
+  },
+  {
+   "w": "go",
+   "s": 0.81,
+   "e": 0.89
+  },
+  {
+   "w": "out",
+   "s": 0.89,
+   "e": 1.05
+  },
+  {
+   "w": "or",
+   "s": 1.05,
+   "e": 1.13
+  },
+  {
+   "w": "not?",
+   "s": 1.13,
+   "e": 1.29
+  }
+ ]
+}

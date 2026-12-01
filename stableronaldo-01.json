@@ -1,0 +1,34 @@
+{
+ "off": 1796004106,
+ "a": 1796004106,
+ "b": 1796004111,
+ "views": 2486,
+ "fan_titles": [
+  "2486: DUDE LOOK MAD AS HELL 😭"
+ ],
+ "fan_clip": "https://www.twitch.tv/stableronaldo/clip/PopularUnsightlyBasenjiFloof-5jjJCec53zJxypvp",
+ "file": "stableronaldo-01.mp4",
+ "section_start_in_vod": 1796004106,
+ "section_end_in_vod": 1796004111,
+ "fan_moment_in_section": 0,
+ "vod_page": "https://www.twitch.tv/stableronaldo/clips",
+ "stream_title": "fan clips",
+ "streamer_channel": "stableronaldo",
+ "words": [
+  {
+   "w": "Let",
+   "s": 0.0,
+   "e": 0.26
+  },
+  {
+   "w": "me",
+   "s": 0.26,
+   "e": 0.5
+  },
+  {
+   "w": "see",
+   "s": 0.5,
+   "e": 0.74
+  }
+ ]
+}
