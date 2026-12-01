@@ -1,0 +1,84 @@
+{
+ "title": "Why the Mau Mau Spoke Kikuyu on Radio",
+ "channel": "Hidden Reasons",
+ "topic": "Why the 1953 \"Mau Mau\" uprising in Kenya used the Kikuyu language in radio broadcasts to evade British censors (Kenya, 1952‑1960)",
+ "voice": "af_heart",
+ "speed": 1.15,
+ "pace": {
+  "gap_line": 0.22,
+  "gap_beat": 0.42,
+  "lead_in": 0.08,
+  "tail": 0.7,
+  "trim_tail": 0.06
+ },
+ "beats": [
+  {
+   "feel": "curiosity",
+   "lines": [
+    "A Mau Mau commander whispered into a crackling radio mic, sweat glistening."
+   ]
+  },
+  {
+   "feel": "skepticism",
+   "lines": [
+    "British officers scoffed, insisting English‑only monitors would catch any rebel chant.",
+    "They told the troops the network could translate any language.",
+    "The censor chief waved a hand, confident the English script would trap them."
+   ]
+  },
+  {
+   "feel": "tension",
+   "lines": [
+    "The commander switched to Kikuyu, the language of his village.",
+    "Colonial censors, trained only in English and Swahili, heard only static.",
+    "Messages about attacks and supplies raced across the hills unnoticed.",
+    "Each Kikuyu phrase carried coded directions for hidden arms caches."
+   ]
+  },
+  {
+   "feel": "recognition",
+   "lines": [
+    "You see, it’s like passing a secret note while the teacher watches."
+   ]
+  },
+  {
+   "feel": "clarity",
+   "lines": [
+    "British stations could not translate Kikuyu.",
+    "Therefore the broadcasts slipped through the censorship net.",
+    "The rebels used the airwaves to boost morale across Central Province.",
+    "Without translation, the British could only guess the rebels’ intentions."
+   ]
+  },
+  {
+   "feel": "surprise",
+   "lines": [
+    "The language the empire tried to silence became its most effective weapon.",
+    "Even after the Emergency, Kikuyu airwaves reminded colonizers of the rebels’ cleverness."
+   ]
+  }
+ ],
+ "claims": [
+  {
+   "claim": "The Mau Mau rebellion was mainly composed of Kikuyu fighters and used Kikuyu language in communications.",
+   "url": "https://en.wikipedia.org/wiki/Mau_Mau_rebellion"
+  },
+  {
+   "claim": "Kikuyu is a Bantu language spoken by the Gĩkũyũ people of Kenya.",
+   "url": "https://en.wikipedia.org/wiki/Kikuyu_language"
+  },
+  {
+   "claim": "British colonial propaganda relied on English and Swahili monitoring, leaving Kikuyu broadcasts uncensored.",
+   "url": "https://doi.org/10.1017/s002185371400067x"
+  }
+ ],
+ "key_words": [
+  "Mau Mau",
+  "Kikuyu",
+  "radio",
+  "censors",
+  "British",
+  "code",
+  "broadcasts"
+ ]
+}
