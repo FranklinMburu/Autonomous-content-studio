@@ -1,0 +1,7 @@
+# YouTube search, captured 1 Dec 2026 ~07:30 Nairobi (GTA 6 day 14). 11 queries, filter "uploaded today". Shorts only, views at capture.
+TOP: "GTA 6 is love😭" (skit, koushalmonga) 1.5M/17h | **"Agent00 Used EVERY Cheat in GTA 6! 😭" 707K/10h** | "GTA 6 Money Glitch Patched in New Update 1.003" 48K | "they're smart" meme 25K | "Rockstar Really Thought of Everything" 23K | "NEW SECRET Legendary UFO Sniper" 23K | "MONEY GLITCH AFTER PATCH" 21K | "Hidden Secrets" 15K | "money glitch backfired on NickEh30" 10K.
+STREAMERS: Agent00 cheats is the day's streamer hit (707K in 10 h); Lacy "exact spot where he first met Marlon" 5.8K; Dom "Chat TROLLED Me" 4.8K (his own channel); Kai "Almost Broke GTA 6" 2.1K. Most big streamers have left GTA 6 on Kick (xQc Factorio/Trees Hate You, Adin Special Events, N3on Just Chatting). Dom's Kick fan clips today: top 123 views (weak demand).
+WAVES: (1) cheats/codes (Agent00), (2) money glitch + patch 1.003 news (6 of top 30), (3) secret weapon/location (UFO sniper, cult room $67,200, Mitsubishi Eclipse).
+Pattern: a streamer doing something EVERY player wants to try (all cheats) beats reactions; patch news gives money-glitch Shorts a fresh angle.
+
+OUR CHANNEL (Studio, 07:25): 26 Shorts, no upload since 30 Nov. Franklin's own 30 Nov uploads (not this loop): Grandma/Dom 2,976 (1 comment); Kai WASH HANDS 1,469; Kai 67 HOURS ending 1,396; Kai girlfriend left 1,245; Kai Niko 1,239; Kai Lucia cops 1,221. Old: secrets1b 1,354; parrot 1,281; Kai settings 1,220; kai-R3 1,046; others 1-85.
