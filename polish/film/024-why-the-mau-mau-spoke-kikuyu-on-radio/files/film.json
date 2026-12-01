@@ -1,0 +1,350 @@
+{
+ "era": "1950s",
+ "cast": {
+  "commander": "a 38 year old Kikuyu rebel commander, lean and wiry, a sharp dark brown face with deep-set eyes, short cropped black hair, a thin black moustache, wearing a faded khaki bush jacket over a grey shirt with a cloth bandolier and worn brown trousers, 1950s Kenya",
+  "officer": "a 44 year old British colonial officer, tall and broad, a pale square jawed face with heavy brows, short dark brown hair, a thin brown moustache, wearing a khaki service dress tunic with red collar tabs, a peaked cap and a leather belt, 1950s Kenya",
+  "censor": "a 56 year old British censorship chief, portly, a round pale face with rimless spectacles, thinning grey hair, clean shaven, wearing a dark grey tweed jacket over a white shirt with a maroon tie, 1950s Kenya",
+  "monitor": "a 26 year old British radio monitor, slim, a narrow freckled face, short blond hair, clean shaven, wearing a white rolled-sleeve shirt with brown braces and black headphones around his neck, 1950s Kenya",
+  "runner": "a 19 year old Kikuyu rebel runner, slim and wiry, a smooth dark brown face, short black hair, clean shaven, wearing a faded olive shirt, brown shorts and a canvas satchel, 1950s Kenya",
+  "villager": "a 44 year old Kikuyu woman, sturdy, a warm dark brown face with high cheekbones, a red headscarf over braided black hair, wearing a faded blue cotton dress with a green shawl, 1950s Kenya"
+ },
+ "music": "tense",
+ "key_words": [
+  "commander",
+  "radio",
+  "sweat",
+  "British",
+  "officers",
+  "monitors",
+  "troops",
+  "network",
+  "censor",
+  "chief",
+  "English",
+  "script",
+  "Kikuyu",
+  "village",
+  "censors",
+  "Swahili",
+  "static",
+  "Messages",
+  "attacks",
+  "supplies",
+  "hills",
+  "phrases",
+  "coded",
+  "directions",
+  "arms",
+  "caches",
+  "secret",
+  "note",
+  "teacher",
+  "watches",
+  "stations",
+  "translate",
+  "broadcasts",
+  "slipped",
+  "censorship",
+  "net",
+  "rebels",
+  "airwaves",
+  "morale",
+  "Central",
+  "Province",
+  "translation",
+  "guess",
+  "intentions",
+  "language",
+  "empire",
+  "silence",
+  "weapon",
+  "Emergency",
+  "cleverness"
+ ],
+ "shots": [
+  {
+   "name": "whisper",
+   "at": 0,
+   "who": "commander",
+   "clip": true,
+   "xfade": true,
+   "prompt": "medium close-up, a man leaning forward and whispering into a silver radio microphone on a rough wooden table, he is {commander}, a dark forest hideout at night, dim oil lamp light",
+   "motion": "he leans closer and whispers, the lamp flame flickers, slow camera push in",
+   "hit": "whispered#1",
+   "check": "Is a man whispering into a radio microphone?"
+  },
+  {
+   "name": "sweat",
+   "at": "sweat#1",
+   "who": "commander",
+   "clip": true,
+   "prompt": "extreme close-up, a man's face glistening with beads of sweat as he whispers into a radio microphone, he is {commander}, a dark forest hideout at night, warm oil lamp light",
+   "motion": "a bead of sweat slides down his cheek, slow camera push in",
+   "check": "Is a man's face covered in sweat?"
+  },
+  {
+   "name": "british_room",
+   "at": "British#1",
+   "move": "push",
+   "xfade": true,
+   "prompt": "wide shot, a 1950s colonial radio station room with khaki-uniformed British officers leaning over a wooden radio console, warm lamplight",
+   "check": "Is this a room with radio equipment and men?"
+  },
+  {
+   "name": "insisting",
+   "at": "insisting#1",
+   "who": "officer",
+   "clip": true,
+   "prompt": "close-up, {officer} pointing firmly at a large wooden radio set with a metal dial, khaki collar with red tabs, 1950s colonial radio station, warm lamplight",
+   "motion": "he jabs his finger toward the radio dial, slow camera push in",
+   "check": "Is a man pointing at a radio?"
+  },
+  {
+   "name": "monitor",
+   "at": "catch#1",
+   "who": "monitor",
+   "move": "push",
+   "hit": "catch#1",
+   "prompt": "medium shot, {monitor} wearing black headphones and leaning toward a radio speaker with one hand on the tuning knob, 1950s colonial monitoring room, lamplight",
+   "check": "Is a man listening with headphones?"
+  },
+  {
+   "name": "troops",
+   "at": "troops#1",
+   "who": "officer",
+   "clip": true,
+   "prompt": "medium shot, {officer} standing on a wooden platform raising one hand while speaking to rows of seated soldiers seen from behind in khaki uniforms, 1950s colonial barracks hall, warm lamplight",
+   "motion": "he raises his hand as he speaks, slow camera push in",
+   "check": "Is a man speaking to rows of soldiers?"
+  },
+  {
+   "name": "language",
+   "at": "language#1",
+   "clip": true,
+   "hit": "language#1",
+   "prompt": "close-up, a hand turning a large black bakelite radio tuning dial beside a small globe on a wooden desk, 1950s colonial radio office, warm lamplight",
+   "motion": "the hand slowly turns the dial, slow camera push in",
+   "check": "Is a hand turning a radio dial?"
+  },
+  {
+   "name": "censor",
+   "at": "hand#1",
+   "who": "censor",
+   "clip": true,
+   "prompt": "medium shot, {censor} waving his hand dismissively beside a stack of plain white papers on a wooden desk, 1950s colonial censorship office, lamplight",
+   "motion": "he waves his hand dismissively, slow camera push in",
+   "check": "Is a man waving his hand?"
+  },
+  {
+   "name": "kikuyu_switch",
+   "at": "The#5",
+   "who": "commander",
+   "clip": true,
+   "prompt": "close-up, a man turning a brass dial on a heavy vintage radio, he is {commander}, dim canvas tent interior, warm oil lamp light",
+   "motion": "he turns the radio dial slowly, oil lamp light flickers, slow camera push in",
+   "check": "Is a man turning a radio dial?"
+  },
+  {
+   "name": "village",
+   "at": "the#6",
+   "who": "villager",
+   "clip": true,
+   "xfade": true,
+   "prompt": "medium shot, a woman kneeling beside a woven basket outside a thatched hut, she is {villager}, misty green Kenyan village at dawn, golden light",
+   "motion": "she lifts grain from the basket, soft morning light shifts, slow camera push in",
+   "check": "Is a woman kneeling by a basket?"
+  },
+  {
+   "name": "censors",
+   "at": "Colonial#1",
+   "who": "censor",
+   "clip": true,
+   "xfade": true,
+   "prompt": "medium shot, a portly man in glasses frowning while tapping his pencil on a desk, he is {censor}, colonial office with wood panelling, desk lamp light",
+   "motion": "he taps his pencil impatiently on the wooden desk, slow camera push in",
+   "check": "Is a man tapping a pencil on a desk?"
+  },
+  {
+   "name": "static",
+   "at": "heard#1",
+   "who": "monitor",
+   "clip": true,
+   "hit": "static#1",
+   "prompt": "close-up, a young man adjusting headphones over his ears and scratching his head in confusion, he is {monitor}, radio room with glowing vacuum tubes",
+   "motion": "he presses the headphones to his ears and frowns, slow camera push in",
+   "check": "Is a man wearing headphones?"
+  },
+  {
+   "name": "runner",
+   "at": "Messages#1",
+   "who": "runner",
+   "clip": true,
+   "prompt": "medium close-up, a young runner handing a folded paper note to another man, he is {runner}, dense forest clearing with tall trees, dappled sunlight",
+   "motion": "he hands the paper note forward carefully, leaves sway, slow camera push in",
+   "check": "Is a person handing over a piece of paper?"
+  },
+  {
+   "name": "hills",
+   "at": "raced#1",
+   "move": "right",
+   "prompt": "wide shot of rolling green hills covered in misty acacia trees under a dramatic sunset sky, 1950s Kenya",
+   "check": "Is this a landscape of rolling hills?"
+  },
+  {
+   "name": "code_note",
+   "at": "Each#1",
+   "clip": true,
+   "prompt": "extreme close-up of a dark hand holding a small folded paper slip marked with drawn symbols, forest background, soft natural light",
+   "motion": "the hand unfolds the small paper slip slowly, slow camera push in",
+   "check": "Is a hand holding a piece of paper?"
+  },
+  {
+   "name": "arms_cache",
+   "at": "hidden#1",
+   "clip": true,
+   "hit": "caches#1",
+   "prompt": "medium shot, a person pulling a burlap sack away from vintage wooden rifles hidden in a cave, moody sunlight, forest rocks",
+   "motion": "the burlap sack is pulled back revealing wooden rifles, slow camera push in",
+   "check": "Are there rifles hidden in a cave?"
+  },
+  {
+   "name": "secret_note",
+   "at": "You#1",
+   "who": "runner",
+   "clip": true,
+   "xfade": true,
+   "prompt": "medium shot, a young man crouching low behind wooden school desks sliding a folded paper note along a bench, he is {runner}, a 1950s Kenyan colonial classroom, a teacher figure at the blackboard, warm morning light",
+   "motion": "he slides the folded note forward along the desk, slow camera push in",
+   "check": "Is a young man sliding a folded note along a desk?"
+  },
+  {
+   "name": "teacher_watches",
+   "at": "teacher#1",
+   "who": "officer",
+   "clip": true,
+   "prompt": "medium close-up, a stern man in a khaki uniform standing at the front of a classroom watching the rows of desks with narrowed eyes, he is {officer}, a 1950s Kenyan colonial schoolroom with a blackboard, morning light",
+   "motion": "he narrows his eyes and watches, slow camera push in",
+   "check": "Is a man in a khaki uniform standing at the front of a classroom?"
+  },
+  {
+   "name": "static_ears",
+   "at": "British#2",
+   "who": "monitor",
+   "clip": true,
+   "prompt": "close-up, a young man in a white shirt with brown braces pressing headphones over his ears at a wooden radio desk, puzzled, he is {monitor}, a 1950s colonial listening room, warm lamp light",
+   "motion": "he turns his head slightly and frowns, slow camera push in",
+   "xfade": true,
+   "check": "Is a man wearing headphones at a radio?"
+  },
+  {
+   "name": "radio_dial",
+   "at": "Kikuyu#3",
+   "move": "push",
+   "prompt": "close-up, a battered wooden radio receiver with its needle jumping over the dial as static crackles on a desk, a 1950s colonial listening room, dim lamp light",
+   "check": "Is there a radio receiver with a jumping needle?"
+  },
+  {
+   "name": "censor_wave",
+   "at": "slipped#1",
+   "who": "censor",
+   "clip": true,
+   "prompt": "medium shot, a portly man in a dark grey tweed jacket waving his hand dismissively over a desk of papers, he is {censor}, a 1950s colonial censorship office, daylight from tall windows",
+   "motion": "he waves his hand and leans back, slow camera push in",
+   "hit": "slipped#1",
+   "check": "Is a man waving his hand over papers?"
+  },
+  {
+   "name": "village_radio",
+   "at": "rebels#1",
+   "who": "villager",
+   "clip": true,
+   "prompt": "medium shot, a woman in a blue dress and red headscarf holding a small radio receiver to her ear and smiling, she is {villager}, a dim 1950s Kikuyu mud hut at night, firelight",
+   "motion": "she smiles and presses the radio closer, slow camera push in",
+   "xfade": true,
+   "check": "Is a woman holding a radio to her ear?"
+  },
+  {
+   "name": "runner_hills",
+   "at": "boost#1",
+   "who": "runner",
+   "clip": true,
+   "prompt": "medium shot, a young man in an olive shirt and brown shorts with a canvas satchel striding along a red earth hillside path at dawn, he is {runner}, Central Province hills, misty sunrise light",
+   "motion": "he takes one quick step and looks ahead, slow camera push in",
+   "check": "Is a young man walking on a hillside path?"
+  },
+  {
+   "name": "mast_hill",
+   "at": "Central#1",
+   "move": "push",
+   "prompt": "wide shot, a tall wooden radio transmitter mast on a green Central Province hilltop at sunrise, mist filling the valleys, warm golden light",
+   "check": "Is there a tall radio mast on a hill?"
+  },
+  {
+   "name": "guess_map",
+   "at": "guess#1",
+   "who": "officer",
+   "clip": true,
+   "prompt": "medium shot, a tall British officer in khaki uniform shrugging with open hands over a paper map on a table, he is {officer}, a 1950s colonial briefing room, lamplight",
+   "motion": "he shrugs and spreads his hands, slow camera push in",
+   "hit": "guess#1",
+   "check": "Is a man shrugging over a paper map?"
+  },
+  {
+   "name": "whisper_25",
+   "at": "The#15",
+   "who": "commander",
+   "clip": true,
+   "prompt": "extreme close-up, a man whispering into a metal radio microphone, sweat glistening on his cheeks, he is {commander}, a dark forest hideout at night, faint oil lamp light",
+   "motion": "his lips move and sweat slides down his cheek, slow camera push in",
+   "hit": "silence#1",
+   "xfade": true,
+   "check": "Is a man speaking into a microphone?"
+  },
+  {
+   "name": "set",
+   "at": "became#1",
+   "move": "push",
+   "prompt": "close-up of a battered 1950s radio set on a rough wooden table, its tuning dial glowing warmly, a dim forest hideout, soft lamplight",
+   "check": "Is there an old radio set on a table?"
+  },
+  {
+   "name": "ridge",
+   "at": "weapon#1",
+   "who": "commander",
+   "clip": true,
+   "prompt": "medium shot, a man raising a radio handset to his mouth on a rocky ridge, he is {commander}, misty Central Province hills behind at dusk, orange sunset light",
+   "motion": "he speaks into the handset and lifts it higher, slow camera pull",
+   "hit": "weapon#1",
+   "check": "Is a man holding a radio handset to his mouth?"
+  },
+  {
+   "name": "emergency",
+   "at": "Emergency#1",
+   "who": "officer",
+   "clip": true,
+   "prompt": "medium shot, a man leaning toward a desk radio and frowning, he is {officer}, a 1950s Nairobi government office with tall windows, daylight",
+   "motion": "he leans closer to the radio and frowns, slow camera push in",
+   "hit": "Emergency#1",
+   "xfade": true,
+   "check": "Is a man listening to a radio?"
+  },
+  {
+   "name": "monitor_29",
+   "at": "Kikuyu#4",
+   "who": "monitor",
+   "move": "push",
+   "prompt": "medium shot, a young man with headphones around his neck staring at a rack of radio sets, frowning, a dim 1950s monitoring room, green lamp light",
+   "check": "Is a man with headphones looking at radio equipment?"
+  },
+  {
+   "name": "clever",
+   "at": "rebels’#2",
+   "who": "runner",
+   "clip": true,
+   "prompt": "wide shot, a young man crouching on a misty green hillside holding a small radio, he is {runner}, rolling Central Province hills behind at sunrise, golden dawn light",
+   "motion": "he lifts the radio and smiles, slow camera pull",
+   "hit": "cleverness#1",
+   "check": "Is a man holding a radio on a hillside?"
+  }
+ ]
+}

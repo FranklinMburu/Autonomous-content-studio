@@ -14,4 +14,4 @@ Problems left by the free models (the copy-paste polish fixes them):
 - script: not supported by the sources, fix or remove: Without translation, the British could only guess the rebels’ intentions.
 - script: not supported by the sources, fix or remove: The language the empire tried to silence became its most effective weapon.
 - script: not supported by the sources, fix or remove: Even after the Emergency, Kikuyu airwaves reminded colonizers of the rebels’ cleverness.
-- the free models could not write the cast
+- 9 crossfades; use 3-6 on the story's turns
