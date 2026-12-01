@@ -1,0 +1,505 @@
+{
+ "script": {
+  "title": "Why Farnsworth Removed Every Moving Part",
+  "beats": [
+   {
+    "feel": "intrigue",
+    "lines": [
+     "A young inventor aimed a blinding arc lamp at a glass slide."
+    ]
+   },
+   {
+    "feel": "wonder",
+    "lines": [
+     "At 14, Philo Farnsworth dreamed of television with no moving parts.",
+     "Other inventors used spinning disks and rotating mirrors.",
+     "Farnsworth saw their limits: electronic scanning could send a better picture."
+    ]
+   },
+   {
+    "feel": "recognition",
+    "lines": [
+     "You see, it's like reading a page by moving only your eyes, not spinning the book.",
+     "A beam of electrons, tiny particles, would scan a glowing screen again and again."
+    ]
+   },
+   {
+    "feel": "tension",
+    "lines": [
+     "On September 7, 1927, his camera tube sent its first image.",
+     "It was one straight line, to a receiver in another room.",
+     "The tube sensed little light, so the slide needed that blinding lamp."
+    ]
+   },
+   {
+    "feel": "impatience",
+    "lines": [
+     "His backers demanded to know when they would see dollars.",
+     "So in 1928, the first image Farnsworth showed the press was a dollar sign."
+    ]
+   },
+   {
+    "feel": "triumph",
+    "lines": [
+     "In 1929, he removed a motor-generator. Now his television had no mechanical parts.",
+     "He sent the first live human images, including his wife Pem, eyes closed."
+    ]
+   },
+   {
+    "feel": "bitterness",
+    "lines": [
+     "Every television set sold used at least six of his patents.",
+     "Yet endless legal fights with RCA left him very little reward."
+    ]
+   },
+   {
+    "feel": "irony",
+    "lines": [
+     "In 1957, he was a mystery guest on a TV quiz show.",
+     "The panel never guessed his secret: he invented electronic television.",
+     "His prize was $80 and a carton of cigarettes."
+    ]
+   }
+  ],
+  "key_words": [
+   "blinding",
+   "14",
+   "moving",
+   "spinning",
+   "electronic",
+   "eyes",
+   "line",
+   "dollar",
+   "motor-generator",
+   "pem",
+   "six",
+   "rca",
+   "secret",
+   "$80"
+  ],
+  "claims": [
+   {
+    "claim": "The source of the image was a glass slide, backlit by an arc lamp.",
+    "url": "https://en.wikipedia.org/wiki/Philo_Farnsworth"
+   },
+   {
+    "claim": "Farnsworth said: My contribution was to take out the moving parts and make the thing entirely electronic, and that was the concept that I had when I was just a freshman in high school in the Spring of 1921 at age 14.",
+    "url": "https://en.wikipedia.org/wiki/Philo_Farnsworth"
+   },
+   {
+    "claim": "There had been attempts to devise a television system using mechanical disks and rotating mirrors and vibrating mirrors, all mechanical.",
+    "url": "https://en.wikipedia.org/wiki/Philo_Farnsworth"
+   },
+   {
+    "claim": "Most television systems in use at the time used rotating Nipkow disks, a spinning disk with holes arranged in spiral patterns.",
+    "url": "https://en.wikipedia.org/wiki/Philo_Farnsworth"
+   },
+   {
+    "claim": "Farnsworth recognized the limitations of the mechanical systems, and that an all-electronic scanning system could produce a superior image for transmission to a receiving device.",
+    "url": "https://en.wikipedia.org/wiki/Philo_Farnsworth"
+   },
+   {
+    "claim": "A CRT directs electron beams at a phosphor-coated screen, which generates light when hit by the electrons; the front area of the tube is scanned repeatedly and systematically in a fixed pattern.",
+    "url": "https://en.wikipedia.org/wiki/Cathode_ray_tube"
+   },
+   {
+    "claim": "Electrons are negatively charged particles smaller than atoms.",
+    "url": "https://en.wikipedia.org/wiki/Cathode_ray_tube"
+   },
+   {
+    "claim": "On September 7, 1927, Farnsworth's image dissector camera tube transmitted its first image, a simple straight line, to a receiver in another room of his laboratory.",
+    "url": "https://en.wikipedia.org/wiki/Philo_Farnsworth"
+   },
+   {
+    "claim": "An extremely bright source was required because of the low light sensitivity of the design.",
+    "url": "https://en.wikipedia.org/wiki/Philo_Farnsworth"
+   },
+   {
+    "claim": "His backers had demanded to know when they would see dollars from the invention; so the first image shown at the 1928 press demonstration was a dollar sign.",
+    "url": "https://en.wikipedia.org/wiki/Philo_Farnsworth"
+   },
+   {
+    "claim": "In 1929, the design was further improved by elimination of a motor-generator, which meant the television system now had no mechanical parts.",
+    "url": "https://en.wikipedia.org/wiki/Philo_Farnsworth"
+   },
+   {
+    "claim": "During the same year, Farnsworth transmitted the first live human images with his system, including an image of his wife Elma (Pem) with her eyes closed.",
+    "url": "https://en.wikipedia.org/wiki/Philo_Farnsworth"
+   },
+   {
+    "claim": "Every television set sold utilized at least six of his basic patents.",
+    "url": "https://openalex.org/W584637160"
+   },
+   {
+    "claim": "Because of endless legal wrangling with RCA over patent rights, he received very little financial reward for his television patents.",
+    "url": "https://openalex.org/W584637160"
+   },
+   {
+    "claim": "On July 3, 1957, he was a mystery guest on the CBS quiz show I've Got A Secret; the panel unsuccessfully tried to guess his secret (I invented electronic television).",
+    "url": "https://en.wikipedia.org/wiki/Philo_Farnsworth"
+   },
+   {
+    "claim": "For stumping the panel, he received $80 and a carton of Winston cigarettes.",
+    "url": "https://en.wikipedia.org/wiki/Philo_Farnsworth"
+   }
+  ]
+ },
+ "film": {
+  "era": "1920s",
+  "cast": {
+   "farnsworth": "a 21 year old American inventor, slim and boyish, a narrow pale face with large intense blue eyes, wavy light brown hair swept back, clean shaven, wearing a cream knit sweater vest over a pale blue shirt with rolled sleeves and brown trousers, 1920s",
+   "boy": "a 14 year old American farm boy, skinny, a freckled narrow face with big blue eyes, messy light brown hair, wearing faded blue denim overalls over a mustard yellow cotton shirt, 1920s",
+   "backer": "a 48 year old American philanthropist, tall and thin, a long tanned face, short sandy hair parted on the side, round gold spectacles, clean shaven, wearing a camel brown three-piece suit with a green bow tie, 1920s",
+   "pem": "a 21 year old American woman, slender, a heart-shaped face with hazel eyes, dark brown bobbed hair in finger waves, wearing a coral pink drop-waist dress with a white collar, 1920s",
+   "older": "a 51 year old American inventor, thin, a lined pale face, receding grey-brown hair, a neat thin grey moustache, wearing a dark brown tweed suit with a white shirt and a burgundy striped tie, 1950s",
+   "host": "a 40 year old American television host, short, a round cheerful face, a black crew cut, black horn-rimmed glasses, wearing a light blue suit with a skinny black tie, 1950s"
+  },
+  "key_words": [
+   "blinding#1",
+   "14#1",
+   "moving#1",
+   "spinning#1",
+   "eyes#1",
+   "line#1",
+   "dollar#1",
+   "motor-generator#1",
+   "pem#1",
+   "six#1",
+   "secret#1",
+   "prize#1"
+  ],
+  "music": "curious",
+  "shots": [
+   {
+    "name": "hook",
+    "at": 0,
+    "who": "farnsworth",
+    "prompt": "medium shot, a young inventor aiming a blinding white arc lamp at a small glass slide on a workbench, he is {farnsworth}, dark laboratory, harsh white glare",
+    "check": "Is a man aiming a bright lamp?",
+    "clip": true,
+    "motion": "he tilts the lamp toward the slide and squints, slow camera push in"
+   },
+   {
+    "name": "glare",
+    "at": "blinding#1",
+    "prompt": "extreme close-up of a blinding white arc lamp crackling with light in a dark room, sparks of glare",
+    "check": "Is there a very bright lamp?",
+    "move": "push"
+   },
+   {
+    "name": "slide",
+    "at": "glass#1",
+    "prompt": "close-up of a small glass slide glowing in harsh white light, held in a brass clamp on a dark workbench",
+    "check": "Is there a glowing glass slide?",
+    "move": "pull"
+   },
+   {
+    "name": "dream",
+    "at": "14#1",
+    "who": "boy",
+    "prompt": "medium shot, a farm boy lying on his back in tall golden grass gazing up at the sky, he is {boy}, wide ranch fields, warm afternoon light",
+    "check": "Is a boy lying in grass?",
+    "clip": true,
+    "motion": "he blinks and smiles slowly as the grass sways, slow camera push in",
+    "xfade": true
+   },
+   {
+    "name": "chalk",
+    "at": "television#1",
+    "prompt": "close-up, a boy's hand drawing circles and arrows with white chalk on a big dark blackboard, country schoolroom, morning light",
+    "check": "Is a hand drawing with chalk?",
+    "clip": true,
+    "motion": "the chalk sweeps a long curve, slow camera pan right"
+   },
+   {
+    "name": "disk",
+    "at": "other#1",
+    "prompt": "close-up of a large round metal disk with a spiral of small holes spinning on an axle in a dim workshop, lamp light",
+    "check": "Is there a round metal disk with holes?",
+    "clip": true,
+    "motion": "the disk spins steadily, slow camera push in"
+   },
+   {
+    "name": "mirror",
+    "at": "rotating#1",
+    "prompt": "close-up of a small round mirror spinning fast on a brass spindle in a dim workshop, flashes of reflected lamp light",
+    "check": "Is there a spinning round mirror?",
+    "clip": true,
+    "motion": "the mirror spins and flashes, slow camera push in"
+   },
+   {
+    "name": "frown",
+    "at": "farnsworth#2",
+    "who": "farnsworth",
+    "prompt": "medium shot, a young man frowning and shaking his head at a clunky wooden machine with a spinning wheel, he is {farnsworth}, cluttered workshop, lamp light",
+    "check": "Is a young man frowning?",
+    "clip": true,
+    "motion": "he shakes his head slowly, slow camera push in"
+   },
+   {
+    "name": "tube",
+    "at": "electronic#1",
+    "prompt": "close-up of a glass vacuum tube glowing soft blue on a wooden workbench in a dark room",
+    "check": "Is there a glowing glass tube?",
+    "move": "push"
+   },
+   {
+    "name": "reader",
+    "at": "you#1",
+    "prompt": "close-up, a young woman reading a thick book under a warm reading lamp, only her eyes moving, cosy parlour",
+    "check": "Is a woman reading a book?",
+    "clip": true,
+    "motion": "her eyes move along the page, slow camera push in",
+    "xfade": true
+   },
+   {
+    "name": "eyes",
+    "at": "moving#2",
+    "prompt": "extreme close-up of a woman's eyes glancing from left to right, warm lamp light on her face",
+    "check": "Are there eyes looking sideways?",
+    "clip": true,
+    "motion": "her eyes glance across, slow camera push in"
+   },
+   {
+    "name": "book",
+    "at": "not#1",
+    "prompt": "close-up of a thick open book lying on a polished wooden table, warm lamp light",
+    "check": "Is there an open book?",
+    "clip": true,
+    "motion": "the book slowly turns on the table, slow camera push in"
+   },
+   {
+    "name": "coil",
+    "at": "beam#1",
+    "prompt": "close-up of a glowing orange hot coil inside the back of a long glass tube, dark laboratory",
+    "check": "Is there a glowing glass tube?",
+    "move": "push"
+   },
+   {
+    "name": "screen",
+    "at": "glowing#1",
+    "prompt": "close-up of the round greenish glowing face of a glass picture tube in a dark laboratory, faint lines of light across it",
+    "check": "Is there a glowing round screen?",
+    "move": "pull"
+   },
+   {
+    "name": "lab",
+    "at": "september#1",
+    "prompt": "wide shot of a small laboratory with long workbenches covered in glass tubes and wires, morning sun through tall windows, San Francisco, 1920s",
+    "check": "Is this a workshop with glass tubes?",
+    "move": "left",
+    "xfade": true
+   },
+   {
+    "name": "camera",
+    "at": "camera#1",
+    "who": "farnsworth",
+    "prompt": "medium shot, a young inventor leaning over a long glass camera tube on a wooden stand, staring hard at it, he is {farnsworth}, laboratory, cool morning light",
+    "check": "Is a young man leaning over a glass tube?",
+    "clip": true,
+    "motion": "he leans closer and holds his breath, slow camera push in"
+   },
+   {
+    "name": "line",
+    "at": "it#1",
+    "prompt": "close-up of a small round glowing screen with a single bright straight line across it, dark room",
+    "check": "Is there a bright line on a screen?",
+    "move": "push",
+    "hit": "line#1"
+   },
+   {
+    "name": "assistants",
+    "at": "receiver#1",
+    "prompt": "medium shot, stunned young lab assistants in shirt sleeves crowding around a wooden cabinet with a small glowing screen, dim laboratory",
+    "check": "Are men gathered around a screen?",
+    "clip": true,
+    "motion": "they lean in slowly with open mouths, slow camera push in"
+   },
+   {
+    "name": "dim",
+    "at": "the#2",
+    "prompt": "close-up of a long glass camera tube lying in deep shadow on a workbench, dark laboratory",
+    "check": "Is there a glass tube?",
+    "move": "right"
+   },
+   {
+    "name": "blaze",
+    "at": "so#1",
+    "who": "farnsworth",
+    "prompt": "medium shot, a young inventor shielding his eyes from a blazing white arc lamp, he is {farnsworth}, dark laboratory",
+    "check": "Is a man shielding his eyes?",
+    "clip": true,
+    "motion": "he raises his hand against the glare, slow camera pull back"
+   },
+   {
+    "name": "watch",
+    "at": "his#2",
+    "who": "backer",
+    "prompt": "medium shot, a tall businessman tapping a gold pocket watch and frowning across a desk, he is {backer}, wood-panelled office, lamp light",
+    "check": "Is a man holding a pocket watch?",
+    "clip": true,
+    "motion": "he taps the watch impatiently, slow camera push in"
+   },
+   {
+    "name": "drum",
+    "at": "when#1",
+    "prompt": "close-up of a businessman's fingers drumming on a polished wooden desk beside a leather ledger, lamp light",
+    "check": "Are fingers tapping on a desk?",
+    "clip": true,
+    "motion": "his fingers drum on the desk, slow camera push in"
+   },
+   {
+    "name": "press",
+    "at": "so#2",
+    "prompt": "wide shot, reporters in hats and long coats crowding around a wooden television cabinet with a small glowing screen, crowded laboratory",
+    "check": "Are men in hats around a screen?",
+    "clip": true,
+    "motion": "a flash bulb pops in the crowd, slow camera pull back"
+   },
+   {
+    "name": "point",
+    "at": "farnsworth#3",
+    "who": "farnsworth",
+    "prompt": "medium shot, a young inventor proudly pointing at a small glowing screen, he is {farnsworth}, crowded laboratory, flash bulb light",
+    "check": "Is a young man pointing?",
+    "clip": true,
+    "motion": "he points and smiles, slow camera push in"
+   },
+   {
+    "name": "grin",
+    "at": "dollar#1",
+    "who": "backer",
+    "prompt": "medium shot, a tall businessman breaking into a wide grin while staring at a glowing screen, he is {backer}, crowded room",
+    "check": "Is a man grinning?",
+    "clip": true,
+    "motion": "his grin widens, slow camera push in",
+    "hit": "dollar#1"
+   },
+   {
+    "name": "motor",
+    "at": "1929#1",
+    "who": "farnsworth",
+    "prompt": "medium shot, a young inventor lifting a heavy iron motor out of a wooden cabinet, he is {farnsworth}, workshop, afternoon light",
+    "check": "Is a man lifting a heavy motor?",
+    "clip": true,
+    "motion": "he lifts the motor slowly, slow camera push in",
+    "xfade": true
+   },
+   {
+    "name": "silent",
+    "at": "now#1",
+    "prompt": "close-up of a sleek wooden television cabinet with a round glowing screen, quiet laboratory, soft light",
+    "check": "Is there a wooden cabinet with a glowing screen?",
+    "move": "push"
+   },
+   {
+    "name": "face",
+    "at": "he#2",
+    "prompt": "close-up of a small round glowing screen with a pale blurry human face on it, dark laboratory",
+    "check": "Is there a face on a glowing screen?",
+    "move": "pull"
+   },
+   {
+    "name": "pem",
+    "at": "including#1",
+    "who": "pem",
+    "prompt": "medium shot, a young woman sitting very still under blazing white lamps with her eyes closed, she is {pem}, dark laboratory",
+    "check": "Is a woman sitting with her eyes closed?",
+    "clip": true,
+    "motion": "she squeezes her closed eyes against the glare, slow camera push in"
+   },
+   {
+    "name": "family",
+    "at": "every#1",
+    "prompt": "wide shot, a family gathered on a sofa around a wooden television set in a living room, warm lamp light, 1950s",
+    "check": "Is a family watching a television?",
+    "clip": true,
+    "motion": "the children lean toward the screen, slow camera push in",
+    "xfade": true
+   },
+   {
+    "name": "factory",
+    "at": "least#1",
+    "prompt": "high angle wide shot of rows of wooden television sets on a long factory floor, workers in overalls, 1950s",
+    "check": "Are there many television sets?",
+    "move": "push",
+    "hit": "six#1"
+   },
+   {
+    "name": "court",
+    "at": "yet#1",
+    "prompt": "medium shot, a stern lawyer slamming a thick stack of papers onto a courtroom table, dark wood courtroom, 1930s",
+    "check": "Is a man slamming papers on a table?",
+    "clip": true,
+    "motion": "he drops the papers hard on the table, slow camera push in"
+   },
+   {
+    "name": "tired",
+    "at": "left#1",
+    "who": "older",
+    "prompt": "close-up, a tired grey-haired man rubbing his forehead at a cluttered desk late at night, he is {older}, single desk lamp",
+    "check": "Is a man rubbing his forehead?",
+    "clip": true,
+    "motion": "he rubs his forehead slowly, slow camera push in"
+   },
+   {
+    "name": "studio",
+    "at": "1957#1",
+    "prompt": "wide shot of a bright television studio with big cameras on wheels and a long panel desk under hot lights, 1950s",
+    "check": "Is this a television studio?",
+    "move": "pull",
+    "xfade": true
+   },
+   {
+    "name": "guest",
+    "at": "mystery#1",
+    "who": "older",
+    "prompt": "medium shot, a thin grey-haired man in a brown tweed suit sitting down at a desk in a bright studio, smiling, he is {older}, studio lights",
+    "check": "Is a man sitting at a desk?",
+    "clip": true,
+    "motion": "he settles into the chair and smiles, slow camera push in"
+   },
+   {
+    "name": "tvcam",
+    "at": "tv#1",
+    "prompt": "close-up of a big studio television camera on wheels pointing forward under hot lights, 1950s studio",
+    "check": "Is there a big studio camera?",
+    "move": "left"
+   },
+   {
+    "name": "panel",
+    "at": "panel#1",
+    "prompt": "medium shot, panelists in 1950s evening clothes frowning and scratching their heads behind a long desk, bright studio lights",
+    "check": "Are people scratching their heads?",
+    "clip": true,
+    "motion": "they frown and scratch their heads, slow camera push in"
+   },
+   {
+    "name": "smile",
+    "at": "he#4",
+    "who": "older",
+    "prompt": "close-up, a grey-haired man giving a small knowing smile, he is {older}, bright studio lights",
+    "check": "Is a man smiling?",
+    "clip": true,
+    "motion": "he smiles quietly, slow camera push in"
+   },
+   {
+    "name": "prize",
+    "at": "his#7",
+    "who": "host",
+    "prompt": "medium shot, a cheerful television host handing a small envelope across a desk, he is {host}, bright studio lights",
+    "check": "Is a man handing over an envelope?",
+    "clip": true,
+    "motion": "he holds out the envelope with a grin, slow camera push in",
+    "hit": "prize#1"
+   },
+   {
+    "name": "carton",
+    "at": "carton#1",
+    "prompt": "close-up of a man's hands holding a plain white carton of cigarettes, bright studio light",
+    "check": "Is a hand holding a carton?",
+    "move": "push"
+   }
+  ]
+ }
+}
