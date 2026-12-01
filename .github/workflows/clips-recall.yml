@@ -18,8 +18,9 @@ env:
   JUDGE_MODEL: ""           # e.g. gemma-4-31b-it: the judge on Gemma's own allowance (frames + transcript); "" = the Gemini Flash default
   TW_VOD: ""   # 30 Nov: picked by TW_DATE below (was Kai Japan 2910392998)   # the test stream; "" = pick the best recent one from TW_CHANNELS
   TW_CHANNEL: "sypherpk"
-  TW_CHANNELS: "sypherpk"
-  TW_DATE: "20261115"        # only VODs streamed that day (SypherPK campaign footage = 15 Nov streams)
+  TW_CHANNELS: "sypherpk,clix,summit1g"   # 1 Dec: gaming streamers; the VOD with the most fan clips wins
+  TW_DATE: ""                # 1 Dec: any date (30 Nov: 20261115 had only 2 fan clips)
+  TW_LAST: "6"               # newest VODs per channel to consider
   SKIP_JUDGE: "1"            # 30 Nov: measure the finder only (#1); no judge, zero Flash
   MIN_MATCHED: "8"           # valid key needs this many fan clips matched by sound, else stop before the AI eyes
   STREAMER: "SypherPK"
@@ -75,13 +76,18 @@ jobs:
           # Twitch: the test stream and its fan clips (30 days). TW_VOD fixed, or empty = pick, across TW_CHANNELS, the
           # recent 1.5-8 h VOD with the most fan clips (16 Nov: a second stream so the engine isn't tuned to one).
           import os
+          CLIPMETA = {}   # 1 Dec: each channel's 30-day clip list is read once, not once per candidate VOD
+          def channel_clips(ch):
+              if ch not in CLIPMETA:
+                  urls = subprocess.run(["yt-dlp", "--flat-playlist", "--playlist-end", "100", "--print", "%(url)s", f"https://www.twitch.tv/{ch}/clips?filter=clips&range=30d"], capture_output=True, text=True).stdout.split()
+                  CLIPMETA[ch] = [(u, json.loads(subprocess.run(["yt-dlp", "-J", "--skip-download", u], capture_output=True, text=True).stdout or "{}")) for u in urls]
+                  print("CLIPS", ch, len(CLIPMETA[ch]))
+              return CLIPMETA[ch]
           def vod_clips(vurl, ch):
               vt = json.loads(subprocess.run(["yt-dlp", "-J", "--skip-download", vurl], capture_output=True, text=True).stdout or "{}")
               t0, tdur = vt.get("timestamp") or 0, vt.get("duration") or 0
-              urls = subprocess.run(["yt-dlp", "--flat-playlist", "--playlist-end", "100", "--print", "%(url)s", f"https://www.twitch.tv/{ch}/clips?filter=clips&range=30d"], capture_output=True, text=True).stdout.split()
               key = []
-              for u in urls:
-                  d = json.loads(subprocess.run(["yt-dlp", "-J", "--skip-download", u], capture_output=True, text=True).stdout or "{}")
+              for u, d in channel_clips(ch):
                   ts = d.get("timestamp") or 0
                   if t0 and t0 <= ts <= t0 + tdur + 600:
                       key.append({"views": d.get("view_count"), "offset": round(ts - t0 - (d.get("duration") or 30)), "duration": d.get("duration"), "title": d.get("title"), "url": u})
@@ -93,7 +99,7 @@ jobs:
               vt, key = vod_clips(fixed, os.environ.get("TW_CHANNEL", "kaicenat")); best = (fixed, vt, key)
           else:
               for ch in os.environ.get("TW_CHANNELS", "kaicenat").split(","):
-                  vids = subprocess.run(["yt-dlp", "--flat-playlist", "--playlist-end", "40" if os.environ.get("TW_DATE") else "6", "--print", "%(url)s %(duration)s", f"https://www.twitch.tv/{ch}/videos?filter=archives&sort=time"], capture_output=True, text=True).stdout.split("\n")
+                  vids = subprocess.run(["yt-dlp", "--flat-playlist", "--playlist-end", "40" if os.environ.get("TW_DATE") else (os.environ.get("TW_LAST") or "6"), "--print", "%(url)s %(duration)s", f"https://www.twitch.tv/{ch}/videos?filter=archives&sort=time"], capture_output=True, text=True).stdout.split("\n")
                   for line in vids:
                       parts = line.split()
                       if len(parts) < 2 or "2910392998" in parts[0]:
