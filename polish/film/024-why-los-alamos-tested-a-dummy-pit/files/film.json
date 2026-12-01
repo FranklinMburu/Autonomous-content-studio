@@ -1,0 +1,396 @@
+{
+ "era": "1940s",
+ "cast": {
+  "oppenheimer": "a 42 year old American theoretical physicist, tall and very lean, a gaunt angular face with deep-set brown eyes and a long straight nose, dark brown hair combed back and thinning at the temples, clean shaven, wearing a rumpled olive drab military shirt with rolled sleeves and high-waisted khaki trousers, 1944s",
+  "engineer": "a 36 year old American explosives engineer, stocky and broad shouldered, a round sun tanned face with a thick dark moustache and short black hair, wearing a white cotton shirt with rolled sleeves, a dark red tie and brown work trousers, 1944s",
+  "technician": "a 28 year old American woman technician, slim, a freckled oval face with dark eyes, curly auburn hair tied back under a red bandana, wearing a dark blue cotton work dress and a canvas apron, 1944s",
+  "general": "a 55 year old American army officer, heavy and broad, a square jowly face with a small grey moustache and thinning grey hair, wearing an olive drab officer uniform with a peaked cap and gold collar stars, 1944s",
+  "chemist": "a 47 year old American chemist, thin, a narrow lined face with dark wavy hair greying at the sides and small round spectacles, wearing a white lab coat over a pale blue shirt, 1944s",
+  "worker": "a 34 year old American foundry worker, muscular, a weathered square face with a scruffy brown beard and a soot smudged nose, wearing a rust red shirt with rolled sleeves and a brown canvas apron, 1944s"
+ },
+ "music": "tense",
+ "key_words": [
+  "Oppenheimer#1",
+  "Los#1",
+  "team#1",
+  "packed#1",
+  "explosives#1",
+  "Implosion#1",
+  "precise#1",
+  "explosive#1",
+  "lenses#1",
+  "fallback#1",
+  "design#1",
+  "Hanford#1",
+  "plutonium#1",
+  "gun-type#1",
+  "bomb#1",
+  "July#1",
+  "RaLa#1",
+  "tests#1",
+  "Bayo#1",
+  "Canyon#1",
+  "February#1",
+  "confirmed#1",
+  "Trinity#1",
+  "Fat#1",
+  "Man#1",
+  "marshmallow#1",
+  "squeezing#1",
+  "pusher#1",
+  "shell#1",
+  "bounced#1",
+  "shock#1",
+  "wave#1",
+  "tamper#1",
+  "added#1",
+  "inward#1",
+  "force#1",
+  "reflected#1",
+  "neutrons#1",
+  "Real#1",
+  "harm#1",
+  "workers#1",
+  "react#1",
+  "violently#1",
+  "air#1",
+  "corrode#1",
+  "hollow#1",
+  "solid-pit#1",
+  "simpler#1",
+  "considered#1",
+  "reliable#1",
+  "nearly#1",
+  "identical#1",
+  "first#1",
+  "nuclear#1",
+  "blast#1",
+  "history#1",
+  "sixteenth#1",
+  "New#1",
+  "Mexico#1"
+ ],
+ "shots": [
+  {
+   "name": "hook",
+   "at": 0,
+   "who": "oppenheimer",
+   "clip": true,
+   "prompt": "medium shot, a tall lean physicist pointing down at a workbench holding a small polished metal sphere ringed by stacked orange explosive blocks, he is {oppenheimer}, a 1944s desert laboratory, bright window light",
+   "motion": "he points down at the sphere and gestures once, slow camera push in",
+   "check": "Is a man pointing at a metal sphere on a table?"
+  },
+  {
+   "name": "packing",
+   "at": "packed#1",
+   "clip": true,
+   "prompt": "close-up, two bare hands pressing identical orange explosive blocks into a tight even ring around a shiny metal sphere on a wooden workbench, 1944s laboratory, bright overhead light",
+   "motion": "the hands press the blocks firmly into place, slow camera push in",
+   "check": "Are orange explosive blocks packed around a metal sphere?"
+  },
+  {
+   "name": "pit",
+   "at": "plutonium#1",
+   "move": "push",
+   "prompt": "extreme close-up, a polished silver metal sphere seated in the centre of a neat ring of orange explosive blocks on a steel bench, 1944s desert laboratory, cool daylight",
+   "hit": "pit#1",
+   "check": "Is a shiny metal sphere surrounded by orange blocks?"
+  },
+  {
+   "name": "implosion",
+   "at": "Implosion#1",
+   "who": "technician",
+   "clip": true,
+   "prompt": "medium close-up, a woman holding a metal sphere ringed by wedge-shaped explosive blocks, she is {technician}, 1940s Los Alamos workshop, bright desert daylight",
+   "motion": "she turns the sphere slowly in her hands, slow camera push in",
+   "xfade": true,
+   "check": "Is a woman holding a metal sphere?"
+  },
+  {
+   "name": "complex",
+   "at": "complex#1",
+   "who": "engineer",
+   "clip": true,
+   "prompt": "medium shot, a man pressing both palms down on a ring of wedge-shaped explosive blocks around a metal sphere, he is {engineer}, 1940s workshop bench, bright desert daylight",
+   "motion": "he presses the blocks firmly into place, slow camera push in",
+   "check": "Is a man pressing down on blocks around a sphere?"
+  },
+  {
+   "name": "lens",
+   "at": "explosive#1",
+   "move": "push",
+   "prompt": "close-up of a single curved machined explosive lens block resting on a wooden workbench, 1940s, harsh desert daylight",
+   "check": "Is there a curved explosive lens block?"
+  },
+  {
+   "name": "fallback",
+   "at": "fallback#1",
+   "who": "general",
+   "clip": true,
+   "prompt": "medium shot, a heavy army officer shrugging with one raised hand beside a thick stack of design folders on a desk, he is {general}, 1940s army office, warm lamplight",
+   "motion": "he shrugs and waves one hand dismissively, slow camera push in",
+   "xfade": true,
+   "hit": "fallback#1",
+   "check": "Is a man shrugging beside a stack of folders?"
+  },
+  {
+   "name": "hanford",
+   "at": "Hanford#1",
+   "move": "right",
+   "prompt": "wide shot of a remote desert chemical plant with tall silver storage tanks and smokestacks, dusty haze, 1940s Washington state",
+   "check": "Is there a desert chemical plant with silver tanks?"
+  },
+  {
+   "name": "onlyway",
+   "at": "Now#1",
+   "who": "engineer",
+   "clip": true,
+   "prompt": "medium shot, a man standing beside a metal sphere device on a workbench and pointing at it firmly, he is {engineer}, 1940s Los Alamos workshop, bright desert daylight",
+   "motion": "he points firmly at the sphere, slow camera push in",
+   "hit": "only#1",
+   "check": "Is a man pointing at a metal sphere?"
+  },
+  {
+   "name": "hook_9",
+   "at": "From#1",
+   "who": "technician",
+   "clip": true,
+   "prompt": "medium shot, a woman fitting explosive blocks around a metal sphere on a steel test platform, she is {technician}, 1940s desert canyon, cold dawn light",
+   "motion": "she presses an explosive block into place, slow camera push in",
+   "check": "Is a woman fitting explosive blocks around a metal sphere?"
+  },
+  {
+   "name": "winter",
+   "at": "February#1",
+   "who": "engineer",
+   "clip": true,
+   "prompt": "medium shot, a man in a heavy wool coat shoveling snow away from the base of a steel test tower on a desert mesa, he is {engineer}, 1940s New Mexico, cold blue winter light",
+   "motion": "he lifts a shovelful of snow and tosses it aside, slow camera push in",
+   "check": "Is a man shoveling snow beside a steel tower?"
+  },
+  {
+   "name": "team",
+   "at": "Los#2",
+   "who": "technician",
+   "clip": true,
+   "prompt": "medium shot, a woman technician guiding a heavy steel sphere onto a wooden bench with both hands, she is {technician}, a rough timber laboratory in the mountains, warm lamp light",
+   "motion": "she rolls the sphere onto the bench, slow camera push in",
+   "check": "Is a woman moving a heavy steel sphere?"
+  },
+  {
+   "name": "rala",
+   "at": "RaLa#1",
+   "clip": true,
+   "prompt": "close-up, gloved hands lowering a small polished silver capsule into an open steel sphere on a workbench, 1940s laboratory, warm lamp light",
+   "motion": "the hands lower the capsule into the sphere, slow camera push in",
+   "check": "Are gloved hands lowering a silver capsule into a steel sphere?"
+  },
+  {
+   "name": "trail",
+   "at": "also#1",
+   "who": "technician",
+   "clip": true,
+   "prompt": "medium shot, a woman technician climbing a dusty canyon trail carrying a heavy metal case, she is {technician}, 1940s New Mexico canyon, harsh midday sun",
+   "motion": "she climbs one step and steadies the case, slow camera push in",
+   "xfade": true,
+   "check": "Is a woman climbing a canyon trail with a metal case?"
+  },
+  {
+   "name": "canyon",
+   "at": "Bayo#1",
+   "move": "right",
+   "prompt": "wide shot, a remote desert canyon with a small wooden test platform and a steel tower on the canyon floor, 1940s New Mexico, harsh afternoon sun",
+   "check": "Is there a steel tower in a desert canyon?"
+  },
+  {
+   "name": "flash",
+   "at": "tests#2",
+   "move": "push",
+   "prompt": "wide shot, a steel test tower on a desert mesa with a blinding white flash bursting at its base, 1940s New Mexico, dawn light",
+   "xfade": true,
+   "hit": "tests#2",
+   "check": "Is there a bright flash at the base of a tower?"
+  },
+  {
+   "name": "fatman",
+   "at": "Fat#1",
+   "move": "push",
+   "prompt": "close-up, a large round bomb device with concentric rings of explosive lenses around a metal core on a wooden workbench, 1940s workshop, lamp light",
+   "hit": "Fat#1",
+   "check": "Is there a round bomb device with rings of explosives?"
+  },
+  {
+   "name": "marshmallow",
+   "at": "You#1",
+   "clip": true,
+   "xfade": true,
+   "prompt": "medium close-up, two bare hands pressing inward from all sides on a soft white marshmallow resting on a wooden workbench, fingers squeezing the fluffy candy, warm 1940s workshop light",
+   "motion": "the hands press inward and the marshmallow bulges between the fingers, slow camera push in",
+   "check": "Are hands squeezing a white marshmallow?"
+  },
+  {
+   "name": "flattened",
+   "at": "once#1",
+   "clip": true,
+   "prompt": "extreme close-up, a white marshmallow crushed flat into a dense puck by fingertips pressing down from every side at once, wooden workbench, warm 1940s workshop light",
+   "motion": "the fingertips press down together and the marshmallow flattens, slow camera push in",
+   "check": "Is a white marshmallow flattened?"
+  },
+  {
+   "name": "packing_19",
+   "at": "Explosives#2",
+   "who": "technician",
+   "clip": true,
+   "prompt": "medium shot, a woman technician pressing a block of explosive into a ring around a metal sphere on a steel workbench, she is {technician}, a 1944s desert test workshop, daylight through canvas walls",
+   "motion": "she presses the block into place, slow camera push in",
+   "check": "Is a woman placing explosive blocks around a metal sphere?"
+  },
+  {
+   "name": "together",
+   "at": "together#1",
+   "clip": true,
+   "prompt": "close-up of a ring of identical explosive blocks around a metal sphere, every block flashing bright white at once, a desert test stand at dawn",
+   "motion": "the blocks flash in unison, slow camera push in",
+   "check": "Are many explosive blocks flashing around a sphere?"
+  },
+  {
+   "name": "crushed",
+   "at": "inward#1",
+   "move": "push",
+   "prompt": "close-up of a polished metal sphere crushed inward into a deep dent on a steel table, dim workshop light",
+   "check": "Is there a dented metal sphere?"
+  },
+  {
+   "name": "pusher",
+   "at": "pusher#1",
+   "who": "engineer",
+   "clip": true,
+   "xfade": true,
+   "prompt": "medium shot, a stocky engineer pointing at a thick hollow metal shell resting on a steel table, he is {engineer}, a 1944s desert workshop, warm daylight",
+   "motion": "he points at the shell and turns it slightly, slow camera push in",
+   "check": "Is a man pointing at a metal shell?",
+   "hit": "pusher#1"
+  },
+  {
+   "name": "reflected",
+   "at": "shock#1",
+   "move": "push",
+   "prompt": "close-up of the smooth concave inside of a heavy metal shell, a ripple of reflected light spreading across the curved surface, dim workshop light",
+   "check": "Is the inside of a metal shell visible?"
+  },
+  {
+   "name": "tamper",
+   "at": "tamper#1",
+   "who": "engineer",
+   "clip": true,
+   "xfade": true,
+   "prompt": "medium shot, an engineer lowering a heavy thick metal tamper shell over a sphere on a steel test stand, he is {engineer}, a 1944s desert test site, clear daylight",
+   "motion": "he lowers the heavy shell over the sphere, slow camera push in",
+   "check": "Is a man lowering a heavy metal shell over a sphere?",
+   "hit": "tamper#1"
+  },
+  {
+   "name": "counter",
+   "at": "neutrons#1",
+   "who": "chemist",
+   "clip": true,
+   "prompt": "medium close-up, a chemist holding up a small brass dial instrument beside a heavy metal shell, the needle twitching, he is {chemist}, a 1944s laboratory, daylight",
+   "motion": "he raises the instrument and the needle twitches, slow camera push in",
+   "check": "Is a man holding a small dial instrument?"
+  },
+  {
+   "name": "plutonium",
+   "at": "workers#1",
+   "who": "worker",
+   "clip": true,
+   "xfade": true,
+   "prompt": "medium shot, a foundry worker wearing a cloth respirator and thick gloves holding a dull silvery metal lump with steel tongs on a workbench, he is {worker}, a 1944s dusty workshop, harsh daylight",
+   "motion": "he holds the tongs steady and looks down, slow camera push in",
+   "check": "Is a man wearing a respirator holding metal with tongs?"
+  },
+  {
+   "name": "corroded",
+   "at": "corrode#1",
+   "move": "push",
+   "prompt": "close-up of a dull metal piece on a steel table, its surface flaking into powdery grey and orange corrosion, dim light",
+   "check": "Is there a corroded metal piece?",
+   "hit": "corrode#1"
+  },
+  {
+   "name": "hollow_shell",
+   "at": "Fat#2",
+   "clip": true,
+   "xfade": true,
+   "prompt": "close-up, gloved hands lifting the cut-open half of a hollow steel sphere model on a wooden workbench, 1940s laboratory, warm lamp light",
+   "motion": "the hands lift the hollow shell half and tilt it, slow camera push in",
+   "check": "Are gloved hands lifting a hollow metal shell?"
+  },
+  {
+   "name": "empty_cavity",
+   "at": "hollow#1",
+   "move": "push",
+   "prompt": "extreme close-up of the empty shiny cavity inside a cut-open metal sphere, 1940s laboratory bench, cool lamp light",
+   "check": "Is there an empty cavity inside a metal sphere?"
+  },
+  {
+   "name": "solid_pit",
+   "at": "simpler#1",
+   "who": "technician",
+   "clip": true,
+   "prompt": "medium shot, a woman technician lifting a solid polished metal sphere with both hands, she is {technician}, 1940s plywood workshop, soft window light",
+   "motion": "she lifts the solid sphere and turns it slightly, slow camera push in",
+   "check": "Is a woman holding a solid metal sphere?"
+  },
+  {
+   "name": "reliable",
+   "at": "considered#1",
+   "who": "engineer",
+   "clip": true,
+   "prompt": "medium close-up, a stocky engineer pointing one finger at a solid metal sphere resting on a workbench, he is {engineer}, 1940s laboratory, warm lamp light",
+   "motion": "he points at the sphere and nods, slow camera push in",
+   "check": "Is a man pointing at a metal sphere?"
+  },
+  {
+   "name": "trinity_tower",
+   "at": "Trinity#2",
+   "who": "worker",
+   "clip": true,
+   "xfade": true,
+   "prompt": "medium shot, a foundry worker in a canvas apron steadying a metal sphere device ringed with explosive blocks on a steel tower platform, he is {worker}, New Mexico desert at dawn, cold blue light",
+   "motion": "he steadies the device and looks up, slow camera push in",
+   "check": "Is a man steadying a metal device on a tower?"
+  },
+  {
+   "name": "lens_blocks",
+   "at": "implosion#2",
+   "move": "push",
+   "prompt": "close-up of many wedge-shaped explosive lens blocks fitted in a circle around a shiny central metal sphere, 1940s desert test site, bright daylight",
+   "check": "Are wedge blocks fitted around a sphere?"
+  },
+  {
+   "name": "fireball",
+   "at": "nuclear#1",
+   "hit": "nuclear#1",
+   "xfade": true,
+   "move": "push",
+   "prompt": "close-up of a huge glowing yellow-orange fireball boiling at the base of a dark smoke column, desert dust, 1945",
+   "check": "Is there a bright glowing fireball?"
+  },
+  {
+   "name": "watchers",
+   "at": "on#1",
+   "who": "general",
+   "clip": true,
+   "prompt": "medium shot, a heavy army officer raising field glasses toward the bright horizon inside a canvas field tent, he is {general}, 1940s, morning light",
+   "motion": "he raises the field glasses and watches, slow camera push in",
+   "check": "Is a man raising field glasses?"
+  },
+  {
+   "name": "mushroom_cloud",
+   "at": "Mexico#1",
+   "move": "pull",
+   "prompt": "wide shot of a towering white mushroom cloud rising beyond red desert mesas, New Mexico, morning light",
+   "check": "Is there a mushroom cloud above desert mesas?"
+  }
+ ]
+}

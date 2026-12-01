@@ -1,0 +1,123 @@
+{
+ "title": "Why Los Alamos Tested a Dummy Pit",
+ "channel": "Hidden Reasons",
+ "topic": "Why the 1944 \"Manhattan Project\" used a \"dummy\" plutonium pit to test implosion geometry (Los Alamos, 1945)",
+ "voice": "af_heart",
+ "speed": 1.15,
+ "pace": {
+  "gap_line": 0.22,
+  "gap_beat": 0.42,
+  "lead_in": 0.08,
+  "tail": 0.7,
+  "trim_tail": 0.06
+ },
+ "beats": [
+  {
+   "feel": "curiosity",
+   "lines": [
+    "Oppenheimer's Los Alamos team packed explosives evenly around a plutonium pit."
+   ]
+  },
+  {
+   "feel": "dread",
+   "lines": [
+    "Implosion was complex. It needed precise explosive lenses.",
+    "It began as a low-priority fallback design.",
+    "Then, in 1944, Hanford plutonium proved unfit for a gun-type bomb.",
+    "Now the fallback was the only way left."
+   ]
+  },
+  {
+   "feel": "urgency",
+   "lines": [
+    "From July 1944 to February 1945, Los Alamos teams ran RaLa tests.",
+    "Los Alamos teams also tested at a remote site in Bayo Canyon.",
+    "The February 1945 tests confirmed the design for Trinity and Fat Man."
+   ]
+  },
+  {
+   "feel": "recognition",
+   "lines": [
+    "You see, it is like squeezing a marshmallow from every side at once."
+   ]
+  },
+  {
+   "feel": "awe",
+   "lines": [
+    "Explosives around the pit must fire together to crush plutonium inward.",
+    "A pusher shell bounced the shock wave back, making it last longer.",
+    "A heavy metal shell, the tamper, added inward force and reflected neutrons.",
+    "Real plutonium could harm workers, react violently with air, and corrode."
+   ]
+  },
+  {
+   "feel": "surprise",
+   "lines": [
+    "Fat Man's original plan used a hollow plutonium pit.",
+    "A simpler solid-pit design was considered more reliable.",
+    "Trinity used a nearly identical implosion design.",
+    "Trinity was the first nuclear blast in history, on July sixteenth, 1945, in New Mexico."
+   ]
+  }
+ ],
+ "claims": [
+  {
+   "claim": "Oppenheimer was the director of the Los Alamos Laboratory that designed the bombs.",
+   "url": "https://en.wikipedia.org/wiki/Manhattan_Project"
+  },
+  {
+   "claim": "The Fat Man implosion design was initially a low-priority fallback because it was complex and required explosive lenses.",
+   "url": "https://en.wikipedia.org/wiki/Manhattan_Project"
+  },
+  {
+   "claim": "In 1944, plutonium from Hanford was confirmed unsuitable for a gun-type bomb because of its high plutonium-240 content.",
+   "url": "https://en.wikipedia.org/wiki/Manhattan_Project"
+  },
+  {
+   "claim": "RaLa Experiment tests of implosion design concepts ran from July 1944 through February 1945 at Los Alamos and a remote site in Bayo Canyon, proving the implosion design practical and determining its usability for Trinity/Fat Man.",
+   "url": "https://en.wikipedia.org/wiki/Nuclear_weapon_design"
+  },
+  {
+   "claim": "Fat Man's plutonium pit was squeezed inward by simultaneous detonation of conventional explosives placed uniformly around the pit.",
+   "url": "https://en.wikipedia.org/wiki/Nuclear_weapon_design"
+  },
+  {
+   "claim": "A pusher shell reflects part of the shock wave backward, lengthening its duration.",
+   "url": "https://en.wikipedia.org/wiki/Nuclear_weapon_design"
+  },
+  {
+   "claim": "The inward momentum of the massive U-238 tamper was key to Fat Man's greater efficiency.",
+   "url": "https://en.wikipedia.org/wiki/Nuclear_weapon_design"
+  },
+  {
+   "claim": "Plutonium is hazardous to health of workers if not properly controlled, is extremely reactive with components found in air, and is subject to corrosion that can significantly affect its mechanical, chemical, and physical properties.",
+   "url": "https://doi.org/10.2172/1897406"
+  },
+  {
+   "claim": "A hollow plutonium pit was the original plan for the 1945 Fat Man bomb, and a simpler solid-pit design was considered more reliable given the time constraints.",
+   "url": "https://en.wikipedia.org/wiki/Nuclear_weapon_design"
+  },
+  {
+   "claim": "For both the Trinity device and the Fat Man bomb, nearly identical plutonium fission implosion designs were used.",
+   "url": "https://en.wikipedia.org/wiki/Nuclear_weapon_design"
+  },
+  {
+   "claim": "The first nuclear device ever detonated was an implosion-type bomb at the Trinity test, White Sands Proving Ground, New Mexico, 16 July 1945.",
+   "url": "https://en.wikipedia.org/wiki/Manhattan_Project"
+  }
+ ],
+ "key_words": [
+  "Oppenheimer",
+  "plutonium",
+  "explosives",
+  "implosion",
+  "squeezing",
+  "RaLa",
+  "pusher",
+  "tamper",
+  "hollow",
+  "Trinity",
+  "Hanford",
+  "lenses"
+ ]
+}
