@@ -1,0 +1,111 @@
+{
+ "title": "Why Hubble Needed Corrective Optics in Orbit",
+ "channel": "Hidden Reasons",
+ "topic": "Why the 1990 \"Hubble Space Telescope\" was launched with a corrective optics package (Low Earth Orbit, 1990)",
+ "voice": "af_heart",
+ "speed": 1.15,
+ "pace": {
+  "gap_line": 0.22,
+  "gap_beat": 0.42,
+  "lead_in": 0.08,
+  "tail": 0.7,
+  "trim_tail": 0.06
+ },
+ "beats": [
+  {
+   "feel": "curiosity",
+   "lines": [
+    "An astronomer measured Hubble's blurred stars, hunting for the flaw.",
+    "The first pictures had looked sharper than telescopes on Earth."
+   ]
+  },
+  {
+   "feel": "sympathy",
+   "lines": [
+    "But Hubble never reached its final sharp focus.",
+    "Its best image quality was far below what everyone expected.",
+    "Every image stayed blurred, and contrast dropped."
+   ]
+  },
+  {
+   "feel": "dread",
+   "lines": [
+    "Engineers found the main mirror had been ground to the wrong shape.",
+    "The error was called spherical aberration, which blurred the images.",
+    "The astronomer began seeking a fix for the 1993 servicing mission.",
+    "NASA publicly promised a repair by 1994."
+   ]
+  },
+  {
+   "feel": "frustration",
+   "lines": [
+    "You see, Hubble was like glasses with the wrong prescription.",
+    "The mirror itself could never be swapped in orbit.",
+    "Bringing Hubble back to Earth for repairs was too costly."
+   ]
+  },
+  {
+   "feel": "awe",
+   "lines": [
+    "So engineers built COSTAR, a corrective optics package with two mirrors.",
+    "One mirror was ground to cancel that exact error.",
+    "Astronauts removed the High Speed Photometer to make room.",
+    "COSTAR filled one of Hubble's four instrument slots."
+   ]
+  },
+  {
+   "feel": "surprise",
+   "lines": [
+    "In December 1993, Endeavour carried COSTAR to Hubble.",
+    "NASA declared success in January 1994, with sharper images.",
+    "In 2009, astronauts pulled COSTAR out and sent it home.",
+    "Hubble's flawed optics even helped birth the James Webb Space Telescope."
+   ]
+  }
+ ],
+ "claims": [
+  {
+   "claim": "Soon after launch, Hubble was found to suffer from spherical aberration, which blurred its images and reduced their contrast.",
+   "url": "https://doi.org/10.1364/srs.1992.tua1"
+  },
+  {
+   "claim": "Hubble's first images appeared sharper than ground-based telescopes, but Hubble failed to achieve a final sharp focus and its best image quality was drastically lower than expected.",
+   "url": "https://en.wikipedia.org/wiki/Hubble_Space_Telescope"
+  },
+  {
+   "claim": "NASA publicly committed to repairing Hubble by 1994, and astronomers immediately sought solutions for the servicing mission scheduled for 1993.",
+   "url": "https://en.wikipedia.org/wiki/Hubble_Space_Telescope"
+  },
+  {
+   "claim": "Replacing the mirror in orbit was impossible, and bringing the telescope back to Earth for a refit was too expensive and time-consuming.",
+   "url": "https://en.wikipedia.org/wiki/Hubble_Space_Telescope"
+  },
+  {
+   "claim": "COSTAR was a corrective optics device consisting of two mirrors in the light path, one ground to correct the aberration; fitting it required removing the High Speed Photometer, and it occupied one of the four axial instrument bays.",
+   "url": "https://en.wikipedia.org/wiki/Hubble_Space_Telescope"
+  },
+  {
+   "claim": "Service Mission 1 flew aboard Endeavour in December 1993 and installed COSTAR, and NASA declared the mission a complete success on January 13, 1994, showing the first sharper images.",
+   "url": "https://en.wikipedia.org/wiki/Hubble_Space_Telescope"
+  },
+  {
+   "claim": "COSTAR was removed and returned to Earth in 2009.",
+   "url": "https://en.wikipedia.org/wiki/Hubble_Space_Telescope"
+  },
+  {
+   "claim": "Correcting the flawed optics of the Hubble Space Telescope in its first years played a significant role in the birth of the James Webb Space Telescope.",
+   "url": "https://en.wikipedia.org/wiki/James_Webb_Space_Telescope"
+  }
+ ],
+ "key_words": [
+  "astronomer",
+  "blurred",
+  "mirror",
+  "aberration",
+  "COSTAR",
+  "Photometer",
+  "Endeavour",
+  "prescription",
+  "Webb"
+ ]
+}
