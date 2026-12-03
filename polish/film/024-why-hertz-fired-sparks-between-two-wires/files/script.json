@@ -1,0 +1,126 @@
+{
+ "title": "Why Hertz Fired Sparks Between Two Wires",
+ "channel": "Hidden Reasons",
+ "topic": "Why the German physicist Heinrich Hertz used spark‑gap transmitters inside a metal‑shielded box (Königswinter, 1887)",
+ "voice": "af_heart",
+ "speed": 1.15,
+ "pace": {
+  "gap_line": 0.22,
+  "gap_beat": 0.42,
+  "lead_in": 0.08,
+  "tail": 0.7,
+  "trim_tail": 0.06
+ },
+ "beats": [
+  {
+   "lines": [
+    "Hertz fired sparks between two wires, trying to prove Maxwell was right.",
+    "Hertz saw a spark in one coil make another coil spark."
+   ],
+   "feel": "curiosity"
+  },
+  {
+   "lines": [
+    "Maxwell had predicted these waves in 1864.",
+    "No physicist had ever made or caught such waves.",
+    "The Berlin Prize for proving Maxwell expired unclaimed in 1882."
+   ],
+   "feel": "doubt"
+  },
+  {
+   "lines": [
+    "A Leyden jar is a jar that stores electricity.",
+    "That discovery gave Hertz his plan.",
+    "In 1887, Hertz built two straight wires with a spark gap."
+   ],
+   "feel": "hope"
+  },
+  {
+   "lines": [
+    "A Ruhmkorff coil boosts voltage, pushing about 30 kilovolts across the gap.",
+    "Hertz placed the oscillator about 12 meters from a zinc plate.",
+    "Each wave measured about 4 meters long.",
+    "The plate bounced waves back, making standing waves."
+   ],
+   "feel": "tension"
+  },
+  {
+   "lines": [
+    "You see, his zinc plate was like a wall that throws your shout back."
+   ],
+   "feel": "recognition"
+  },
+  {
+   "lines": [
+    "The real reason: the spark was his switch.",
+    "Each spark jump released a burst of power into the antenna.",
+    "Those bursts made brief radio pulses, called damped waves.",
+    "His ring detector caught each wave with a tiny spark gap."
+   ],
+   "feel": "awe"
+  },
+  {
+   "lines": [
+    "Later scientists simulated Hertz's indoor setup to show the problems he faced.",
+    "The transmitter that could not carry one voice was radio's first type."
+   ],
+   "feel": "surprise"
+  }
+ ],
+ "claims": [
+  {
+   "claim": "Hertz built the first experimental spark-gap transmitters in 1887 to demonstrate the electromagnetic waves Maxwell predicted in 1864.",
+   "url": "https://en.wikipedia.org/wiki/Spark-gap_transmitter"
+  },
+  {
+   "claim": "Maxwell proposed electromagnetic waves in 1864, but no one had been able to prove, generate, or detect them.",
+   "url": "https://en.wikipedia.org/wiki/Heinrich_Hertz"
+  },
+  {
+   "claim": "The Berlin Prize problem of proving Maxwell's theory had expired uncollected in 1882.",
+   "url": "https://en.wikipedia.org/wiki/Heinrich_Hertz"
+  },
+  {
+   "claim": "Discharging a Leyden jar into one Riess spiral produced a spark in the other spiral, which inspired Hertz's spark-excited circuits.",
+   "url": "https://en.wikipedia.org/wiki/Spark-gap_transmitter"
+  },
+  {
+   "claim": "A Leyden jar was an early type of capacitor that stores high-voltage electricity.",
+   "url": "https://en.wikipedia.org/wiki/Spark-gap_transmitter"
+  },
+  {
+   "claim": "Hertz's transmitter was a dipole of two collinear one-meter wires with a spark gap, excited by pulses of about 30 kilovolts from a Ruhmkorff coil, and the waves were received with a resonant single-loop antenna with a micrometer spark gap.",
+   "url": "https://en.wikipedia.org/wiki/Heinrich_Hertz"
+  },
+  {
+   "claim": "Hertz positioned the oscillator about 12 meters from a zinc reflecting plate to produce standing waves, and each wave was about 4 meters long.",
+   "url": "https://en.wikipedia.org/wiki/Heinrich_Hertz"
+  },
+  {
+   "claim": "Spark-gap transmitters generate brief transient pulses of radio waves called damped waves.",
+   "url": "https://en.wikipedia.org/wiki/Spark-gap_transmitter"
+  },
+  {
+   "claim": "Spark-gap transmitters were the first type of radio transmitter and could not transmit audio, sending Morse code instead.",
+   "url": "https://en.wikipedia.org/wiki/Spark-gap_transmitter"
+  },
+  {
+   "claim": "A later numerical simulation of indoor wave propagation in Hertz's original experiment environment was intended to demonstrate the problems and the real situation he confronted.",
+   "url": "https://doi.org/10.1049/cp:19950782"
+  }
+ ],
+ "key_words": [
+  "Hertz",
+  "sparks",
+  "wires",
+  "Maxwell",
+  "kilovolts",
+  "zinc",
+  "standing",
+  "detector",
+  "waves",
+  "damped",
+  "radio",
+  "antenna"
+ ]
+}
