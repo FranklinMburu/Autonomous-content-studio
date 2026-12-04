@@ -3,5 +3,7 @@
  "draft": "draft-024-why-hubble-needed-corrective-optics-in-o-run152",
  "episode": "episodes/hidden_reasons/024-why-hubble-needed-corrective-optics-in-o",
  "opened": "2026-12-02T18:05:04+00:00",
- "status": "waiting"
+ "status": "needs-fix",
+ "checked": "2026-12-04T12:09:40+00:00",
+ "last_answer_by": "an answer pushed to main"
 }
