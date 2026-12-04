@@ -1,3 +1,3 @@
-# Accepted (checked 2026-12-04T13:52:49Z, answer by an answer pushed to main)
+# Video failed (try 1 of 3)
 
-Every check passed. The video is queued: the Film queue makes it automatically.
+The video failed this time (try 1 of 3; log: https://github.com/FranklinMburu/Autonomous-content-studio/actions/runs/47362282466). The queue will try again automatically in about 20 minutes.
