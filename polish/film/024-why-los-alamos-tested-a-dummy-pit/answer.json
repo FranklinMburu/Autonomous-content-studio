@@ -1,0 +1,492 @@
+{
+ "script": {
+  "title": "Why Los Alamos Squeezed Plutonium From Every Side",
+  "beats": [
+   {
+    "feel": "curiosity",
+    "lines": [
+     "Oppenheimer's team packed three tons of explosives around a plutonium core."
+    ]
+   },
+   {
+    "feel": "intrigue",
+    "lines": [
+     "Oppenheimer led the Los Alamos Laboratory.",
+     "The simple plan shot one plug of fuel into another, like a gun.",
+     "Squeezing was only a fallback. It was complex."
+    ]
+   },
+   {
+    "feel": "dread",
+    "lines": [
+     "Then, in 1944, plutonium from Hanford proved unsuitable for a gun-type bomb.",
+     "That plutonium can split on its own, at random.",
+     "A slow gun would start the chain reaction too early.",
+     "Now the fallback was the only way left."
+    ]
+   },
+   {
+    "feel": "recognition",
+    "lines": [
+     "You see, it's like a snowball.",
+     "Press it from every side at once, and it packs tight."
+    ]
+   },
+   {
+    "feel": "urgency",
+    "lines": [
+     "So the explosives around the core had to fire at the same moment.",
+     "From July 1944 to February 1945, the team ran test after test, some in remote Bayo Canyon.",
+     "The February 1945 tests showed the design was usable."
+    ]
+   },
+   {
+    "feel": "tension",
+    "lines": [
+     "The first plan used a hollow core.",
+     "There was no time to test it.",
+     "A simpler solid core was more reliable."
+    ]
+   },
+   {
+    "feel": "awe",
+    "lines": [
+     "On 16 July 1945, in New Mexico, the Trinity test set off the first nuclear device ever."
+    ]
+   },
+   {
+    "feel": "surprise",
+    "lines": [
+     "Three weeks later, a nearly identical bomb, Fat Man, hit Nagasaki.",
+     "Yet most of Fat Man's wide body was not plutonium.",
+     "It was the machine that squeezed it."
+    ]
+   }
+  ],
+  "key_words": [
+   "Oppenheimer",
+   "explosives",
+   "plutonium",
+   "fallback",
+   "Hanford",
+   "gun-type",
+   "snowball",
+   "Bayo",
+   "hollow",
+   "Trinity",
+   "Fat Man",
+   "squeezed"
+  ],
+  "claims": [
+   {
+    "claim": "Fat Man's solid-pit design required a heavy U-238 tamper, a thick aluminium pusher, and three tons of high explosives.",
+    "url": "https://en.wikipedia.org/wiki/Nuclear_weapon_design"
+   },
+   {
+    "claim": "J. Robert Oppenheimer was the director of the Los Alamos Laboratory that designed the bombs.",
+    "url": "https://en.wikipedia.org/wiki/Manhattan_Project"
+   },
+   {
+    "claim": "The simplest design was shooting a cylindrical plug into a sphere of active material: the gun-type bomb.",
+    "url": "https://en.wikipedia.org/wiki/Manhattan_Project"
+   },
+   {
+    "claim": "The Fat Man design was initially a low priority fallback option, as it was complex and required explosive lenses.",
+    "url": "https://en.wikipedia.org/wiki/Manhattan_Project"
+   },
+   {
+    "claim": "In 1944 it was confirmed that plutonium from Hanford was not suitable for a gun-type bomb.",
+    "url": "https://en.wikipedia.org/wiki/Manhattan_Project"
+   },
+   {
+    "claim": "Plutonium is susceptible to spontaneous fission events, which occur randomly.",
+    "url": "https://en.wikipedia.org/wiki/Nuclear_weapon_design"
+   },
+   {
+    "claim": "If spontaneous fission occurs when the mass is only partially assembled, the chain reaction begins prematurely; plutonium's high rate of spontaneous fission rules out the slower gun-assembled design.",
+    "url": "https://en.wikipedia.org/wiki/Nuclear_weapon_design"
+   },
+   {
+    "claim": "The plutonium pit was squeezed to increase its density by simultaneous detonation of the conventional explosives placed uniformly around the pit.",
+    "url": "https://en.wikipedia.org/wiki/Nuclear_weapon_design"
+   },
+   {
+    "claim": "The RaLa Experiment tests were carried out from July 1944 through February 1945 at the Los Alamos Laboratory and a remote site in Bayo Canyon.",
+    "url": "https://en.wikipedia.org/wiki/Nuclear_weapon_design"
+   },
+   {
+    "claim": "The February 1945 tests positively determined the usability of the final Trinity/Fat Man plutonium implosion design.",
+    "url": "https://en.wikipedia.org/wiki/Nuclear_weapon_design"
+   },
+   {
+    "claim": "A hollow plutonium pit was the original plan for the 1945 Fat Man bomb, but there was not enough time to develop and test it.",
+    "url": "https://en.wikipedia.org/wiki/Nuclear_weapon_design"
+   },
+   {
+    "claim": "A simpler solid-pit design was considered more reliable, given the time constraints.",
+    "url": "https://en.wikipedia.org/wiki/Nuclear_weapon_design"
+   },
+   {
+    "claim": "The first nuclear device ever detonated was an implosion-type bomb during the Trinity test in New Mexico on 16 July 1945.",
+    "url": "https://en.wikipedia.org/wiki/Manhattan_Project"
+   },
+   {
+    "claim": "Nearly identical implosion designs were used for the Trinity device and the Fat Man (Nagasaki) bomb, three weeks after Trinity.",
+    "url": "https://en.wikipedia.org/wiki/Nuclear_weapon_design"
+   },
+   {
+    "claim": "The bulk of Fat Man's girth was the implosion mechanism: concentric layers of U-238, aluminium, and high explosives.",
+    "url": "https://en.wikipedia.org/wiki/Nuclear_weapon_design"
+   }
+  ]
+ },
+ "film": {
+  "era": "1940s",
+  "cast": {
+   "oppenheimer": "a 40 year old American physicist, very thin, a gaunt narrow face with bright blue eyes and hollow cheeks, short cropped dark curly hair, clean shaven, wearing a grey flannel suit jacket over a light blue shirt and a brown porkpie hat, 1940s",
+   "engineer": "a 45 year old American explosives engineer, heavyset, a broad pink face, a shaved head, round horn-rimmed glasses, clean shaven, wearing a khaki work shirt with rolled sleeves under a brown leather vest, 1940s",
+   "technician": "a 26 year old American woman technician, tall, a long freckled face, straight platinum blonde hair in a low ponytail, wearing faded denim coveralls over a white shirt and a red neck scarf, 1940s",
+   "chemist": "a 50 year old American chemist, small and wiry, a lined olive face, white hair combed flat, a short white goatee, wearing a white lab coat over a burgundy sweater vest, 1940s"
+  },
+  "music": "tense",
+  "key_words": [
+   "Oppenheimer's#1",
+   "explosives#1",
+   "plutonium#1",
+   "fallback#1",
+   "complex#1",
+   "Hanford#1",
+   "gun-type#1",
+   "random#1",
+   "early#1",
+   "snowball#1",
+   "moment#1",
+   "Bayo#1",
+   "hollow#1",
+   "reliable#1",
+   "Trinity#1",
+   "nuclear#1",
+   "Nagasaki#1",
+   "machine#1",
+   "squeezed#1"
+  ],
+  "shots": [
+   {
+    "name": "hook",
+    "at": 0,
+    "prompt": "medium shot, a thin physicist pressing a grey block into a ring of grey blocks around a dull metal ball on a steel bench, he is {oppenheimer}, 1940s wooden desert laboratory, bright window light",
+    "check": "Is a man pressing a block onto a ring around a metal ball?",
+    "clip": true,
+    "motion": "he presses the block into place, slow camera push in",
+    "who": "oppenheimer"
+   },
+   {
+    "name": "blocks",
+    "at": "explosives#1",
+    "prompt": "close-up, two hands fitting grey explosive blocks tightly around a round metal ball on a steel bench, 1940s wooden desert laboratory, bright window light",
+    "check": "Are grey blocks fitted around a metal ball?",
+    "clip": true,
+    "motion": "the hands push one block snug, slow camera push in"
+   },
+   {
+    "name": "core",
+    "at": "plutonium#1",
+    "prompt": "extreme close-up of a dull silver metal ball resting on a folded white cloth, 1940s laboratory, cool light",
+    "check": "Is there a dull silver metal ball?",
+    "move": "push",
+    "hit": "core#1"
+   },
+   {
+    "name": "leader",
+    "at": "oppenheimer#1",
+    "prompt": "medium shot, a thin man in a porkpie hat lighting a pipe outside a wooden hut on a pine mesa, he is {oppenheimer}, 1940s, clear morning light",
+    "check": "Is a man lighting a pipe?",
+    "clip": true,
+    "motion": "he lights the pipe and puffs once, slow camera push in",
+    "who": "oppenheimer"
+   },
+   {
+    "name": "mesa",
+    "at": "laboratory#1",
+    "prompt": "wide shot of rows of plain wooden lab buildings on a flat pine mesa below blue mountains, 1940s New Mexico, morning light",
+    "check": "Are there wooden buildings on a mesa?",
+    "move": "right"
+   },
+   {
+    "name": "barrel",
+    "at": "shot#1",
+    "prompt": "medium shot, a heavyset man pointing along a long steel gun barrel lying on wooden trestles, he is {engineer}, 1940s workshop, warm lamp light",
+    "check": "Is a man pointing at a long steel barrel?",
+    "clip": true,
+    "motion": "he runs his hand along the barrel, slow camera push in",
+    "who": "engineer"
+   },
+   {
+    "name": "cannon",
+    "at": "like#1",
+    "prompt": "wide shot of a big army cannon firing a puff of grey smoke on a desert range, 1940s, harsh sunlight",
+    "check": "Is a cannon firing smoke?",
+    "move": "push"
+   },
+   {
+    "name": "aside",
+    "at": "squeezing#1",
+    "prompt": "close-up, a hand pushing a thick paper folder to the far edge of a cluttered wooden desk, 1940s office, lamp light",
+    "check": "Is a hand pushing a folder across a desk?",
+    "clip": true,
+    "motion": "the hand slides the folder away, slow camera push in"
+   },
+   {
+    "name": "complex",
+    "at": "fallback#1",
+    "prompt": "medium shot, a bald man scratching his head over a bench crowded with tangled wires and tubes, he is {engineer}, 1940s wooden desert laboratory, bright window light",
+    "check": "Is a man scratching his head over tangled wires?",
+    "clip": true,
+    "motion": "he scratches his head and frowns, slow camera push in",
+    "who": "engineer"
+   },
+   {
+    "name": "news",
+    "at": "then#1",
+    "prompt": "close-up, a thin man frowning as he reads a sheet of paper, he is {oppenheimer}, 1940s office, dim lamp light",
+    "check": "Is a man frowning at a sheet of paper?",
+    "clip": true,
+    "motion": "he lowers the paper slowly, slow camera push in",
+    "who": "oppenheimer",
+    "xfade": true
+   },
+   {
+    "name": "hanford",
+    "at": "hanford#1",
+    "prompt": "wide shot of a huge concrete reactor building beside a wide grey river in dry hills, 1940s Washington state, hazy light",
+    "check": "Is there a huge concrete building by a river?",
+    "move": "right"
+   },
+   {
+    "name": "lump",
+    "at": "that#1",
+    "prompt": "extreme close-up of a dull grey metal lump on a steel tray, a faint shimmer of heat above it, 1940s laboratory, dim light",
+    "check": "Is there a grey metal lump on a tray?",
+    "move": "push"
+   },
+   {
+    "name": "counter",
+    "at": "own#1",
+    "prompt": "medium close-up, an old chemist holding a small brass dial instrument near a metal lump, the needle jumping, he is {chemist}, 1940s laboratory, cool light",
+    "check": "Is a man holding a small dial instrument?",
+    "clip": true,
+    "motion": "the needle twitches as he leans closer, slow camera push in",
+    "who": "chemist"
+   },
+   {
+    "name": "tooslow",
+    "at": "slow#1",
+    "prompt": "medium shot, a heavyset man shaking his head beside a long steel barrel on trestles, he is {engineer}, 1940s workshop, warm lamp light",
+    "check": "Is a man shaking his head beside a steel barrel?",
+    "clip": true,
+    "motion": "he shakes his head slowly, slow camera push in",
+    "who": "engineer"
+   },
+   {
+    "name": "fuse",
+    "at": "chain#1",
+    "prompt": "extreme close-up of a short fuse burning fast and spitting sparks on a dark floor, 1940s",
+    "check": "Is a fuse burning with sparks?",
+    "move": "push",
+    "hit": "early#1"
+   },
+   {
+    "name": "onlyway",
+    "at": "now#1",
+    "prompt": "close-up, a thin man pulling a thick folder back across his desk toward him, he is {oppenheimer}, 1940s office, lamp light",
+    "check": "Is a man pulling a folder toward him?",
+    "clip": true,
+    "motion": "he drags the folder close and opens it, slow camera push in",
+    "who": "oppenheimer"
+   },
+   {
+    "name": "ring",
+    "at": "only#2",
+    "prompt": "close-up of a dull metal ball in the middle of a full ring of grey blocks on a steel bench, 1940s laboratory, hard daylight",
+    "check": "Is a metal ball inside a ring of blocks?",
+    "move": "push",
+    "hit": "only#2"
+   },
+   {
+    "name": "snow",
+    "at": "you#1",
+    "prompt": "close-up, two gloved hands scooping fresh white snow into a ball, a snowy field, bright winter light",
+    "check": "Are gloved hands scooping snow into a ball?",
+    "clip": true,
+    "motion": "the hands scoop and round the snow, slow camera push in",
+    "xfade": true
+   },
+   {
+    "name": "press",
+    "at": "press#1",
+    "prompt": "extreme close-up, two gloved hands pressing a snowball hard from both sides, snow crumbs falling, bright winter light",
+    "check": "Are hands pressing a snowball?",
+    "clip": true,
+    "motion": "the hands squeeze inward, slow camera push in"
+   },
+   {
+    "name": "packed",
+    "at": "once#1",
+    "prompt": "close-up of a small hard icy snowball resting in an open gloved palm, bright winter light",
+    "check": "Is there a hard snowball in a palm?",
+    "move": "push"
+   },
+   {
+    "name": "wiring",
+    "at": "so#1",
+    "prompt": "medium shot, a heavyset man plugging cables into a ring of grey blocks around a metal ball, he is {engineer}, 1940s desert workshop, daylight",
+    "check": "Is a man plugging cables into a ring of blocks?",
+    "clip": true,
+    "motion": "he pushes one cable plug in, slow camera push in",
+    "who": "engineer"
+   },
+   {
+    "name": "switch",
+    "at": "fire#1",
+    "prompt": "close-up, a hand pressing down a big black switch on a grey metal control box, 1940s bunker, dim light",
+    "check": "Is a hand pressing a big switch?",
+    "clip": true,
+    "motion": "the hand pushes the switch down, slow camera push in",
+    "hit": "fire#1"
+   },
+   {
+    "name": "notes",
+    "at": "from#3",
+    "prompt": "medium shot, a tall young woman writing in a notebook beside a steel test stand in a desert canyon, she is {technician}, 1940s, cold dawn light",
+    "check": "Is a woman writing in a notebook outdoors?",
+    "clip": true,
+    "motion": "she writes and glances up, slow camera push in",
+    "who": "technician",
+    "xfade": true
+   },
+   {
+    "name": "bunker",
+    "at": "team#2",
+    "prompt": "wide shot, scientists crouching behind a sandbag wall watching a puff of smoke rise in a canyon, 1940s New Mexico, harsh sun",
+    "check": "Are people crouching behind sandbags?",
+    "clip": true,
+    "motion": "the smoke puff rises slowly, slow camera push in"
+   },
+   {
+    "name": "canyon",
+    "at": "some#1",
+    "prompt": "wide shot of a remote dry canyon with pale cliffs and a small wooden bunker on its floor, 1940s New Mexico, afternoon sun",
+    "check": "Is there a dry canyon with pale cliffs?",
+    "move": "right"
+   },
+   {
+    "name": "strip",
+    "at": "february#2",
+    "prompt": "close-up, a heavyset man smiling as he pulls a long paper strip from a recording machine, he is {engineer}, 1940s bunker, lamp light",
+    "check": "Is a man pulling a paper strip from a machine?",
+    "clip": true,
+    "motion": "he pulls the strip and smiles, slow camera push in",
+    "who": "engineer"
+   },
+   {
+    "name": "nod",
+    "at": "design#1",
+    "prompt": "medium close-up, a thin man nodding slowly with a small smile, he is {oppenheimer}, 1940s office, warm window light",
+    "check": "Is a man nodding?",
+    "clip": true,
+    "motion": "he nods once, slow camera push in",
+    "who": "oppenheimer"
+   },
+   {
+    "name": "hollow",
+    "at": "the#12",
+    "prompt": "close-up, gloved hands lifting the top half off a hollow metal ball model on a wooden bench, 1940s laboratory, lamp light",
+    "check": "Are hands lifting half of a hollow metal ball?",
+    "clip": true,
+    "motion": "the hands lift the half shell, slow camera push in"
+   },
+   {
+    "name": "notime",
+    "at": "there#1",
+    "prompt": "medium shot, an old chemist shaking his head as he closes a thick folder, he is {chemist}, 1940s laboratory office, dim lamp light",
+    "check": "Is a man closing a folder?",
+    "clip": true,
+    "motion": "he shuts the folder and shakes his head, slow camera push in",
+    "who": "chemist"
+   },
+   {
+    "name": "solid",
+    "at": "a#8",
+    "prompt": "medium shot, a tall young woman lifting a solid polished metal ball with both hands, she is {technician}, 1940s plywood workshop, soft window light",
+    "check": "Is a woman lifting a solid metal ball?",
+    "clip": true,
+    "motion": "she lifts the ball and turns it slightly, slow camera push in",
+    "who": "technician"
+   },
+   {
+    "name": "tower",
+    "at": "on#2",
+    "prompt": "wide shot of a lone steel tower standing on a flat empty desert at dawn, dark mountains behind, 1940s New Mexico, cold blue light",
+    "check": "Is there a steel tower in a desert?",
+    "move": "up",
+    "xfade": true
+   },
+   {
+    "name": "shield",
+    "at": "trinity#1",
+    "prompt": "medium shot, a heavyset man in dark goggles raising one arm to shield his face from a blinding light, he is {engineer}, desert at dawn, 1940s",
+    "check": "Is a man shielding his face with his arm?",
+    "clip": true,
+    "motion": "he raises his arm against the light, slow camera push in",
+    "who": "engineer"
+   },
+   {
+    "name": "fireball",
+    "at": "nuclear#1",
+    "prompt": "wide shot of a huge glowing orange fireball boiling up from a flat desert at dawn, 1945",
+    "check": "Is there a glowing fireball?",
+    "move": "push",
+    "hit": "nuclear#1"
+   },
+   {
+    "name": "bomber",
+    "at": "three#2",
+    "prompt": "wide shot of a silver four-engine bomber flying above white clouds, 1940s, bright sun",
+    "check": "Is there a silver bomber plane?",
+    "move": "left",
+    "xfade": true
+   },
+   {
+    "name": "smoke",
+    "at": "fat#1",
+    "prompt": "wide shot of a tall dark smoke column rising beyond green hills and a harbor, 1940s, grey light",
+    "check": "Is there a tall smoke column?",
+    "move": "up"
+   },
+   {
+    "name": "fatbody",
+    "at": "yet#1",
+    "prompt": "wide shot of a huge fat egg-shaped dark bomb on a wheeled cradle inside a hangar, 1940s, hard overhead light",
+    "check": "Is there a huge egg-shaped bomb?",
+    "move": "pull"
+   },
+   {
+    "name": "small",
+    "at": "body#1",
+    "prompt": "extreme close-up, a gloved palm holding a small dull silver metal ball, 1940s laboratory, cool light",
+    "check": "Is a gloved hand holding a small metal ball?",
+    "clip": true,
+    "motion": "the hand closes slightly around the ball, slow camera push in"
+   },
+   {
+    "name": "machine",
+    "at": "machine#1",
+    "prompt": "medium shot, a thin man stepping back from a giant ring of grey blocks around a small metal ball, he is {oppenheimer}, 1940s wooden desert laboratory, bright window light",
+    "check": "Is a man standing beside a giant ring of blocks?",
+    "clip": true,
+    "motion": "he steps back and looks at it, slow camera pull out",
+    "who": "oppenheimer"
+   }
+  ]
+ }
+}

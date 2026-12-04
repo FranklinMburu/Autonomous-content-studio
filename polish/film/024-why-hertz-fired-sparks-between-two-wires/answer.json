@@ -1,0 +1,539 @@
+{
+ "script": {
+  "title": "Why Hertz Fired Sparks Between Two Wires",
+  "beats": [
+   {
+    "feel": "curiosity",
+    "lines": [
+     "A young professor fired sparks between two wires, again and again.",
+     "Then he searched a wire loop for a spark."
+    ]
+   },
+   {
+    "feel": "doubt",
+    "lines": [
+     "In 1864, James Clerk Maxwell predicted waves that travel through space.",
+     "But no one could make one, or catch one.",
+     "Hermann von Helmholtz set a prize for proof, sure Hertz would win."
+    ]
+   },
+   {
+    "feel": "surprise",
+    "lines": [
+     "In 1886, Hertz emptied a Leyden jar, a jar that stores electricity, into one of two coils.",
+     "A spark jumped in the other.",
+     "Now he knew how to build his test."
+    ]
+   },
+   {
+    "feel": "determination",
+    "lines": [
+     "In 1887, he set two wires, each one meter long, with a gap between.",
+     "A coil pushed about 30 kilovolts across the gap."
+    ]
+   },
+   {
+    "feel": "recognition",
+    "lines": [
+     "You see, it's like plucking a guitar string. One quick snap, and it rings."
+    ]
+   },
+   {
+    "feel": "awe",
+    "lines": [
+     "The spark itself made no waves. It was only a fast switch.",
+     "Electricity rushed back and forth, and the wires sent out waves.",
+     "In the loop, a tiny spark flashed."
+    ]
+   },
+   {
+    "feel": "triumph",
+    "lines": [
+     "Hertz set his wires about 12 meters from a zinc plate.",
+     "The plate bounced the waves back.",
+     "And the waves moved as fast as light."
+    ]
+   },
+   {
+    "feel": "irony",
+    "lines": [
+     "Hertz said his waves were of no use whatsoever.",
+     "Within 6 years, Guglielmo Marconi began building wireless telegraphy with them.",
+     "Today, the unit of frequency is named after him: hertz."
+    ]
+   }
+  ],
+  "key_words": [
+   "sparks",
+   "maxwell",
+   "helmholtz",
+   "leyden",
+   "coil",
+   "kilovolts",
+   "guitar",
+   "switch",
+   "loop",
+   "zinc",
+   "light",
+   "whatsoever",
+   "marconi",
+   "hertz"
+  ],
+  "claims": [
+   {
+    "claim": "Hertz built the first experimental spark-gap transmitters in 1887, with which he proved the existence of radio waves.",
+    "url": "https://en.wikipedia.org/wiki/Spark-gap_transmitter"
+   },
+   {
+    "claim": "Hertz detected the waves by observing tiny sparks in micrometer spark gaps in loops of wire.",
+    "url": "https://en.wikipedia.org/wiki/Spark-gap_transmitter"
+   },
+   {
+    "claim": "In 1864, James Clerk Maxwell proposed a theory that predicted that coupled electric and magnetic fields could travel through space as an electromagnetic wave.",
+    "url": "https://en.wikipedia.org/wiki/Heinrich_Hertz"
+   },
+   {
+    "claim": "No one had been able to prove this, or generate or detect electromagnetic waves.",
+    "url": "https://en.wikipedia.org/wiki/Heinrich_Hertz"
+   },
+   {
+    "claim": "Helmholtz proposed the Berlin Prize problem for anyone who could experimentally prove an effect predicted by Maxwell's theory, and was sure Hertz was the most likely candidate to win it.",
+    "url": "https://en.wikipedia.org/wiki/Heinrich_Hertz"
+   },
+   {
+    "claim": "In the autumn of 1886, Hertz noticed that discharging a Leyden jar into one of a pair of Riess spirals produced a spark in the other coil, and now had an idea on how to build an apparatus.",
+    "url": "https://en.wikipedia.org/wiki/Heinrich_Hertz"
+   },
+   {
+    "claim": "A Leyden jar is a type of capacitor which stores high-voltage electricity.",
+    "url": "https://en.wikipedia.org/wiki/Spark-gap_transmitter"
+   },
+   {
+    "claim": "He used a dipole antenna of two collinear one-meter wires with a spark gap between their inner ends, excited by pulses of about 30 kilovolts from a Ruhmkorff coil.",
+    "url": "https://en.wikipedia.org/wiki/Heinrich_Hertz"
+   },
+   {
+    "claim": "The spark itself does not produce the radio waves; it merely serves as a fast-acting switch.",
+    "url": "https://en.wikipedia.org/wiki/Spark-gap_transmitter"
+   },
+   {
+    "claim": "The charge flows rapidly back and forth through the spark gap, and the conductors radiate the energy in this oscillating current as radio waves.",
+    "url": "https://en.wikipedia.org/wiki/Spark-gap_transmitter"
+   },
+   {
+    "claim": "Hertz had positioned the oscillator about 12 meters from a zinc reflecting plate to produce standing waves.",
+    "url": "https://en.wikipedia.org/wiki/Heinrich_Hertz"
+   },
+   {
+    "claim": "Hertz demonstrated that the velocity of these waves was equal to the velocity of light.",
+    "url": "https://en.wikipedia.org/wiki/Heinrich_Hertz"
+   },
+   {
+    "claim": "Hertz said of his experiment: It's of no use whatsoever.",
+    "url": "https://en.wikipedia.org/wiki/Heinrich_Hertz"
+   },
+   {
+    "claim": "Within 6 years Guglielmo Marconi began developing a radio wave based wireless telegraphy system.",
+    "url": "https://en.wikipedia.org/wiki/Heinrich_Hertz"
+   },
+   {
+    "claim": "The frequency unit hertz is named in his honor.",
+    "url": "https://en.wikipedia.org/wiki/Heinrich_Hertz"
+   }
+  ]
+ },
+ "film": {
+  "era": "1880s",
+  "cast": {
+   "hertz": "a 30 year old German physics professor, slim, a pale oval face with dark intense eyes, short neat black hair parted on the side, a full short black beard, wearing a dark teal wool jacket over a cream waistcoat and a white shirt with a narrow black tie, 1880s",
+   "maxwell": "a 33 year old Scottish physicist, slim, a long pale face, wavy dark brown hair, a full curly dark brown beard, wearing a light grey tweed coat over a dark red waistcoat, 1860s",
+   "helmholtz": "a 58 year old German professor, broad and upright, a high domed forehead, thin swept-back white hair, a thick white moustache, piercing grey eyes, wearing a brown velvet coat with a dark blue silk cravat, 1870s",
+   "marconi": "a 22 year old Italian inventor, slim, a long narrow face, slicked-back dark hair, clean shaven, wearing a cream linen jacket over a pale yellow shirt and a burgundy bow tie, 1890s"
+  },
+  "key_words": [
+   "sparks#1",
+   "maxwell#1",
+   "leyden#1",
+   "kilovolts#1",
+   "guitar#1",
+   "switch#1",
+   "flashed#1",
+   "zinc#1",
+   "marconi#1"
+  ],
+  "music": "curious",
+  "shots": [
+   {
+    "name": "hook",
+    "at": 0,
+    "who": "hertz",
+    "prompt": "medium shot, a young professor holding two brass rods apart as a bright blue spark leaps between them, he is {hertz}, dark 1880s laboratory, gas lamp glow",
+    "check": "Is a man holding brass rods with a spark?",
+    "clip": true,
+    "motion": "he leans closer as the spark flickers, slow camera push in"
+   },
+   {
+    "name": "spark",
+    "at": "sparks#1",
+    "prompt": "extreme close-up of a bright blue spark jumping across a small gap between two brass balls in a dark room",
+    "check": "Is there a bright spark between two brass balls?",
+    "move": "push"
+   },
+   {
+    "name": "again",
+    "at": "again#1",
+    "prompt": "close-up of a brass rod apparatus on a wooden stand flashing with a white spark, dark laboratory, blue glow",
+    "check": "Is there a brass apparatus flashing?",
+    "clip": true,
+    "motion": "the spark flashes again and again, slow camera pull back"
+   },
+   {
+    "name": "search",
+    "at": "searched#1",
+    "who": "hertz",
+    "prompt": "close-up, a bearded professor bending low and squinting at a small copper wire loop on a stand, he is {hertz}, dim 1880s laboratory, warm gas lamp light",
+    "check": "Is a man squinting at a wire loop?",
+    "clip": true,
+    "motion": "he narrows his eyes and leans in, slow camera push in"
+   },
+   {
+    "name": "emptyloop",
+    "at": "for#1",
+    "prompt": "extreme close-up of the empty gap between two ends of a copper wire loop, dark room, faint lamp light",
+    "check": "Is there a copper wire loop?",
+    "move": "push"
+   },
+   {
+    "name": "maxwell_room",
+    "at": "1864#1",
+    "prompt": "wide shot of a quiet 1860s study with a big wooden desk piled with papers beside a tall window, grey daylight",
+    "check": "Is there a desk piled with papers?",
+    "move": "right",
+    "xfade": true
+   },
+   {
+    "name": "maxwell",
+    "at": "maxwell#1",
+    "who": "maxwell",
+    "prompt": "medium shot, a bearded physicist writing with a quill at a wooden desk, he is {maxwell}, 1860s study, soft window light",
+    "check": "Is a man writing with a quill?",
+    "clip": true,
+    "motion": "his quill scratches across the paper, slow camera push in"
+   },
+   {
+    "name": "ripples",
+    "at": "travel#1",
+    "prompt": "wide shot of rings of ripples spreading across a still dark lake under a starry night sky",
+    "check": "Are there ripples spreading on a lake?",
+    "move": "push"
+   },
+   {
+    "name": "doubters",
+    "at": "no#1",
+    "prompt": "medium shot, three older bearded scientists in black frock coats shaking their heads around a table of brass instruments, lecture hall, lamp light",
+    "check": "Are men shaking their heads at a table?",
+    "clip": true,
+    "motion": "they shake their heads slowly, slow camera pan right"
+   },
+   {
+    "name": "needle",
+    "at": "catch#1",
+    "prompt": "close-up of a brass meter with a still needle resting at zero on a wooden bench, dim light",
+    "check": "Is there a brass meter with a needle?",
+    "move": "pull"
+   },
+   {
+    "name": "helmholtz",
+    "at": "helmholtz#1",
+    "who": "helmholtz",
+    "prompt": "medium shot, an old professor raising one finger at a wooden lectern in a grand academy hall, he is {helmholtz}, chandelier candle light",
+    "check": "Is an old man raising a finger at a lectern?",
+    "clip": true,
+    "motion": "he lifts his finger and speaks, slow camera push in"
+   },
+   {
+    "name": "scroll",
+    "at": "prize#1",
+    "prompt": "close-up of a rolled parchment scroll tied with a red ribbon on a polished dark table, candle light",
+    "check": "Is there a rolled scroll with a red ribbon?",
+    "move": "push"
+   },
+   {
+    "name": "sure",
+    "at": "sure#1",
+    "who": "helmholtz",
+    "prompt": "medium shot, an old professor smiling and nodding toward a young student, he is {helmholtz}, wood-panelled 1870s office, warm lamp light",
+    "check": "Is an old man smiling and nodding?",
+    "clip": true,
+    "motion": "he nods with a proud smile, slow camera push in"
+   },
+   {
+    "name": "karlsruhe",
+    "at": "1886#1",
+    "prompt": "wide shot of a red sandstone university building under golden autumn trees, falling leaves, 1880s German town, afternoon light",
+    "check": "Is there a sandstone building with autumn trees?",
+    "move": "left",
+    "xfade": true
+   },
+   {
+    "name": "jar",
+    "at": "leyden#1",
+    "prompt": "close-up of a glass jar wrapped in metal foil with a brass rod rising from its lid on a wooden bench, lamp light",
+    "check": "Is there a glass jar wrapped in foil?",
+    "move": "push"
+   },
+   {
+    "name": "jarglow",
+    "at": "stores#1",
+    "prompt": "close-up of a foil-wrapped glass jar with a faint blue glow around its brass knob on a dark bench",
+    "check": "Is there a glowing glass jar?",
+    "move": "push"
+   },
+   {
+    "name": "coils",
+    "at": "coils#1",
+    "prompt": "close-up of two flat copper wire spirals lying side by side on a wooden bench, 1880s laboratory, warm gas lamp light",
+    "check": "Are there two flat copper spirals?",
+    "clip": true,
+    "motion": "the copper spirals glint in the flickering lamp light, slow camera pan right"
+   },
+   {
+    "name": "spark2",
+    "at": "spark#2",
+    "prompt": "extreme close-up of a bright spark crackling at the end of a flat copper spiral in a dark room",
+    "check": "Is there a bright spark on a copper spiral?",
+    "clip": true,
+    "motion": "the spark crackles and flickers, slow camera push in",
+    "hit": "jumped#1"
+   },
+   {
+    "name": "idea",
+    "at": "now#1",
+    "who": "hertz",
+    "prompt": "medium shot, a bearded professor straightening up with wide eyes and raising one finger, he is {hertz}, 1880s laboratory, warm gas lamp light",
+    "check": "Is a man raising one finger?",
+    "clip": true,
+    "motion": "his eyes widen as he lifts a finger, slow camera push in"
+   },
+   {
+    "name": "plan",
+    "at": "build#1",
+    "who": "hertz",
+    "prompt": "medium shot, a bearded professor drawing with a pencil on a large sheet of paper at a desk, he is {hertz}, 1880s laboratory, warm gas lamp light",
+    "check": "Is a man drawing with a pencil?",
+    "clip": true,
+    "motion": "his pencil moves across the paper, slow camera push in"
+   },
+   {
+    "name": "rods",
+    "at": "1887#1",
+    "who": "hertz",
+    "prompt": "medium shot, a bearded professor lifting a long straight brass rod onto a wooden stand, he is {hertz}, 1880s laboratory, warm gas lamp light",
+    "check": "Is a man lifting a brass rod?",
+    "clip": true,
+    "motion": "he sets the rod down carefully, slow camera pan left",
+    "xfade": true
+   },
+   {
+    "name": "pair",
+    "at": "meter#1",
+    "prompt": "close-up of two long straight brass rods lying end to end on a wooden bench, 1880s laboratory, warm gas lamp light",
+    "check": "Are there two brass rods lying end to end?",
+    "move": "right"
+   },
+   {
+    "name": "gap",
+    "at": "gap#1",
+    "prompt": "extreme close-up of a small gap between two polished brass balls at the ends of two rods, dark background",
+    "check": "Is there a gap between two brass balls?",
+    "move": "push"
+   },
+   {
+    "name": "coil",
+    "at": "coil#1",
+    "prompt": "close-up of a big black induction coil wound with copper wire on a wooden bench, 1880s laboratory, warm gas lamp light",
+    "check": "Is there a big coil of copper wire?",
+    "clip": true,
+    "motion": "the coil hums and trembles slightly, slow camera push in"
+   },
+   {
+    "name": "bigspark",
+    "at": "kilovolts#1",
+    "prompt": "extreme close-up of a fat blue-white spark cracking across a gap between two brass balls, dark room",
+    "check": "Is there a big blue-white spark?",
+    "clip": true,
+    "motion": "the spark crackles and flares, slow camera push in",
+    "hit": "kilovolts#1"
+   },
+   {
+    "name": "player",
+    "at": "you#1",
+    "prompt": "medium shot, a young man in shirt sleeves lifting a wooden guitar onto his knee in a cosy parlour, warm lamp light",
+    "check": "Is a man holding a guitar?",
+    "clip": true,
+    "motion": "he settles the guitar on his knee, slow camera push in",
+    "xfade": true
+   },
+   {
+    "name": "guitar",
+    "at": "plucking#1",
+    "prompt": "close-up, a finger plucking a single string of a wooden guitar, warm parlour lamp light",
+    "check": "Is a finger plucking a guitar string?",
+    "clip": true,
+    "motion": "the finger plucks the string, slow camera push in"
+   },
+   {
+    "name": "string",
+    "at": "snap#1",
+    "prompt": "extreme close-up of a guitar string vibrating into a blur above the dark wooden soundhole",
+    "check": "Is there a vibrating guitar string?",
+    "clip": true,
+    "motion": "the string shivers and blurs, slow camera pull back"
+   },
+   {
+    "name": "itself",
+    "at": "spark#3",
+    "prompt": "close-up of a short white spark between two brass balls lighting up a dark wooden bench",
+    "check": "Is there a white spark between brass balls?",
+    "move": "pull"
+   },
+   {
+    "name": "still",
+    "at": "no#2",
+    "prompt": "close-up of perfectly still water in a glass dish on a dark wooden lab bench, lamp reflection",
+    "check": "Is there still water in a glass dish?",
+    "move": "push"
+   },
+   {
+    "name": "switch",
+    "at": "switch#1",
+    "prompt": "close-up, a hand pushing down a brass knife switch on a wooden board, 1880s laboratory, warm gas lamp light",
+    "check": "Is a hand pushing a brass switch?",
+    "clip": true,
+    "motion": "the hand snaps the switch down, slow camera push in"
+   },
+   {
+    "name": "rush",
+    "at": "rushed#1",
+    "prompt": "close-up of two long brass rods on a wooden stand with a faint blue glow at the gap between them, dark laboratory",
+    "check": "Are there two brass rods on a stand?",
+    "clip": true,
+    "motion": "the blue glow pulses, slow camera pan right"
+   },
+   {
+    "name": "hall",
+    "at": "sent#1",
+    "prompt": "wide shot of a long dim lecture hall with a brass rod apparatus on a stand at one end, gas lamps along the walls",
+    "check": "Is there a long dim hall?",
+    "move": "push"
+   },
+   {
+    "name": "loop",
+    "at": "in#5",
+    "who": "hertz",
+    "prompt": "close-up, a bearded professor holding up a copper wire loop and peering at its ends, he is {hertz}, dim 1880s laboratory, warm gas lamp light",
+    "check": "Is a man holding up a wire loop?",
+    "clip": true,
+    "motion": "he turns the loop slightly, slow camera push in"
+   },
+   {
+    "name": "flash",
+    "at": "tiny#1",
+    "prompt": "extreme close-up of a tiny bright spark flashing between the two ends of a copper wire loop in the dark",
+    "check": "Is there a tiny spark in a wire loop?",
+    "clip": true,
+    "motion": "the tiny spark flickers on, slow camera push in",
+    "hit": "flashed#1"
+   },
+   {
+    "name": "setup",
+    "at": "hertz#3",
+    "who": "hertz",
+    "prompt": "wide shot, a bearded professor pushing a brass rod apparatus on a stand across a long lecture hall, he is {hertz}, gas lamp light",
+    "check": "Is a man pushing an apparatus on a stand?",
+    "clip": true,
+    "motion": "he nudges the stand forward, slow camera pull back",
+    "xfade": true
+   },
+   {
+    "name": "distance",
+    "at": "12#1",
+    "prompt": "high angle wide shot of a long empty lecture hall with a polished wooden floor, gas lamps along the walls",
+    "check": "Is there a long empty hall?",
+    "move": "pull"
+   },
+   {
+    "name": "plate",
+    "at": "zinc#1",
+    "prompt": "wide shot of a large flat grey zinc sheet hanging on the far wall of a long hall, gas lamp light",
+    "check": "Is there a large grey metal sheet on a wall?",
+    "move": "pull"
+   },
+   {
+    "name": "bounce",
+    "at": "plate#2",
+    "who": "hertz",
+    "prompt": "medium shot, a bearded professor holding up a wire loop in front of a large grey metal sheet, he is {hertz}, lecture hall, lamp light",
+    "check": "Is a man holding up a wire loop?",
+    "clip": true,
+    "motion": "he moves the loop slowly forward, slow camera pan left"
+   },
+   {
+    "name": "light",
+    "at": "waves#5",
+    "prompt": "wide shot of bright beams of sunlight streaming through tall windows into a dark hall",
+    "check": "Are there beams of sunlight?",
+    "move": "push"
+   },
+   {
+    "name": "shrug",
+    "at": "hertz#4",
+    "who": "hertz",
+    "prompt": "medium shot, a bearded professor shrugging with open palms beside a lab bench, he is {hertz}, 1880s laboratory, warm gas lamp light",
+    "check": "Is a man shrugging with open palms?",
+    "clip": true,
+    "motion": "he shrugs and opens his palms, slow camera push in"
+   },
+   {
+    "name": "useless",
+    "at": "use#1",
+    "prompt": "close-up of a dusty brass rod apparatus sitting unused on a shelf, cobwebs, dim light",
+    "check": "Is there a dusty brass apparatus?",
+    "move": "left"
+   },
+   {
+    "name": "marconi",
+    "at": "guglielmo#1",
+    "who": "marconi",
+    "prompt": "medium shot, a young inventor raising a tall wire antenna pole in a green Italian field, he is {marconi}, 1890s, bright morning",
+    "check": "Is a young man raising a tall pole?",
+    "clip": true,
+    "motion": "he lifts the pole upright, slow camera push in"
+   },
+   {
+    "name": "key",
+    "at": "telegraphy#1",
+    "prompt": "close-up, a hand tapping a brass telegraph key on a wooden desk, lamp light",
+    "check": "Is a hand tapping a brass key?",
+    "clip": true,
+    "motion": "the finger taps the key, slow camera push in"
+   },
+   {
+    "name": "dial",
+    "at": "today#1",
+    "prompt": "close-up of a glowing amber dial of an old wooden radio in a dark room",
+    "check": "Is there a glowing radio dial?",
+    "clip": true,
+    "motion": "the dial glow slowly brightens, slow camera push in"
+   },
+   {
+    "name": "bust",
+    "at": "named#1",
+    "prompt": "close-up, a hand laying a white rose before the marble bust of a bearded man, museum, soft light",
+    "check": "Is a hand laying a rose by a marble bust?",
+    "clip": true,
+    "motion": "the hand sets down the rose, slow camera push in"
+   }
+  ]
+ }
+}
