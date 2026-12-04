@@ -204,21 +204,14 @@
     "move": "push"
    },
    {
-    "name": "maxwell_room",
-    "at": "1864#1",
-    "prompt": "wide shot of a quiet 1860s study with a big wooden desk piled with papers beside a tall window, grey daylight",
-    "check": "Is there a desk piled with papers?",
-    "move": "right",
-    "xfade": true
-   },
-   {
     "name": "maxwell",
-    "at": "maxwell#1",
+    "at": "1864#1",
     "who": "maxwell",
     "prompt": "medium shot, a bearded physicist writing with a quill at a wooden desk, he is {maxwell}, 1860s study, soft window light",
     "check": "Is a man writing with a quill?",
     "clip": true,
-    "motion": "his quill scratches across the paper, slow camera push in"
+    "motion": "his quill scratches across the paper, slow camera push in",
+    "xfade": true
    },
    {
     "name": "ripples",
@@ -252,13 +245,6 @@
     "motion": "he lifts his finger and speaks, slow camera push in"
    },
    {
-    "name": "scroll",
-    "at": "prize#1",
-    "prompt": "close-up of a rolled parchment scroll tied with a red ribbon on a polished dark table, candle light",
-    "check": "Is there a rolled scroll with a red ribbon?",
-    "move": "push"
-   },
-   {
     "name": "sure",
     "at": "sure#1",
     "who": "helmholtz",
@@ -290,16 +276,8 @@
     "move": "push"
    },
    {
-    "name": "coils",
-    "at": "coils#1",
-    "prompt": "close-up of two flat copper wire spirals lying side by side on a wooden bench, 1880s laboratory, warm gas lamp light",
-    "check": "Are there two flat copper spirals?",
-    "clip": true,
-    "motion": "the copper spirals glint in the flickering lamp light, slow camera pan right"
-   },
-   {
     "name": "spark2",
-    "at": "spark#2",
+    "at": "coils#1",
     "prompt": "extreme close-up of a bright spark crackling at the end of a flat copper spiral in a dark room",
     "check": "Is there a bright spark on a copper spiral?",
     "clip": true,
@@ -340,13 +318,6 @@
     "prompt": "close-up of two long straight brass rods lying end to end on a wooden bench, 1880s laboratory, warm gas lamp light",
     "check": "Are there two brass rods lying end to end?",
     "move": "right"
-   },
-   {
-    "name": "gap",
-    "at": "gap#1",
-    "prompt": "extreme close-up of a small gap between two polished brass balls at the ends of two rods, dark background",
-    "check": "Is there a gap between two brass balls?",
-    "move": "push"
    },
    {
     "name": "coil",
@@ -421,15 +392,8 @@
     "motion": "the blue glow pulses, slow camera pan right"
    },
    {
-    "name": "hall",
-    "at": "sent#1",
-    "prompt": "wide shot of a long dim lecture hall with a brass rod apparatus on a stand at one end, gas lamps along the walls",
-    "check": "Is there a long dim hall?",
-    "move": "push"
-   },
-   {
     "name": "loop",
-    "at": "in#5",
+    "at": "sent#1",
     "who": "hertz",
     "prompt": "close-up, a bearded professor holding up a copper wire loop and peering at its ends, he is {hertz}, dim 1880s laboratory, warm gas lamp light",
     "check": "Is a man holding up a wire loop?",
@@ -460,13 +424,6 @@
     "at": "12#1",
     "prompt": "high angle wide shot of a long empty lecture hall with a polished wooden floor, gas lamps along the walls",
     "check": "Is there a long empty hall?",
-    "move": "pull"
-   },
-   {
-    "name": "plate",
-    "at": "zinc#1",
-    "prompt": "wide shot of a large flat grey zinc sheet hanging on the far wall of a long hall, gas lamp light",
-    "check": "Is there a large grey metal sheet on a wall?",
     "move": "pull"
    },
    {
