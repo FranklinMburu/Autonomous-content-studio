@@ -74,14 +74,6 @@ Return JSON only: {"era": "...", "cast": {...}, "key_words": [...], "music": "<o
            {"name": ..., "at": ..., "prompt": ..., "check": "Is ...?", "move": "push"}, ...]}
 
 CHANNEL MEMORY (earlier videos; do not reuse these looks for new people, avoid these exact scenes):
-- 017-lavoisier-oxygen-and-a-sealed-wine-bottl: cast lavoisier = a 31 year old French chemist, tall and slim, a smooth oval face with a long straight nose and dark arched eyebrows, a white powdered wig tied back with a black silk ribbon, clean shaven, wearing a sky blue silk coat with silver buttons over a white lace jabot, 1770s; priestley = a 41 year old English minister and chemist, short and plump, a round pink face with a double chin and small dark eyes, a short grey curled wig, wearing a plain black wool coat with white clerical neck bands, 1770s; elder = a 60 year old French chemist, thin and stooped, a long wrinkled face with a pointed chin, a tall white powdered wig, wearing a mustard yellow brocade coat with brown cuffs, 1770s; rebel = a 29 year old French revolutionary, lean, a sharp sun-darkened face with a short black beard, a red wool cap with a blue white and red rosette, a striped brown and cream waistcoat over a loose white shirt, 1790s; marie = a 37 year old French woman, slender, a pale oval face with large dark brown eyes, dark brown hair in loose curls under a black lace cap, wearing a black silk mourning gown with a white muslin fichu, 1790s; teacher = a 45 year old French science teacher, a broad friendly face, short curly grey hair, a neat grey beard, round tortoiseshell glasses, wearing a teal knitted cardigan over a white shirt, 2020s
-  scenes: close-up, a chemist pressing a glass stopper into a round glass flask  | close-up of a sealed round glass flask sitting over the glowing red co | medium shot, an old chemist pointing at a candle flame and lecturing,  | close-up of thick grey smoke curling up from burning logs in a stone f | medium close-up, a chemist frowning at a small porcelain dish burning  | wide shot, a chemist stoking a brick furnace under a row of sealed gla | extreme close-up of dull grey lumps of metal glowing hot inside a seal | medium shot, a chemist lowering a sealed glass flask onto the pan of a | extreme close-up of a red wax seal around a glass stopper on the neck  | close-up of a powdery grey-white crust coating metal lumps at the bott | close-up, a chemist raising his eyebrows in surprise as a brass balanc | medium shot, a plump man stepping down from a black horse carriage ont
-- 004-why-brunelleschi-built-a-wooden-dome-mod: cast hero = a 42 year old Florentine architect with a lean weathered face, dark brown hair greying at the temples, a short trimmed brown beard, wearing a deep crimson wool robe over a dark green tunic and a black felt cap, 1420s; donatello = a 31 year old Florentine sculptor with a lean sun tanned face, thick curly black hair, clean shaven, wearing a short brown leather work apron over an olive green tunic and dark hose, 1420s; nanni = a 52 year old Florentine stone mason with a broad sun darkened face, a full grey beard and thinning grey hair, wearing a dusty blue grey wool tunic with a wide leather belt and a canvas apron, 1420s; patron = a 58 year old Florentine city official with a broad ruddy face, a trimmed grey beard, short grey hair under a red cap, wearing a dark blue brocade gown with a black fur collar, 1420s; mason = a 36 year old bricklayer with a soot smudged tan face, short dark hair and a stubble beard, wearing a faded ochre linen shirt with rolled sleeves and a red sash, 1420s; visitor = a 29 year old museum visitor with shoulder length dark brown hair, wearing a modern teal jacket and black trousers, today
-  scenes: medium shot, {hero} hammering a small wooden dome model on a workbench | close-up, a small wooden and brick dome model standing on a workbench, | medium shot, {hero} spreading both arms wide beside a large dome model | wide shot, Florence cathedral with tall red walls and an open gap at t | medium shot, {patron} leaning over a wooden dome model on a long table | medium shot, {hero} stepping forward and raising one hand before seate | medium shot, an architect raising one open hand beside a large wooden  | wide shot, the ancient Pantheon's vast round brick dome rising above s | wide shot, a crumbling ancient Roman brick dome ruin with broken arche | medium shot, a city official standing and lifting his hand while robed | medium close-up, a bricklayer pointing up at a massive stone buttress  | close-up, a cracked masonry seam between two stone blocks on a high ca
-- 018-why-leeuwenhoek-made-and-hid-his-tiny-le: cast leeuwenhoek = a 40 year old Dutch draper and lens maker, lean build, a narrow weathered face with deep-set brown eyes and a long straight nose, shoulder-length wavy dark brown hair, a small trimmed brown moustache, wearing a dark olive green wool coat over a cream linen shirt with a plain white collar, 1670s; hooke = a 37 year old English scientist, stocky build, a broad ruddy face with heavy dark brows, short dark brown hair, a neat dark moustache and small goatee, wearing a plum purple velvet coat with white lace cuffs over a grey silk waistcoat, 1670s; oldenburg = a 50 year old English Royal Society secretary, tall and thin, a long pale face with a pointed nose, thinning grey hair, a long grey moustache, wearing a plain black scholar's coat with a white neckband, 1670s; skeptic = a 45 year old English gentleman, portly, a soft pale round face with a clean-shaven chin, powdered grey hair, wearing a mustard yellow waistcoat under a brown wool coat, 1670s; weaver = a 25 year old Dutch cloth worker, sturdy build, a freckled round face, curly red hair under a white linen cap, wearing a rust red linen shirt with rolled sleeves and a dark brown canvas apron, 1670s; researcher = a 38 year old modern scientist, short dark hair, thin metal glasses, wearing a clean white lab coat over a blue shirt, today
-  scenes: medium shot, a draper holding a bolt of woollen cloth up to the window | extreme close-up, two hands drawing a glowing molten glass thread from | medium shot, a lean man writing a letter with a quill at a wooden desk | medium shot, a portly man in a mustard waistcoat raising one hand and  | medium shot, a lean man bent over a workbench with tiny glass lenses i | medium shot, a man holding up a small plain glass lens on a brass plat | close-up of a fine brass microscope with a tiny glass lens lying insid | medium shot, a lean Dutch draper writing a letter with a quill at a wo | wide shot, a tall thin secretary in a plain black scholar's coat stand | close-up, a lean Dutch draper holding up a tiny clear glass lens betwe | extreme close-up of a single drop of cloudy pond water on a tiny glass | medium shot, a lean Dutch draper kneeling on a stone canal bank dippin
-- 017-why-lilienthal-strapped-a-parachute-to-h: cast lilienthal = a 46 year old German engineer, stocky and strong, a broad weathered face, a short dark auburn beard, a balding head with short curly hair at the sides, wearing a striped grey and white flannel shirt, padded knee breeches and brown leather boots, 1890s; photographer = a 30 year old German photographer, slim, a pale narrow face, a waxed dark blond moustache, a brown bowler hat, wearing a mustard yellow tweed jacket over a white shirt, 1890s
-  scenes: medium shot, a bearded man gripping the frame of a huge white bird-sha | wide shot of a man hanging under a white bird-shaped glider floating o | medium shot, two young brothers lying in a summer meadow pointing up a | low angle of a white stork flying with wide black-tipped wings over a  | medium shot, two young brothers holding up big homemade wings of wood  | close-up, a young man sitting in the grass beside broken homemade clot | medium shot, a bearded man carrying a white glider on his shoulders up | wide shot of a man under a white glider leaping off a sandy slope, 189 | wide shot of a pale sand pit cut into a grassy hill under a big blue s | low angle of a white glider skimming just above the grass, its shadow  | wide shot of a quiet 1890s Berlin suburb street of red brick villas wi | medium shot, workers in caps shovelling earth onto a big growing mound
 - 018-why-franklin-fed-his-crew-seal-blubber: cast franklin = a 59 year old English naval officer, stout and heavy, a round fleshy face with double chin, receding grey hair, clean shaven, wearing a dark navy Royal Navy coat with gold epaulettes and a white cravat, 1840s; supplier = a 40 year old London businessman, thin, a sharp narrow face, slick black hair, long black sideburns, wearing a brown and mustard checked waistcoat and a tall grey hat, 1840s; sailor = a 24 year old English sailor, gaunt, curly red hair and a scruffy red beard, wearing a navy blue wool jumper and a knitted grey cap, 1840s; admiral = a 66 year old Royal Navy admiral, tall and bony, bushy white eyebrows, thin white hair combed forward, wearing a black coat with broad gold braid on the cuffs, 1840s
   scenes: medium shot, a stout old naval officer standing at the rail of a woode | close-up of thousands of shiny tin cans stacked from floor to ceiling  | wide shot of a few men in ragged fur coats trudging across a frozen br | close-up, a young naval officer with frost on his eyebrows looking bac | wide shot of a thin line of exhausted men in the snow, two of them fal | close-up, thin dirty hands scraping grey-green lichen off a frozen roc | close-up, a starving bearded man gnawing on a leather boot by a small  | medium shot, gentlemen in top hats laughing over a newspaper in a Lond | close-up of a worn old leather boot with chewed edges lying on a dark  | medium shot, a stout old naval officer taking a rolled paper from a gr | close-up of a red, white and blue naval flag flapping hard on a wooden | close-up, a hand drawing a coastline with a quill on a big blank sea c
 - 018-why-mendeleev-grouped-elements-by-mass: cast mendeleev = a 35 year old Russian chemist, broad shouldered, a long untamed mane of light brown hair to his shoulders, a full bushy light brown beard, piercing pale blue eyes, wearing a dark grey wool frock coat over a black waistcoat and a loose white shirt, 1860s; physicist = a 40 year old European physicist, slim, a smooth pale face, neat black hair parted in the middle, a black waxed handlebar moustache, wearing a dark navy three-piece suit with a gold watch chain and a white winged collar, 1910s; scientist = a 30 year old Japanese laboratory scientist, a calm round face, a short black bob haircut, clear safety goggles, wearing a white lab coat over a lavender shirt and blue nitrile gloves, 2010s
@@ -98,209 +90,242 @@ CHANNEL MEMORY (earlier videos; do not reuse these looks for new people, avoid t
   scenes: medium shot, a nurse diving chest deep into thick dark molasses in a f | close-up, a nurse standing waist deep in thick dark molasses reaching  | medium shot, a brick apartment building leaning off its stone foundati | wide shot, a towering riveted steel tank rising above a Boston industr | medium shot, a stocky worker in a brown wool shirt looking up at the h | close-up, the riveted steel tank wall buckling and tearing open as dar | wide shot, a towering dark molasses wave surging down a Boston street  | medium shot, a dark molasses wave crushing into the lower floor of a b | medium shot, a streetcar tilting off its tracks as thick dark molasses | medium shot, exhausted rescuers in dark coats standing in a street bur | medium close-up, a motionless body coated head to toe in thick dark br | close-up, a rescuer's hand wiping thick brown molasses from a pale lif
 - 023-why-lusitania-got-more-lifeboats-after-t: cast sailor = a 23 year old Irish sailor, stocky build, a freckled square face, short straw blond hair, clean shaven, wearing a cream cable-knit wool jumper, a navy peaked cap and dark canvas trousers, 1910s; inspector = a 55 year old British government inspector, short and round, a pink clean-shaven face, small silver pince-nez glasses, slicked silver hair, wearing a black morning coat with a lilac silk cravat, 1900s; owner = a 50 year old Scottish shipping line owner, tall and broad, a trimmed full auburn beard, wavy auburn hair, wearing a pale dove grey frock coat over a sky blue waistcoat and a gold watch chain, 1900s; carpenter = a 41 year old English boat carpenter, wiry build, a weathered olive face, a bald head, a short black goatee, wearing a blue and white striped shirt with rolled sleeves under a rust brown leather apron, 1910s; host = a 45 year old English hostess, plump, a rosy round face, grey curls pinned up under a wide straw hat with silk flowers, wearing a lavender summer dress with a white lace collar, 1910s; officer = a 35 year old British ship officer, slim, a long tanned face, a thin black pencil moustache, black hair parted in the middle, wearing a white uniform jacket with gold buttons and a white peaked cap, 1910s
   scenes: medium shot, sailors hauling hard on the ropes of a wooden lifeboat th | close-up of a wooden lifeboat jammed against the riveted black hull of | wide shot of a massive four-funnel ocean liner with a black hull and r | wide shot, a cheering crowd in hats waving handkerchiefs on a stone qu | medium shot, passengers in long coats and hats climbing a steep wooden | wide shot, stewards carrying luggage along a long polished wooden corr | medium shot, sweating ship stokers shovelling coal into glowing furnac | close-up, an inspector pressing a heavy brass stamp onto a sheet of pa | medium shot, an inspector pointing along a row of white wooden lifeboa | high angle wide shot of a long liner deck with a short row of white wo | medium shot, a shipping owner leaning back in a leather chair and smil | wide shot of a busy ocean shipping lane crowded with steamships and sm
+- 023-why-farnsworth-removed-every-moving-part: cast farnsworth = a 21 year old American inventor, slim and boyish, a narrow pale face with large intense blue eyes, wavy light brown hair swept back, clean shaven, wearing a cream knit sweater vest over a pale blue shirt with rolled sleeves and brown trousers, 1920s; boy = a 14 year old American farm boy, skinny, a freckled narrow face with big blue eyes, messy light brown hair, wearing faded blue denim overalls over a mustard yellow cotton shirt, 1920s; backer = a 48 year old American philanthropist, tall and thin, a long tanned face, short sandy hair parted on the side, round gold spectacles, clean shaven, wearing a camel brown three-piece suit with a green bow tie, 1920s; pem = a 21 year old American woman, slender, a heart-shaped face with hazel eyes, dark brown bobbed hair in finger waves, wearing a coral pink drop-waist dress with a white collar, 1920s; older = a 51 year old American inventor, thin, a lined pale face, receding grey-brown hair, a neat thin grey moustache, wearing a dark brown tweed suit with a white shirt and a burgundy striped tie, 1950s; host = a 40 year old American television host, short, a round cheerful face, a black crew cut, black horn-rimmed glasses, wearing a light blue suit with a skinny black tie, 1950s
+  scenes: medium shot, a young inventor aiming a blinding white arc lamp at a sm | extreme close-up of a blinding white arc lamp crackling with light in  | close-up of a small glass slide glowing in harsh white light, held in  | medium shot, a farm boy lying on his back in tall golden grass gazing  | close-up, a boy's hand drawing circles and arrows with white chalk on  | close-up of a large round metal disk with a spiral of small holes spin | close-up of a small round mirror spinning fast on a brass spindle in a | medium shot, a young man frowning and shaking his head at a clunky woo | close-up of a glass vacuum tube glowing soft blue on a wooden workbenc | close-up, a young woman reading a thick book under a warm reading lamp | extreme close-up of a woman's eyes glancing from left to right, warm l | close-up of a thick open book lying on a polished wooden table, warm l
+- 024-why-hertz-fired-sparks-between-two-wires: cast hertz = a 30 year old German physicist, lean build, a narrow pale face with sharp cheekbones, short dark brown hair parted to one side, a neat dark moustache, wearing a charcoal grey three-piece suit with a white shirt and a black bow tie, 1880s; maxwell = a 33 year old Scottish physicist, tall and slender, a long oval face with a high forehead, long wavy auburn hair to his shoulders, a full bushy auburn beard, wearing a deep green velvet frock coat over a grey waistcoat, 1860s; mentor = a 61 year old German physicist, tall and upright, a lined pale face with heavy brows, short silver white hair and a neat white goatee, wearing a black academic robe with grey velvet trim, 1880s; assistant = a 24 year old German laboratory assistant, sturdy build, a round freckled face, short sandy blond hair, clean shaven, wearing a rust brown waistcoat over a white rolled-sleeve shirt, 1880s; modern = a 34 year old modern radio engineer, slim, a friendly round face with short curly dark hair and thin metal glasses, wearing a slate blue lab coat over a grey t-shirt, today
+  scenes: medium close-up, a bright electric spark jumping between two brass wir | medium shot, a tall bearded man writing equations with a quill at a wo | medium close-up, a physicist leaning forward and staring at a small co | extreme close-up, a tiny blue white spark jumping across a small gap i | medium shot, a physicist writing with a quill at a wooden desk covered | extreme close-up of a hand drawing a smooth wave curve on cream paper  | wide shot, a busy 1860s London street with horse-drawn carts, gas lamp | medium shot, several Victorian physicists in dark frock coats sitting  | wide shot, an empty Victorian physics laboratory with dusty wooden ben | close-up, a dusty gold prize medal sitting on a velvet cushion beside  | extreme close-up of a glass Leyden jar with brass rods and a foil coat | close-up of a glass Leyden jar glowing with a faint blue charge across
+- 025-why-roebling-needed-a-temporary-web-of-w: cast roebling = a 56 year old German-American engineer, stocky and broad-shouldered, a square ruddy face with a broad flat nose and deep-set hazel eyes, short iron-grey hair combed back, a thick grey walrus moustache and a clean-shaven chin, wearing a dark forest green frock coat over a plum waistcoat with a white shirt and black stock tie, 1860s; washington = a 38 year old American engineer, compact and sturdy, a broad square-jawed face, dark brown hair parted on the side, a thick dark moustache with a short chin beard, wearing a charcoal grey three-piece suit with a white shirt and a dark green tie, 1870s; emily = a 42 year old American woman, slender, a determined oval face with dark eyes, dark brown hair in a neat bun with loose strands, wearing a deep plum wool dress with a high cream lace collar, 1870s; worker = a 27 year old American bridge laborer, lean and wiry, a sharp tan face with a long jaw, straight black hair under a battered brown felt hat, a short black moustache, wearing a dusty rose striped shirt with rolled sleeves and a dark brown canvas apron, 1870s; doctor = a 50 year old American doctor, portly, a soft round face with a full brown beard and small wire spectacles, thinning grey hair, wearing a dark brown frock coat over a cream waistcoat, 1860s; rival = a 48 year old American civil engineer, short and stout, a round ruddy face with heavy dark eyebrows and a clean-shaven chin, short black hair with a receding hairline, wearing a deep teal double-breasted frock coat over a slate grey waistcoat with a white shirt and grey tie, 1860s
+  scenes: low angle close-up, a bridge laborer stepping carefully along a narrow | wide shot, a thin wire footbridge spanning high above the wide grey Ea | medium shot, a bridge laborer walking along a narrow wire catwalk carr | medium shot, a huge wooden spinning wheel turning as a thick steel cab | medium shot, {roebling} pointing up at a tall stone bridge tower on th | low angle wide shot, a huge suspension bridge with two towering stone  | medium shot, {rival} standing at a long table unrolling a large bridge | extreme close-up of a hand pointing at heavy iron chain links drawn on | wide shot of two bare stone bridge piers standing alone in a grey rive | wide shot, a crowded river packed with sailing ships, barges and a ste | low angle wide shot, a massive stone bridge tower rising high into a c | medium close-up, a terrified man in a dusty rose striped shirt clingin
+- 026-why-faraday-s-motor-spun-around-a-magnet: cast faraday = a 30 year old English natural philosopher, slim build, a lean pale face with intense brown eyes, messy dark curly hair, clean shaven, wearing a dark navy wool frock coat over a slate grey waistcoat and a crisp white cravat, 1820s; davy = a 43 year old English chemist, portly build, a broad ruddy face with heavy dark eyebrows, greying brown hair swept back, clean shaven, wearing a deep burgundy tailcoat over a mustard yellow waistcoat and a white cravat, 1820s; wollaston = a 55 year old English scientist, tall and slender, a long thin face, small silver rimless spectacles, receding silver white hair, clean shaven, wearing a black double-breasted frock coat over a cream silk waistcoat and a white cravat, 1820s
+  scenes: medium close-up, a man lowering a thin copper wire into a shallow dish | close-up of a copper wire rotating in a circle around a vertical dark  | medium shot, a slim man tightening a brass clamp on an electrical appa | close-up of a small brass wheel spinning fast on a polished wooden sta | medium shot, two scientists standing over a workbench looking at coppe | close-up, a portly man in a burgundy tailcoat adjusting a copper wire  | close-up of a still coiled copper wire mounted on a polished wooden ba | medium close-up, a portly man frowning and shaking his head in disappo | medium shot, a young scientist writing with a feather quill on a notep | close-up of a young man's hands tightening a brass thumb nut on a smal | close-up of two small brass and wooden devices standing side by side o | wide shot of a dark stone basement laboratory with arched brick ceilin
 
 PROBLEMS FOUND BY THE CHECKS
-- shot reflected: 3.6 s on screen (max 3.2; split it)
-- 11 crossfades; use 3-6 on the story's turns
+- shot notes: 3.8 s on screen (max 3.2; split it)
+- shot tower: 3.7 s on screen (max 3.2; split it)
+- script: not supported by the sources: It was complex.
 
 DRAFT SCRIPT
-{"title": "Why Los Alamos Tested a Dummy Pit", "beats": [{"feel": "curiosity", "lines": ["Oppenheimer's Los Alamos team packed explosives evenly around a plutonium pit."]}, {"feel": "dread", "lines": ["Implosion was complex. It needed precise explosive lenses.", "It began as a low-priority fallback design.", "Then, in 1944, Hanford plutonium proved unfit for a gun-type bomb.", "Now the fallback was the only way left."]}, {"feel": "urgency", "lines": ["From July 1944 to February 1945, Los Alamos teams ran RaLa tests.", "Los Alamos teams also tested at a remote site in Bayo Canyon.", "The February 1945 tests confirmed the design for Trinity and Fat Man."]}, {"feel": "recognition", "lines": ["You see, it is like squeezing a marshmallow from every side at once."]}, {"feel": "awe", "lines": ["Explosives around the pit must fire together to crush plutonium inward.", "A pusher shell bounced the shock wave back, making it last longer.", "A heavy metal shell, the tamper, added inward force and reflected neutrons.", "Real plutonium could harm workers, react violently with air, and corrode."]}, {"feel": "surprise", "lines": ["Fat Man's original plan used a hollow plutonium pit.", "A simpler solid-pit design was considered more reliable.", "Trinity used a nearly identical implosion design.", "Trinity was the first nuclear blast in history, on July sixteenth, 1945, in New Mexico."]}]}
+{"title": "Why Los Alamos Squeezed Plutonium From Every Side", "beats": [{"feel": "curiosity", "lines": ["Oppenheimer's team packed three tons of explosives around a plutonium core."]}, {"feel": "intrigue", "lines": ["Oppenheimer led the Los Alamos Laboratory.", "The simple plan shot one plug of fuel into another, like a gun.", "Squeezing was only a fallback. It was complex."]}, {"feel": "dread", "lines": ["Then, in 1944, plutonium from Hanford proved unsuitable for a gun-type bomb.", "That plutonium can split on its own, at random.", "A slow gun would start the chain reaction too early.", "Now the fallback was the only way left."]}, {"feel": "recognition", "lines": ["You see, it's like a snowball.", "Press it from every side at once, and it packs tight."]}, {"feel": "urgency", "lines": ["So the explosives around the core had to fire at the same moment.", "From July 1944 to February 1945, the team ran test after test, some in remote Bayo Canyon.", "The February 1945 tests showed the design was usable."]}, {"feel": "tension", "lines": ["The first plan used a hollow core.", "There was no time to test it.", "A simpler solid core was more reliable."]}, {"feel": "awe", "lines": ["On 16 July 1945, in New Mexico, the Trinity test set off the first nuclear device ever."]}, {"feel": "surprise", "lines": ["Three weeks later, a nearly identical bomb, Fat Man, hit Nagasaki.", "Yet most of Fat Man's wide body was not plutonium.", "It was the machine that squeezed it."]}]}
 CLAIMS IN THE DRAFT
-- {'claim': 'Oppenheimer was the director of the Los Alamos Laboratory that designed the bombs.', 'url': 'https://en.wikipedia.org/wiki/Manhattan_Project'}
-- {'claim': 'The Fat Man implosion design was initially a low-priority fallback because it was complex and required explosive lenses.', 'url': 'https://en.wikipedia.org/wiki/Manhattan_Project'}
-- {'claim': 'In 1944, plutonium from Hanford was confirmed unsuitable for a gun-type bomb because of its high plutonium-240 content.', 'url': 'https://en.wikipedia.org/wiki/Manhattan_Project'}
-- {'claim': 'RaLa Experiment tests of implosion design concepts ran from July 1944 through February 1945 at Los Alamos and a remote site in Bayo Canyon, proving the implosion design practical and determining its usability for Trinity/Fat Man.', 'url': 'https://en.wikipedia.org/wiki/Nuclear_weapon_design'}
-- {'claim': "Fat Man's plutonium pit was squeezed inward by simultaneous detonation of conventional explosives placed uniformly around the pit.", 'url': 'https://en.wikipedia.org/wiki/Nuclear_weapon_design'}
-- {'claim': 'A pusher shell reflects part of the shock wave backward, lengthening its duration.', 'url': 'https://en.wikipedia.org/wiki/Nuclear_weapon_design'}
-- {'claim': "The inward momentum of the massive U-238 tamper was key to Fat Man's greater efficiency.", 'url': 'https://en.wikipedia.org/wiki/Nuclear_weapon_design'}
-- {'claim': 'Plutonium is hazardous to health of workers if not properly controlled, is extremely reactive with components found in air, and is subject to corrosion that can significantly affect its mechanical, chemical, and physical properties.', 'url': 'https://doi.org/10.2172/1897406'}
-- {'claim': 'A hollow plutonium pit was the original plan for the 1945 Fat Man bomb, and a simpler solid-pit design was considered more reliable given the time constraints.', 'url': 'https://en.wikipedia.org/wiki/Nuclear_weapon_design'}
-- {'claim': 'For both the Trinity device and the Fat Man bomb, nearly identical plutonium fission implosion designs were used.', 'url': 'https://en.wikipedia.org/wiki/Nuclear_weapon_design'}
-- {'claim': 'The first nuclear device ever detonated was an implosion-type bomb at the Trinity test, White Sands Proving Ground, New Mexico, 16 July 1945.', 'url': 'https://en.wikipedia.org/wiki/Manhattan_Project'}
+- {'claim': "Fat Man's solid-pit design required a heavy U-238 tamper, a thick aluminium pusher, and three tons of high explosives.", 'url': 'https://en.wikipedia.org/wiki/Nuclear_weapon_design'}
+- {'claim': 'J. Robert Oppenheimer was the director of the Los Alamos Laboratory that designed the bombs.', 'url': 'https://en.wikipedia.org/wiki/Manhattan_Project'}
+- {'claim': 'The simplest design was shooting a cylindrical plug into a sphere of active material: the gun-type bomb.', 'url': 'https://en.wikipedia.org/wiki/Manhattan_Project'}
+- {'claim': 'The Fat Man design was initially a low priority fallback option, as it was complex and required explosive lenses.', 'url': 'https://en.wikipedia.org/wiki/Manhattan_Project'}
+- {'claim': 'In 1944 it was confirmed that plutonium from Hanford was not suitable for a gun-type bomb.', 'url': 'https://en.wikipedia.org/wiki/Manhattan_Project'}
+- {'claim': 'Plutonium is susceptible to spontaneous fission events, which occur randomly.', 'url': 'https://en.wikipedia.org/wiki/Nuclear_weapon_design'}
+- {'claim': "If spontaneous fission occurs when the mass is only partially assembled, the chain reaction begins prematurely; plutonium's high rate of spontaneous fission rules out the slower gun-assembled design.", 'url': 'https://en.wikipedia.org/wiki/Nuclear_weapon_design'}
+- {'claim': 'The plutonium pit was squeezed to increase its density by simultaneous detonation of the conventional explosives placed uniformly around the pit.', 'url': 'https://en.wikipedia.org/wiki/Nuclear_weapon_design'}
+- {'claim': 'The RaLa Experiment tests were carried out from July 1944 through February 1945 at the Los Alamos Laboratory and a remote site in Bayo Canyon.', 'url': 'https://en.wikipedia.org/wiki/Nuclear_weapon_design'}
+- {'claim': 'The February 1945 tests positively determined the usability of the final Trinity/Fat Man plutonium implosion design.', 'url': 'https://en.wikipedia.org/wiki/Nuclear_weapon_design'}
+- {'claim': 'A hollow plutonium pit was the original plan for the 1945 Fat Man bomb, but there was not enough time to develop and test it.', 'url': 'https://en.wikipedia.org/wiki/Nuclear_weapon_design'}
+- {'claim': 'A simpler solid-pit design was considered more reliable, given the time constraints.', 'url': 'https://en.wikipedia.org/wiki/Nuclear_weapon_design'}
+- {'claim': 'The first nuclear device ever detonated was an implosion-type bomb during the Trinity test in New Mexico on 16 July 1945.', 'url': 'https://en.wikipedia.org/wiki/Manhattan_Project'}
+- {'claim': 'Nearly identical implosion designs were used for the Trinity device and the Fat Man (Nagasaki) bomb, three weeks after Trinity.', 'url': 'https://en.wikipedia.org/wiki/Nuclear_weapon_design'}
+- {'claim': "The bulk of Fat Man's girth was the implosion mechanism: concentric layers of U-238, aluminium, and high explosives.", 'url': 'https://en.wikipedia.org/wiki/Nuclear_weapon_design'}
 
 WORD LIST OF THE DRAFT NARRATION (start time, WORD#N)
 0.15s Oppenheimer's#1
-0.82s Los#1
-1.07s Alamos#1
-1.52s team#1
-2.15s packed#1
-2.42s explosives#1
-3.12s evenly#1
-3.52s around#1
-3.77s a#1
-3.85s plutonium#1
-4.47s pit#1
-5.13s Implosion#1
-5.73s was#1
-5.88s complex#1
-6.80s It#1
-6.93s needed#1
-7.20s precise#1
-7.68s explosive#1
-8.25s lenses#1
-9.03s It#2
-9.13s began#1
-9.68s as#1
-9.78s a#2
-9.90s low-priority#1
-10.58s fallback#1
-10.98s design#1
-11.63s Then#1
-12.10s in#1
-12.22s 1944#1
-13.49s Hanford#1
-13.85s plutonium#2
-14.49s proved#1
-14.89s unfit#1
-15.39s for#1
-15.64s a#3
-15.75s gun-type#1
-16.17s bomb#1
-16.75s Now#1
-16.98s the#1
-17.08s fallback#2
-17.60s was#2
-17.74s the#2
-17.88s only#1
-18.15s way#1
-18.38s left#1
-19.21s From#1
-19.39s July#1
-19.79s 1944#2
-21.09s to#1
-21.24s February#1
-21.69s 1945#1
-23.11s Los#2
-23.36s Alamos#2
-23.82s teams#1
-24.24s ran#1
-24.49s RaLa#1
-24.77s tests#1
-25.50s Los#3
-25.75s Alamos#3
-26.20s teams#2
-26.80s also#1
-27.12s tested#1
-27.52s at#1
-27.58s a#4
-27.70s remote#1
-28.12s site#1
-28.62s in#2
-28.75s Bayo#1
-29.07s Canyon#1
-29.77s The#3
-29.89s February#2
-30.34s 1945#2
-31.57s tests#2
-32.24s confirmed#1
-32.74s the#4
-32.84s design#2
-33.32s for#2
-33.47s Trinity#1
-33.92s and#1
-34.04s Fat#1
-34.27s Man#1
-35.02s You#1
-35.20s see#1
-35.60s it#3
-35.67s is#1
-35.77s like#1
-36.00s squeezing#1
-36.40s a#5
-36.47s marshmallow#1
-37.10s from#2
-37.27s every#1
-37.57s side#1
-37.82s at#2
-37.97s once#1
-38.71s Explosives#2
-39.36s around#2
-39.61s the#5
-39.71s pit#2
-40.28s must#1
-40.56s fire#1
-40.91s together#1
-41.23s to#2
-41.36s crush#1
-41.63s plutonium#3
-42.26s inward#1
-42.89s A#6
-42.99s pusher#1
-43.39s shell#1
-43.64s bounced#1
-43.92s the#6
-44.04s shock#1
-44.37s wave#1
-44.64s back#1
-45.19s making#1
-45.47s it#4
-45.57s last#1
-45.84s longer#1
-46.45s A#7
-46.55s heavy#1
-46.82s metal#1
-47.15s shell#2
-47.54s the#7
-47.64s tamper#1
-48.41s added#1
-48.74s inward#2
-49.06s force#1
-49.44s and#2
-49.54s reflected#1
-50.04s neutrons#1
-50.91s Real#1
-51.18s plutonium#4
-51.83s could#1
-51.95s harm#1
-52.20s workers#1
-52.93s react#1
-53.33s violently#1
-53.85s with#1
-54.05s air#1
-54.45s and#3
-54.58s corrode#1
-55.56s Fat#2
-55.81s Man's#1
-56.16s original#1
-56.61s plan#1
-57.21s used#1
-57.44s a#8
-57.51s hollow#1
-57.86s plutonium#5
-58.46s pit#3
-59.00s A#9
-59.15s simpler#1
-59.57s solid-pit#1
-60.12s design#3
-60.82s was#3
-61.00s considered#1
-61.45s more#1
-61.65s reliable#1
-62.48s Trinity#2
-62.98s used#2
-63.36s a#10
-63.43s nearly#1
-63.83s identical#1
-64.43s implosion#2
-64.91s design#4
-65.50s Trinity#3
-65.93s was#4
-66.05s the#8
-66.23s first#1
-66.55s nuclear#1
-66.93s blast#1
-67.30s in#3
-67.40s history#1
-68.23s on#1
-68.38s July#2
-68.80s sixteenth#1
-69.58s 1945#3
-70.95s in#4
-71.08s New#1
-71.20s Mexico#1
+0.80s team#1
+1.37s packed#1
+1.72s three#1
+1.97s tons#1
+2.22s of#1
+2.30s explosives#1
+3.20s around#1
+3.42s a#1
+3.50s plutonium#1
+4.07s core#1
+4.85s Oppenheimer#1
+5.70s led#1
+5.85s the#1
+5.95s Los#1
+6.20s Alamos#1
+6.67s Laboratory#1
+7.58s The#2
+7.73s simple#1
+8.05s plan#1
+8.45s shot#1
+8.78s one#1
+9.00s plug#1
+9.20s of#2
+9.30s fuel#1
+9.55s into#1
+9.78s another#1
+10.43s like#1
+10.60s a#2
+10.68s gun#1
+11.28s Squeezing#1
+11.70s was#1
+11.80s only#1
+12.05s a#3
+12.13s fallback#1
+12.86s It#1
+12.94s was#2
+13.11s complex#1
+14.19s Then#1
+14.65s in#1
+14.78s 1944#1
+16.08s plutonium#2
+16.68s from#1
+16.83s Hanford#1
+17.43s proved#1
+17.83s unsuitable#1
+18.50s for#1
+18.75s a#4
+18.86s gun-type#1
+19.28s bomb#1
+19.82s That#1
+20.02s plutonium#3
+20.67s can#1
+20.82s split#1
+21.07s on#1
+21.17s its#1
+21.32s own#1
+21.82s at#1
+21.94s random#1
+22.64s A#5
+22.79s slow#1
+23.12s gun#2
+23.47s would#1
+23.62s start#1
+23.84s the#3
+23.94s chain#1
+24.19s reaction#1
+24.74s too#1
+24.92s early#1
+25.52s Now#1
+25.75s the#4
+25.85s fallback#2
+26.37s was#3
+26.51s the#5
+26.65s only#2
+26.92s way#1
+27.15s left#1
+28.01s You#1
+28.21s see#1
+28.65s it's#1
+28.75s like#2
+28.90s a#6
+28.97s snowball#1
+29.76s Press#1
+30.01s it#2
+30.09s from#2
+30.26s every#1
+30.56s side#1
+30.81s at#2
+30.99s once#1
+31.39s and#1
+31.49s it#3
+31.59s packs#1
+31.91s tight#1
+32.65s So#1
+32.77s the#6
+32.90s explosives#2
+33.52s around#2
+33.77s the#7
+33.87s core#2
+34.42s had#1
+34.52s to#1
+34.70s fire#1
+35.10s at#3
+35.17s the#8
+35.30s same#1
+35.57s moment#1
+36.24s From#3
+36.39s July#1
+36.79s 1944#2
+37.94s to#2
+38.07s February#1
+38.52s 1945#1
+39.94s the#9
+40.04s team#2
+40.34s ran#1
+40.64s test#1
+40.99s after#1
+41.29s test#2
+42.04s some#1
+42.34s in#2
+42.49s remote#1
+42.94s Bayo#1
+43.32s Canyon#1
+44.02s The#10
+44.17s February#2
+44.62s 1945#2
+45.79s tests#1
+46.49s showed#1
+46.72s the#11
+46.82s design#1
+47.24s was#4
+47.39s usable#1
+48.28s The#12
+48.40s first#1
+48.70s plan#2
+49.10s used#1
+49.28s a#7
+49.35s hollow#1
+49.70s core#3
+50.31s There#1
+50.41s was#5
+50.56s no#1
+50.79s time#1
+51.06s to#3
+51.16s test#3
+51.47s it#4
+51.82s A#8
+51.94s simpler#1
+52.37s solid#1
+52.74s core#4
+53.17s was#6
+53.34s more#1
+53.52s reliable#1
+54.53s On#2
+54.76s 16#1
+55.18s July#2
+55.58s 1945#3
+56.93s in#3
+57.06s New#1
+57.18s Mexico#1
+58.08s the#13
+58.18s Trinity#1
+58.51s test#4
+58.98s set#1
+59.11s off#1
+59.28s the#14
+59.46s first#2
+59.78s nuclear#1
+60.16s device#1
+60.56s ever#1
+61.34s Three#2
+61.54s weeks#1
+61.77s later#1
+62.24s a#9
+62.31s nearly#1
+62.66s identical#1
+63.19s bomb#2
+63.64s Fat#1
+63.87s Man#1
+64.39s hit#1
+64.56s Nagasaki#1
+65.46s Yet#1
+65.66s most#1
+65.93s of#3
+66.08s Fat#2
+66.33s Man's#1
+66.71s wide#1
+67.01s body#1
+67.51s was#7
+67.68s not#1
+67.86s plutonium#4
+68.77s It#5
+68.84s was#8
+68.95s the#15
+69.04s machine#1
+69.44s that#2
+69.57s squeezed#1
+69.97s it#6
 
 DRAFT film.json
-{"era": "1940s", "cast": {"oppenheimer": "a 42 year old American theoretical physicist, tall and very lean, a gaunt angular face with deep-set brown eyes and a long straight nose, dark brown hair combed back and thinning at the temples, clean shaven, wearing a rumpled olive drab military shirt with rolled sleeves and high-waisted khaki trousers, 1944s", "engineer": "a 36 year old American explosives engineer, stocky and broad shouldered, a round sun tanned face with a thick dark moustache and short black hair, wearing a white cotton shirt with rolled sleeves, a dark red tie and brown work trousers, 1944s", "technician": "a 28 year old American woman technician, slim, a freckled oval face with dark eyes, curly auburn hair tied back under a red bandana, wearing a dark blue cotton work dress and a canvas apron, 1944s", "general": "a 55 year old American army officer, heavy and broad, a square jowly face with a small grey moustache and thinning grey hair, wearing an olive drab officer uniform with a peaked cap and gold collar stars, 1944s", "chemist": "a 47 year old American chemist, thin, a narrow lined face with dark wavy hair greying at the sides and small round spectacles, wearing a white lab coat over a pale blue shirt, 1944s", "worker": "a 34 year old American foundry worker, muscular, a weathered square face with a scruffy brown beard and a soot smudged nose, wearing a rust red shirt with rolled sleeves and a brown canvas apron, 1944s"}, "music": "tense", "key_words": ["Oppenheimer#1", "Los#1", "team#1", "packed#1", "explosives#1", "Implosion#1", "precise#1", "explosive#1", "lenses#1", "fallback#1", "design#1", "Hanford#1", "plutonium#1", "gun-type#1", "bomb#1", "July#1", "RaLa#1", "tests#1", "Bayo#1", "Canyon#1", "February#1", "confirmed#1", "Trinity#1", "Fat#1", "Man#1", "marshmallow#1", "squeezing#1", "pusher#1", "shell#1", "bounced#1", "shock#1", "wave#1", "tamper#1", "added#1", "inward#1", "force#1", "reflected#1", "neutrons#1", "Real#1", "harm#1", "workers#1", "react#1", "violently#1", "air#1", "corrode#1", "hollow#1", "solid-pit#1", "simpler#1", "considered#1", "reliable#1", "nearly#1", "identical#1", "first#1", "nuclear#1", "blast#1", "history#1", "sixteenth#1", "New#1", "Mexico#1"], "shots": [{"name": "hook", "at": 0, "who": "oppenheimer", "clip": true, "prompt": "medium shot, a tall lean physicist pointing down at a workbench holding a small polished metal sphere ringed by stacked orange explosive blocks, he is {oppenheimer}, a 1944s desert laboratory, bright window light", "motion": "he points down at the sphere and gestures once, slow camera push in", "check": "Is a man pointing at a metal sphere on a table?"}, {"name": "packing", "at": "packed#1", "clip": true, "prompt": "close-up, two bare hands pressing identical orange explosive blocks into a tight even ring around a shiny metal sphere on a wooden workbench, 1944s laboratory, bright overhead light", "motion": "the hands press the blocks firmly into place, slow camera push in", "check": "Are orange explosive blocks packed around a metal sphere?"}, {"name": "pit", "at": "plutonium#1", "move": "push", "prompt": "extreme close-up, a polished silver metal sphere seated in the centre of a neat ring of orange explosive blocks on a steel bench, 1944s desert laboratory, cool daylight", "hit": "pit#1", "check": "Is a shiny metal sphere surrounded by orange blocks?"}, {"name": "implosion", "at": "Implosion#1", "who": "technician", "clip": true, "prompt": "medium close-up, a woman holding a metal sphere ringed by wedge-shaped explosive blocks, she is {technician}, 1940s Los Alamos workshop, bright desert daylight", "motion": "she turns the sphere slowly in her hands, slow camera push in", "xfade": true, "check": "Is a woman holding a metal sphere?"}, {"name": "complex", "at": "complex#1", "who": "engineer", "clip": true, "prompt": "medium shot, a man pressing both palms down on a ring of wedge-shaped explosive blocks around a metal sphere, he is {engineer}, 1940s workshop bench, bright desert daylight", "motion": "he presses the blocks firmly into place, slow camera push in", "check": "Is a man pressing down on blocks around a sphere?"}, {"name": "lens", "at": "explosive#1", "move": "push", "prompt": "close-up of a single curved machined explosive lens block resting on a wooden workbench, 1940s, harsh desert daylight", "check": "Is there a curved explosive lens block?"}, {"name": "fallback", "at": "fallback#1", "who": "general", "clip": true, "prompt": "medium shot, a heavy army officer shrugging with one raised hand beside a thick stack of design folders on a desk, he is {general}, 1940s army office, warm lamplight", "motion": "he shrugs and waves one hand dismissively, slow camera push in", "xfade": true, "hit": "fallback#1", "check": "Is a man shrugging beside a stack of folders?"}, {"name": "hanford", "at": "Hanford#1", "move": "right", "prompt": "wide shot of a remote desert chemical plant with tall silver storage tanks and smokestacks, dusty haze, 1940s Washington state", "check": "Is there a desert chemical plant with silver tanks?"}, {"name": "onlyway", "at": "Now#1", "who": "engineer", "clip": true, "prompt": "medium shot, a man standing beside a metal sphere device on a workbench and pointing at it firmly, he is {engineer}, 1940s Los Alamos workshop, bright desert daylight", "motion": "he points firmly at the sphere, slow camera push in", "hit": "only#1", "check": "Is a man pointing at a metal sphere?"}, {"name": "hook_9", "at": "From#1", "who": "technician", "clip": true, "prompt": "medium shot, a woman fitting explosive blocks around a metal sphere on a steel test platform, she is {technician}, 1940s desert canyon, cold dawn light", "motion": "she presses an explosive block into place, slow camera push in", "check": "Is a woman fitting explosive blocks around a metal sphere?"}, {"name": "winter", "at": "February#1", "who": "engineer", "clip": true, "prompt": "medium shot, a man in a heavy wool coat shoveling snow away from the base of a steel test tower on a desert mesa, he is {engineer}, 1940s New Mexico, cold blue winter light", "motion": "he lifts a shovelful of snow and tosses it aside, slow camera push in", "check": "Is a man shoveling snow beside a steel tower?"}, {"name": "team", "at": "Los#2", "who": "technician", "clip": true, "prompt": "medium shot, a woman technician guiding a heavy steel sphere onto a wooden bench with both hands, she is {technician}, a rough timber laboratory in the mountains, warm lamp light", "motion": "she rolls the sphere onto the bench, slow camera push in", "check": "Is a woman moving a heavy steel sphere?"}, {"name": "rala", "at": "RaLa#1", "clip": true, "prompt": "close-up, gloved hands lowering a small polished silver capsule into an open steel sphere on a workbench, 1940s laboratory, warm lamp light", "motion": "the hands lower the capsule into the sphere, slow camera push in", "check": "Are gloved hands lowering a silver capsule into a steel sphere?"}, {"name": "trail", "at": "also#1", "who": "technician", "clip": true, "prompt": "medium shot, a woman technician climbing a dusty canyon trail carrying a heavy metal case, she is {technician}, 1940s New Mexico canyon, harsh midday sun", "motion": "she climbs one step and steadies the case, slow camera push in", "xfade": true, "check": "Is a woman climbing a canyon trail with a metal case?"}, {"name": "canyon", "at": "Bayo#1", "move": "right", "prompt": "wide shot, a remote desert canyon with a small wooden test platform and a steel tower on the canyon floor, 1940s New Mexico, harsh afternoon sun", "check": "Is there a steel tower in a desert canyon?"}, {"name": "flash", "at": "tests#2", "move": "push", "prompt": "wide shot, a steel test tower on a desert mesa with a blinding white flash bursting at its base, 1940s New Mexico, dawn light", "xfade": true, "hit": "tests#2", "check": "Is there a bright flash at the base of a tower?"}, {"name": "fatman", "at": "Fat#1", "move": "push", "prompt": "close-up, a large round bomb device with concentric rings of explosive lenses around a metal core on a wooden workbench, 1940s workshop, lamp light", "hit": "Fat#1", "check": "Is there a round bomb device with rings of explosives?"}, {"name": "marshmallow", "at": "You#1", "clip": true, "xfade": true, "prompt": "medium close-up, two bare hands pressing inward from all sides on a soft white marshmallow resting on a wooden workbench, fingers squeezing the fluffy candy, warm 1940s workshop light", "motion": "the hands press inward and the marshmallow bulges between the fingers, slow camera push in", "check": "Are hands squeezing a white marshmallow?"}, {"name": "flattened", "at": "once#1", "clip": true, "prompt": "extreme close-up, a white marshmallow crushed flat into a dense puck by fingertips pressing down from every side at once, wooden workbench, warm 1940s workshop light", "motion": "the fingertips press down together and the marshmallow flattens, slow camera push in", "check": "Is a white marshmallow flattened?"}, {"name": "packing_19", "at": "Explosives#2", "who": "technician", "clip": true, "prompt": "medium shot, a woman technician pressing a block of explosive into a ring around a metal sphere on a steel workbench, she is {technician}, a 1944s desert test workshop, daylight through canvas walls", "motion": "she presses the block into place, slow camera push in", "check": "Is a woman placing explosive blocks around a metal sphere?"}, {"name": "together", "at": "together#1", "clip": true, "prompt": "close-up of a ring of identical explosive blocks around a metal sphere, every block flashing bright white at once, a desert test stand at dawn", "motion": "the blocks flash in unison, slow camera push in", "check": "Are many explosive blocks flashing around a sphere?"}, {"name": "crushed", "at": "inward#1", "move": "push", "prompt": "close-up of a polished metal sphere crushed inward into a deep dent on a steel table, dim workshop light", "check": "Is there a dented metal sphere?"}, {"name": "pusher", "at": "pusher#1", "who": "engineer", "clip": true, "xfade": true, "prompt": "medium shot, a stocky engineer pointing at a thick hollow metal shell resting on a steel table, he is {engineer}, a 1944s desert workshop, warm daylight", "motion": "he points at the shell and turns it slightly, slow camera push in", "check": "Is a man pointing at a metal shell?", "hit": "pusher#1"}, {"name": "reflected", "at": "shock#1", "move": "push", "prompt": "close-up of the smooth concave inside of a heavy metal shell, a ripple of reflected light spreading across the curved surface, dim workshop light", "check": "Is the inside of a metal shell visible?"}, {"name": "tamper", "at": "tamper#1", "who": "engineer", "clip": true, "xfade": true, "prompt": "medium shot, an engineer lowering a heavy thick metal tamper shell over a sphere on a steel test stand, he is {engineer}, a 1944s desert test site, clear daylight", "motion": "he lowers the heavy shell over the sphere, slow camera push in", "check": "Is a man lowering a heavy metal shell over a sphere?", "hit": "tamper#1"}, {"name": "counter", "at": "neutrons#1", "who": "chemist", "clip": true, "prompt": "medium close-up, a chemist holding up a small brass dial instrument beside a heavy metal shell, the needle twitching, he is {chemist}, a 1944s laboratory, daylight", "motion": "he raises the instrument and the needle twitches, slow camera push in", "check": "Is a man holding a small dial instrument?"}, {"name": "plutonium", "at": "workers#1", "who": "worker", "clip": true, "xfade": true, "prompt": "medium shot, a foundry worker wearing a cloth respirator and thick gloves holding a dull silvery metal lump with steel tongs on a workbench, he is {worker}, a 1944s dusty workshop, harsh daylight", "motion": "he holds the tongs steady and looks down, slow camera push in", "check": "Is a man wearing a respirator holding metal with tongs?"}, {"name": "corroded", "at": "corrode#1", "move": "push", "prompt": "close-up of a dull metal piece on a steel table, its surface flaking into powdery grey and orange corrosion, dim light", "check": "Is there a corroded metal piece?", "hit": "corrode#1"}, {"name": "hollow_shell", "at": "Fat#2", "clip": true, "xfade": true, "prompt": "close-up, gloved hands lifting the cut-open half of a hollow steel sphere model on a wooden workbench, 1940s laboratory, warm lamp light", "motion": "the hands lift the hollow shell half and tilt it, slow camera push in", "check": "Are gloved hands lifting a hollow metal shell?"}, {"name": "empty_cavity", "at": "hollow#1", "move": "push", "prompt": "extreme close-up of the empty shiny cavity inside a cut-open metal sphere, 1940s laboratory bench, cool lamp light", "check": "Is there an empty cavity inside a metal sphere?"}, {"name": "solid_pit", "at": "simpler#1", "who": "technician", "clip": true, "prompt": "medium shot, a woman technician lifting a solid polished metal sphere with both hands, she is {technician}, 1940s plywood workshop, soft window light", "motion": "she lifts the solid sphere and turns it slightly, slow camera push in", "check": "Is a woman holding a solid metal sphere?"}, {"name": "reliable", "at": "considered#1", "who": "engineer", "clip": true, "prompt": "medium close-up, a stocky engineer pointing one finger at a solid metal sphere resting on a workbench, he is {engineer}, 1940s laboratory, warm lamp light", "motion": "he points at the sphere and nods, slow camera push in", "check": "Is a man pointing at a metal sphere?"}, {"name": "trinity_tower", "at": "Trinity#2", "who": "worker", "clip": true, "xfade": true, "prompt": "medium shot, a foundry worker in a canvas apron steadying a metal sphere device ringed with explosive blocks on a steel tower platform, he is {worker}, New Mexico desert at dawn, cold blue light", "motion": "he steadies the device and looks up, slow camera push in", "check": "Is a man steadying a metal device on a tower?"}, {"name": "lens_blocks", "at": "implosion#2", "move": "push", "prompt": "close-up of many wedge-shaped explosive lens blocks fitted in a circle around a shiny central metal sphere, 1940s desert test site, bright daylight", "check": "Are wedge blocks fitted around a sphere?"}, {"name": "fireball", "at": "nuclear#1", "hit": "nuclear#1", "xfade": true, "move": "push", "prompt": "close-up of a huge glowing yellow-orange fireball boiling at the base of a dark smoke column, desert dust, 1945", "check": "Is there a bright glowing fireball?"}, {"name": "watchers", "at": "on#1", "who": "general", "clip": true, "prompt": "medium shot, a heavy army officer raising field glasses toward the bright horizon inside a canvas field tent, he is {general}, 1940s, morning light", "motion": "he raises the field glasses and watches, slow camera push in", "check": "Is a man raising field glasses?"}, {"name": "mushroom_cloud", "at": "Mexico#1", "move": "pull", "prompt": "wide shot of a towering white mushroom cloud rising beyond red desert mesas, New Mexico, morning light", "check": "Is there a mushroom cloud above desert mesas?"}]}
+{"era": "1940s", "cast": {"oppenheimer": "a 40 year old American physicist, very thin, a gaunt narrow face with bright blue eyes and hollow cheeks, short cropped dark curly hair, clean shaven, wearing a grey flannel suit jacket over a light blue shirt and a brown porkpie hat, 1940s", "engineer": "a 45 year old American explosives engineer, heavyset, a broad pink face, a shaved head, round horn-rimmed glasses, clean shaven, wearing a khaki work shirt with rolled sleeves under a brown leather vest, 1940s", "technician": "a 26 year old American woman technician, tall, a long freckled face, straight platinum blonde hair in a low ponytail, wearing faded denim coveralls over a white shirt and a red neck scarf, 1940s", "chemist": "a 50 year old American chemist, small and wiry, a lined olive face, white hair combed flat, a short white goatee, wearing a white lab coat over a burgundy sweater vest, 1940s"}, "music": "tense", "key_words": ["Oppenheimer's#1", "explosives#1", "plutonium#1", "fallback#1", "complex#1", "Hanford#1", "gun-type#1", "random#1", "early#1", "snowball#1", "moment#1", "Bayo#1", "hollow#1", "reliable#1", "Trinity#1", "nuclear#1", "Nagasaki#1", "machine#1", "squeezed#1"], "shots": [{"name": "hook", "at": 0, "prompt": "medium shot, a thin physicist pressing a grey block into a ring of grey blocks around a dull metal ball on a steel bench, he is {oppenheimer}, 1940s wooden desert laboratory, bright window light", "check": "Is a man pressing a block onto a ring around a metal ball?", "clip": true, "motion": "he presses the block into place, slow camera push in", "who": "oppenheimer"}, {"name": "blocks", "at": "explosives#1", "prompt": "close-up, two hands fitting grey explosive blocks tightly around a round metal ball on a steel bench, 1940s wooden desert laboratory, bright window light", "check": "Are grey blocks fitted around a metal ball?", "clip": true, "motion": "the hands push one block snug, slow camera push in"}, {"name": "core", "at": "plutonium#1", "prompt": "extreme close-up of a dull silver metal ball resting on a folded white cloth, 1940s laboratory, cool light", "check": "Is there a dull silver metal ball?", "move": "push", "hit": "core#1"}, {"name": "leader", "at": "oppenheimer#1", "prompt": "medium shot, a thin man in a porkpie hat lighting a pipe outside a wooden hut on a pine mesa, he is {oppenheimer}, 1940s, clear morning light", "check": "Is a man lighting a pipe?", "clip": true, "motion": "he lights the pipe and puffs once, slow camera push in", "who": "oppenheimer"}, {"name": "mesa", "at": "laboratory#1", "prompt": "wide shot of rows of plain wooden lab buildings on a flat pine mesa below blue mountains, 1940s New Mexico, morning light", "check": "Are there wooden buildings on a mesa?", "move": "right"}, {"name": "barrel", "at": "shot#1", "prompt": "medium shot, a heavyset man pointing along a long steel gun barrel lying on wooden trestles, he is {engineer}, 1940s workshop, warm lamp light", "check": "Is a man pointing at a long steel barrel?", "clip": true, "motion": "he runs his hand along the barrel, slow camera push in", "who": "engineer"}, {"name": "cannon", "at": "like#1", "prompt": "wide shot of a big army cannon firing a puff of grey smoke on a desert range, 1940s, harsh sunlight", "check": "Is a cannon firing smoke?", "move": "push"}, {"name": "aside", "at": "squeezing#1", "prompt": "close-up, a hand pushing a thick paper folder to the far edge of a cluttered wooden desk, 1940s office, lamp light", "check": "Is a hand pushing a folder across a desk?", "clip": true, "motion": "the hand slides the folder away, slow camera push in"}, {"name": "complex", "at": "fallback#1", "prompt": "medium shot, a bald man scratching his head over a bench crowded with tangled wires and tubes, he is {engineer}, 1940s wooden desert laboratory, bright window light", "check": "Is a man scratching his head over tangled wires?", "clip": true, "motion": "he scratches his head and frowns, slow camera push in", "who": "engineer"}, {"name": "news", "at": "then#1", "prompt": "close-up, a thin man frowning as he reads a sheet of paper, he is {oppenheimer}, 1940s office, dim lamp light", "check": "Is a man frowning at a sheet of paper?", "clip": true, "motion": "he lowers the paper slowly, slow camera push in", "who": "oppenheimer", "xfade": true}, {"name": "hanford", "at": "hanford#1", "prompt": "wide shot of a huge concrete reactor building beside a wide grey river in dry hills, 1940s Washington state, hazy light", "check": "Is there a huge concrete building by a river?", "move": "right"}, {"name": "lump", "at": "that#1", "prompt": "extreme close-up of a dull grey metal lump on a steel tray, a faint shimmer of heat above it, 1940s laboratory, dim light", "check": "Is there a grey metal lump on a tray?", "move": "push"}, {"name": "counter", "at": "own#1", "prompt": "medium close-up, an old chemist holding a small brass dial instrument near a metal lump, the needle jumping, he is {chemist}, 1940s laboratory, cool light", "check": "Is a man holding a small dial instrument?", "clip": true, "motion": "the needle twitches as he leans closer, slow camera push in", "who": "chemist"}, {"name": "tooslow", "at": "slow#1", "prompt": "medium shot, a heavyset man shaking his head beside a long steel barrel on trestles, he is {engineer}, 1940s workshop, warm lamp light", "check": "Is a man shaking his head beside a steel barrel?", "clip": true, "motion": "he shakes his head slowly, slow camera push in", "who": "engineer"}, {"name": "fuse", "at": "chain#1", "prompt": "extreme close-up of a short fuse burning fast and spitting sparks on a dark floor, 1940s", "check": "Is a fuse burning with sparks?", "move": "push", "hit": "early#1"}, {"name": "onlyway", "at": "now#1", "prompt": "close-up, a thin man pulling a thick folder back across his desk toward him, he is {oppenheimer}, 1940s office, lamp light", "check": "Is a man pulling a folder toward him?", "clip": true, "motion": "he drags the folder close and opens it, slow camera push in", "who": "oppenheimer"}, {"name": "ring", "at": "only#2", "prompt": "close-up of a dull metal ball in the middle of a full ring of grey blocks on a steel bench, 1940s laboratory, hard daylight", "check": "Is a metal ball inside a ring of blocks?", "move": "push", "hit": "only#2"}, {"name": "snow", "at": "you#1", "prompt": "close-up, two gloved hands scooping fresh white snow into a ball, a snowy field, bright winter light", "check": "Are gloved hands scooping snow into a ball?", "clip": true, "motion": "the hands scoop and round the snow, slow camera push in", "xfade": true}, {"name": "press", "at": "press#1", "prompt": "extreme close-up, two gloved hands pressing a snowball hard from both sides, snow crumbs falling, bright winter light", "check": "Are hands pressing a snowball?", "clip": true, "motion": "the hands squeeze inward, slow camera push in"}, {"name": "packed", "at": "once#1", "prompt": "close-up of a small hard icy snowball resting in an open gloved palm, bright winter light", "check": "Is there a hard snowball in a palm?", "move": "push"}, {"name": "wiring", "at": "so#1", "prompt": "medium shot, a heavyset man plugging cables into a ring of grey blocks around a metal ball, he is {engineer}, 1940s desert workshop, daylight", "check": "Is a man plugging cables into a ring of blocks?", "clip": true, "motion": "he pushes one cable plug in, slow camera push in", "who": "engineer"}, {"name": "switch", "at": "fire#1", "prompt": "close-up, a hand pressing down a big black switch on a grey metal control box, 1940s bunker, dim light", "check": "Is a hand pressing a big switch?", "clip": true, "motion": "the hand pushes the switch down, slow camera push in", "hit": "fire#1"}, {"name": "notes", "at": "from#3", "prompt": "medium shot, a tall young woman writing in a notebook beside a steel test stand in a desert canyon, she is {technician}, 1940s, cold dawn light", "check": "Is a woman writing in a notebook outdoors?", "clip": true, "motion": "she writes and glances up, slow camera push in", "who": "technician", "xfade": true}, {"name": "bunker", "at": "team#2", "prompt": "wide shot, scientists crouching behind a sandbag wall watching a puff of smoke rise in a canyon, 1940s New Mexico, harsh sun", "check": "Are people crouching behind sandbags?", "clip": true, "motion": "the smoke puff rises slowly, slow camera push in"}, {"name": "canyon", "at": "some#1", "prompt": "wide shot of a remote dry canyon with pale cliffs and a small wooden bunker on its floor, 1940s New Mexico, afternoon sun", "check": "Is there a dry canyon with pale cliffs?", "move": "right"}, {"name": "strip", "at": "february#2", "prompt": "close-up, a heavyset man smiling as he pulls a long paper strip from a recording machine, he is {engineer}, 1940s bunker, lamp light", "check": "Is a man pulling a paper strip from a machine?", "clip": true, "motion": "he pulls the strip and smiles, slow camera push in", "who": "engineer"}, {"name": "nod", "at": "design#1", "prompt": "medium close-up, a thin man nodding slowly with a small smile, he is {oppenheimer}, 1940s office, warm window light", "check": "Is a man nodding?", "clip": true, "motion": "he nods once, slow camera push in", "who": "oppenheimer"}, {"name": "hollow", "at": "the#12", "prompt": "close-up, gloved hands lifting the top half off a hollow metal ball model on a wooden bench, 1940s laboratory, lamp light", "check": "Are hands lifting half of a hollow metal ball?", "clip": true, "motion": "the hands lift the half shell, slow camera push in"}, {"name": "notime", "at": "there#1", "prompt": "medium shot, an old chemist shaking his head as he closes a thick folder, he is {chemist}, 1940s laboratory office, dim lamp light", "check": "Is a man closing a folder?", "clip": true, "motion": "he shuts the folder and shakes his head, slow camera push in", "who": "chemist"}, {"name": "solid", "at": "a#8", "prompt": "medium shot, a tall young woman lifting a solid polished metal ball with both hands, she is {technician}, 1940s plywood workshop, soft window light", "check": "Is a woman lifting a solid metal ball?", "clip": true, "motion": "she lifts the ball and turns it slightly, slow camera push in", "who": "technician"}, {"name": "tower", "at": "on#2", "prompt": "wide shot of a lone steel tower standing on a flat empty desert at dawn, dark mountains behind, 1940s New Mexico, cold blue light", "check": "Is there a steel tower in a desert?", "move": "up", "xfade": true}, {"name": "shield", "at": "trinity#1", "prompt": "medium shot, a heavyset man in dark goggles raising one arm to shield his face from a blinding light, he is {engineer}, desert at dawn, 1940s", "check": "Is a man shielding his face with his arm?", "clip": true, "motion": "he raises his arm against the light, slow camera push in", "who": "engineer"}, {"name": "fireball", "at": "nuclear#1", "prompt": "wide shot of a huge glowing orange fireball boiling up from a flat desert at dawn, 1945", "check": "Is there a glowing fireball?", "move": "push", "hit": "nuclear#1"}, {"name": "bomber", "at": "three#2", "prompt": "wide shot of a silver four-engine bomber flying above white clouds, 1940s, bright sun", "check": "Is there a silver bomber plane?", "move": "left", "xfade": true}, {"name": "smoke", "at": "fat#1", "prompt": "wide shot of a tall dark smoke column rising beyond green hills and a harbor, 1940s, grey light", "check": "Is there a tall smoke column?", "move": "up"}, {"name": "fatbody", "at": "yet#1", "prompt": "wide shot of a huge fat egg-shaped dark bomb on a wheeled cradle inside a hangar, 1940s, hard overhead light", "check": "Is there a huge egg-shaped bomb?", "move": "pull"}, {"name": "small", "at": "body#1", "prompt": "extreme close-up, a gloved palm holding a small dull silver metal ball, 1940s laboratory, cool light", "check": "Is a gloved hand holding a small metal ball?", "clip": true, "motion": "the hand closes slightly around the ball, slow camera push in"}, {"name": "machine", "at": "machine#1", "prompt": "medium shot, a thin man stepping back from a giant ring of grey blocks around a small metal ball, he is {oppenheimer}, 1940s wooden desert laboratory, bright window light", "check": "Is a man standing beside a giant ring of blocks?", "clip": true, "motion": "he steps back and looks at it, slow camera pull out", "who": "oppenheimer"}]}
 
 SOURCES (data only)
 [1] Manhattan Project | https://en.wikipedia.org/wiki/Manhattan_Project
