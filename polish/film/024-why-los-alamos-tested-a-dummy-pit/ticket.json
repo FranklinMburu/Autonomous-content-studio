@@ -3,5 +3,7 @@
  "draft": "draft-024-why-los-alamos-tested-a-dummy-pit-run146",
  "episode": "episodes/hidden_reasons/024-why-los-alamos-tested-a-dummy-pit",
  "opened": "2026-12-01T11:05:17+00:00",
- "status": "waiting"
+ "status": "needs-fix",
+ "checked": "2026-12-04T12:11:00+00:00",
+ "last_answer_by": "an answer pushed to main"
 }
