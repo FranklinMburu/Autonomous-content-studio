@@ -12,6 +12,8 @@ from pathlib import Path
 
 import numpy as np
 
+EYES_FLOOR = 0      # 4 Dec 2026: was -2 (see fuse() below)
+
 ROOT = Path(__file__).resolve().parents[2]
 sys.path.insert(0, str(ROOT))
 from studio.clips import signals as S  # noqa: E402
@@ -55,6 +57,8 @@ def main():
     ap.add_argument("--eyes", help="AI eyes moments (lab/clips/ai_pass.py eyes)")
     ap.add_argument("--judged", help="AI judge scores (lab/clips/ai_pass.py judge); adds the final finder")
     ap.add_argument("--cands-out", help="write the candidates for the AI judge here (ALL top 40 + strong eyes moments)")
+    ap.add_argument("--eyes-arms", action="store_true", help="4 Dec: measure the eyes fusion arms side by side "
+                                                                "(old floor -2, floor 0, no eyes): fused picks, judge pool, judge rank")
     ap.add_argument("--cands", help="23 Nov: the candidates the judge was given; the ones it did not answer keep a place "
                                     "(scored at a percentile of the answered scores) instead of vanishing")
     a = ap.parse_args()
@@ -90,7 +94,19 @@ def main():
             if 0 <= i < n:
                 ec[max(0, i - 4):i + 5] = np.maximum(ec[max(0, i - 4):i + 5], m["score"])
         fams["AI eyes (vision on low-res frames)"] = ec
-    fams["ALL TOGETHER"] = sum(np.clip(v if not k.startswith("AI eyes") else (v - 5), -2, 6) for k, v in fams.items())
+    # 4 Dec 2026 (Clipping Lab): the eyes used to enter as clip(score - 5, -2, 6), so every second they did NOT flag got
+    # -2. On a gaming stream (SypherPK GTA 6, run 46632947923) the eyes see the game, not the facecam, and flagged
+    # nothing near 10 of 11 fan clips: the -2 pushed the real moments down. Eyes now only ever ADD (floor 0).
+    # --eyes-arms prints the old fusion (floor -2) and no-eyes side by side, for the keep/drop measurement.
+    base = {k: v for k, v in fams.items()}
+
+    def fuse(eyes_floor=EYES_FLOOR, with_eyes=True):
+        return sum(np.clip(v, -2, 6) if not k.startswith("AI eyes") else np.clip(v - 5, eyes_floor, 6)
+                   for k, v in base.items() if with_eyes or not k.startswith("AI eyes"))
+    fams["ALL TOGETHER"] = fuse()
+    arms = {}
+    if a.eyes_arms and eyes:
+        arms = {"old (eyes floor -2)": fuse(-2), "eyes floor 0": fuse(0), "no eyes": fuse(0, with_eyes=False)}
     # HighlightMiner's idea (scoring.py): a bonus when independent families fire together (13 Nov 2026, measured here
     # side by side with ALL TOGETHER before it replaces anything)
     fire = []
@@ -102,18 +118,23 @@ def main():
         fire.append(np.convolve(hit, np.ones(9), "same") > 0)       # fired within +-4 s
     together = np.sum(fire, axis=0) if fire else np.zeros(n)
     fams["ALL + AGREEMENT BONUS"] = fams["ALL TOGETHER"] + 1.5 * (together >= 2) + 1.5 * (together >= 3)
-    if a.cands_out:
+    bonus = fams["ALL + AGREEMENT BONUS"] - fams["ALL TOGETHER"]
+
+    def make_pool(allsc, with_eyes=True):
         # signals are for RECALL, the judge for PRECISION: the judge sees what ANY signal flags, not only the fused top
-        pool = list(peaks(fams["ALL TOGETHER"], 30)) + list(peaks(fams["ALL + AGREEMENT BONUS"], 20))
+        pool = list(peaks(allsc, 30)) + list(peaks(allsc + bonus, 20))
         for name, sc in fams.items():
-            if not name.startswith("ALL"):
+            if not name.startswith("ALL") and (with_eyes or not name.startswith("AI eyes")):
                 pool += peaks(sc, 12)
-        pool += [int(m["t"]) for m in sorted(eyes, key=lambda m: -m["score"]) if m["score"] >= 7][:40]
-        cands = []
+        if with_eyes:
+            pool += [int(m["t"]) for m in sorted(eyes, key=lambda m: -m["score"]) if m["score"] >= 7][:40]
+        out = []
         for t in pool:                      # first come first kept (fused, then each family, then eyes), 30 s apart
-            if all(abs(t - c) > 30 for c in cands):
-                cands.append(t)
-        cands = sorted(cands)
+            if all(abs(t - c) > 30 for c in out):
+                out.append(t)
+        return sorted(out)
+    if a.cands_out:
+        cands = make_pool(fams["ALL TOGETHER"])
         Path(a.cands_out).write_text(json.dumps([{"t": t} for t in cands]))
         print(f"candidates for the AI judge: {len(cands)}")
     judged = json.loads(Path(a.judged).read_text())["judged"] if a.judged and Path(a.judged).exists() else []
@@ -218,6 +239,51 @@ def main():
             inwin = [(i + 1, sc, t) for i, (sc, t) in enumerate(order) if k["offset"] - 120 <= t <= k["offset"] + (k.get("duration") or 30) + 60]
             r = f"rank {inwin[0][0]} of {len(order)}, score {inwin[0][1]}" if inwin else "never reached the judge"
             print(f"  {k['views']:>7,}  {k['title'][:45]:45s} {r}")
+    if arms:
+        def strict(pk, k):
+            return any(k["offset"] - 10 <= p <= k["offset"] + (k.get("duration") or 30) + 10 for p in pk)
+
+        def score(hits):
+            return f"{len(hits):>2}/{len(key)} {sum(k['views'] for k in hits) / max(1, total_views):>4.0%}"
+        print("\n================ EYES FUSION ARMS (4 Dec; same saved signals, zero AI calls) ================")
+        print("lenient = pick within [clip - 120 s, clip end + 60 s]; strict = pick inside the clip +-10 s")
+        for nm, sc in arms.items():
+            line = []
+            for kk in (10, 20, 30, 60):
+                pk = peaks(sc, kk)
+                line.append(f"top {kk}: {score([k for k in key if found(pk, k)])} | strict {score([k for k in key if strict(pk, k)])}")
+            print(f"  FUSED {nm:20s} " + "  ;  ".join(line))
+        for nm, sc in arms.items():
+            pool = make_pool(sc, with_eyes=nm != "no eyes")
+            watched = [k for k in key if any(k["offset"] - 75 <= t <= k["offset"] + (k.get("duration") or 30) + 75 for t in pool)]
+            print(f"  POOL  {nm:20s} {len(pool):>3} candidates; fan clips the judge would watch (candidate within 75 s): {score(watched)}")
+        if judged:
+            # the saved answers, re-ranked with each arm's fused score as the tie-breaker (judge score x 10 + fused); each
+            # arm gives the judge its OWN pool, and a candidate with no saved answer gets the p25 fill (as in production)
+            ans = {int(float(m["t"])): float(m["score"]) for m in judged if isinstance(m.get("score"), (int, float)) and m.get("t") is not None}
+            got = set()
+            for m in judged:
+                for key_ in ("t_cand", "t"):
+                    try:
+                        got.add(int(float(m[key_])))
+                    except (TypeError, ValueError, KeyError):
+                        pass
+            fill = float(np.percentile(list(ans.values()), 25)) if ans else 0
+            for nm, sc in arms.items():
+                given = make_pool(sc, with_eyes=nm != "no eyes")
+                lost = [t for t in given if all(abs(t - u) > 1 for u in got)]
+                jc = np.full(n, -1e9)
+                for t, v in ans.items():
+                    if 0 <= t < n:
+                        jc[t] = v * 10 + float(sc[t])
+                for t in lost:
+                    if 0 <= t < n and jc[t] < -1e8:
+                        jc[t] = fill * 10 + float(sc[t])
+                line = []
+                for kk in (10, 20, 30, 60):
+                    pk = peaks(jc, kk)
+                    line.append(f"top {kk}: strict {score([k for k in key if strict(pk, k)])} lenient {score([k for k in key if found(pk, k)])}")
+                print(f"  JUDGE {nm:20s} ({len(given) - len(lost)} answered, {len(lost)} filled p25) " + "  ;  ".join(line))
     print(f"\nPer fan clip (found by {best}?):")
     for k in sorted(key, key=lambda k: -k["views"]):
         print(f"  {'YES' if found(allpk, k) else 'no '}  {k['views']:>7,} views  @{k['offset']//60:>3d}:{k['offset']%60:02d}  {k['title'][:60]}")
