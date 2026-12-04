@@ -74,12 +74,6 @@ Return JSON only: {"era": "...", "cast": {...}, "key_words": [...], "music": "<o
            {"name": ..., "at": ..., "prompt": ..., "check": "Is ...?", "move": "push"}, ...]}
 
 CHANNEL MEMORY (earlier videos; do not reuse these looks for new people, avoid these exact scenes):
-- 004-why-brunelleschi-built-a-wooden-dome-mod: cast hero = a 42 year old Florentine architect with a lean weathered face, dark brown hair greying at the temples, a short trimmed brown beard, wearing a deep crimson wool robe over a dark green tunic and a black felt cap, 1420s; donatello = a 31 year old Florentine sculptor with a lean sun tanned face, thick curly black hair, clean shaven, wearing a short brown leather work apron over an olive green tunic and dark hose, 1420s; nanni = a 52 year old Florentine stone mason with a broad sun darkened face, a full grey beard and thinning grey hair, wearing a dusty blue grey wool tunic with a wide leather belt and a canvas apron, 1420s; patron = a 58 year old Florentine city official with a broad ruddy face, a trimmed grey beard, short grey hair under a red cap, wearing a dark blue brocade gown with a black fur collar, 1420s; mason = a 36 year old bricklayer with a soot smudged tan face, short dark hair and a stubble beard, wearing a faded ochre linen shirt with rolled sleeves and a red sash, 1420s; visitor = a 29 year old museum visitor with shoulder length dark brown hair, wearing a modern teal jacket and black trousers, today
-  scenes: medium shot, {hero} hammering a small wooden dome model on a workbench | close-up, a small wooden and brick dome model standing on a workbench, | medium shot, {hero} spreading both arms wide beside a large dome model | wide shot, Florence cathedral with tall red walls and an open gap at t | medium shot, {patron} leaning over a wooden dome model on a long table | medium shot, {hero} stepping forward and raising one hand before seate | medium shot, an architect raising one open hand beside a large wooden  | wide shot, the ancient Pantheon's vast round brick dome rising above s | wide shot, a crumbling ancient Roman brick dome ruin with broken arche | medium shot, a city official standing and lifting his hand while robed | medium close-up, a bricklayer pointing up at a massive stone buttress  | close-up, a cracked masonry seam between two stone blocks on a high ca
-- 018-why-leeuwenhoek-made-and-hid-his-tiny-le: cast leeuwenhoek = a 40 year old Dutch draper and lens maker, lean build, a narrow weathered face with deep-set brown eyes and a long straight nose, shoulder-length wavy dark brown hair, a small trimmed brown moustache, wearing a dark olive green wool coat over a cream linen shirt with a plain white collar, 1670s; hooke = a 37 year old English scientist, stocky build, a broad ruddy face with heavy dark brows, short dark brown hair, a neat dark moustache and small goatee, wearing a plum purple velvet coat with white lace cuffs over a grey silk waistcoat, 1670s; oldenburg = a 50 year old English Royal Society secretary, tall and thin, a long pale face with a pointed nose, thinning grey hair, a long grey moustache, wearing a plain black scholar's coat with a white neckband, 1670s; skeptic = a 45 year old English gentleman, portly, a soft pale round face with a clean-shaven chin, powdered grey hair, wearing a mustard yellow waistcoat under a brown wool coat, 1670s; weaver = a 25 year old Dutch cloth worker, sturdy build, a freckled round face, curly red hair under a white linen cap, wearing a rust red linen shirt with rolled sleeves and a dark brown canvas apron, 1670s; researcher = a 38 year old modern scientist, short dark hair, thin metal glasses, wearing a clean white lab coat over a blue shirt, today
-  scenes: medium shot, a draper holding a bolt of woollen cloth up to the window | extreme close-up, two hands drawing a glowing molten glass thread from | medium shot, a lean man writing a letter with a quill at a wooden desk | medium shot, a portly man in a mustard waistcoat raising one hand and  | medium shot, a lean man bent over a workbench with tiny glass lenses i | medium shot, a man holding up a small plain glass lens on a brass plat | close-up of a fine brass microscope with a tiny glass lens lying insid | medium shot, a lean Dutch draper writing a letter with a quill at a wo | wide shot, a tall thin secretary in a plain black scholar's coat stand | close-up, a lean Dutch draper holding up a tiny clear glass lens betwe | extreme close-up of a single drop of cloudy pond water on a tiny glass | medium shot, a lean Dutch draper kneeling on a stone canal bank dippin
-- 017-why-lilienthal-strapped-a-parachute-to-h: cast lilienthal = a 46 year old German engineer, stocky and strong, a broad weathered face, a short dark auburn beard, a balding head with short curly hair at the sides, wearing a striped grey and white flannel shirt, padded knee breeches and brown leather boots, 1890s; photographer = a 30 year old German photographer, slim, a pale narrow face, a waxed dark blond moustache, a brown bowler hat, wearing a mustard yellow tweed jacket over a white shirt, 1890s
-  scenes: medium shot, a bearded man gripping the frame of a huge white bird-sha | wide shot of a man hanging under a white bird-shaped glider floating o | medium shot, two young brothers lying in a summer meadow pointing up a | low angle of a white stork flying with wide black-tipped wings over a  | medium shot, two young brothers holding up big homemade wings of wood  | close-up, a young man sitting in the grass beside broken homemade clot | medium shot, a bearded man carrying a white glider on his shoulders up | wide shot of a man under a white glider leaping off a sandy slope, 189 | wide shot of a pale sand pit cut into a grassy hill under a big blue s | low angle of a white glider skimming just above the grass, its shadow  | wide shot of a quiet 1890s Berlin suburb street of red brick villas wi | medium shot, workers in caps shovelling earth onto a big growing mound
 - 018-why-franklin-fed-his-crew-seal-blubber: cast franklin = a 59 year old English naval officer, stout and heavy, a round fleshy face with double chin, receding grey hair, clean shaven, wearing a dark navy Royal Navy coat with gold epaulettes and a white cravat, 1840s; supplier = a 40 year old London businessman, thin, a sharp narrow face, slick black hair, long black sideburns, wearing a brown and mustard checked waistcoat and a tall grey hat, 1840s; sailor = a 24 year old English sailor, gaunt, curly red hair and a scruffy red beard, wearing a navy blue wool jumper and a knitted grey cap, 1840s; admiral = a 66 year old Royal Navy admiral, tall and bony, bushy white eyebrows, thin white hair combed forward, wearing a black coat with broad gold braid on the cuffs, 1840s
   scenes: medium shot, a stout old naval officer standing at the rail of a woode | close-up of thousands of shiny tin cans stacked from floor to ceiling  | wide shot of a few men in ragged fur coats trudging across a frozen br | close-up, a young naval officer with frost on his eyebrows looking bac | wide shot of a thin line of exhausted men in the snow, two of them fal | close-up, thin dirty hands scraping grey-green lichen off a frozen roc | close-up, a starving bearded man gnawing on a leather boot by a small  | medium shot, gentlemen in top hats laughing over a newspaper in a Lond | close-up of a worn old leather boot with chewed edges lying on a dark  | medium shot, a stout old naval officer taking a rolled paper from a gr | close-up of a red, white and blue naval flag flapping hard on a wooden | close-up, a hand drawing a coastline with a quill on a big blank sea c
 - 018-why-mendeleev-grouped-elements-by-mass: cast mendeleev = a 35 year old Russian chemist, broad shouldered, a long untamed mane of light brown hair to his shoulders, a full bushy light brown beard, piercing pale blue eyes, wearing a dark grey wool frock coat over a black waistcoat and a loose white shirt, 1860s; physicist = a 40 year old European physicist, slim, a smooth pale face, neat black hair parted in the middle, a black waxed handlebar moustache, wearing a dark navy three-piece suit with a gold watch chain and a white winged collar, 1910s; scientist = a 30 year old Japanese laboratory scientist, a calm round face, a short black bob haircut, clear safety goggles, wearing a white lab coat over a lavender shirt and blue nitrile gloves, 2010s
@@ -98,215 +92,248 @@ CHANNEL MEMORY (earlier videos; do not reuse these looks for new people, avoid t
   scenes: medium shot, sailors hauling hard on the ropes of a wooden lifeboat th | close-up of a wooden lifeboat jammed against the riveted black hull of | wide shot of a massive four-funnel ocean liner with a black hull and r | wide shot, a cheering crowd in hats waving handkerchiefs on a stone qu | medium shot, passengers in long coats and hats climbing a steep wooden | wide shot, stewards carrying luggage along a long polished wooden corr | medium shot, sweating ship stokers shovelling coal into glowing furnac | close-up, an inspector pressing a heavy brass stamp onto a sheet of pa | medium shot, an inspector pointing along a row of white wooden lifeboa | high angle wide shot of a long liner deck with a short row of white wo | medium shot, a shipping owner leaning back in a leather chair and smil | wide shot of a busy ocean shipping lane crowded with steamships and sm
 - 023-why-farnsworth-removed-every-moving-part: cast farnsworth = a 21 year old American inventor, slim and boyish, a narrow pale face with large intense blue eyes, wavy light brown hair swept back, clean shaven, wearing a cream knit sweater vest over a pale blue shirt with rolled sleeves and brown trousers, 1920s; boy = a 14 year old American farm boy, skinny, a freckled narrow face with big blue eyes, messy light brown hair, wearing faded blue denim overalls over a mustard yellow cotton shirt, 1920s; backer = a 48 year old American philanthropist, tall and thin, a long tanned face, short sandy hair parted on the side, round gold spectacles, clean shaven, wearing a camel brown three-piece suit with a green bow tie, 1920s; pem = a 21 year old American woman, slender, a heart-shaped face with hazel eyes, dark brown bobbed hair in finger waves, wearing a coral pink drop-waist dress with a white collar, 1920s; older = a 51 year old American inventor, thin, a lined pale face, receding grey-brown hair, a neat thin grey moustache, wearing a dark brown tweed suit with a white shirt and a burgundy striped tie, 1950s; host = a 40 year old American television host, short, a round cheerful face, a black crew cut, black horn-rimmed glasses, wearing a light blue suit with a skinny black tie, 1950s
   scenes: medium shot, a young inventor aiming a blinding white arc lamp at a sm | extreme close-up of a blinding white arc lamp crackling with light in  | close-up of a small glass slide glowing in harsh white light, held in  | medium shot, a farm boy lying on his back in tall golden grass gazing  | close-up, a boy's hand drawing circles and arrows with white chalk on  | close-up of a large round metal disk with a spiral of small holes spin | close-up of a small round mirror spinning fast on a brass spindle in a | medium shot, a young man frowning and shaking his head at a clunky woo | close-up of a glass vacuum tube glowing soft blue on a wooden workbenc | close-up, a young woman reading a thick book under a warm reading lamp | extreme close-up of a woman's eyes glancing from left to right, warm l | close-up of a thick open book lying on a polished wooden table, warm l
+- 024-why-hertz-fired-sparks-between-two-wires: cast hertz = a 30 year old German physicist, lean build, a narrow pale face with sharp cheekbones, short dark brown hair parted to one side, a neat dark moustache, wearing a charcoal grey three-piece suit with a white shirt and a black bow tie, 1880s; maxwell = a 33 year old Scottish physicist, tall and slender, a long oval face with a high forehead, long wavy auburn hair to his shoulders, a full bushy auburn beard, wearing a deep green velvet frock coat over a grey waistcoat, 1860s; mentor = a 61 year old German physicist, tall and upright, a lined pale face with heavy brows, short silver white hair and a neat white goatee, wearing a black academic robe with grey velvet trim, 1880s; assistant = a 24 year old German laboratory assistant, sturdy build, a round freckled face, short sandy blond hair, clean shaven, wearing a rust brown waistcoat over a white rolled-sleeve shirt, 1880s; modern = a 34 year old modern radio engineer, slim, a friendly round face with short curly dark hair and thin metal glasses, wearing a slate blue lab coat over a grey t-shirt, today
+  scenes: medium close-up, a bright electric spark jumping between two brass wir | medium shot, a tall bearded man writing equations with a quill at a wo | medium close-up, a physicist leaning forward and staring at a small co | extreme close-up, a tiny blue white spark jumping across a small gap i | medium shot, a physicist writing with a quill at a wooden desk covered | extreme close-up of a hand drawing a smooth wave curve on cream paper  | wide shot, a busy 1860s London street with horse-drawn carts, gas lamp | medium shot, several Victorian physicists in dark frock coats sitting  | wide shot, an empty Victorian physics laboratory with dusty wooden ben | close-up, a dusty gold prize medal sitting on a velvet cushion beside  | extreme close-up of a glass Leyden jar with brass rods and a foil coat | close-up of a glass Leyden jar glowing with a faint blue charge across
+- 025-why-roebling-needed-a-temporary-web-of-w: cast roebling = a 56 year old German-American engineer, stocky and broad-shouldered, a square ruddy face with a broad flat nose and deep-set hazel eyes, short iron-grey hair combed back, a thick grey walrus moustache and a clean-shaven chin, wearing a dark forest green frock coat over a plum waistcoat with a white shirt and black stock tie, 1860s; washington = a 38 year old American engineer, compact and sturdy, a broad square-jawed face, dark brown hair parted on the side, a thick dark moustache with a short chin beard, wearing a charcoal grey three-piece suit with a white shirt and a dark green tie, 1870s; emily = a 42 year old American woman, slender, a determined oval face with dark eyes, dark brown hair in a neat bun with loose strands, wearing a deep plum wool dress with a high cream lace collar, 1870s; worker = a 27 year old American bridge laborer, lean and wiry, a sharp tan face with a long jaw, straight black hair under a battered brown felt hat, a short black moustache, wearing a dusty rose striped shirt with rolled sleeves and a dark brown canvas apron, 1870s; doctor = a 50 year old American doctor, portly, a soft round face with a full brown beard and small wire spectacles, thinning grey hair, wearing a dark brown frock coat over a cream waistcoat, 1860s; rival = a 48 year old American civil engineer, short and stout, a round ruddy face with heavy dark eyebrows and a clean-shaven chin, short black hair with a receding hairline, wearing a deep teal double-breasted frock coat over a slate grey waistcoat with a white shirt and grey tie, 1860s
+  scenes: low angle close-up, a bridge laborer stepping carefully along a narrow | wide shot, a thin wire footbridge spanning high above the wide grey Ea | medium shot, a bridge laborer walking along a narrow wire catwalk carr | medium shot, a huge wooden spinning wheel turning as a thick steel cab | medium shot, {roebling} pointing up at a tall stone bridge tower on th | low angle wide shot, a huge suspension bridge with two towering stone  | medium shot, {rival} standing at a long table unrolling a large bridge | extreme close-up of a hand pointing at heavy iron chain links drawn on | wide shot of two bare stone bridge piers standing alone in a grey rive | wide shot, a crowded river packed with sailing ships, barges and a ste | low angle wide shot, a massive stone bridge tower rising high into a c | medium close-up, a terrified man in a dusty rose striped shirt clingin
+- 026-why-faraday-s-motor-spun-around-a-magnet: cast faraday = a 30 year old English natural philosopher, slim build, a lean pale face with intense brown eyes, messy dark curly hair, clean shaven, wearing a dark navy wool frock coat over a slate grey waistcoat and a crisp white cravat, 1820s; davy = a 43 year old English chemist, portly build, a broad ruddy face with heavy dark eyebrows, greying brown hair swept back, clean shaven, wearing a deep burgundy tailcoat over a mustard yellow waistcoat and a white cravat, 1820s; wollaston = a 55 year old English scientist, tall and slender, a long thin face, small silver rimless spectacles, receding silver white hair, clean shaven, wearing a black double-breasted frock coat over a cream silk waistcoat and a white cravat, 1820s
+  scenes: medium close-up, a man lowering a thin copper wire into a shallow dish | close-up of a copper wire rotating in a circle around a vertical dark  | medium shot, a slim man tightening a brass clamp on an electrical appa | close-up of a small brass wheel spinning fast on a polished wooden sta | medium shot, two scientists standing over a workbench looking at coppe | close-up, a portly man in a burgundy tailcoat adjusting a copper wire  | close-up of a still coiled copper wire mounted on a polished wooden ba | medium close-up, a portly man frowning and shaking his head in disappo | medium shot, a young scientist writing with a feather quill on a notep | close-up of a young man's hands tightening a brass thumb nut on a smal | close-up of two small brass and wooden devices standing side by side o | wide shot of a dark stone basement laboratory with arched brick ceilin
 
 PROBLEMS FOUND BY THE CHECKS
-- film.json is missing: write it
+- shot pad: 3.7 s on screen (max 3.2; split it)
+- shot cheer: 4.5 s on screen (max 3.2; split it)
 
 DRAFT SCRIPT
-{"title": "Why Hubble Needed Corrective Optics in Orbit", "beats": [{"feel": "curiosity", "lines": ["An astronomer measured Hubble's blurred stars, hunting for the flaw.", "The first pictures had looked sharper than telescopes on Earth."]}, {"feel": "sympathy", "lines": ["But Hubble never reached its final sharp focus.", "Its best image quality was far below what everyone expected.", "Every image stayed blurred, and contrast dropped."]}, {"feel": "dread", "lines": ["Engineers found the main mirror had been ground to the wrong shape.", "The error was called spherical aberration, which blurred the images.", "The astronomer began seeking a fix for the 1993 servicing mission.", "NASA publicly promised a repair by 1994."]}, {"feel": "frustration", "lines": ["You see, Hubble was like glasses with the wrong prescription.", "The mirror itself could never be swapped in orbit.", "Bringing Hubble back to Earth for repairs was too costly."]}, {"feel": "awe", "lines": ["So engineers built COSTAR, a corrective optics package with two mirrors.", "One mirror was ground to cancel that exact error.", "Astronauts removed the High Speed Photometer to make room.", "COSTAR filled one of Hubble's four instrument slots."]}, {"feel": "surprise", "lines": ["In December 1993, Endeavour carried COSTAR to Hubble.", "NASA declared success in January 1994, with sharper images.", "In 2009, astronauts pulled COSTAR out and sent it home.", "Hubble's flawed optics even helped birth the James Webb Space Telescope."]}]}
+{"title": "Why Hubble Needed Corrective Optics in Orbit", "beats": [{"feel": "intrigue", "lines": ["Astronauts flew into orbit to fit a giant telescope with glasses."]}, {"feel": "hope", "lines": ["In 1990, NASA launched the Hubble Space Telescope.", "Its first pictures looked sharper than telescopes on the ground."]}, {"feel": "dismay", "lines": ["But Hubble failed to reach a sharp focus.", "Its stars spread into fuzzy blurs.", "The main mirror had been polished to the wrong shape.", "The outer edge was too flat by about 2200 nanometers."]}, {"feel": "humiliation", "lines": ["Politicians questioned NASA's competence.", "Comedians made jokes.", "One comedy film showed Hubble next to the Titanic."]}, {"feel": "determination", "lines": ["Many feared Hubble would be abandoned.", "Charles Pellerin publicly promised to repair it by 1994.", "But replacing the mirror in orbit was impossible.", "Bringing Hubble home was too expensive."]}, {"feel": "insight", "lines": ["The mirror was ground very precisely, just to the wrong shape.", "So engineers designed new mirrors with exactly the same error, reversed.", "You see, it's like glasses for blurry eyes. The eye stays the same. The glasses fix the light."]}, {"feel": "tension", "lines": ["In December 1993, Endeavour carried astronauts to Hubble.", "Over five spacewalks, they pulled out one instrument.", "In its place, they fitted COSTAR, a corrective optics package."]}, {"feel": "triumph", "lines": ["On January 13, 1994, NASA declared complete success and showed the first sharper images."]}, {"feel": "irony", "lines": ["In 2009, astronauts took COSTAR out and returned it to Earth.", "Today, Hubble's old glasses sit in a museum in Washington."]}]}
 CLAIMS IN THE DRAFT
-- {'claim': 'Soon after launch, Hubble was found to suffer from spherical aberration, which blurred its images and reduced their contrast.', 'url': 'https://doi.org/10.1364/srs.1992.tua1'}
-- {'claim': "Hubble's first images appeared sharper than ground-based telescopes, but Hubble failed to achieve a final sharp focus and its best image quality was drastically lower than expected.", 'url': 'https://en.wikipedia.org/wiki/Hubble_Space_Telescope'}
-- {'claim': 'NASA publicly committed to repairing Hubble by 1994, and astronomers immediately sought solutions for the servicing mission scheduled for 1993.', 'url': 'https://en.wikipedia.org/wiki/Hubble_Space_Telescope'}
-- {'claim': 'Replacing the mirror in orbit was impossible, and bringing the telescope back to Earth for a refit was too expensive and time-consuming.', 'url': 'https://en.wikipedia.org/wiki/Hubble_Space_Telescope'}
-- {'claim': 'COSTAR was a corrective optics device consisting of two mirrors in the light path, one ground to correct the aberration; fitting it required removing the High Speed Photometer, and it occupied one of the four axial instrument bays.', 'url': 'https://en.wikipedia.org/wiki/Hubble_Space_Telescope'}
-- {'claim': 'Service Mission 1 flew aboard Endeavour in December 1993 and installed COSTAR, and NASA declared the mission a complete success on January 13, 1994, showing the first sharper images.', 'url': 'https://en.wikipedia.org/wiki/Hubble_Space_Telescope'}
-- {'claim': 'COSTAR was removed and returned to Earth in 2009.', 'url': 'https://en.wikipedia.org/wiki/Hubble_Space_Telescope'}
-- {'claim': 'Correcting the flawed optics of the Hubble Space Telescope in its first years played a significant role in the birth of the James Webb Space Telescope.', 'url': 'https://en.wikipedia.org/wiki/James_Webb_Space_Telescope'}
+- {'claim': 'Hubble was launched on STS-31 in 1990, but its main mirror had been ground incorrectly, resulting in spherical aberration.', 'url': 'https://en.wikipedia.org/wiki/Hubble_Space_Telescope'}
+- {'claim': 'Although the first images appeared to be sharper than those of ground-based telescopes, Hubble failed to achieve a final sharp focus.', 'url': 'https://en.wikipedia.org/wiki/Hubble_Space_Telescope'}
+- {'claim': 'Images of point sources spread out over a radius of more than one arcsecond.', 'url': 'https://en.wikipedia.org/wiki/Hubble_Space_Telescope'}
+- {'claim': 'Analysis of the flawed images revealed that the primary mirror had been polished to the wrong shape.', 'url': 'https://en.wikipedia.org/wiki/Hubble_Space_Telescope'}
+- {'claim': 'The outer perimeter was too flat by about 2200 nanometers.', 'url': 'https://en.wikipedia.org/wiki/Hubble_Space_Telescope'}
+- {'claim': "This led politicians to question NASA's competence and comedians to make jokes about NASA and the telescope.", 'url': 'https://en.wikipedia.org/wiki/Hubble_Space_Telescope'}
+- {'claim': 'In the 1991 comedy The Naked Gun 2½, in a scene where historical disasters are displayed, Hubble is pictured with the Titanic and the Hindenburg.', 'url': 'https://en.wikipedia.org/wiki/Hubble_Space_Telescope'}
+- {'claim': 'Many feared that Hubble would be abandoned. Dr. Charles Pellerin publicly committed to repairing Hubble by 1994.', 'url': 'https://en.wikipedia.org/wiki/Hubble_Space_Telescope'}
+- {'claim': 'It would have been impossible to replace the mirror in orbit, and too expensive and time-consuming to bring the telescope back to Earth for a refit.', 'url': 'https://en.wikipedia.org/wiki/Hubble_Space_Telescope'}
+- {'claim': 'The mirror had been ground so precisely to the wrong shape that new optical components were designed with exactly the same error but in the opposite sense, effectively acting as spectacles to correct the spherical aberration.', 'url': 'https://en.wikipedia.org/wiki/Hubble_Space_Telescope'}
+- {'claim': 'Service Mission 1 flew aboard Endeavour in December 1993, and the mission involved five long extra-vehicular activity periods.', 'url': 'https://en.wikipedia.org/wiki/Hubble_Space_Telescope'}
+- {'claim': 'The High Speed Photometer was replaced with the COSTAR corrective optics package.', 'url': 'https://en.wikipedia.org/wiki/Hubble_Space_Telescope'}
+- {'claim': 'On January 13, 1994, NASA declared the mission a complete success and showed the first sharper images.', 'url': 'https://en.wikipedia.org/wiki/Hubble_Space_Telescope'}
+- {'claim': 'COSTAR was removed and returned to Earth in 2009 where it is exhibited at the National Air and Space Museum in Washington, D.C.', 'url': 'https://en.wikipedia.org/wiki/Hubble_Space_Telescope'}
 
 WORD LIST OF THE DRAFT NARRATION (start time, WORD#N)
-0.12s An#1
-0.25s astronomer#1
-0.87s measured#1
-1.20s Hubble's#1
-1.57s blurred#1
-1.90s stars#1
-2.62s hunting#1
-3.05s for#1
-3.27s the#1
-3.38s flaw#1
-3.82s The#2
-3.92s first#1
-4.17s pictures#1
-4.70s had#1
-4.82s looked#1
-5.07s sharper#1
-5.42s than#1
-5.55s telescopes#1
-6.15s on#1
-6.27s Earth#1
-6.95s But#1
-7.10s Hubble#1
-7.47s never#1
-7.75s reached#1
-8.02s its#1
-8.17s final#1
-8.57s sharp#1
-8.87s focus#1
-9.62s Its#2
-9.82s best#1
-10.09s image#1
-10.42s quality#1
-11.07s was#1
-11.27s far#1
-11.54s below#1
-11.87s what#1
-11.99s everyone#1
-12.37s expected#1
-13.20s Every#1
-13.50s image#2
-13.80s stayed#1
-14.10s blurred#2
-14.68s and#1
-14.80s contrast#1
-15.30s dropped#1
-16.18s Engineers#1
-16.80s found#1
-17.00s the#3
-17.10s main#1
-17.35s mirror#1
-17.80s had#2
-17.93s been#1
-18.10s ground#1
-18.48s to#1
-18.55s the#4
-18.65s wrong#1
-18.95s shape#1
-19.51s The#5
-19.68s error#1
-19.98s was#2
-20.13s called#1
-20.46s spherical#1
-20.91s aberration#1
-21.76s which#1
-21.98s blurred#3
-22.26s the#6
-22.36s images#1
-23.14s The#7
-23.29s astronomer#2
-23.91s began#1
-24.31s seeking#1
-24.61s a#1
-24.74s fix#1
-25.34s for#2
-25.56s the#8
-25.99s 1993#1
-26.54s servicing#1
-26.96s mission#1
-27.61s NASA#1
-28.06s publicly#1
-28.56s promised#1
-28.96s a#2
-29.03s repair#1
-29.73s by#1
-29.91s 1994#1
-31.29s You#1
-31.44s see#1
-31.84s Hubble#2
-32.14s was#3
-32.24s like#1
-32.41s glasses#1
-32.99s with#1
-33.11s the#9
-33.24s wrong#2
-33.52s prescription#1
-34.39s The#10
-34.49s mirror#2
-34.79s itself#1
-35.34s could#1
-35.52s never#2
-35.74s be#1
-35.87s swapped#1
-36.22s in#1
-36.31s orbit#1
-36.87s Bringing#1
-37.17s Hubble#3
-37.47s back#1
-37.74s to#2
-37.87s Earth#2
-38.09s for#3
-38.22s repairs#1
-38.77s was#4
-38.94s too#1
-39.12s costly#1
-40.08s So#1
-40.26s engineers#2
-40.86s built#1
-41.11s COSTAR#1
-41.98s a#3
-42.08s corrective#1
-42.58s optics#1
-43.01s package#1
-43.43s with#2
-43.61s two#1
-43.78s mirrors#1
-44.51s One#1
-44.76s mirror#3
-45.08s was#5
-45.23s ground#2
-45.56s to#3
-45.66s cancel#1
-46.18s that#1
-46.31s exact#1
-46.76s error#2
-47.33s Astronauts#1
-47.95s removed#1
-48.38s the#11
-48.48s High#1
-48.75s Speed#1
-49.00s Photometer#1
-49.65s to#4
-49.73s make#1
-49.95s room#1
-50.48s COSTAR#2
-51.01s filled#1
-51.26s one#2
-51.38s of#1
-51.48s Hubble's#2
-51.91s four#1
-52.16s instrument#1
-52.56s slots#1
-53.46s In#2
-53.56s December#1
-53.98s 1993#2
-55.21s Endeavour#1
-55.63s carried#1
-55.98s COSTAR#3
-56.51s to#5
-56.63s Hubble#4
-57.25s NASA#2
-57.63s declared#1
-58.05s success#1
-58.58s in#3
-58.70s January#1
-59.15s 1994#2
-60.40s with#3
-60.60s sharper#2
-60.98s images#2
-61.75s In#4
-61.90s 2009#1
-63.07s astronauts#2
-63.65s pulled#1
-63.92s COSTAR#4
-64.40s out#1
-64.65s and#2
-64.77s sent#1
-64.92s it#1
-65.02s home#1
-65.62s Hubble's#3
-66.02s flawed#1
-66.30s optics#2
-66.95s even#1
-67.20s helped#1
-67.45s birth#1
-67.70s the#12
-67.80s James#1
-68.20s Webb#1
-68.42s Space#1
-68.75s Telescope#1
+0.15s Astronauts#1
+0.80s flew#1
+0.97s into#1
+1.20s orbit#1
+1.70s to#1
+1.80s fit#1
+1.92s a#1
+2.00s giant#1
+2.37s telescope#1
+2.97s with#1
+3.12s glasses#1
+4.13s In#1
+4.26s 1990#1
+5.26s NASA#1
+5.63s launched#1
+5.91s the#1
+6.01s Hubble#1
+6.33s Space#1
+6.66s Telescope#2
+7.56s Its#1
+7.76s first#1
+8.01s pictures#1
+8.56s looked#1
+8.81s sharper#1
+9.18s than#1
+9.31s telescopes#1
+9.93s on#1
+9.99s the#2
+10.11s ground#1
+10.94s But#1
+11.09s Hubble#2
+11.44s failed#1
+11.77s to#2
+11.87s reach#1
+12.04s a#2
+12.14s sharp#1
+12.44s focus#1
+13.19s Its#2
+13.34s stars#1
+13.74s spread#1
+13.99s into#2
+14.19s fuzzy#1
+14.49s blurs#1
+15.18s The#3
+15.28s main#1
+15.53s mirror#1
+15.95s had#1
+16.07s been#1
+16.23s polished#1
+16.65s to#3
+16.73s the#4
+16.83s wrong#1
+17.13s shape#1
+17.70s The#5
+17.85s outer#1
+18.13s edge#1
+18.43s was#1
+18.63s too#1
+18.85s flat#1
+19.38s by#1
+19.53s about#1
+19.78s 2200#1
+20.90s nanometers#1
+22.05s Politicians#1
+22.83s questioned#1
+23.35s NASA's#1
+23.70s competence#1
+24.60s Comedians#1
+25.18s made#1
+25.35s jokes#1
+26.08s One#1
+26.33s comedy#1
+26.71s film#1
+27.03s showed#1
+27.26s Hubble#3
+27.61s next#1
+27.86s to#4
+27.93s the#6
+28.03s Titanic#1
+29.13s Many#1
+29.45s feared#1
+29.70s Hubble#4
+30.00s would#1
+30.10s be#1
+30.20s abandoned#1
+30.99s Charles#1
+31.36s Pellerin#1
+32.04s publicly#1
+32.54s promised#1
+32.99s to#5
+33.06s repair#1
+33.44s it#1
+33.76s by#2
+33.94s 1994#1
+35.11s But#2
+35.23s replacing#1
+35.76s the#7
+35.86s mirror#2
+36.18s in#2
+36.31s orbit#2
+36.81s was#2
+36.96s impossible#1
+37.84s Bringing#1
+38.20s Hubble#5
+38.49s home#1
+38.77s was#3
+38.92s too#2
+39.07s expensive#1
+40.13s The#8
+40.23s mirror#3
+40.53s was#4
+40.70s ground#2
+41.10s very#1
+41.38s precisely#1
+42.25s just#1
+42.45s to#6
+42.53s the#9
+42.63s wrong#2
+42.93s shape#2
+43.52s So#1
+43.70s engineers#1
+44.27s designed#1
+44.67s new#1
+44.82s mirrors#1
+45.40s with#2
+45.52s exactly#1
+46.05s the#10
+46.15s same#1
+46.45s error#1
+46.95s reversed#1
+47.75s You#1
+47.90s see#1
+48.13s it's#1
+48.25s like#1
+48.43s glasses#2
+48.93s for#1
+49.08s blurry#1
+49.43s eyes#1
+50.00s The#11
+50.15s eye#1
+50.40s stays#1
+50.70s the#12
+50.80s same#2
+51.50s The#13
+51.60s glasses#3
+52.10s fix#1
+52.35s the#14
+52.45s light#1
+53.20s In#3
+53.33s December#1
+53.75s 1993#1
+54.98s Endeavour#1
+55.40s carried#1
+55.75s astronauts#2
+56.33s to#7
+56.43s Hubble#6
+57.01s Over#1
+57.31s five#1
+57.61s spacewalks#1
+58.44s they#1
+58.56s pulled#1
+58.79s out#1
+58.99s one#2
+59.16s instrument#1
+59.88s In#4
+59.98s its#3
+60.18s place#1
+60.63s they#2
+60.81s fitted#1
+61.13s COSTAR#1
+61.96s a#3
+62.03s corrective#1
+62.51s optics#1
+62.94s package#1
+63.87s On#2
+64.05s January#1
+64.52s 13#1
+65.22s 1994#2
+66.50s NASA#2
+66.85s declared#1
+67.27s complete#1
+67.67s success#1
+68.45s and#1
+68.57s showed#2
+68.72s the#15
+68.85s first#2
+69.20s sharper#2
+69.52s images#1
+70.50s In#5
+70.65s 2009#1
+71.83s astronauts#3
+72.38s took#1
+72.58s COSTAR#2
+73.03s out#2
+73.33s and#2
+73.42s returned#1
+73.80s it#2
+73.90s to#8
+74.03s Earth#1
+74.54s Today#1
+75.09s Hubble's#1
+75.46s old#1
+75.69s glasses#4
+76.49s sit#1
+76.64s in#6
+76.71s a#4
+76.76s museum#1
+77.26s in#7
+77.36s Washington#1
 
 DRAFT film.json
-(none yet)
+{"era": "1990s", "cast": {"astronaut": "a 48 year old American astronaut, lean and wiry, a lined tanned face with pale grey eyes, a shaved bald head, clean shaven, wearing a light blue cotton flight shirt with a white collar and khaki trousers, 1990s", "engineer": "a 33 year old American optics engineer, slim, a round face with dark brown skin, short black braids tied back, small gold hoop earrings, wearing a white hooded cleanroom coverall with the hood down and white cotton gloves, 1990s", "pellerin": "a 47 year old American NASA science director, medium build, a long oval face with light olive skin, short wavy salt-and-pepper hair, a thick dark brown moustache, wearing a light grey suit with a navy striped tie, 1990s", "senator": "a 62 year old American senator, heavy build, a pink square face with jowls, thick swept-back snow white hair, clean shaven, wearing a dark charcoal suit with a bright red tie and a small flag pin, 1990s", "visitor": "a 70 year old museum visitor, a woman with a kind wrinkled face, short silver pixie haircut, red framed glasses, wearing a forest green fleece jacket over a cream turtleneck, today"}, "key_words": ["glasses#1", "sharper#1", "blurs#1", "2200#1", "Titanic#1", "Pellerin#1", "precisely#1", "reversed#1", "COSTAR#1", "success#1", "museum#1"], "music": "curious", "shots": [{"name": "hook", "at": 0, "prompt": "medium shot, an astronaut in a white spacesuit holding a long silver box beside a giant silver space telescope in orbit, blue Earth glowing far below", "check": "Is an astronaut holding a box?", "clip": true, "motion": "he pulls the box gently toward the telescope, slow camera push in"}, {"name": "orbit", "at": "orbit#1", "prompt": "wide shot, a white space shuttle flying upside down above the blue curve of Earth, open cargo bay, black space", "check": "Is a space shuttle above Earth?", "clip": true, "motion": "the shuttle drifts slowly over the clouds, slow camera pan left"}, {"name": "glint", "at": "glasses#1", "prompt": "close-up of a small curved gold-rimmed mirror gleaming in bright sunlight against black space", "check": "Is there a shiny round mirror?", "move": "push"}, {"name": "launch", "at": "1990#1", "prompt": "wide shot, a white space shuttle lifting off on a pillar of orange fire and white smoke, Florida coast, clear morning", "check": "Is a space shuttle launching?", "clip": true, "motion": "flames and smoke billow under it as it rises slightly, slow camera tilt up", "xfade": true}, {"name": "release", "at": "Hubble#1", "prompt": "wide shot of a huge silver cylinder telescope floating out of an open shuttle cargo bay above blue Earth", "check": "Is a big silver telescope floating in space?", "move": "pull"}, {"name": "first", "at": "first#1", "who": "engineer", "prompt": "medium shot, a young engineer pointing at a sharp image of stars on a big monitor, she is {engineer}, dark control room, blue screen glow", "check": "Is a woman pointing at a screen?", "clip": true, "motion": "she taps the screen and smiles, slow camera push in"}, {"name": "ground", "at": "ground#1", "prompt": "low angle, a large ground telescope tilting up inside an open metal dome under a starry desert night sky", "check": "Is there a big telescope in a dome?", "clip": true, "motion": "the telescope slowly tilts upward, slow camera tilt up"}, {"name": "squint", "at": "failed#1", "who": "pellerin", "prompt": "close-up, a man squinting hard at a blurry glowing star on a computer screen, he is {pellerin}, dim office, cold screen light", "check": "Is a man squinting at a screen?", "clip": true, "motion": "he leans closer and frowns, slow camera push in"}, {"name": "blurs", "at": "stars#1", "prompt": "extreme close-up of fuzzy blurred stars with soft wide glowing halos on a black screen", "check": "Are there blurry glowing stars?", "move": "push"}, {"name": "mirror", "at": "mirror#1", "prompt": "wide shot, a huge round silver telescope mirror standing upright in a bright white clean room", "check": "Is there a huge round mirror?", "move": "left"}, {"name": "polish", "at": "polished#1", "prompt": "close-up, a large round polishing pad sweeping across the shiny surface of a giant mirror, bright clean room light", "check": "Is a pad polishing a mirror?", "clip": true, "motion": "the pad sweeps slowly across the glass, slow camera pan right"}, {"name": "edge", "at": "outer#1", "prompt": "extreme close-up of the curved outer rim of a giant silver mirror catching a thin line of light", "check": "Is there the edge of a silver mirror?", "move": "right"}, {"name": "shock", "at": "flat#1", "who": "engineer", "prompt": "close-up, an engineer pressing one hand to her forehead in shock beside a giant mirror, she is {engineer}, white clean room", "check": "Is a woman holding her forehead?", "clip": true, "motion": "she shuts her eyes and shakes her head, slow camera push in", "hit": "flat#1"}, {"name": "senator", "at": "Politicians#1", "who": "senator", "prompt": "medium shot, a senator pounding his fist on a long wooden desk in a wood-panelled hearing room, he is {senator}, bright lights", "check": "Is a man pounding a desk?", "clip": true, "motion": "his fist comes down on the desk, slow camera push in", "xfade": true}, {"name": "comedian", "at": "Comedians#1", "prompt": "medium shot, a comedian laughing into a microphone on a small club stage, red curtain, warm spotlight", "check": "Is a man holding a microphone?", "clip": true, "motion": "he throws his head back laughing, slow camera pan left"}, {"name": "cinema", "at": "film#1", "prompt": "wide shot, a cinema audience laughing in red velvet seats, lit by a flickering projector beam", "check": "Is an audience laughing in a cinema?", "clip": true, "motion": "people rock with laughter, slow camera push in"}, {"name": "titanic", "at": "Titanic#1", "prompt": "wide shot of a huge old four-funnel ocean liner sinking bow first into a dark icy sea at night", "check": "Is a big ship sinking?", "clip": true, "motion": "smoke drifts from the funnels as the bow dips, slow camera push in", "hit": "Titanic#1"}, {"name": "adrift", "at": "feared#1", "prompt": "wide shot of a lonely silver telescope drifting in dark empty space above the curve of Earth", "check": "Is a telescope floating in space?", "move": "pull"}, {"name": "promise", "at": "Pellerin#1", "who": "pellerin", "prompt": "medium shot, a man at a wooden podium raising one hand toward a crowd of reporters, he is {pellerin}, press room, camera flashes", "check": "Is a man at a podium raising a hand?", "clip": true, "motion": "he lifts his hand firmly, slow camera push in", "xfade": true}, {"name": "target", "at": "repair#1", "prompt": "wide shot of a giant silver telescope with gold solar panels glinting in sunlight above Earth", "check": "Is there a big silver telescope in space?", "move": "push"}, {"name": "spare", "at": "replacing#1", "prompt": "close-up of a giant round mirror lying in a padded wooden crate in a dim warehouse", "check": "Is there a big mirror in a crate?", "move": "push", "hit": "impossible#1"}, {"name": "landing", "at": "Bringing#1", "prompt": "wide shot, a space shuttle gliding down toward a long desert runway at dawn", "check": "Is a space shuttle landing?", "move": "left"}, {"name": "flawless", "at": "The#8", "who": "engineer", "prompt": "close-up, an engineer shining a flashlight across a flawless silver mirror surface, she is {engineer}, dark clean room", "check": "Is a woman shining a flashlight on a mirror?", "clip": true, "motion": "she sweeps the light slowly across the glass, slow camera push in", "xfade": true}, {"name": "smooth", "at": "precisely#1", "prompt": "extreme close-up of a perfectly smooth silver mirror surface reflecting one bright lamp, dark room", "check": "Is there a smooth silver mirror?", "move": "pull"}, {"name": "design", "at": "engineers#1", "prompt": "medium shot, engineers in white shirts bending over a big drawing of curved mirrors on a glowing light table, night office", "check": "Are people leaning over a drawing?", "clip": true, "motion": "one engineer traces a curve with a pencil, slow camera pan right"}, {"name": "pair", "at": "exactly#1", "prompt": "close-up of two small curved mirrors side by side on black velvet, glinting under a lamp", "check": "Are there two small mirrors?", "move": "push"}, {"name": "squint2", "at": "You#1", "prompt": "medium shot, an old man squinting hard across a sunny garden, one hand shading his eyes, warm afternoon light", "check": "Is a man squinting?", "clip": true, "motion": "he narrows his eyes and leans forward, slow camera push in"}, {"name": "specs", "at": "glasses#2", "prompt": "medium shot, an old man sliding round glasses onto his nose and blinking, cosy living room, warm lamp light", "check": "Is a man putting on glasses?", "clip": true, "motion": "he settles the glasses and blinks, slow camera push in"}, {"name": "eye", "at": "eye#1", "prompt": "extreme close-up of a brown human eye behind a round glasses lens, soft warm light", "check": "Is there an eye behind a lens?", "move": "push"}, {"name": "beam", "at": "fix#1", "prompt": "close-up of a beam of white light passing through a glass lens into one sharp bright dot, dark room", "check": "Is light passing through a lens?", "move": "right"}, {"name": "pad", "at": "December#1", "prompt": "wide shot, a space shuttle standing on the launch pad at night lit by white floodlights, steam venting", "check": "Is a space shuttle on a launch pad?", "clip": true, "motion": "steam drifts from the rocket, slow camera push in", "xfade": true}, {"name": "arm", "at": "Over#1", "prompt": "wide shot, an astronaut in a white spacesuit standing on the end of a long robot arm beside a giant silver telescope, Earth below", "check": "Is an astronaut beside a big telescope?", "clip": true, "motion": "he turns slowly on the arm, slow camera pan left"}, {"name": "pullout", "at": "pulled#1", "prompt": "medium shot, two astronauts in white spacesuits sliding a tall white box out of an open telescope bay, black space", "check": "Are astronauts holding a white box?", "clip": true, "motion": "they ease the box outward, slow camera pull back"}, {"name": "drift", "at": "instrument#1", "prompt": "close-up, white spacesuit gloves gripping a tall white box against black space, harsh sunlight", "check": "Are gloved hands holding a white box?", "clip": true, "motion": "the gloves tighten on the box, slow camera pull back"}, {"name": "fitted", "at": "fitted#1", "prompt": "medium shot, an astronaut in a white spacesuit pushing a long silver box into an open bay of a giant telescope, sunlight", "check": "Is an astronaut pushing a box?", "clip": true, "motion": "he pushes the box slowly inward, slow camera push in"}, {"name": "cabin", "at": "package#1", "who": "astronaut", "prompt": "close-up, a bald astronaut floating in a shuttle cabin giving a thumbs up, he is {astronaut}, window with blue Earth behind", "check": "Is a man giving a thumbs up?", "clip": true, "motion": "he grins and raises his thumb, slow camera push in"}, {"name": "cheer", "at": "January#1", "who": "pellerin", "prompt": "medium shot, a man raising both fists in joy in a crowded control room, he is {pellerin}, bright monitors behind", "check": "Is a man raising both fists?", "clip": true, "motion": "he pumps his fists in the air, slow camera push in", "xfade": true, "hit": "success#1"}, {"name": "galaxy", "at": "showed#2", "prompt": "close-up of a computer monitor showing a crisp spiral galaxy with sharp bright stars, dark room", "check": "Is there a sharp galaxy on a screen?", "move": "push"}, {"name": "removal", "at": "2009#1", "prompt": "wide shot, an astronaut in a white spacesuit lifting a long silver box out of a giant telescope, blue Earth below", "check": "Is an astronaut lifting a box?", "clip": true, "motion": "he lifts the box slowly away, slow camera pull back"}, {"name": "home", "at": "returned#1", "prompt": "wide shot, a space shuttle touching down on a runway with a white drag parachute open behind it", "check": "Is a space shuttle on a runway?", "clip": true, "motion": "the parachute ripples behind it, slow camera pan left"}, {"name": "hall", "at": "Today#1", "prompt": "wide shot of a bright museum hall with high windows and a long silver box on a display stand", "check": "Is there a museum hall?", "move": "push"}, {"name": "visitor", "at": "glasses#4", "who": "visitor", "prompt": "medium shot, an old woman leaning in to look at a long silver box on a museum stand, she is {visitor}, soft daylight", "check": "Is a woman looking at a silver box?", "clip": true, "motion": "she leans closer and smiles, slow camera push in"}, {"name": "museum", "at": "museum#1", "prompt": "close-up of a long silver box with gold trim resting on a museum stand, soft spotlight", "check": "Is there a silver box on a stand?", "move": "pull"}]}
 
 SOURCES (data only)
 [1] Hubble Space Telescope | https://en.wikipedia.org/wiki/Hubble_Space_Telescope
