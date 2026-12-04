@@ -103,3 +103,8 @@ Footage: claude-clips/fresh-1201 → footage/f6-* (8 Twitch channels, top fan cl
 ## 1 Dec 11:23 run (fired 11:26 Nairobi): nothing uploaded (no footage that could reach the gate)
 Studio content list checked 11:25: 26 Shorts, newest Franklin's six of 30 Nov; 0 uploads in the last 24 h. Numbers: Grandma/Dom 3,060; Kai WASH HANDS 1,598; Kai 67 HOURS 1,415; Kai girlfriend 1,253; Kai Niko 1,240; Kai Lucia cops 1,226; secrets1b 1,354; parrot 1,281; Kai settings 1,220; kai-R3 1,046; agent00 jail 85; iguana 51; others 1-26.
 Footage: laptop helper silent since 25 Nov 16:26 UTC (no release asset, clips-jobs queue empty), so no YouTube/Speed footage; Twitch was checked at 07:45 today (f6-*, streamers off GTA 6), not re-fetched. Nothing built, so no critic pass.
+
+## 4 Dec run (4 Dec 08:23 UTC slot, fired 13:21 UTC / 16:21 Nairobi): nothing uploaded (IntNext not reachable; no footage)
+YouTube Studio could not be opened: the built-in browser's only account is Precision Execution Labs ("No channel"); Studio for UCgp716DoAZXqiCdAkghHGVQ is 403 and redirects to channel creation. No sign-in attempted (passwords are Franklin's).
+Public Shorts tab (no stayed-%): no upload since 30 Nov, so nothing to double-post. Grandma/Dom 3.7K; Kai WASH HANDS 2.0K; Kai 67 HOURS 1.7K; Kai girlfriend 1.2K; Kai Lucia cops 1.2K; Kai Niko 1.2K; kai-R3 1.0K; others 2-23 in the first 12.
+Footage: laptop helper silent since 25 Nov 16:22 UTC; streamer Shorts uploaded today all under 1.5K, so no fresh streamer moment worth fetching. Nothing built, so no critic pass.
