@@ -8,4 +8,3 @@ Problems left by the free models (the copy-paste polish fixes them):
 - script: not supported by the sources, fix or remove: Mercury’s thin reflective layer changes the way light bends, pulling the different colors toward the same focal point and cutting the fringe.
 - script: not supported by the sources, fix or remove: Ironically, the toxic metal that could poison his hands gave him the clearest view of the heavens.
 - script: narration has 96 words; it must be 150-210
-- the free models could not write the shots for part 4
