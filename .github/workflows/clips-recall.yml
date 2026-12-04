@@ -11,17 +11,21 @@ permissions:
   actions: read
 
 env:
-  REUSE_RUN: "43366288431"   # run 6 (judge with real-winner anchors): transcript, chat, AI eyes and judge scores reused
+  REUSE_RUN: "46632947923"   # 30 Nov gaming test: fresh stream, nothing reused (was 43366288431)   # run 6 (judge with real-winner anchors): transcript, chat, AI eyes and judge scores reused
   REJUDGE: ""                # reuse run 6 judge scores (13 Nov: measuring the agreement bonus, no new Gemini calls)
   EYES_REDO: ""             # "1" = run the AI eyes again even when an earlier run's eyes could be reused
-  EYES_MODEL: ""            # e.g. gemma-4-26b-a4b-it: the eyes on Gemma's own daily allowance; "" = the Gemini Flash default
+  EYES_MODEL: "gemma-4-26b-a4b-it"            # e.g. gemma-4-26b-a4b-it: the eyes on Gemma's own daily allowance; "" = the Gemini Flash default
   JUDGE_MODEL: ""           # e.g. gemma-4-31b-it: the judge on Gemma's own allowance (frames + transcript); "" = the Gemini Flash default
-  TW_VOD: "https://www.twitch.tv/videos/2910392998"   # the test stream; "" = pick the best recent one from TW_CHANNELS
-  TW_CHANNEL: "kaicenat"
-  TW_CHANNELS: "kaicenat,plaqueboymax,lacy,fanum,dukedennis"
-  STREAMER: "Kai Cenat"
-  KEY_RUN: "43327666336"     # the run whose answer key still had all 10 fan clips (they age out of Twitch's 30-day list)
-  NO_AI: ""                 # "1" = zero AI calls: stop instead of running the eyes or the judge when saved answers are missing
+  TW_VOD: "https://www.twitch.tv/videos/2940627025"   # 30 Nov: picked by TW_DATE below (was Kai Japan 2910392998)   # the test stream; "" = pick the best recent one from TW_CHANNELS
+  TW_CHANNEL: "sypherpk"
+  TW_CHANNELS: "sypherpk,clix,summit1g"   # 1 Dec: gaming streamers; the VOD with the most fan clips wins
+  TW_DATE: ""                # 1 Dec: any date (30 Nov: 20261115 had only 2 fan clips)
+  TW_LAST: "6"               # newest VODs per channel to consider
+  SKIP_JUDGE: "1"            # 30 Nov: measure the finder only (#1); no judge, zero Flash
+  MIN_MATCHED: "8"           # valid key needs this many fan clips matched by sound, else stop before the AI eyes
+  STREAMER: "SypherPK"
+  KEY_RUN: "46632947923"     # the run whose answer key still had all 10 fan clips (they age out of Twitch's 30-day list)
+  NO_AI: "1"                 # "1" = zero AI calls: stop instead of running the eyes or the judge when saved answers are missing
 
 jobs:
   recon:
@@ -72,13 +76,18 @@ jobs:
           # Twitch: the test stream and its fan clips (30 days). TW_VOD fixed, or empty = pick, across TW_CHANNELS, the
           # recent 1.5-8 h VOD with the most fan clips (16 Nov: a second stream so the engine isn't tuned to one).
           import os
+          CLIPMETA = {}   # 1 Dec: each channel's 30-day clip list is read once, not once per candidate VOD
+          def channel_clips(ch):
+              if ch not in CLIPMETA:
+                  urls = subprocess.run(["yt-dlp", "--flat-playlist", "--playlist-end", "100", "--print", "%(url)s", f"https://www.twitch.tv/{ch}/clips?filter=clips&range=30d"], capture_output=True, text=True).stdout.split()
+                  CLIPMETA[ch] = [(u, json.loads(subprocess.run(["yt-dlp", "-J", "--skip-download", u], capture_output=True, text=True).stdout or "{}")) for u in urls]
+                  print("CLIPS", ch, len(CLIPMETA[ch]))
+              return CLIPMETA[ch]
           def vod_clips(vurl, ch):
               vt = json.loads(subprocess.run(["yt-dlp", "-J", "--skip-download", vurl], capture_output=True, text=True).stdout or "{}")
               t0, tdur = vt.get("timestamp") or 0, vt.get("duration") or 0
-              urls = subprocess.run(["yt-dlp", "--flat-playlist", "--playlist-end", "100", "--print", "%(url)s", f"https://www.twitch.tv/{ch}/clips?filter=clips&range=30d"], capture_output=True, text=True).stdout.split()
               key = []
-              for u in urls:
-                  d = json.loads(subprocess.run(["yt-dlp", "-J", "--skip-download", u], capture_output=True, text=True).stdout or "{}")
+              for u, d in channel_clips(ch):
                   ts = d.get("timestamp") or 0
                   if t0 and t0 <= ts <= t0 + tdur + 600:
                       key.append({"views": d.get("view_count"), "offset": round(ts - t0 - (d.get("duration") or 30)), "duration": d.get("duration"), "title": d.get("title"), "url": u})
@@ -90,7 +99,7 @@ jobs:
               vt, key = vod_clips(fixed, os.environ.get("TW_CHANNEL", "kaicenat")); best = (fixed, vt, key)
           else:
               for ch in os.environ.get("TW_CHANNELS", "kaicenat").split(","):
-                  vids = subprocess.run(["yt-dlp", "--flat-playlist", "--playlist-end", "6", "--print", "%(url)s %(duration)s", f"https://www.twitch.tv/{ch}/videos?filter=archives&sort=time"], capture_output=True, text=True).stdout.split("\n")
+                  vids = subprocess.run(["yt-dlp", "--flat-playlist", "--playlist-end", "40" if os.environ.get("TW_DATE") else (os.environ.get("TW_LAST") or "6"), "--print", "%(url)s %(duration)s", f"https://www.twitch.tv/{ch}/videos?filter=archives&sort=time"], capture_output=True, text=True).stdout.split("\n")
                   for line in vids:
                       parts = line.split()
                       if len(parts) < 2 or "2910392998" in parts[0]:
@@ -101,6 +110,11 @@ jobs:
                           continue
                       if not 5400 <= dur <= 28800:
                           continue
+                      if os.environ.get("TW_DATE"):
+                          d0 = json.loads(subprocess.run(["yt-dlp", "-J", "--skip-download", parts[0]], capture_output=True, text=True).stdout or "{}")
+                          print("VOD", parts[0], d0.get("upload_date"), round(dur / 3600, 1), "h", (d0.get("title") or "")[:60])
+                          if d0.get("upload_date") != os.environ["TW_DATE"]:
+                              continue
                       vt, key = vod_clips(parts[0], ch)
                       print("CANDIDATE", ch, parts[0], round(dur / 3600, 1), "h,", len(key), "fan clips,", sum(k["views"] or 0 for k in key), "views")
                       if best is None or len(key) > len(best[2]):
@@ -157,10 +171,22 @@ jobs:
           python -c "import json; c=json.load(open('key/chat.json'))['comments']; print('chat messages', len(c), 'last at', c[-1]['content_offset_seconds'] if c else None)"
       - name: Media (audio only + 160p, whole stream) and transcript
         run: |
-          sudo apt-get install -y -qq ffmpeg > /dev/null 2>&1
+          # 1 Dec: the runner's apt index went stale (install exit 100 on 30 Nov and 1 Dec); refresh first, as clips-stream.yml does
+          for i in 1 2; do timeout 180 sh -c 'sudo apt-get update -qq && sudo apt-get install -y -qq --no-install-recommends ffmpeg > /dev/null' && break; done
           pip install -q "numpy>=1.26" "opencv-python-headless==4.10.0.84" "faster-whisper==1.2.1"
           v=$(python -c "import json; print(json.load(open('key/twitch.json'))['vod']['url'])")
           s0=$(date +%s); yt-dlp -q -f "Audio_Only" -o key/audio.m4a "$v"; echo "audio $(( $(date +%s)-s0 )) s"; ls -la key/audio.m4a
+          # 30 Nov: exact answer key right after the audio, so a thin key stops the run before the 160p, transcript and AI eyes
+          # fan clips age out of Twitch's 30-day list: keep the fuller key from an earlier run when it has more clips
+          p=$(find prev0 -name twitch.json 2>/dev/null | head -1)
+          if [ -n "$p" ] && python -c "import json,sys; sys.exit(0 if len(json.load(open('$p'))['key']) > len(json.load(open('key/twitch.json'))['key']) else 1)"; then cp "$p" key/twitch.json; echo "answer key: reusing the fuller key from run $KEY_RUN"; fi
+          mkdir -p key/clipaudio
+          python -c "import json; [print(i, k['url']) for i, k in enumerate(json.load(open('key/twitch.json'))['key'])]" | while read i u; do
+            yt-dlp -q -f "worst" -x --audio-format m4a -o "key/clipaudio/$i.%(ext)s" "$u" || echo "clip $i not downloaded"
+          done
+          ls key/clipaudio
+          python repo/lab/clips/align.py --key key/twitch.json --audio key/audio.m4a --clips-dir key/clipaudio
+          python -c "import json,os,sys; k=json.load(open('key/twitch.json'))['key']; m=sum(1 for x in k if x.get('match',0)>=0.35); print('MATCHED', m, 'of', len(k), 'fan clips by sound'); sys.exit(0 if m>=int(os.environ.get('MIN_MATCHED') or 0) else 1)"
           s0=$(date +%s); yt-dlp -q -f "160p/worst" -o key/low.mp4 "$v"; echo "160p $(( $(date +%s)-s0 )) s"; ls -la key/low.mp4
           # chat: chat-downloader 0.2.8 is broken for Twitch VODs (KeyError 'data', 13 Nov 2026); a working tool is a separate task
           ls -R prev 2>/dev/null | head; w=$(find prev -name words.json 2>/dev/null | head -1)
@@ -179,17 +205,6 @@ jobs:
           print("words", len(words), "language", info.language)
           PY
           echo "transcript $(( $(date +%s)-s0 )) s"
-      - name: Exact answer key (match each fan clip's sound to the stream)
-        run: |
-          # fan clips age out of Twitch's 30-day list: keep the fuller key from an earlier run when it has more clips
-          p=$(find prev0 -name twitch.json 2>/dev/null | head -1)
-          if [ -n "$p" ] && python -c "import json,sys; sys.exit(0 if len(json.load(open('$p'))['key']) > len(json.load(open('key/twitch.json'))['key']) else 1)"; then cp "$p" key/twitch.json; echo "answer key: reusing the fuller key from run $KEY_RUN"; fi
-          mkdir -p key/clipaudio
-          python -c "import json; [print(i, k['url']) for i, k in enumerate(json.load(open('key/twitch.json'))['key'])]" | while read i u; do
-            yt-dlp -q -f "worst" -x --audio-format m4a -o "key/clipaudio/$i.%(ext)s" "$u" || echo "clip $i not downloaded"
-          done
-          ls key/clipaudio
-          python repo/lab/clips/align.py --key key/twitch.json --audio key/audio.m4a --clips-dir key/clipaudio
       - name: AI eyes (Gemini on one low-res frame every 4 s)
         continue-on-error: true
         env:
@@ -211,12 +226,14 @@ jobs:
         run: |
           cd repo
           A="--key ../key/twitch.json --audio ../key/audio.m4a --video ../key/low.mp4 --words ../key/words.json --chat ../key/chat.json --eyes ../key/eyes.json --top 20"
-          python lab/clips/recall.py $A --cands-out ../key/cands.json --out ../key/recall_signals.json
+          python lab/clips/recall.py $A --cands-out ../key/cands.json --eyes-arms --out ../key/recall_signals.json
+          if [ -n "$SKIP_JUDGE" ]; then echo "SKIP_JUDGE set: finder measured without the judge"; exit 0; fi
           j=$(find ../prev -name judged.json 2>/dev/null | head -1)
           if [ -n "$j" ] && [ -s "$j" ] && [ -z "$REJUDGE" ]; then cp "$j" ../key/judged.json; echo "judge scores reused from run $REUSE_RUN"; elif [ -n "$NO_AI" ]; then echo "NO_AI set and no saved judge answers: stopping"; exit 1; else python lab/clips/ai_pass.py judge --cands ../key/cands.json --words ../key/words.json --eyes ../key/eyes.json --video ../key/low.mp4 --audio ../key/audio.m4a --streamer "${STREAMER:-$(python -c "import json; print(json.load(open('../key/twitch.json'))['vod'].get('channel') or 'the streamer')")}" --out ../key/judged.json --pause 5 || true; fi
           echo "================ WITH THE AI JUDGE ================"
           python lab/clips/recall.py $A --judged ../key/judged.json --cands ../key/cands.json --out ../key/recall_twitch.json
       - uses: actions/upload-artifact@v4
+        if: always()
         with:
           name: recall-key
           path: key/*.json
