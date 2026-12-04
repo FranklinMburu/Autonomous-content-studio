@@ -13,7 +13,7 @@
     "lines": [
      "Oppenheimer led the Los Alamos Laboratory.",
      "The simple plan shot one plug of fuel into another, like a gun.",
-     "Squeezing was only a fallback. It was complex."
+     "Squeezing was only a low priority fallback, as it was complex."
     ]
    },
    {
@@ -365,6 +365,13 @@
     "xfade": true
    },
    {
+    "name": "jeep",
+    "at": "february#1",
+    "prompt": "wide shot, a jeep driving slowly along a dirt track at the bottom of a rocky desert canyon, small wooden huts ahead, 1940s New Mexico, low winter sun",
+    "check": "Is a jeep driving through a canyon?",
+    "move": "left"
+   },
+   {
     "name": "bunker",
     "at": "team#2",
     "prompt": "wide shot, scientists crouching behind a sandbag wall watching a puff of smoke rise in a canyon, 1940s New Mexico, harsh sun",
@@ -430,6 +437,14 @@
     "check": "Is there a steel tower in a desert?",
     "move": "up",
     "xfade": true
+   },
+   {
+    "name": "night",
+    "at": "new#1",
+    "prompt": "wide shot, men in work coats hauling a cable across the flat desert floor at dawn under a pale sky, 1940s New Mexico, cold blue light",
+    "check": "Are men pulling a cable across the desert?",
+    "clip": true,
+    "motion": "the men pull the cable forward step by step, slow camera pan right"
    },
    {
     "name": "shield",

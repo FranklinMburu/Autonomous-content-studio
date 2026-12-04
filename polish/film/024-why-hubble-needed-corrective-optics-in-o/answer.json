@@ -420,6 +420,14 @@
     "xfade": true
    },
    {
+    "name": "liftoff",
+    "at": "carried#1",
+    "prompt": "wide shot, a space shuttle rising off the launch pad on a tall pillar of bright flame into the night sky, clouds of smoke below",
+    "check": "Is a space shuttle lifting off?",
+    "clip": true,
+    "motion": "the shuttle climbs on its flame, slow camera tilt up"
+   },
+   {
     "name": "arm",
     "at": "Over#1",
     "prompt": "wide shot, an astronaut in a white spacesuit standing on the end of a long robot arm beside a giant silver telescope, Earth below",
@@ -468,7 +476,15 @@
     "check": "Is a man raising both fists?",
     "clip": true,
     "motion": "he pumps his fists in the air, slow camera push in",
-    "xfade": true,
+    "xfade": true
+   },
+   {
+    "name": "podium",
+    "at": "declared#1",
+    "prompt": "medium shot, a grey-haired man in a dark suit speaking at a podium as press cameras flash, 1990s press room, bright lights",
+    "check": "Is a man speaking at a podium?",
+    "clip": true,
+    "motion": "he nods and gestures as cameras flash, slow camera push in",
     "hit": "success#1"
    },
    {
