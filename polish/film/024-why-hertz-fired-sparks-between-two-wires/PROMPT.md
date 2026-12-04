@@ -74,10 +74,6 @@ Return JSON only: {"era": "...", "cast": {...}, "key_words": [...], "music": "<o
            {"name": ..., "at": ..., "prompt": ..., "check": "Is ...?", "move": "push"}, ...]}
 
 CHANNEL MEMORY (earlier videos; do not reuse these looks for new people, avoid these exact scenes):
-- 004-why-brunelleschi-built-a-wooden-dome-mod: cast hero = a 42 year old Florentine architect with a lean weathered face, dark brown hair greying at the temples, a short trimmed brown beard, wearing a deep crimson wool robe over a dark green tunic and a black felt cap, 1420s; donatello = a 31 year old Florentine sculptor with a lean sun tanned face, thick curly black hair, clean shaven, wearing a short brown leather work apron over an olive green tunic and dark hose, 1420s; nanni = a 52 year old Florentine stone mason with a broad sun darkened face, a full grey beard and thinning grey hair, wearing a dusty blue grey wool tunic with a wide leather belt and a canvas apron, 1420s; patron = a 58 year old Florentine city official with a broad ruddy face, a trimmed grey beard, short grey hair under a red cap, wearing a dark blue brocade gown with a black fur collar, 1420s; mason = a 36 year old bricklayer with a soot smudged tan face, short dark hair and a stubble beard, wearing a faded ochre linen shirt with rolled sleeves and a red sash, 1420s; visitor = a 29 year old museum visitor with shoulder length dark brown hair, wearing a modern teal jacket and black trousers, today
-  scenes: medium shot, {hero} hammering a small wooden dome model on a workbench | close-up, a small wooden and brick dome model standing on a workbench, | medium shot, {hero} spreading both arms wide beside a large dome model | wide shot, Florence cathedral with tall red walls and an open gap at t | medium shot, {patron} leaning over a wooden dome model on a long table | medium shot, {hero} stepping forward and raising one hand before seate | medium shot, an architect raising one open hand beside a large wooden  | wide shot, the ancient Pantheon's vast round brick dome rising above s | wide shot, a crumbling ancient Roman brick dome ruin with broken arche | medium shot, a city official standing and lifting his hand while robed | medium close-up, a bricklayer pointing up at a massive stone buttress  | close-up, a cracked masonry seam between two stone blocks on a high ca
-- 018-why-leeuwenhoek-made-and-hid-his-tiny-le: cast leeuwenhoek = a 40 year old Dutch draper and lens maker, lean build, a narrow weathered face with deep-set brown eyes and a long straight nose, shoulder-length wavy dark brown hair, a small trimmed brown moustache, wearing a dark olive green wool coat over a cream linen shirt with a plain white collar, 1670s; hooke = a 37 year old English scientist, stocky build, a broad ruddy face with heavy dark brows, short dark brown hair, a neat dark moustache and small goatee, wearing a plum purple velvet coat with white lace cuffs over a grey silk waistcoat, 1670s; oldenburg = a 50 year old English Royal Society secretary, tall and thin, a long pale face with a pointed nose, thinning grey hair, a long grey moustache, wearing a plain black scholar's coat with a white neckband, 1670s; skeptic = a 45 year old English gentleman, portly, a soft pale round face with a clean-shaven chin, powdered grey hair, wearing a mustard yellow waistcoat under a brown wool coat, 1670s; weaver = a 25 year old Dutch cloth worker, sturdy build, a freckled round face, curly red hair under a white linen cap, wearing a rust red linen shirt with rolled sleeves and a dark brown canvas apron, 1670s; researcher = a 38 year old modern scientist, short dark hair, thin metal glasses, wearing a clean white lab coat over a blue shirt, today
-  scenes: medium shot, a draper holding a bolt of woollen cloth up to the window | extreme close-up, two hands drawing a glowing molten glass thread from | medium shot, a lean man writing a letter with a quill at a wooden desk | medium shot, a portly man in a mustard waistcoat raising one hand and  | medium shot, a lean man bent over a workbench with tiny glass lenses i | medium shot, a man holding up a small plain glass lens on a brass plat | close-up of a fine brass microscope with a tiny glass lens lying insid | medium shot, a lean Dutch draper writing a letter with a quill at a wo | wide shot, a tall thin secretary in a plain black scholar's coat stand | close-up, a lean Dutch draper holding up a tiny clear glass lens betwe | extreme close-up of a single drop of cloudy pond water on a tiny glass | medium shot, a lean Dutch draper kneeling on a stone canal bank dippin
 - 017-why-lilienthal-strapped-a-parachute-to-h: cast lilienthal = a 46 year old German engineer, stocky and strong, a broad weathered face, a short dark auburn beard, a balding head with short curly hair at the sides, wearing a striped grey and white flannel shirt, padded knee breeches and brown leather boots, 1890s; photographer = a 30 year old German photographer, slim, a pale narrow face, a waxed dark blond moustache, a brown bowler hat, wearing a mustard yellow tweed jacket over a white shirt, 1890s
   scenes: medium shot, a bearded man gripping the frame of a huge white bird-sha | wide shot of a man hanging under a white bird-shaped glider floating o | medium shot, two young brothers lying in a summer meadow pointing up a | low angle of a white stork flying with wide black-tipped wings over a  | medium shot, two young brothers holding up big homemade wings of wood  | close-up, a young man sitting in the grass beside broken homemade clot | medium shot, a bearded man carrying a white glider on his shoulders up | wide shot of a man under a white glider leaping off a sandy slope, 189 | wide shot of a pale sand pit cut into a grassy hill under a big blue s | low angle of a white glider skimming just above the grass, its shadow  | wide shot of a quiet 1890s Berlin suburb street of red brick villas wi | medium shot, workers in caps shovelling earth onto a big growing mound
 - 018-why-franklin-fed-his-crew-seal-blubber: cast franklin = a 59 year old English naval officer, stout and heavy, a round fleshy face with double chin, receding grey hair, clean shaven, wearing a dark navy Royal Navy coat with gold epaulettes and a white cravat, 1840s; supplier = a 40 year old London businessman, thin, a sharp narrow face, slick black hair, long black sideburns, wearing a brown and mustard checked waistcoat and a tall grey hat, 1840s; sailor = a 24 year old English sailor, gaunt, curly red hair and a scruffy red beard, wearing a navy blue wool jumper and a knitted grey cap, 1840s; admiral = a 66 year old Royal Navy admiral, tall and bony, bushy white eyebrows, thin white hair combed forward, wearing a black coat with broad gold braid on the cuffs, 1840s
@@ -98,218 +94,242 @@ CHANNEL MEMORY (earlier videos; do not reuse these looks for new people, avoid t
   scenes: medium shot, sailors hauling hard on the ropes of a wooden lifeboat th | close-up of a wooden lifeboat jammed against the riveted black hull of | wide shot of a massive four-funnel ocean liner with a black hull and r | wide shot, a cheering crowd in hats waving handkerchiefs on a stone qu | medium shot, passengers in long coats and hats climbing a steep wooden | wide shot, stewards carrying luggage along a long polished wooden corr | medium shot, sweating ship stokers shovelling coal into glowing furnac | close-up, an inspector pressing a heavy brass stamp onto a sheet of pa | medium shot, an inspector pointing along a row of white wooden lifeboa | high angle wide shot of a long liner deck with a short row of white wo | medium shot, a shipping owner leaning back in a leather chair and smil | wide shot of a busy ocean shipping lane crowded with steamships and sm
 - 023-why-farnsworth-removed-every-moving-part: cast farnsworth = a 21 year old American inventor, slim and boyish, a narrow pale face with large intense blue eyes, wavy light brown hair swept back, clean shaven, wearing a cream knit sweater vest over a pale blue shirt with rolled sleeves and brown trousers, 1920s; boy = a 14 year old American farm boy, skinny, a freckled narrow face with big blue eyes, messy light brown hair, wearing faded blue denim overalls over a mustard yellow cotton shirt, 1920s; backer = a 48 year old American philanthropist, tall and thin, a long tanned face, short sandy hair parted on the side, round gold spectacles, clean shaven, wearing a camel brown three-piece suit with a green bow tie, 1920s; pem = a 21 year old American woman, slender, a heart-shaped face with hazel eyes, dark brown bobbed hair in finger waves, wearing a coral pink drop-waist dress with a white collar, 1920s; older = a 51 year old American inventor, thin, a lined pale face, receding grey-brown hair, a neat thin grey moustache, wearing a dark brown tweed suit with a white shirt and a burgundy striped tie, 1950s; host = a 40 year old American television host, short, a round cheerful face, a black crew cut, black horn-rimmed glasses, wearing a light blue suit with a skinny black tie, 1950s
   scenes: medium shot, a young inventor aiming a blinding white arc lamp at a sm | extreme close-up of a blinding white arc lamp crackling with light in  | close-up of a small glass slide glowing in harsh white light, held in  | medium shot, a farm boy lying on his back in tall golden grass gazing  | close-up, a boy's hand drawing circles and arrows with white chalk on  | close-up of a large round metal disk with a spiral of small holes spin | close-up of a small round mirror spinning fast on a brass spindle in a | medium shot, a young man frowning and shaking his head at a clunky woo | close-up of a glass vacuum tube glowing soft blue on a wooden workbenc | close-up, a young woman reading a thick book under a warm reading lamp | extreme close-up of a woman's eyes glancing from left to right, warm l | close-up of a thick open book lying on a polished wooden table, warm l
+- 025-why-roebling-needed-a-temporary-web-of-w: cast roebling = a 56 year old German-American engineer, stocky and broad-shouldered, a square ruddy face with a broad flat nose and deep-set hazel eyes, short iron-grey hair combed back, a thick grey walrus moustache and a clean-shaven chin, wearing a dark forest green frock coat over a plum waistcoat with a white shirt and black stock tie, 1860s; washington = a 38 year old American engineer, compact and sturdy, a broad square-jawed face, dark brown hair parted on the side, a thick dark moustache with a short chin beard, wearing a charcoal grey three-piece suit with a white shirt and a dark green tie, 1870s; emily = a 42 year old American woman, slender, a determined oval face with dark eyes, dark brown hair in a neat bun with loose strands, wearing a deep plum wool dress with a high cream lace collar, 1870s; worker = a 27 year old American bridge laborer, lean and wiry, a sharp tan face with a long jaw, straight black hair under a battered brown felt hat, a short black moustache, wearing a dusty rose striped shirt with rolled sleeves and a dark brown canvas apron, 1870s; doctor = a 50 year old American doctor, portly, a soft round face with a full brown beard and small wire spectacles, thinning grey hair, wearing a dark brown frock coat over a cream waistcoat, 1860s; rival = a 48 year old American civil engineer, short and stout, a round ruddy face with heavy dark eyebrows and a clean-shaven chin, short black hair with a receding hairline, wearing a deep teal double-breasted frock coat over a slate grey waistcoat with a white shirt and grey tie, 1860s
+  scenes: low angle close-up, a bridge laborer stepping carefully along a narrow | wide shot, a thin wire footbridge spanning high above the wide grey Ea | medium shot, a bridge laborer walking along a narrow wire catwalk carr | medium shot, a huge wooden spinning wheel turning as a thick steel cab | medium shot, {roebling} pointing up at a tall stone bridge tower on th | low angle wide shot, a huge suspension bridge with two towering stone  | medium shot, {rival} standing at a long table unrolling a large bridge | extreme close-up of a hand pointing at heavy iron chain links drawn on | wide shot of two bare stone bridge piers standing alone in a grey rive | wide shot, a crowded river packed with sailing ships, barges and a ste | low angle wide shot, a massive stone bridge tower rising high into a c | medium close-up, a terrified man in a dusty rose striped shirt clingin
+- 026-why-faraday-s-motor-spun-around-a-magnet: cast faraday = a 30 year old English natural philosopher, slim build, a lean pale face with intense brown eyes, messy dark curly hair, clean shaven, wearing a dark navy wool frock coat over a slate grey waistcoat and a crisp white cravat, 1820s; davy = a 43 year old English chemist, portly build, a broad ruddy face with heavy dark eyebrows, greying brown hair swept back, clean shaven, wearing a deep burgundy tailcoat over a mustard yellow waistcoat and a white cravat, 1820s; wollaston = a 55 year old English scientist, tall and slender, a long thin face, small silver rimless spectacles, receding silver white hair, clean shaven, wearing a black double-breasted frock coat over a cream silk waistcoat and a white cravat, 1820s
+  scenes: medium close-up, a man lowering a thin copper wire into a shallow dish | close-up of a copper wire rotating in a circle around a vertical dark  | medium shot, a slim man tightening a brass clamp on an electrical appa | close-up of a small brass wheel spinning fast on a polished wooden sta | medium shot, two scientists standing over a workbench looking at coppe | close-up, a portly man in a burgundy tailcoat adjusting a copper wire  | close-up of a still coiled copper wire mounted on a polished wooden ba | medium close-up, a portly man frowning and shaking his head in disappo | medium shot, a young scientist writing with a feather quill on a notep | close-up of a young man's hands tightening a brass thumb nut on a smal | close-up of two small brass and wooden devices standing side by side o | wide shot of a dark stone basement laboratory with arched brick ceilin
 
 PROBLEMS FOUND BY THE CHECKS
-- film.json is missing: write it
+- 46 shots; use about 35 (a new shot every ~1.9 s)
 
 DRAFT SCRIPT
-{"title": "Why Hertz Fired Sparks Between Two Wires", "beats": [{"lines": ["Hertz fired sparks between two wires, trying to prove Maxwell was right.", "Hertz saw a spark in one coil make another coil spark."], "feel": "curiosity"}, {"lines": ["Maxwell had predicted these waves in 1864.", "No physicist had ever made or caught such waves.", "The Berlin Prize for proving Maxwell expired unclaimed in 1882."], "feel": "doubt"}, {"lines": ["A Leyden jar is a jar that stores electricity.", "That discovery gave Hertz his plan.", "In 1887, Hertz built two straight wires with a spark gap."], "feel": "hope"}, {"lines": ["A Ruhmkorff coil boosts voltage, pushing about 30 kilovolts across the gap.", "Hertz placed the oscillator about 12 meters from a zinc plate.", "Each wave measured about 4 meters long.", "The plate bounced waves back, making standing waves."], "feel": "tension"}, {"lines": ["You see, his zinc plate was like a wall that throws your shout back."], "feel": "recognition"}, {"lines": ["The real reason: the spark was his switch.", "Each spark jump released a burst of power into the antenna.", "Those bursts made brief radio pulses, called damped waves.", "His ring detector caught each wave with a tiny spark gap."], "feel": "awe"}, {"lines": ["Later scientists simulated Hertz's indoor setup to show the problems he faced.", "The transmitter that could not carry one voice was radio's first type."], "feel": "surprise"}]}
+{"title": "Why Hertz Fired Sparks Between Two Wires", "beats": [{"feel": "curiosity", "lines": ["A young professor fired sparks between two wires, again and again.", "Then he searched a wire loop for a spark."]}, {"feel": "doubt", "lines": ["In 1864, James Clerk Maxwell predicted waves that travel through space.", "But no one could make one, or catch one.", "Hermann von Helmholtz set a prize for proof, sure Hertz would win."]}, {"feel": "surprise", "lines": ["In 1886, Hertz emptied a Leyden jar, a jar that stores electricity, into one of two coils.", "A spark jumped in the other.", "Now he knew how to build his test."]}, {"feel": "determination", "lines": ["In 1887, he set two wires, each one meter long, with a gap between.", "A coil pushed about 30 kilovolts across the gap."]}, {"feel": "recognition", "lines": ["You see, it's like plucking a guitar string. One quick snap, and it rings."]}, {"feel": "awe", "lines": ["The spark itself made no waves. It was only a fast switch.", "Electricity rushed back and forth, and the wires sent out waves.", "In the loop, a tiny spark flashed."]}, {"feel": "triumph", "lines": ["Hertz set his wires about 12 meters from a zinc plate.", "The plate bounced the waves back.", "And the waves moved as fast as light."]}, {"feel": "irony", "lines": ["Hertz said his waves were of no use whatsoever.", "Within 6 years, Guglielmo Marconi began building wireless telegraphy with them.", "Today, the unit of frequency is named after him: hertz."]}]}
 CLAIMS IN THE DRAFT
-- {'claim': 'Hertz built the first experimental spark-gap transmitters in 1887 to demonstrate the electromagnetic waves Maxwell predicted in 1864.', 'url': 'https://en.wikipedia.org/wiki/Spark-gap_transmitter'}
-- {'claim': 'Maxwell proposed electromagnetic waves in 1864, but no one had been able to prove, generate, or detect them.', 'url': 'https://en.wikipedia.org/wiki/Heinrich_Hertz'}
-- {'claim': "The Berlin Prize problem of proving Maxwell's theory had expired uncollected in 1882.", 'url': 'https://en.wikipedia.org/wiki/Heinrich_Hertz'}
-- {'claim': "Discharging a Leyden jar into one Riess spiral produced a spark in the other spiral, which inspired Hertz's spark-excited circuits.", 'url': 'https://en.wikipedia.org/wiki/Spark-gap_transmitter'}
-- {'claim': 'A Leyden jar was an early type of capacitor that stores high-voltage electricity.', 'url': 'https://en.wikipedia.org/wiki/Spark-gap_transmitter'}
-- {'claim': "Hertz's transmitter was a dipole of two collinear one-meter wires with a spark gap, excited by pulses of about 30 kilovolts from a Ruhmkorff coil, and the waves were received with a resonant single-loop antenna with a micrometer spark gap.", 'url': 'https://en.wikipedia.org/wiki/Heinrich_Hertz'}
-- {'claim': 'Hertz positioned the oscillator about 12 meters from a zinc reflecting plate to produce standing waves, and each wave was about 4 meters long.', 'url': 'https://en.wikipedia.org/wiki/Heinrich_Hertz'}
-- {'claim': 'Spark-gap transmitters generate brief transient pulses of radio waves called damped waves.', 'url': 'https://en.wikipedia.org/wiki/Spark-gap_transmitter'}
-- {'claim': 'Spark-gap transmitters were the first type of radio transmitter and could not transmit audio, sending Morse code instead.', 'url': 'https://en.wikipedia.org/wiki/Spark-gap_transmitter'}
-- {'claim': "A later numerical simulation of indoor wave propagation in Hertz's original experiment environment was intended to demonstrate the problems and the real situation he confronted.", 'url': 'https://doi.org/10.1049/cp:19950782'}
+- {'claim': 'Hertz built the first experimental spark-gap transmitters in 1887, with which he proved the existence of radio waves.', 'url': 'https://en.wikipedia.org/wiki/Spark-gap_transmitter'}
+- {'claim': 'Hertz detected the waves by observing tiny sparks in micrometer spark gaps in loops of wire.', 'url': 'https://en.wikipedia.org/wiki/Spark-gap_transmitter'}
+- {'claim': 'In 1864, James Clerk Maxwell proposed a theory that predicted that coupled electric and magnetic fields could travel through space as an electromagnetic wave.', 'url': 'https://en.wikipedia.org/wiki/Heinrich_Hertz'}
+- {'claim': 'No one had been able to prove this, or generate or detect electromagnetic waves.', 'url': 'https://en.wikipedia.org/wiki/Heinrich_Hertz'}
+- {'claim': "Helmholtz proposed the Berlin Prize problem for anyone who could experimentally prove an effect predicted by Maxwell's theory, and was sure Hertz was the most likely candidate to win it.", 'url': 'https://en.wikipedia.org/wiki/Heinrich_Hertz'}
+- {'claim': 'In the autumn of 1886, Hertz noticed that discharging a Leyden jar into one of a pair of Riess spirals produced a spark in the other coil, and now had an idea on how to build an apparatus.', 'url': 'https://en.wikipedia.org/wiki/Heinrich_Hertz'}
+- {'claim': 'A Leyden jar is a type of capacitor which stores high-voltage electricity.', 'url': 'https://en.wikipedia.org/wiki/Spark-gap_transmitter'}
+- {'claim': 'He used a dipole antenna of two collinear one-meter wires with a spark gap between their inner ends, excited by pulses of about 30 kilovolts from a Ruhmkorff coil.', 'url': 'https://en.wikipedia.org/wiki/Heinrich_Hertz'}
+- {'claim': 'The spark itself does not produce the radio waves; it merely serves as a fast-acting switch.', 'url': 'https://en.wikipedia.org/wiki/Spark-gap_transmitter'}
+- {'claim': 'The charge flows rapidly back and forth through the spark gap, and the conductors radiate the energy in this oscillating current as radio waves.', 'url': 'https://en.wikipedia.org/wiki/Spark-gap_transmitter'}
+- {'claim': 'Hertz had positioned the oscillator about 12 meters from a zinc reflecting plate to produce standing waves.', 'url': 'https://en.wikipedia.org/wiki/Heinrich_Hertz'}
+- {'claim': 'Hertz demonstrated that the velocity of these waves was equal to the velocity of light.', 'url': 'https://en.wikipedia.org/wiki/Heinrich_Hertz'}
+- {'claim': "Hertz said of his experiment: It's of no use whatsoever.", 'url': 'https://en.wikipedia.org/wiki/Heinrich_Hertz'}
+- {'claim': 'Within 6 years Guglielmo Marconi began developing a radio wave based wireless telegraphy system.', 'url': 'https://en.wikipedia.org/wiki/Heinrich_Hertz'}
+- {'claim': 'The frequency unit hertz is named in his honor.', 'url': 'https://en.wikipedia.org/wiki/Heinrich_Hertz'}
 
 WORD LIST OF THE DRAFT NARRATION (start time, WORD#N)
-0.17s Hertz#1
-0.49s fired#1
-0.87s sparks#1
-1.24s between#1
-1.54s two#1
-1.72s wires#1
-2.42s trying#1
-2.62s to#1
-2.72s prove#1
-2.99s Maxwell#1
-3.52s was#1
-3.67s right#1
-4.19s Hertz#2
-4.47s saw#1
-4.59s a#1
-4.67s spark#1
-4.97s in#1
-5.07s one#1
-5.29s coil#1
-5.79s make#1
-5.97s another#1
-6.32s coil#2
-6.62s spark#2
-7.50s Maxwell#2
-8.05s had#1
-8.18s predicted#1
-8.55s these#1
-8.80s waves#1
-9.38s in#2
-9.50s 1864#1
-10.84s No#1
-11.09s physicist#1
-11.56s had#2
-11.69s ever#1
-11.91s made#1
-12.39s or#1
-12.51s caught#1
-12.76s such#1
-12.94s waves#2
-13.62s The#1
-13.72s Berlin#1
-14.12s Prize#1
-14.72s for#1
-14.87s proving#1
-15.19s Maxwell#3
-15.69s expired#1
-16.47s unclaimed#1
-16.97s in#3
-17.09s 1882#1
-18.41s A#2
-18.50s Leyden#1
-18.86s jar#1
-19.43s is#1
-19.53s a#3
-19.61s jar#2
-20.00s that#1
-20.16s stores#1
-20.48s electricity#1
-21.37s That#2
-21.54s discovery#1
-22.12s gave#1
-22.34s Hertz#3
-22.62s his#1
-22.79s plan#1
-23.43s In#4
-23.58s 1887#1
-24.75s Hertz#4
-25.08s built#1
-25.35s two#2
-25.58s straight#1
-25.85s wires#2
-26.25s with#1
-26.35s a#4
-26.43s spark#3
-26.78s gap#1
-27.55s A#5
-27.68s Ruhmkorff#1
-28.13s coil#3
-28.48s boosts#1
-28.83s voltage#1
-29.60s pushing#1
-29.93s about#1
-30.25s 30#1
-30.55s kilovolts#1
-30.95s across#1
-31.28s the#2
-31.38s gap#2
-31.98s Hertz#5
-32.30s placed#1
-32.58s the#3
-32.70s oscillator#1
-33.38s about#2
-33.63s 12#1
-33.95s meters#1
-34.38s from#1
-34.50s a#6
-34.58s zinc#1
-34.80s plate#1
-35.39s Each#1
-35.66s wave#1
-35.99s measured#1
-36.29s about#3
-36.54s 4#1
-36.71s meters#2
-37.01s long#1
-37.57s The#4
-37.67s plate#2
-37.95s bounced#1
-38.30s waves#3
-38.62s back#1
-39.15s making#1
-39.47s standing#1
-39.87s waves#4
-40.79s You#1
-40.96s see#1
-41.36s his#2
-41.59s zinc#2
-41.86s plate#3
-42.31s was#2
-42.41s like#1
-42.56s a#7
-42.69s wall#1
-42.99s that#3
-43.16s throws#1
-43.46s your#1
-43.61s shout#1
-43.89s back#2
-44.67s The#5
-44.79s real#1
-45.07s reason:#1
-45.67s the#6
-45.77s spark#4
-46.12s was#3
-46.24s his#3
-46.39s switch#1
-47.06s Each#2
-47.31s spark#5
-47.68s jump#1
-48.08s released#1
-48.41s a#8
-48.48s burst#1
-48.73s of#1
-48.83s power#1
-49.16s into#1
-49.33s the#7
-49.51s antenna#1
-50.22s Those#1
-50.49s bursts#1
-50.79s made#2
-51.07s brief#1
-51.37s radio#1
-51.69s pulses#1
-52.44s called#1
-52.67s damped#1
-52.94s waves#5
-53.62s His#4
-53.82s ring#1
-54.05s detector#1
-54.62s caught#2
-54.85s each#3
-55.07s wave#2
-55.52s with#2
-55.62s a#9
-55.70s tiny#1
-56.07s spark#6
-56.42s gap#3
-57.20s Later#1
-57.51s scientists#1
-58.35s simulated#1
-58.88s Hertz's#1
-59.33s indoor#1
-59.63s setup#1
-60.20s to#2
-60.33s show#1
-60.53s the#8
-60.63s problems#1
-61.08s he#1
-61.20s faced#1
-61.91s The#9
-62.01s transmitter#1
-62.56s that#4
-62.71s could#1
-62.86s not#1
-63.06s carry#1
-63.33s one#2
-63.56s voice#1
-64.16s was#4
-64.36s radio's#1
-64.86s first#1
-65.16s type#1
+0.12s A#1
+0.22s young#1
+0.45s professor#1
+0.92s fired#1
+1.22s sparks#1
+1.57s between#1
+1.87s two#1
+2.05s wires#1
+2.75s again#1
+3.20s and#1
+3.30s again#2
+3.90s Then#1
+4.05s he#1
+4.17s searched#1
+4.40s a#2
+4.50s wire#1
+4.82s loop#1
+5.05s for#1
+5.27s a#3
+5.40s spark#1
+6.15s In#1
+6.30s 1864#1
+7.65s James#1
+8.05s Clerk#1
+8.40s Maxwell#1
+8.95s predicted#1
+9.38s waves#1
+9.78s that#1
+9.93s travel#1
+10.32s through#1
+10.50s space#1
+11.18s But#1
+11.33s no#1
+11.46s one#1
+11.63s could#1
+11.73s make#1
+11.96s one#2
+12.40s or#1
+12.53s catch#1
+12.85s one#3
+13.33s Hermann#1
+13.68s von#1
+13.88s Helmholtz#1
+14.38s set#1
+14.50s a#4
+14.58s prize#1
+14.95s for#2
+15.10s proof#1
+15.75s sure#1
+15.98s Hertz#1
+16.28s would#1
+16.45s win#1
+17.19s In#2
+17.34s 1886#1
+18.44s Hertz#2
+18.76s emptied#1
+19.09s a#5
+19.21s Leyden#1
+19.59s jar#1
+20.29s a#6
+20.39s jar#2
+20.76s that#2
+20.91s stores#1
+21.29s electricity#1
+22.16s into#1
+22.41s one#4
+22.54s of#1
+22.66s two#2
+22.86s coils#1
+23.61s A#7
+23.71s spark#2
+24.08s jumped#1
+24.36s in#3
+24.43s the#1
+24.53s other#1
+25.13s Now#1
+25.41s he#2
+25.51s knew#1
+25.66s how#1
+25.78s to#1
+25.88s build#1
+26.11s his#1
+26.28s test#1
+27.15s In#4
+27.30s 1887#1
+28.45s he#3
+28.58s set#2
+28.78s two#3
+28.95s wires#2
+29.53s each#1
+29.78s one#5
+29.96s meter#1
+30.21s long#1
+30.64s with#1
+30.77s a#8
+30.84s gap#1
+31.09s between#2
+31.78s A#9
+31.91s coil#1
+32.28s pushed#1
+32.53s about#1
+32.86s 30#1
+33.16s kilovolts#1
+33.56s across#1
+33.88s the#2
+33.98s gap#2
+34.76s You#1
+34.91s see#1
+35.16s it's#1
+35.26s like#1
+35.43s plucking#1
+35.76s a#10
+35.81s guitar#1
+36.21s string#1
+36.88s One#6
+37.11s quick#1
+37.36s snap#1
+37.85s and#2
+37.95s it#1
+38.05s rings#1
+38.96s The#3
+39.06s spark#3
+39.34s itself#1
+39.71s made#1
+39.96s no#2
+40.19s waves#2
+40.84s It#2
+40.91s was#1
+41.01s only#1
+41.24s a#11
+41.31s fast#1
+41.64s switch#1
+42.31s Electricity#2
+42.89s rushed#1
+43.19s back#1
+43.41s and#3
+43.56s forth#1
+44.19s and#4
+44.29s the#4
+44.39s wires#3
+44.79s sent#1
+44.94s out#1
+45.11s waves#3
+45.83s In#5
+45.90s the#5
+46.02s loop#2
+46.41s a#12
+46.48s tiny#1
+46.84s spark#4
+47.16s flashed#1
+48.11s Hertz#3
+48.39s set#3
+48.51s his#2
+48.69s wires#4
+49.14s about#2
+49.36s 12#1
+49.69s meters#1
+50.09s from#1
+50.21s a#13
+50.29s zinc#1
+50.51s plate#1
+51.05s The#6
+51.15s plate#2
+51.48s bounced#1
+51.75s the#7
+51.85s waves#4
+52.20s back#2
+52.78s And#5
+52.88s the#8
+52.98s waves#5
+53.36s moved#1
+53.66s as#1
+53.81s fast#2
+54.08s as#2
+54.23s light#1
+54.95s Hertz#4
+55.23s said#1
+55.38s his#3
+55.55s waves#6
+56.00s were#1
+56.13s of#2
+56.28s no#3
+56.50s use#1
+56.73s whatsoever#1
+57.60s Within#1
+57.93s 6#1
+58.15s years#1
+58.80s Guglielmo#1
+59.43s Marconi#1
+60.03s began#1
+60.40s building#1
+60.78s wireless#1
+61.28s telegraphy#1
+61.85s with#2
+62.00s them#1
+62.47s Today#1
+62.98s the#9
+63.13s unit#1
+63.35s of#3
+63.45s frequency#1
+64.00s is#1
+64.15s named#1
+64.45s after#1
+64.75s him:#1
+65.35s hertz#5
 
 DRAFT film.json
-(none yet)
+{"era": "1880s", "cast": {"hertz": "a 30 year old German physics professor, slim, a pale oval face with dark intense eyes, short neat black hair parted on the side, a full short black beard, wearing a dark teal wool jacket over a cream waistcoat and a white shirt with a narrow black tie, 1880s", "maxwell": "a 33 year old Scottish physicist, slim, a long pale face, wavy dark brown hair, a full curly dark brown beard, wearing a light grey tweed coat over a dark red waistcoat, 1860s", "helmholtz": "a 58 year old German professor, broad and upright, a high domed forehead, thin swept-back white hair, a thick white moustache, piercing grey eyes, wearing a brown velvet coat with a dark blue silk cravat, 1870s", "marconi": "a 22 year old Italian inventor, slim, a long narrow face, slicked-back dark hair, clean shaven, wearing a cream linen jacket over a pale yellow shirt and a burgundy bow tie, 1890s"}, "key_words": ["sparks#1", "maxwell#1", "leyden#1", "kilovolts#1", "guitar#1", "switch#1", "flashed#1", "zinc#1", "marconi#1"], "music": "curious", "shots": [{"name": "hook", "at": 0, "who": "hertz", "prompt": "medium shot, a young professor holding two brass rods apart as a bright blue spark leaps between them, he is {hertz}, dark 1880s laboratory, gas lamp glow", "check": "Is a man holding brass rods with a spark?", "clip": true, "motion": "he leans closer as the spark flickers, slow camera push in"}, {"name": "spark", "at": "sparks#1", "prompt": "extreme close-up of a bright blue spark jumping across a small gap between two brass balls in a dark room", "check": "Is there a bright spark between two brass balls?", "move": "push"}, {"name": "again", "at": "again#1", "prompt": "close-up of a brass rod apparatus on a wooden stand flashing with a white spark, dark laboratory, blue glow", "check": "Is there a brass apparatus flashing?", "clip": true, "motion": "the spark flashes again and again, slow camera pull back"}, {"name": "search", "at": "searched#1", "who": "hertz", "prompt": "close-up, a bearded professor bending low and squinting at a small copper wire loop on a stand, he is {hertz}, dim 1880s laboratory, warm gas lamp light", "check": "Is a man squinting at a wire loop?", "clip": true, "motion": "he narrows his eyes and leans in, slow camera push in"}, {"name": "emptyloop", "at": "for#1", "prompt": "extreme close-up of the empty gap between two ends of a copper wire loop, dark room, faint lamp light", "check": "Is there a copper wire loop?", "move": "push"}, {"name": "maxwell_room", "at": "1864#1", "prompt": "wide shot of a quiet 1860s study with a big wooden desk piled with papers beside a tall window, grey daylight", "check": "Is there a desk piled with papers?", "move": "right", "xfade": true}, {"name": "maxwell", "at": "maxwell#1", "who": "maxwell", "prompt": "medium shot, a bearded physicist writing with a quill at a wooden desk, he is {maxwell}, 1860s study, soft window light", "check": "Is a man writing with a quill?", "clip": true, "motion": "his quill scratches across the paper, slow camera push in"}, {"name": "ripples", "at": "travel#1", "prompt": "wide shot of rings of ripples spreading across a still dark lake under a starry night sky", "check": "Are there ripples spreading on a lake?", "move": "push"}, {"name": "doubters", "at": "no#1", "prompt": "medium shot, three older bearded scientists in black frock coats shaking their heads around a table of brass instruments, lecture hall, lamp light", "check": "Are men shaking their heads at a table?", "clip": true, "motion": "they shake their heads slowly, slow camera pan right"}, {"name": "needle", "at": "catch#1", "prompt": "close-up of a brass meter with a still needle resting at zero on a wooden bench, dim light", "check": "Is there a brass meter with a needle?", "move": "pull"}, {"name": "helmholtz", "at": "helmholtz#1", "who": "helmholtz", "prompt": "medium shot, an old professor raising one finger at a wooden lectern in a grand academy hall, he is {helmholtz}, chandelier candle light", "check": "Is an old man raising a finger at a lectern?", "clip": true, "motion": "he lifts his finger and speaks, slow camera push in"}, {"name": "scroll", "at": "prize#1", "prompt": "close-up of a rolled parchment scroll tied with a red ribbon on a polished dark table, candle light", "check": "Is there a rolled scroll with a red ribbon?", "move": "push"}, {"name": "sure", "at": "sure#1", "who": "helmholtz", "prompt": "medium shot, an old professor smiling and nodding toward a young student, he is {helmholtz}, wood-panelled 1870s office, warm lamp light", "check": "Is an old man smiling and nodding?", "clip": true, "motion": "he nods with a proud smile, slow camera push in"}, {"name": "karlsruhe", "at": "1886#1", "prompt": "wide shot of a red sandstone university building under golden autumn trees, falling leaves, 1880s German town, afternoon light", "check": "Is there a sandstone building with autumn trees?", "move": "left", "xfade": true}, {"name": "jar", "at": "leyden#1", "prompt": "close-up of a glass jar wrapped in metal foil with a brass rod rising from its lid on a wooden bench, lamp light", "check": "Is there a glass jar wrapped in foil?", "move": "push"}, {"name": "jarglow", "at": "stores#1", "prompt": "close-up of a foil-wrapped glass jar with a faint blue glow around its brass knob on a dark bench", "check": "Is there a glowing glass jar?", "move": "push"}, {"name": "coils", "at": "coils#1", "prompt": "close-up of two flat copper wire spirals lying side by side on a wooden bench, 1880s laboratory, warm gas lamp light", "check": "Are there two flat copper spirals?", "clip": true, "motion": "the copper spirals glint in the flickering lamp light, slow camera pan right"}, {"name": "spark2", "at": "spark#2", "prompt": "extreme close-up of a bright spark crackling at the end of a flat copper spiral in a dark room", "check": "Is there a bright spark on a copper spiral?", "clip": true, "motion": "the spark crackles and flickers, slow camera push in", "hit": "jumped#1"}, {"name": "idea", "at": "now#1", "who": "hertz", "prompt": "medium shot, a bearded professor straightening up with wide eyes and raising one finger, he is {hertz}, 1880s laboratory, warm gas lamp light", "check": "Is a man raising one finger?", "clip": true, "motion": "his eyes widen as he lifts a finger, slow camera push in"}, {"name": "plan", "at": "build#1", "who": "hertz", "prompt": "medium shot, a bearded professor drawing with a pencil on a large sheet of paper at a desk, he is {hertz}, 1880s laboratory, warm gas lamp light", "check": "Is a man drawing with a pencil?", "clip": true, "motion": "his pencil moves across the paper, slow camera push in"}, {"name": "rods", "at": "1887#1", "who": "hertz", "prompt": "medium shot, a bearded professor lifting a long straight brass rod onto a wooden stand, he is {hertz}, 1880s laboratory, warm gas lamp light", "check": "Is a man lifting a brass rod?", "clip": true, "motion": "he sets the rod down carefully, slow camera pan left", "xfade": true}, {"name": "pair", "at": "meter#1", "prompt": "close-up of two long straight brass rods lying end to end on a wooden bench, 1880s laboratory, warm gas lamp light", "check": "Are there two brass rods lying end to end?", "move": "right"}, {"name": "gap", "at": "gap#1", "prompt": "extreme close-up of a small gap between two polished brass balls at the ends of two rods, dark background", "check": "Is there a gap between two brass balls?", "move": "push"}, {"name": "coil", "at": "coil#1", "prompt": "close-up of a big black induction coil wound with copper wire on a wooden bench, 1880s laboratory, warm gas lamp light", "check": "Is there a big coil of copper wire?", "clip": true, "motion": "the coil hums and trembles slightly, slow camera push in"}, {"name": "bigspark", "at": "kilovolts#1", "prompt": "extreme close-up of a fat blue-white spark cracking across a gap between two brass balls, dark room", "check": "Is there a big blue-white spark?", "clip": true, "motion": "the spark crackles and flares, slow camera push in", "hit": "kilovolts#1"}, {"name": "player", "at": "you#1", "prompt": "medium shot, a young man in shirt sleeves lifting a wooden guitar onto his knee in a cosy parlour, warm lamp light", "check": "Is a man holding a guitar?", "clip": true, "motion": "he settles the guitar on his knee, slow camera push in", "xfade": true}, {"name": "guitar", "at": "plucking#1", "prompt": "close-up, a finger plucking a single string of a wooden guitar, warm parlour lamp light", "check": "Is a finger plucking a guitar string?", "clip": true, "motion": "the finger plucks the string, slow camera push in"}, {"name": "string", "at": "snap#1", "prompt": "extreme close-up of a guitar string vibrating into a blur above the dark wooden soundhole", "check": "Is there a vibrating guitar string?", "clip": true, "motion": "the string shivers and blurs, slow camera pull back"}, {"name": "itself", "at": "spark#3", "prompt": "close-up of a short white spark between two brass balls lighting up a dark wooden bench", "check": "Is there a white spark between brass balls?", "move": "pull"}, {"name": "still", "at": "no#2", "prompt": "close-up of perfectly still water in a glass dish on a dark wooden lab bench, lamp reflection", "check": "Is there still water in a glass dish?", "move": "push"}, {"name": "switch", "at": "switch#1", "prompt": "close-up, a hand pushing down a brass knife switch on a wooden board, 1880s laboratory, warm gas lamp light", "check": "Is a hand pushing a brass switch?", "clip": true, "motion": "the hand snaps the switch down, slow camera push in"}, {"name": "rush", "at": "rushed#1", "prompt": "close-up of two long brass rods on a wooden stand with a faint blue glow at the gap between them, dark laboratory", "check": "Are there two brass rods on a stand?", "clip": true, "motion": "the blue glow pulses, slow camera pan right"}, {"name": "hall", "at": "sent#1", "prompt": "wide shot of a long dim lecture hall with a brass rod apparatus on a stand at one end, gas lamps along the walls", "check": "Is there a long dim hall?", "move": "push"}, {"name": "loop", "at": "in#5", "who": "hertz", "prompt": "close-up, a bearded professor holding up a copper wire loop and peering at its ends, he is {hertz}, dim 1880s laboratory, warm gas lamp light", "check": "Is a man holding up a wire loop?", "clip": true, "motion": "he turns the loop slightly, slow camera push in"}, {"name": "flash", "at": "tiny#1", "prompt": "extreme close-up of a tiny bright spark flashing between the two ends of a copper wire loop in the dark", "check": "Is there a tiny spark in a wire loop?", "clip": true, "motion": "the tiny spark flickers on, slow camera push in", "hit": "flashed#1"}, {"name": "setup", "at": "hertz#3", "who": "hertz", "prompt": "wide shot, a bearded professor pushing a brass rod apparatus on a stand across a long lecture hall, he is {hertz}, gas lamp light", "check": "Is a man pushing an apparatus on a stand?", "clip": true, "motion": "he nudges the stand forward, slow camera pull back", "xfade": true}, {"name": "distance", "at": "12#1", "prompt": "high angle wide shot of a long empty lecture hall with a polished wooden floor, gas lamps along the walls", "check": "Is there a long empty hall?", "move": "pull"}, {"name": "plate", "at": "zinc#1", "prompt": "wide shot of a large flat grey zinc sheet hanging on the far wall of a long hall, gas lamp light", "check": "Is there a large grey metal sheet on a wall?", "move": "pull"}, {"name": "bounce", "at": "plate#2", "who": "hertz", "prompt": "medium shot, a bearded professor holding up a wire loop in front of a large grey metal sheet, he is {hertz}, lecture hall, lamp light", "check": "Is a man holding up a wire loop?", "clip": true, "motion": "he moves the loop slowly forward, slow camera pan left"}, {"name": "light", "at": "waves#5", "prompt": "wide shot of bright beams of sunlight streaming through tall windows into a dark hall", "check": "Are there beams of sunlight?", "move": "push"}, {"name": "shrug", "at": "hertz#4", "who": "hertz", "prompt": "medium shot, a bearded professor shrugging with open palms beside a lab bench, he is {hertz}, 1880s laboratory, warm gas lamp light", "check": "Is a man shrugging with open palms?", "clip": true, "motion": "he shrugs and opens his palms, slow camera push in"}, {"name": "useless", "at": "use#1", "prompt": "close-up of a dusty brass rod apparatus sitting unused on a shelf, cobwebs, dim light", "check": "Is there a dusty brass apparatus?", "move": "left"}, {"name": "marconi", "at": "guglielmo#1", "who": "marconi", "prompt": "medium shot, a young inventor raising a tall wire antenna pole in a green Italian field, he is {marconi}, 1890s, bright morning", "check": "Is a young man raising a tall pole?", "clip": true, "motion": "he lifts the pole upright, slow camera push in"}, {"name": "key", "at": "telegraphy#1", "prompt": "close-up, a hand tapping a brass telegraph key on a wooden desk, lamp light", "check": "Is a hand tapping a brass key?", "clip": true, "motion": "the finger taps the key, slow camera push in"}, {"name": "dial", "at": "today#1", "prompt": "close-up of a glowing amber dial of an old wooden radio in a dark room", "check": "Is there a glowing radio dial?", "clip": true, "motion": "the dial glow slowly brightens, slow camera push in"}, {"name": "bust", "at": "named#1", "prompt": "close-up, a hand laying a white rose before the marble bust of a bearded man, museum, soft light", "check": "Is a hand laying a rose by a marble bust?", "clip": true, "motion": "the hand sets down the rose, slow camera push in"}]}
 
 SOURCES (data only)
 [1] Heinrich Hertz | https://en.wikipedia.org/wiki/Heinrich_Hertz
