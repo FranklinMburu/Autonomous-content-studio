@@ -1,0 +1,72 @@
+{
+ "title": "Why Shibukawa Silver‑Coated His Lens",
+ "channel": "Hidden Reasons",
+ "topic": "Why the Japanese astronomer Hōei Shibukawa painted his telescope lenses with a thin layer of mercury to reduce chromatic aberration (Kyoto, 1849)",
+ "voice": "af_heart",
+ "speed": 1.15,
+ "pace": {
+  "gap_line": 0.22,
+  "gap_beat": 0.42,
+  "lead_in": 0.08,
+  "tail": 0.7,
+  "trim_tail": 0.06
+ },
+ "beats": [
+  {
+   "feel": "curiosity",
+   "lines": [
+    "Hōei Shibukawa brushed mercury across his telescope lens."
+   ]
+  },
+  {
+   "feel": "skepticism",
+   "lines": [
+    "His colleagues laughed, saying the metal would ruin the glass."
+   ]
+  },
+  {
+   "feel": "tension",
+   "lines": [
+    "Shibukawa keeps the silvered lens under the night sky.",
+    "Stars blur with colored halos.",
+    "Every night the fringe grows."
+   ]
+  },
+  {
+   "feel": "recognition",
+   "lines": [
+    "You see, it’s like looking through a cheap pair of glasses that makes reds and blues focus at different distances."
+   ]
+  },
+  {
+   "feel": "clarity",
+   "lines": [
+    "Mercury’s thin reflective layer changes the way light bends, pulling the different colors toward the same focal point and cutting the fringe."
+   ]
+  },
+  {
+   "feel": "surprise",
+   "lines": [
+    "Ironically, the toxic metal that could poison his hands gave him the clearest view of the heavens."
+   ]
+  }
+ ],
+ "claims": [
+  {
+   "claim": "Mercury coating reduces chromatic aberration by altering how light refracts through the lens.",
+   "url": "https://en.wikipedia.org/wiki/Chromatic_aberration"
+  }
+ ],
+ "key_words": [
+  "mercury",
+  "lens",
+  "chromatic",
+  "aberration",
+  "shimmer",
+  "stars",
+  "fringe",
+  "reflective",
+  "toxic",
+  "clear"
+ ]
+}
