@@ -1,0 +1,522 @@
+{
+ "script": {
+  "title": "Why Hubble Needed Corrective Optics in Orbit",
+  "beats": [
+   {
+    "feel": "intrigue",
+    "lines": [
+     "Astronauts flew into orbit to fit a giant telescope with glasses."
+    ]
+   },
+   {
+    "feel": "hope",
+    "lines": [
+     "In 1990, NASA launched the Hubble Space Telescope.",
+     "Its first pictures looked sharper than telescopes on the ground."
+    ]
+   },
+   {
+    "feel": "dismay",
+    "lines": [
+     "But Hubble failed to reach a sharp focus.",
+     "Its stars spread into fuzzy blurs.",
+     "The main mirror had been polished to the wrong shape.",
+     "The outer edge was too flat by about 2200 nanometers."
+    ]
+   },
+   {
+    "feel": "humiliation",
+    "lines": [
+     "Politicians questioned NASA's competence.",
+     "Comedians made jokes.",
+     "One comedy film showed Hubble next to the Titanic."
+    ]
+   },
+   {
+    "feel": "determination",
+    "lines": [
+     "Many feared Hubble would be abandoned.",
+     "Charles Pellerin publicly promised to repair it by 1994.",
+     "But replacing the mirror in orbit was impossible.",
+     "Bringing Hubble home was too expensive."
+    ]
+   },
+   {
+    "feel": "insight",
+    "lines": [
+     "The mirror was ground very precisely, just to the wrong shape.",
+     "So engineers designed new mirrors with exactly the same error, reversed.",
+     "You see, it's like glasses for blurry eyes. The eye stays the same. The glasses fix the light."
+    ]
+   },
+   {
+    "feel": "tension",
+    "lines": [
+     "In December 1993, Endeavour carried astronauts to Hubble.",
+     "Over five spacewalks, they pulled out one instrument.",
+     "In its place, they fitted COSTAR, a corrective optics package."
+    ]
+   },
+   {
+    "feel": "triumph",
+    "lines": [
+     "On January 13, 1994, NASA declared complete success and showed the first sharper images."
+    ]
+   },
+   {
+    "feel": "irony",
+    "lines": [
+     "In 2009, astronauts took COSTAR out and returned it to Earth.",
+     "Today, Hubble's old glasses sit in a museum in Washington."
+    ]
+   }
+  ],
+  "key_words": [
+   "glasses",
+   "1990",
+   "sharper",
+   "blurs",
+   "mirror",
+   "2200",
+   "Titanic",
+   "Pellerin",
+   "1994",
+   "precisely",
+   "reversed",
+   "Endeavour",
+   "COSTAR",
+   "museum"
+  ],
+  "claims": [
+   {
+    "claim": "Hubble was launched on STS-31 in 1990, but its main mirror had been ground incorrectly, resulting in spherical aberration.",
+    "url": "https://en.wikipedia.org/wiki/Hubble_Space_Telescope"
+   },
+   {
+    "claim": "Although the first images appeared to be sharper than those of ground-based telescopes, Hubble failed to achieve a final sharp focus.",
+    "url": "https://en.wikipedia.org/wiki/Hubble_Space_Telescope"
+   },
+   {
+    "claim": "Images of point sources spread out over a radius of more than one arcsecond.",
+    "url": "https://en.wikipedia.org/wiki/Hubble_Space_Telescope"
+   },
+   {
+    "claim": "Analysis of the flawed images revealed that the primary mirror had been polished to the wrong shape.",
+    "url": "https://en.wikipedia.org/wiki/Hubble_Space_Telescope"
+   },
+   {
+    "claim": "The outer perimeter was too flat by about 2200 nanometers.",
+    "url": "https://en.wikipedia.org/wiki/Hubble_Space_Telescope"
+   },
+   {
+    "claim": "This led politicians to question NASA's competence and comedians to make jokes about NASA and the telescope.",
+    "url": "https://en.wikipedia.org/wiki/Hubble_Space_Telescope"
+   },
+   {
+    "claim": "In the 1991 comedy The Naked Gun 2½, in a scene where historical disasters are displayed, Hubble is pictured with the Titanic and the Hindenburg.",
+    "url": "https://en.wikipedia.org/wiki/Hubble_Space_Telescope"
+   },
+   {
+    "claim": "Many feared that Hubble would be abandoned. Dr. Charles Pellerin publicly committed to repairing Hubble by 1994.",
+    "url": "https://en.wikipedia.org/wiki/Hubble_Space_Telescope"
+   },
+   {
+    "claim": "It would have been impossible to replace the mirror in orbit, and too expensive and time-consuming to bring the telescope back to Earth for a refit.",
+    "url": "https://en.wikipedia.org/wiki/Hubble_Space_Telescope"
+   },
+   {
+    "claim": "The mirror had been ground so precisely to the wrong shape that new optical components were designed with exactly the same error but in the opposite sense, effectively acting as spectacles to correct the spherical aberration.",
+    "url": "https://en.wikipedia.org/wiki/Hubble_Space_Telescope"
+   },
+   {
+    "claim": "Service Mission 1 flew aboard Endeavour in December 1993, and the mission involved five long extra-vehicular activity periods.",
+    "url": "https://en.wikipedia.org/wiki/Hubble_Space_Telescope"
+   },
+   {
+    "claim": "The High Speed Photometer was replaced with the COSTAR corrective optics package.",
+    "url": "https://en.wikipedia.org/wiki/Hubble_Space_Telescope"
+   },
+   {
+    "claim": "On January 13, 1994, NASA declared the mission a complete success and showed the first sharper images.",
+    "url": "https://en.wikipedia.org/wiki/Hubble_Space_Telescope"
+   },
+   {
+    "claim": "COSTAR was removed and returned to Earth in 2009 where it is exhibited at the National Air and Space Museum in Washington, D.C.",
+    "url": "https://en.wikipedia.org/wiki/Hubble_Space_Telescope"
+   }
+  ]
+ },
+ "film": {
+  "era": "1990s",
+  "cast": {
+   "astronaut": "a 48 year old American astronaut, lean and wiry, a lined tanned face with pale grey eyes, a shaved bald head, clean shaven, wearing a light blue cotton flight shirt with a white collar and khaki trousers, 1990s",
+   "engineer": "a 33 year old American optics engineer, slim, a round face with dark brown skin, short black braids tied back, small gold hoop earrings, wearing a white hooded cleanroom coverall with the hood down and white cotton gloves, 1990s",
+   "pellerin": "a 47 year old American NASA science director, medium build, a long oval face with light olive skin, short wavy salt-and-pepper hair, a thick dark brown moustache, wearing a light grey suit with a navy striped tie, 1990s",
+   "senator": "a 62 year old American senator, heavy build, a pink square face with jowls, thick swept-back snow white hair, clean shaven, wearing a dark charcoal suit with a bright red tie and a small flag pin, 1990s",
+   "visitor": "a 70 year old museum visitor, a woman with a kind wrinkled face, short silver pixie haircut, red framed glasses, wearing a forest green fleece jacket over a cream turtleneck, today"
+  },
+  "key_words": [
+   "glasses#1",
+   "sharper#1",
+   "blurs#1",
+   "2200#1",
+   "Titanic#1",
+   "Pellerin#1",
+   "precisely#1",
+   "reversed#1",
+   "COSTAR#1",
+   "success#1",
+   "museum#1"
+  ],
+  "music": "curious",
+  "shots": [
+   {
+    "name": "hook",
+    "at": 0,
+    "prompt": "medium shot, an astronaut in a white spacesuit holding a long silver box beside a giant silver space telescope in orbit, blue Earth glowing far below",
+    "check": "Is an astronaut holding a box?",
+    "clip": true,
+    "motion": "he pulls the box gently toward the telescope, slow camera push in"
+   },
+   {
+    "name": "orbit",
+    "at": "orbit#1",
+    "prompt": "wide shot, a white space shuttle flying upside down above the blue curve of Earth, open cargo bay, black space",
+    "check": "Is a space shuttle above Earth?",
+    "clip": true,
+    "motion": "the shuttle drifts slowly over the clouds, slow camera pan left"
+   },
+   {
+    "name": "glint",
+    "at": "glasses#1",
+    "prompt": "close-up of a small curved gold-rimmed mirror gleaming in bright sunlight against black space",
+    "check": "Is there a shiny round mirror?",
+    "move": "push"
+   },
+   {
+    "name": "launch",
+    "at": "1990#1",
+    "prompt": "wide shot, a white space shuttle lifting off on a pillar of orange fire and white smoke, Florida coast, clear morning",
+    "check": "Is a space shuttle launching?",
+    "clip": true,
+    "motion": "flames and smoke billow under it as it rises slightly, slow camera tilt up",
+    "xfade": true
+   },
+   {
+    "name": "release",
+    "at": "Hubble#1",
+    "prompt": "wide shot of a huge silver cylinder telescope floating out of an open shuttle cargo bay above blue Earth",
+    "check": "Is a big silver telescope floating in space?",
+    "move": "pull"
+   },
+   {
+    "name": "first",
+    "at": "first#1",
+    "who": "engineer",
+    "prompt": "medium shot, a young engineer pointing at a sharp image of stars on a big monitor, she is {engineer}, dark control room, blue screen glow",
+    "check": "Is a woman pointing at a screen?",
+    "clip": true,
+    "motion": "she taps the screen and smiles, slow camera push in"
+   },
+   {
+    "name": "ground",
+    "at": "ground#1",
+    "prompt": "low angle, a large ground telescope tilting up inside an open metal dome under a starry desert night sky",
+    "check": "Is there a big telescope in a dome?",
+    "clip": true,
+    "motion": "the telescope slowly tilts upward, slow camera tilt up"
+   },
+   {
+    "name": "squint",
+    "at": "failed#1",
+    "who": "pellerin",
+    "prompt": "close-up, a man squinting hard at a blurry glowing star on a computer screen, he is {pellerin}, dim office, cold screen light",
+    "check": "Is a man squinting at a screen?",
+    "clip": true,
+    "motion": "he leans closer and frowns, slow camera push in"
+   },
+   {
+    "name": "blurs",
+    "at": "stars#1",
+    "prompt": "extreme close-up of fuzzy blurred stars with soft wide glowing halos on a black screen",
+    "check": "Are there blurry glowing stars?",
+    "move": "push"
+   },
+   {
+    "name": "mirror",
+    "at": "mirror#1",
+    "prompt": "wide shot, a huge round silver telescope mirror standing upright in a bright white clean room",
+    "check": "Is there a huge round mirror?",
+    "move": "left"
+   },
+   {
+    "name": "polish",
+    "at": "polished#1",
+    "prompt": "close-up, a large round polishing pad sweeping across the shiny surface of a giant mirror, bright clean room light",
+    "check": "Is a pad polishing a mirror?",
+    "clip": true,
+    "motion": "the pad sweeps slowly across the glass, slow camera pan right"
+   },
+   {
+    "name": "edge",
+    "at": "outer#1",
+    "prompt": "extreme close-up of the curved outer rim of a giant silver mirror catching a thin line of light",
+    "check": "Is there the edge of a silver mirror?",
+    "move": "right"
+   },
+   {
+    "name": "shock",
+    "at": "flat#1",
+    "who": "engineer",
+    "prompt": "close-up, an engineer pressing one hand to her forehead in shock beside a giant mirror, she is {engineer}, white clean room",
+    "check": "Is a woman holding her forehead?",
+    "clip": true,
+    "motion": "she shuts her eyes and shakes her head, slow camera push in",
+    "hit": "flat#1"
+   },
+   {
+    "name": "senator",
+    "at": "Politicians#1",
+    "who": "senator",
+    "prompt": "medium shot, a senator pounding his fist on a long wooden desk in a wood-panelled hearing room, he is {senator}, bright lights",
+    "check": "Is a man pounding a desk?",
+    "clip": true,
+    "motion": "his fist comes down on the desk, slow camera push in",
+    "xfade": true
+   },
+   {
+    "name": "comedian",
+    "at": "Comedians#1",
+    "prompt": "medium shot, a comedian laughing into a microphone on a small club stage, red curtain, warm spotlight",
+    "check": "Is a man holding a microphone?",
+    "clip": true,
+    "motion": "he throws his head back laughing, slow camera pan left"
+   },
+   {
+    "name": "cinema",
+    "at": "film#1",
+    "prompt": "wide shot, a cinema audience laughing in red velvet seats, lit by a flickering projector beam",
+    "check": "Is an audience laughing in a cinema?",
+    "clip": true,
+    "motion": "people rock with laughter, slow camera push in"
+   },
+   {
+    "name": "titanic",
+    "at": "Titanic#1",
+    "prompt": "wide shot of a huge old four-funnel ocean liner sinking bow first into a dark icy sea at night",
+    "check": "Is a big ship sinking?",
+    "clip": true,
+    "motion": "smoke drifts from the funnels as the bow dips, slow camera push in",
+    "hit": "Titanic#1"
+   },
+   {
+    "name": "adrift",
+    "at": "feared#1",
+    "prompt": "wide shot of a lonely silver telescope drifting in dark empty space above the curve of Earth",
+    "check": "Is a telescope floating in space?",
+    "move": "pull"
+   },
+   {
+    "name": "promise",
+    "at": "Pellerin#1",
+    "who": "pellerin",
+    "prompt": "medium shot, a man at a wooden podium raising one hand toward a crowd of reporters, he is {pellerin}, press room, camera flashes",
+    "check": "Is a man at a podium raising a hand?",
+    "clip": true,
+    "motion": "he lifts his hand firmly, slow camera push in",
+    "xfade": true
+   },
+   {
+    "name": "target",
+    "at": "repair#1",
+    "prompt": "wide shot of a giant silver telescope with gold solar panels glinting in sunlight above Earth",
+    "check": "Is there a big silver telescope in space?",
+    "move": "push"
+   },
+   {
+    "name": "spare",
+    "at": "replacing#1",
+    "prompt": "close-up of a giant round mirror lying in a padded wooden crate in a dim warehouse",
+    "check": "Is there a big mirror in a crate?",
+    "move": "push",
+    "hit": "impossible#1"
+   },
+   {
+    "name": "landing",
+    "at": "Bringing#1",
+    "prompt": "wide shot, a space shuttle gliding down toward a long desert runway at dawn",
+    "check": "Is a space shuttle landing?",
+    "move": "left"
+   },
+   {
+    "name": "flawless",
+    "at": "The#8",
+    "who": "engineer",
+    "prompt": "close-up, an engineer shining a flashlight across a flawless silver mirror surface, she is {engineer}, dark clean room",
+    "check": "Is a woman shining a flashlight on a mirror?",
+    "clip": true,
+    "motion": "she sweeps the light slowly across the glass, slow camera push in",
+    "xfade": true
+   },
+   {
+    "name": "smooth",
+    "at": "precisely#1",
+    "prompt": "extreme close-up of a perfectly smooth silver mirror surface reflecting one bright lamp, dark room",
+    "check": "Is there a smooth silver mirror?",
+    "move": "pull"
+   },
+   {
+    "name": "design",
+    "at": "engineers#1",
+    "prompt": "medium shot, engineers in white shirts bending over a big drawing of curved mirrors on a glowing light table, night office",
+    "check": "Are people leaning over a drawing?",
+    "clip": true,
+    "motion": "one engineer traces a curve with a pencil, slow camera pan right"
+   },
+   {
+    "name": "pair",
+    "at": "exactly#1",
+    "prompt": "close-up of two small curved mirrors side by side on black velvet, glinting under a lamp",
+    "check": "Are there two small mirrors?",
+    "move": "push"
+   },
+   {
+    "name": "squint2",
+    "at": "You#1",
+    "prompt": "medium shot, an old man squinting hard across a sunny garden, one hand shading his eyes, warm afternoon light",
+    "check": "Is a man squinting?",
+    "clip": true,
+    "motion": "he narrows his eyes and leans forward, slow camera push in"
+   },
+   {
+    "name": "specs",
+    "at": "glasses#2",
+    "prompt": "medium shot, an old man sliding round glasses onto his nose and blinking, cosy living room, warm lamp light",
+    "check": "Is a man putting on glasses?",
+    "clip": true,
+    "motion": "he settles the glasses and blinks, slow camera push in"
+   },
+   {
+    "name": "eye",
+    "at": "eye#1",
+    "prompt": "extreme close-up of a brown human eye behind a round glasses lens, soft warm light",
+    "check": "Is there an eye behind a lens?",
+    "move": "push"
+   },
+   {
+    "name": "beam",
+    "at": "fix#1",
+    "prompt": "close-up of a beam of white light passing through a glass lens into one sharp bright dot, dark room",
+    "check": "Is light passing through a lens?",
+    "move": "right"
+   },
+   {
+    "name": "pad",
+    "at": "December#1",
+    "prompt": "wide shot, a space shuttle standing on the launch pad at night lit by white floodlights, steam venting",
+    "check": "Is a space shuttle on a launch pad?",
+    "clip": true,
+    "motion": "steam drifts from the rocket, slow camera push in",
+    "xfade": true
+   },
+   {
+    "name": "arm",
+    "at": "Over#1",
+    "prompt": "wide shot, an astronaut in a white spacesuit standing on the end of a long robot arm beside a giant silver telescope, Earth below",
+    "check": "Is an astronaut beside a big telescope?",
+    "clip": true,
+    "motion": "he turns slowly on the arm, slow camera pan left"
+   },
+   {
+    "name": "pullout",
+    "at": "pulled#1",
+    "prompt": "medium shot, two astronauts in white spacesuits sliding a tall white box out of an open telescope bay, black space",
+    "check": "Are astronauts holding a white box?",
+    "clip": true,
+    "motion": "they ease the box outward, slow camera pull back"
+   },
+   {
+    "name": "drift",
+    "at": "instrument#1",
+    "prompt": "close-up, white spacesuit gloves gripping a tall white box against black space, harsh sunlight",
+    "check": "Are gloved hands holding a white box?",
+    "clip": true,
+    "motion": "the gloves tighten on the box, slow camera pull back"
+   },
+   {
+    "name": "fitted",
+    "at": "fitted#1",
+    "prompt": "medium shot, an astronaut in a white spacesuit pushing a long silver box into an open bay of a giant telescope, sunlight",
+    "check": "Is an astronaut pushing a box?",
+    "clip": true,
+    "motion": "he pushes the box slowly inward, slow camera push in"
+   },
+   {
+    "name": "cabin",
+    "at": "package#1",
+    "who": "astronaut",
+    "prompt": "close-up, a bald astronaut floating in a shuttle cabin giving a thumbs up, he is {astronaut}, window with blue Earth behind",
+    "check": "Is a man giving a thumbs up?",
+    "clip": true,
+    "motion": "he grins and raises his thumb, slow camera push in"
+   },
+   {
+    "name": "cheer",
+    "at": "January#1",
+    "who": "pellerin",
+    "prompt": "medium shot, a man raising both fists in joy in a crowded control room, he is {pellerin}, bright monitors behind",
+    "check": "Is a man raising both fists?",
+    "clip": true,
+    "motion": "he pumps his fists in the air, slow camera push in",
+    "xfade": true,
+    "hit": "success#1"
+   },
+   {
+    "name": "galaxy",
+    "at": "showed#2",
+    "prompt": "close-up of a computer monitor showing a crisp spiral galaxy with sharp bright stars, dark room",
+    "check": "Is there a sharp galaxy on a screen?",
+    "move": "push"
+   },
+   {
+    "name": "removal",
+    "at": "2009#1",
+    "prompt": "wide shot, an astronaut in a white spacesuit lifting a long silver box out of a giant telescope, blue Earth below",
+    "check": "Is an astronaut lifting a box?",
+    "clip": true,
+    "motion": "he lifts the box slowly away, slow camera pull back"
+   },
+   {
+    "name": "home",
+    "at": "returned#1",
+    "prompt": "wide shot, a space shuttle touching down on a runway with a white drag parachute open behind it",
+    "check": "Is a space shuttle on a runway?",
+    "clip": true,
+    "motion": "the parachute ripples behind it, slow camera pan left"
+   },
+   {
+    "name": "hall",
+    "at": "Today#1",
+    "prompt": "wide shot of a bright museum hall with high windows and a long silver box on a display stand",
+    "check": "Is there a museum hall?",
+    "move": "push"
+   },
+   {
+    "name": "visitor",
+    "at": "glasses#4",
+    "who": "visitor",
+    "prompt": "medium shot, an old woman leaning in to look at a long silver box on a museum stand, she is {visitor}, soft daylight",
+    "check": "Is a woman looking at a silver box?",
+    "clip": true,
+    "motion": "she leans closer and smiles, slow camera push in"
+   },
+   {
+    "name": "museum",
+    "at": "museum#1",
+    "prompt": "close-up of a long silver box with gold trim resting on a museum stand, soft spotlight",
+    "check": "Is there a silver box on a stand?",
+    "move": "pull"
+   }
+  ]
+ }
+}
