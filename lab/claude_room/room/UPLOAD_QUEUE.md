@@ -20,3 +20,4 @@ Method notes: click the title box once (real click) before the execCommand fill;
 # 1 Dec 07:23 run: nothing added, nothing uploaded (fresh Twitch footage f6-* had no moment that could reach the gate). Queue: dog-L1 held, k03 held.
 # 1 Dec 11:26 run: nothing added, nothing uploaded (no new footage; laptop helper silent 6 days). Queue: dog-L1 held, k03 held.
 # 4 Dec run (fired 16:21 Nairobi): nothing added, nothing uploaded (Studio 403: browser signed in as Precision Execution Labs, no channel; laptop helper silent 9 days). Queue: dog-L1 held, k03 held.
+# 5 Dec run (fired 10:07 UTC): nothing added, nothing uploaded (Studio 403; laptop helper silent 10 days). Queue: dog-L1 held, k03 held.

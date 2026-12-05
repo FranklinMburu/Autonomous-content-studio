@@ -108,3 +108,5 @@ Footage: laptop helper silent since 25 Nov 16:26 UTC (no release asset, clips-jo
 YouTube Studio could not be opened: the built-in browser's only account is Precision Execution Labs ("No channel"); Studio for UCgp716DoAZXqiCdAkghHGVQ is 403 and redirects to channel creation. No sign-in attempted (passwords are Franklin's).
 Public Shorts tab (no stayed-%): no upload since 30 Nov, so nothing to double-post. Grandma/Dom 3.7K; Kai WASH HANDS 2.0K; Kai 67 HOURS 1.7K; Kai girlfriend 1.2K; Kai Lucia cops 1.2K; Kai Niko 1.2K; kai-R3 1.0K; others 2-23 in the first 12.
 Footage: laptop helper silent since 25 Nov 16:22 UTC; streamer Shorts uploaded today all under 1.5K, so no fresh streamer moment worth fetching. Nothing built, so no critic pass.
+## 5 Dec run (5 Dec 08:23 UTC slot, fired 10:07 UTC): nothing uploaded (IntNext not reachable; no footage)
+Studio for UCgp716DoAZXqiCdAkghHGVQ still 403. Public Shorts tab: no upload since 30 Nov; numbers flat (Grandma/Dom 3.7K, WASH HANDS 2.0K, 67 HOURS 1.7K, others 1.2K). Laptop helper silent 10 days. Nothing built, no critic pass.
