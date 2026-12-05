@@ -1,0 +1,107 @@
+{
+ "title": "Why Abel Tasman Named Murderers' Bay",
+ "channel": "Hidden Reasons",
+ "topic": "Why the Dutch navigator Abel Tasman ordered his crew to burn a fire on a small island before landing in New Zealand (Tasman Bay, 1642)",
+ "voice": "af_heart",
+ "speed": 1.15,
+ "pace": {
+  "gap_line": 0.22,
+  "gap_beat": 0.42,
+  "lead_in": 0.08,
+  "tail": 0.7,
+  "trim_tail": 0.06
+ },
+ "beats": [
+  {
+   "feel": "curiosity",
+   "lines": [
+    "Abel Tasman's cannon struck a man holding a white flag.",
+    "His crew had just become the first Europeans to reach New Zealand."
+   ]
+  },
+  {
+   "feel": "sympathy",
+   "lines": [
+    "Tasman's two small ships had crossed the Roaring Forties.",
+    "No earlier expedition had sailed that far east.",
+    "Snow and hail forced the ship's council to turn northeast."
+   ]
+  },
+  {
+   "feel": "dread",
+   "lines": [
+    "On 13 December 1642, the crew sighted New Zealand's north-west coast.",
+    "Māori canoes were in the bay.",
+    "The largest canoe carried a man holding a small white flag.",
+    "The Zeehaen fired. Four of Tasman's men died."
+   ]
+  },
+  {
+   "feel": "recognition",
+   "lines": [
+    "You see, it is like someone planting a flag in your vegetable garden."
+   ]
+  },
+  {
+   "feel": "clarity",
+   "lines": [
+    "Archaeologist Ian Barber suggests the Māori were securing a cultivation field.",
+    "He says the Dutch planned to land on ground the Māori protected with rituals.",
+    "December was the middle of the Māori sweet potato growing season."
+   ]
+  },
+  {
+   "feel": "surprise",
+   "lines": [
+    "Tasman named the area Murderers' Bay.",
+    "That same water is now called Golden Bay."
+   ]
+  },
+  {
+   "feel": "irony",
+   "lines": [
+    "Tasman's own account of those deaths stayed unpublished until 1898."
+   ]
+  }
+ ],
+ "claims": [
+  {
+   "claim": "The Zeehaen fired and hit a man in the largest waka holding a small white flag, and canister shot also hit the side of a waka.",
+   "url": "https://en.wikipedia.org/wiki/Abel_Tasman"
+  },
+  {
+   "claim": "Tasman's crew became the first Europeans to reach New Zealand when they sighted the north-west coast of the South Island on 13 December 1642.",
+   "url": "https://en.wikipedia.org/wiki/Abel_Tasman"
+  },
+  {
+   "claim": "The expedition used two small ships, Heemskerck and Zeehaen; no expedition had sailed that far east before, and snow and hail forced the ship's council to change course to the northeast.",
+   "url": "https://en.wikipedia.org/wiki/Abel_Tasman"
+  },
+  {
+   "claim": "The encounter with Māori left four of Tasman's men dead, and Tasman named the area Murderers' Bay, which is what is now Golden Bay.",
+   "url": "https://en.wikipedia.org/wiki/Abel_Tasman"
+  },
+  {
+   "claim": "Archaeologist Ian Barber suggests local Māori were trying to secure a cultivation field under ritual protection where they believed the Dutch were attempting to land, and December was at the midpoint of the sweet potato growing season.",
+   "url": "https://en.wikipedia.org/wiki/Abel_Tasman"
+  },
+  {
+   "claim": "Tasman's detailed journal was not published until 1898.",
+   "url": "https://en.wikipedia.org/wiki/Abel_Tasman"
+  }
+ ],
+ "key_words": [
+  "Abel",
+  "Tasman",
+  "cannon",
+  "flag",
+  "Māori",
+  "Zeehaen",
+  "canoe",
+  "cultivation",
+  "field",
+  "Murderers'",
+  "Bay",
+  "Golden"
+ ]
+}
