@@ -28,6 +28,30 @@ def peaks(score, k, gap=45):
     return sorted(out)
 
 
+POOL_MODE = "whole"   # 5 Dec 2026 (Clipping Lab): "activity" shares the fused picks across 30-min blocks (see --pool-arms)
+BLOCK_S = 1800
+
+
+def activity_peaks(score, k, block=BLOCK_S, gap=45):
+    """5 Dec 2026: the same k picks, shared across 30-min blocks by how much happens in each block (sum of the positive
+    fused score), at least 1 per block, largest remainder. A long stream's whole-stream top k bunches on its loudest
+    stretch (intro, cutscenes) and leaves busy stretches elsewhere with nothing for the judge to watch."""
+    n = len(score)
+    nb = max(1, int(np.ceil(n / block)))
+    w = np.array([np.clip(score[b * block:(b + 1) * block], 0, None).sum() for b in range(nb)], float)
+    base = np.ones(nb, int) if k >= nb else np.zeros(nb, int)
+    rest = k - base.sum()
+    share = w / w.sum() * rest if w.sum() > 0 else np.full(nb, rest / nb)
+    alloc = base + np.floor(share).astype(int)
+    for b in np.argsort(-(share - np.floor(share)))[:k - alloc.sum()]:
+        alloc[b] += 1
+    out = []
+    for b in range(nb):
+        if alloc[b]:
+            out += [b * block + i for i in peaks(score[b * block:(b + 1) * block], int(alloc[b]), gap)]
+    return sorted(out)
+
+
 def zz(x):
     return S.z(np.asarray(x, float))
 
@@ -55,6 +79,8 @@ def main():
     ap.add_argument("--eyes", help="AI eyes moments (lab/clips/ai_pass.py eyes)")
     ap.add_argument("--judged", help="AI judge scores (lab/clips/ai_pass.py judge); adds the final finder")
     ap.add_argument("--cands-out", help="write the candidates for the AI judge here (ALL top 40 + strong eyes moments)")
+    ap.add_argument("--pool-arms", action="store_true", help="5 Dec: measure the judge's candidate pool side by side "
+                    "(today's whole-stream picks, activity-weighted blocks, an evenly spaced grid of the same size)")
     ap.add_argument("--cands", help="23 Nov: the candidates the judge was given; the ones it did not answer keep a place "
                                     "(scored at a percentile of the answered scores) instead of vanishing")
     a = ap.parse_args()
@@ -102,18 +128,23 @@ def main():
         fire.append(np.convolve(hit, np.ones(9), "same") > 0)       # fired within +-4 s
     together = np.sum(fire, axis=0) if fire else np.zeros(n)
     fams["ALL + AGREEMENT BONUS"] = fams["ALL TOGETHER"] + 1.5 * (together >= 2) + 1.5 * (together >= 3)
-    if a.cands_out:
+    def make_pool(mode=POOL_MODE):
         # signals are for RECALL, the judge for PRECISION: the judge sees what ANY signal flags, not only the fused top
-        pool = list(peaks(fams["ALL TOGETHER"], 30)) + list(peaks(fams["ALL + AGREEMENT BONUS"], 20))
+        if mode == "activity":
+            pool = activity_peaks(fams["ALL TOGETHER"], 30) + activity_peaks(fams["ALL + AGREEMENT BONUS"], 20)
+        else:
+            pool = list(peaks(fams["ALL TOGETHER"], 30)) + list(peaks(fams["ALL + AGREEMENT BONUS"], 20))
         for name, sc in fams.items():
             if not name.startswith("ALL"):
                 pool += peaks(sc, 12)
         pool += [int(m["t"]) for m in sorted(eyes, key=lambda m: -m["score"]) if m["score"] >= 7][:40]
-        cands = []
+        out = []
         for t in pool:                      # first come first kept (fused, then each family, then eyes), 30 s apart
-            if all(abs(t - c) > 30 for c in cands):
-                cands.append(t)
-        cands = sorted(cands)
+            if all(abs(t - c) > 30 for c in out):
+                out.append(t)
+        return sorted(out)
+    if a.cands_out:
+        cands = make_pool()
         Path(a.cands_out).write_text(json.dumps([{"t": t} for t in cands]))
         print(f"candidates for the AI judge: {len(cands)}")
     judged = json.loads(Path(a.judged).read_text())["judged"] if a.judged and Path(a.judged).exists() else []
@@ -218,6 +249,50 @@ def main():
             inwin = [(i + 1, sc, t) for i, (sc, t) in enumerate(order) if k["offset"] - 120 <= t <= k["offset"] + (k.get("duration") or 30) + 60]
             r = f"rank {inwin[0][0]} of {len(order)}, score {inwin[0][1]}" if inwin else "never reached the judge"
             print(f"  {k['views']:>7,}  {k['title'][:45]:45s} {r}")
+    if a.pool_arms:
+        def score(hits):
+            return f"{len(hits):>2}/{len(key)} {sum(k['views'] for k in hits) / max(1, total_views):>4.0%}"
+
+        def near(pool, k, m):
+            return any(k["offset"] - m <= t <= k["offset"] + (k.get("duration") or 30) + m for t in pool)
+        print("\n================ POOL ARMS (5 Dec; same saved signals, zero AI calls) ================")
+        print("watch = a candidate within 75 s of the fan clip (the judge watches t +- 75 s); close = within 30 s")
+        pools = {"whole stream (today)": make_pool("whole"), "activity blocks": make_pool("activity")}
+        for nm in list(pools):
+            m = len(pools[nm])
+            pools[f"even grid, {m} (vs {nm.split(' (')[0]})"] = [int((i + 0.5) * n / m) for i in range(m)]
+        for nm, pool in pools.items():
+            print(f"  POOL  {nm:38s} {len(pool):>3} candidates ({len(pool) / (n / 3600):.0f}/h); "
+                  f"watch {score([k for k in key if near(pool, k, 75)])}; close {score([k for k in key if near(pool, k, 30)])}")
+        if judged:
+            # saved answers, keyed by the candidate second they were given; an arm only gets the answers to candidates it
+            # would have sent, and its other candidates get the p25 fill (as in production). The text-only global rank
+            # inside the saved answers was made for today's pool: a new pool would change its input (not simulated).
+            ans = []
+            for m in judged:
+                try:
+                    tc = int(float(m.get("t_cand", m["t"])))
+                    ans.append((tc, int(float(m["t"])), float(m["score"])))
+                except (TypeError, ValueError, KeyError):
+                    pass
+            fill = float(np.percentile([v for _, _, v in ans], 25)) if ans else 0
+            allz = fams["ALL TOGETHER"]
+            for nm in ("whole stream (today)", "activity blocks"):
+                pool = pools[nm]
+                jc = np.full(n, -1e9)
+                used = 0
+                for tc, t, v in ans:
+                    if any(abs(tc - c) <= 1 for c in pool) and 0 <= t < n:
+                        jc[t] = max(jc[t], v * 10 + float(allz[t])); used += 1
+                lost = [c for c in pool if all(abs(c - tc) > 1 for tc, _, _ in ans)]
+                for c in lost:
+                    if 0 <= c < n and jc[c] < -1e8:
+                        jc[c] = fill * 10 + float(allz[c])
+                line = []
+                for kk in (10, 20, 30, 60):
+                    pk = peaks(jc, kk)
+                    line.append(f"top {kk}: strict {score([k for k in key if near(pk, k, 10)])} lenient {score([k for k in key if found(pk, k)])}")
+                print(f"  JUDGE {nm:22s} ({used} saved answers, {len(lost)} filled p25) " + "  ;  ".join(line))
     print(f"\nPer fan clip (found by {best}?):")
     for k in sorted(key, key=lambda k: -k["views"]):
         print(f"  {'YES' if found(allpk, k) else 'no '}  {k['views']:>7,} views  @{k['offset']//60:>3d}:{k['offset']%60:02d}  {k['title'][:60]}")
