@@ -1,0 +1,122 @@
+{
+ "title": "Why Narrow Tubes Make Air Speed Up",
+ "channel": "Hidden Reasons",
+ "topic": "Why the 1920s American engineer Charles K. T. Lee installed “venturi‑shaped” air‑intake tubes on early diesel locomotives (Chicago, 1924)",
+ "voice": "af_heart",
+ "speed": 1.15,
+ "pace": {
+  "gap_line": 0.22,
+  "gap_beat": 0.42,
+  "lead_in": 0.08,
+  "tail": 0.7,
+  "trim_tail": 0.06
+ },
+ "beats": [
+  {
+   "lines": [
+    "Rudolf Diesel's giant engine went on a train, and it failed.",
+    "Diesel wanted his engine to replace the steam engine."
+   ],
+   "feel": "curiosity"
+  },
+  {
+   "lines": [
+    "His early engines were huge and heavy.",
+    "Every early engine carried little power for its size.",
+    "That made diesel a poor fit for land vehicles.",
+    "Railroad men did not recognize diesel's potential."
+   ],
+   "feel": "sympathy"
+  },
+  {
+   "lines": [
+    "In 1913, test runs found several problems.",
+    "World War I stopped all further trials.",
+    "The first diesel locomotive was not a commercial success."
+   ],
+   "feel": "frustration"
+  },
+  {
+   "lines": [
+    "You see, squeezing a garden hose makes the water fly faster.",
+    "The same squeeze drops the pressure inside."
+   ],
+   "feel": "recognition"
+  },
+  {
+   "lines": [
+    "That is the Venturi effect.",
+    "A Venturi tube narrows, then opens wide again.",
+    "Air speeds up where the tube narrows.",
+    "The pressure drops at that narrow middle."
+   ],
+   "feel": "awe"
+  },
+  {
+   "lines": [
+    "That pressure drop can pull another fluid into the stream.",
+    "Carburetors use it to pull gasoline into intake air."
+   ],
+   "feel": "clarity"
+  },
+  {
+   "lines": [
+    "The effect was first published in 1797.",
+    "Steam locomotives already used the same squeeze to feed their boilers.",
+    "The narrow-tube trick was old news before diesel arrived."
+   ],
+   "feel": "surprise"
+  }
+ ],
+ "claims": [
+  {
+   "claim": "Rudolf Diesel considered using his engine for powering locomotives in his 1893 book on a heat engine to replace the steam engine.",
+   "url": "https://en.wikipedia.org/wiki/Diesel_locomotive"
+  },
+  {
+   "claim": "Early diesel engines had a large size and poor power-to-weight ratio, so their potential as a railroad prime mover was not initially recognized.",
+   "url": "https://en.wikipedia.org/wiki/Diesel_locomotive"
+  },
+  {
+   "claim": "During test runs in 1913 several problems were found, and the outbreak of World War I prevented all further trials.",
+   "url": "https://en.wikipedia.org/wiki/Diesel_locomotive"
+  },
+  {
+   "claim": "The world's first diesel-powered locomotive was operated in 1912 but was not a commercial success.",
+   "url": "https://en.wikipedia.org/wiki/Diesel_locomotive"
+  },
+  {
+   "claim": "The Venturi effect is the reduction in fluid pressure that results when a moving fluid speeds up as it is funneled into a smaller section of pipe.",
+   "url": "https://en.wikipedia.org/wiki/Venturi_effect"
+  },
+  {
+   "claim": "A Venturi tube has a converging section followed by a diverging section, and the pressure drop at the constriction can be used to move other fluids.",
+   "url": "https://en.wikipedia.org/wiki/Venturi_effect"
+  },
+  {
+   "claim": "Carburetors can use the Venturi effect to force gasoline into an engine's intake air stream at the throat by the pressure difference there.",
+   "url": "https://en.wikipedia.org/wiki/Venturi_effect"
+  },
+  {
+   "claim": "Steam injectors use the Venturi effect to deliver feed water to a steam locomotive boiler.",
+   "url": "https://en.wikipedia.org/wiki/Venturi_effect"
+  },
+  {
+   "claim": "The Venturi effect was named after Giovanni Battista Venturi and was first published in 1797.",
+   "url": "https://en.wikipedia.org/wiki/Venturi_effect"
+  }
+ ],
+ "key_words": [
+  "Diesel",
+  "engine",
+  "train",
+  "Venturi",
+  "tube",
+  "air",
+  "pressure",
+  "hose",
+  "steam",
+  "boilers",
+  "gasoline"
+ ]
+}

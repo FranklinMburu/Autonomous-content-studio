@@ -1,0 +1,295 @@
+{
+ "era": "1910s",
+ "cast": {
+  "diesel": "a 54 year old German engineer, sturdy build, round pale face, neat greying moustache, short greying hair, wearing round wire spectacles and a dark charcoal three-piece suit with a white shirt and dark tie, 1910s",
+  "railroadman": "a 48 year old railroad executive, portly build, broad ruddy face, bushy dark sideburns, wearing a black bowler hat and a navy blue wool frock coat over a striped waistcoat, 1910s",
+  "venturi": "a 50 year old Italian physicist, slender build, long pale face, clean shaven, dark brown hair in a low ponytail, wearing a deep green tailcoat over a cream silk waistcoat and lace cravat, 1790s",
+  "mechanic": "a 30 year old mechanic, wiry build, grease smudge on cheek, short messy brown hair under a cloth cap, wearing dark denim overalls over a grey work shirt with rolled sleeves, 1910s"
+ },
+ "music": "curious",
+ "key_words": [
+  "train#1",
+  "failed#1",
+  "power#1",
+  "problems#1",
+  "squeeze#1",
+  "Venturi#1",
+  "gasoline#1",
+  "1797#1"
+ ],
+ "shots": [
+  {
+   "name": "diesel_engine",
+   "at": 0,
+   "who": "diesel",
+   "clip": true,
+   "prompt": "medium shot, an engineer touching a giant iron diesel engine block with big pipes, he is {diesel}, inside a dusty factory workshop, warm daylight",
+   "motion": "he rests his hand on the metal engine, slow camera push in",
+   "check": "Is a man touching an engine?"
+  },
+  {
+   "name": "train_depot",
+   "at": "train#1",
+   "move": "push",
+   "prompt": "wide shot, a dark early diesel locomotive standing on steel rails near a stone train station, grey overcast sky, 1910s",
+   "check": "Is there a locomotive on rails?"
+  },
+  {
+   "name": "engine_failure",
+   "at": "failed#1",
+   "hit": "failed#1",
+   "clip": true,
+   "prompt": "close-up, dark grey smoke pouring from a cracked iron valve on a metal engine frame, heavy soot, dim workshop light",
+   "motion": "grey smoke pours rapidly from the cracked valve, slow camera push in",
+   "check": "Is dark smoke coming from a valve?"
+  },
+  {
+   "name": "steam_rival",
+   "at": "steam#1",
+   "who": "diesel",
+   "clip": true,
+   "prompt": "medium shot, a man in a charcoal suit watching a massive black steam train puffing white clouds, he is {diesel}, outdoor rail yard, afternoon sun",
+   "motion": "he turns his head slowly to watch the steam train, slow camera push in",
+   "check": "Is a man looking at a steam train?"
+  },
+  {
+   "name": "flywheel_wipe",
+   "at": "His#2",
+   "who": "mechanic",
+   "clip": true,
+   "prompt": "medium shot, a mechanic in denim overalls wiping dark grease from a massive cast-iron engine flywheel, he is {mechanic}, dusty brick workshop, warm oil lamp light",
+   "motion": "he wipes the heavy iron wheel slowly, steam rises, slow camera push in",
+   "check": "Is a man wiping an engine flywheel?"
+  },
+  {
+   "name": "crane_lifting",
+   "at": "heavy#1",
+   "clip": true,
+   "prompt": "medium shot, heavy steel chains taut while lifting a massive dark iron engine block over thick wooden beams in a factory, dusty daylight",
+   "motion": "the heavy steel chains strain under tension, slow camera push in",
+   "check": "Are steel chains lifting an iron engine block?"
+  },
+  {
+   "name": "pressure_gauge",
+   "at": "carried#1",
+   "move": "push",
+   "prompt": "close-up of a small brass pressure gauge with a needle resting near zero mounted on a massive dark iron engine wall, warm factory light",
+   "check": "Is there a brass pressure gauge on an iron wall?"
+  },
+  {
+   "name": "steam_locomotive",
+   "at": "poor#1",
+   "clip": true,
+   "prompt": "wide shot, a black steam locomotive pulling passenger cars along steel tracks through a countryside, white steam puffing from the stack, bright daylight",
+   "motion": "the locomotive rolls forward along the tracks with steam blowing, slow camera pan right",
+   "check": "Is a steam locomotive moving on tracks?"
+  },
+  {
+   "name": "railroad_executive",
+   "at": "Railroad#1",
+   "who": "railroadman",
+   "clip": true,
+   "xfade": true,
+   "prompt": "medium shot, a portly railroad executive standing over a wooden desk shaking his head while looking at engine blueprints, he is {railroadman}, bright office window light",
+   "motion": "he shakes his head dismissively and taps the desk, slow camera push in",
+   "check": "Is a man shaking his head at blueprints?"
+  },
+  {
+   "name": "diesel_thoughtful",
+   "at": "diesel's#2",
+   "who": "diesel",
+   "clip": true,
+   "prompt": "medium close-up, a man with round spectacles looking down thoughtfully with arms folded beside a drafting table, he is {diesel}, quiet study room, soft morning light",
+   "motion": "he lowers his head slightly in thought, slow camera push in",
+   "hit": "potential#1",
+   "check": "Is a man in spectacles standing thoughtfully?"
+  },
+  {
+   "name": "test_run",
+   "at": "In#1",
+   "who": "mechanic",
+   "clip": true,
+   "prompt": "medium close-up, a young mechanic pointing a brass wrench at a leaking pipe on an engine frame, he is {mechanic}, 1913 railway workshop, dim lantern light",
+   "motion": "he points with his wrench as steam puffs from the pipe, slow camera push in",
+   "check": "Is a man pointing a wrench at a pipe?"
+  },
+  {
+   "name": "engine_defect",
+   "at": "problems#1",
+   "hit": "problems#1",
+   "clip": true,
+   "prompt": "close-up of dark grey smoke pouring out of a cracked iron engine valve, golden oil dripping, 1910s train workshop, harsh side light",
+   "motion": "dark smoke pours continuously from the cracked valve, slow camera push in",
+   "check": "Is smoke pouring from an engine valve?"
+  },
+  {
+   "name": "war_halt",
+   "at": "World#1",
+   "xfade": true,
+   "clip": true,
+   "prompt": "medium shot, two 1910s soldiers in thick wool greatcoats pushing a heavy iron depot gate shut, rain-soaked cobblestones, gloomy daylight",
+   "motion": "they push the heavy iron gate shut in the rain, slow camera move left",
+   "check": "Are soldiers pushing an iron gate shut?"
+  },
+  {
+   "name": "locomotive_abandoned",
+   "at": "The#2",
+   "move": "push",
+   "prompt": "wide shot of an early 1913 diesel locomotive sitting still inside a dusty dark train shed, hazy sunlight streaming through high windows",
+   "check": "Is there a locomotive inside a dark shed?"
+  },
+  {
+   "name": "rejection",
+   "at": "commercial#1",
+   "who": "railroadman",
+   "clip": true,
+   "prompt": "medium shot, a portly executive pushing a stack of paper plans across a wooden desk, frowning, he is {railroadman}, dark wood office, 1910s",
+   "motion": "he pushes the paper plans away and shakes his head, slow camera push in",
+   "check": "Is a man pushing papers across a desk?"
+  },
+  {
+   "name": "hose_squeeze",
+   "at": "You#1",
+   "xfade": true,
+   "clip": true,
+   "prompt": "close-up, a hand squeezing a green rubber garden hose so a strong spray of water bursts from the nozzle, sunny garden lawn, bright daylight",
+   "motion": "the hand squeezes the hose tighter and the spray widens, slow camera push in",
+   "check": "Is a hand squeezing a garden hose?"
+  },
+  {
+   "name": "water_jet",
+   "at": "fly#1",
+   "clip": true,
+   "prompt": "extreme close-up, a narrow fast jet of water shooting out of a brass hose nozzle and splashing into a dented metal bucket, bright daylight",
+   "motion": "the water jet pulses and splashes harder, slow camera push in",
+   "check": "Is water shooting out of a hose?"
+  },
+  {
+   "name": "pressure_gauge_17",
+   "at": "inside#1",
+   "who": "mechanic",
+   "clip": true,
+   "prompt": "medium close-up, a mechanic pointing at a round brass pressure gauge with a low needle beside a garden hose on a wooden workbench, he is {mechanic}, 1910s machine shop, cool daylight",
+   "motion": "he taps the gauge face and the needle stays low, slow camera push in",
+   "check": "Is a man pointing at a pressure gauge?"
+  },
+  {
+   "name": "effect",
+   "at": "That#2",
+   "who": "venturi",
+   "xfade": true,
+   "clip": true,
+   "prompt": "medium shot, a scientist pointing at a clear glass tube with a narrow neck on a wooden desk, he is {venturi}, 1790s laboratory, warm candlelight",
+   "motion": "he points firmly at the narrow tube, candlelight flickers, slow camera push in",
+   "check": "Is a man pointing at a glass tube?"
+  },
+  {
+   "name": "narrows",
+   "at": "A#5",
+   "move": "push",
+   "prompt": "close-up of a clear glass tube shaped wide at the ends and pinched narrow in the center, dark polished wood table, warm light",
+   "check": "Is there a glass tube with a narrow middle?"
+  },
+  {
+   "name": "opens",
+   "at": "opens#1",
+   "move": "right",
+   "prompt": "close-up of a clear glass tube widening outward from a narrow neck, resting on a dark wooden table, warm light",
+   "check": "Is there a glass tube?"
+  },
+  {
+   "name": "airflow",
+   "at": "Air#1",
+   "clip": true,
+   "prompt": "close-up of white mist streaming fast through the narrow pinched section of a glass tube, dark background, soft side light",
+   "motion": "white mist streams rapidly through the narrow pipe section, slow camera push in",
+   "check": "Is mist streaming through a glass tube?"
+  },
+  {
+   "name": "pressure",
+   "at": "The#8",
+   "hit": "drops#2",
+   "clip": true,
+   "prompt": "extreme close-up of colored liquid level dropping inside a thin vertical glass indicator tube, laboratory workbench, warm light",
+   "motion": "the liquid level inside the vertical tube drops steadily downward, slow camera push in",
+   "check": "Is liquid level dropping in a glass tube?"
+  },
+  {
+   "name": "drop_pulls",
+   "at": "That#4",
+   "xfade": true,
+   "clip": true,
+   "prompt": "close-up, a hand steadying a long glass Venturi tube with a narrow middle while a thin amber liquid climbs a slender side tube into the throat, 1910s engineering workshop, warm lamp light",
+   "motion": "the amber liquid climbs into the narrow middle, slow camera push in",
+   "check": "Is there a glass tube with a narrow middle?"
+  },
+  {
+   "name": "carburetor",
+   "at": "Carburetors#1",
+   "who": "mechanic",
+   "clip": true,
+   "prompt": "medium close-up, a fine mist of gasoline spraying from a brass carburetor into a wide intake pipe on an exposed 1910s engine, a mechanic in dark denim overalls crouching beside it, workshop daylight",
+   "motion": "the fine mist pulses from the carburetor, slow camera push in",
+   "check": "Is a fine mist spraying from a carburetor?"
+  },
+  {
+   "name": "gasoline_pulled",
+   "at": "pull#2",
+   "move": "push",
+   "prompt": "extreme close-up of a thin amber thread of gasoline drawn from a small brass jet into rushing air inside a dark intake pipe, cool workshop daylight",
+   "check": "Is a thin stream of gasoline coming from a jet?",
+   "hit": "pull#2"
+  },
+  {
+   "name": "published",
+   "at": "The#10",
+   "who": "venturi",
+   "clip": true,
+   "prompt": "medium close-up, an Italian physicist turning the page of a bound book at a wooden desk, he is {venturi}, warm candle light, 1790s study",
+   "motion": "he turns the page of the book carefully, candle light flickers, slow camera push in",
+   "check": "Is a man turning the page of a book?",
+   "xfade": true
+  },
+  {
+   "name": "diagram",
+   "at": "1797#1",
+   "prompt": "close-up of an old paper page showing an ink drawing of a narrow glass tube with water flowing through it, 1790s desk, candle light",
+   "check": "Is there a drawing of a tube on paper?",
+   "move": "push"
+  },
+  {
+   "name": "locomotive",
+   "at": "Steam#2",
+   "prompt": "wide shot of a huge black steam locomotive puffing white steam at a stone station platform, 1910s afternoon light",
+   "check": "Is there a black steam locomotive?",
+   "move": "right",
+   "xfade": true
+  },
+  {
+   "name": "injector",
+   "at": "boilers#1",
+   "who": "mechanic",
+   "clip": true,
+   "prompt": "medium close-up, a mechanic turning a brass valve wheel on a gleaming brass steam injector pipe, he is {mechanic}, soot-dusted engine cab, warm firebox glow",
+   "motion": "he turns the brass valve wheel slowly, steam wisps drift, slow camera push in",
+   "check": "Is a man turning a valve wheel?"
+  },
+  {
+   "name": "oldnews",
+   "at": "The#12",
+   "prompt": "close-up of an old yellowed technical journal lying open on a wooden workbench next to a brass Venturi tube model, 1910s workshop, soft window light",
+   "check": "Is there an open book next to a brass tube?",
+   "move": "push",
+   "hit": "old#1"
+  },
+  {
+   "name": "diesel",
+   "at": "diesel#4",
+   "who": "diesel",
+   "clip": true,
+   "prompt": "medium shot, a well-dressed German engineer leaning against a large metal engine casing, resting one hand on it, he is {diesel}, 1910s workshop, soft sunlight",
+   "motion": "he adjusts his wire spectacles and looks thoughtful, slow camera push in",
+   "check": "Is a man in a suit leaning against an engine?"
+  }
+ ]
+}
