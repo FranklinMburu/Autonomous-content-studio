@@ -110,3 +110,5 @@ Public Shorts tab (no stayed-%): no upload since 30 Nov, so nothing to double-po
 Footage: laptop helper silent since 25 Nov 16:22 UTC; streamer Shorts uploaded today all under 1.5K, so no fresh streamer moment worth fetching. Nothing built, so no critic pass.
 ## 5 Dec run (5 Dec 08:23 UTC slot, fired 10:07 UTC): nothing uploaded (IntNext not reachable; no footage)
 Studio for UCgp716DoAZXqiCdAkghHGVQ still 403. Public Shorts tab: no upload since 30 Nov; numbers flat (Grandma/Dom 3.7K, WASH HANDS 2.0K, 67 HOURS 1.7K, others 1.2K). Laptop helper silent 10 days. Nothing built, no critic pass.
+## 6 Dec run (5 Dec 20:23 UTC slot, fired 07:06 UTC): nothing uploaded (IntNext not reachable; no footage)
+Studio for UCgp716DoAZXqiCdAkghHGVQ still 403. Public Shorts tab: no upload since 30 Nov; Grandma/Dom 3.7K, WASH HANDS 2.0K, 67 HOURS 1.8K, others flat. Laptop helper silent 11 days. Nothing built, no critic pass.
