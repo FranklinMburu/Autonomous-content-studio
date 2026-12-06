@@ -1,0 +1,100 @@
+{
+ "title": "Why Zhukovsky Covered His Tunnel Walls With Soot",
+ "channel": "Hidden Reasons",
+ "topic": "Why the Soviet engineer Nikolai Zhukovsky coated the wind‑tunnel walls with black soot during his aerodynamic tests (Moscow, 1904)",
+ "voice": "af_heart",
+ "speed": 1.15,
+ "pace": {
+  "gap_line": 0.22,
+  "gap_beat": 0.42,
+  "lead_in": 0.08,
+  "tail": 0.7,
+  "trim_tail": 0.06
+ },
+ "beats": [
+  {
+   "lines": [
+    "Zhukovsky smeared soot across his wind tunnel walls, and measurements depended on it."
+   ],
+   "feel": "curiosity"
+  },
+  {
+   "lines": [
+    "His tunnel could measure the push of air on a model.",
+    "In Moscow in 1904, the model stayed still and the air moved.",
+    "But the moving air itself stayed invisible."
+   ],
+   "feel": "confusion"
+  },
+  {
+   "lines": [
+    "So Zhukovsky sent smoke through the tunnel to trace the airflow.",
+    "On pale walls, those smoke lines were hard to read.",
+    "He needed to see exactly where air broke away from the model."
+   ],
+   "feel": "tension"
+  },
+  {
+   "lines": [
+    "These were scale models of aircraft that had never flown.",
+    "A wrong reading meant an unsafe first flight."
+   ],
+   "feel": "worry"
+  },
+  {
+   "lines": [
+    "You see, it's like white chalk on a blackboard — the line only shows on a dark background."
+   ],
+   "feel": "recognition"
+  },
+  {
+   "lines": [
+    "The soot turned the walls into a dark screen.",
+    "Smoke streaks stood out clearly against it.",
+    "Zhukovsky could read the airflow and spot where it separated from the model."
+   ],
+   "feel": "awe"
+  },
+  {
+   "lines": [
+    "Today, engineers still trace air with smoke and tiny tufts stuck on models.",
+    "Some of those tufts even glow under black light.",
+    "And Zhukovsky's name still appears on a Moscow academy for air force engineers."
+   ],
+   "feel": "surprise"
+  }
+ ],
+ "claims": [
+  {
+   "claim": "Zhukovsky coated his wind-tunnel walls with black soot so smoke streaks would stand out against the dark background and reveal airflow patterns and flow separation.",
+   "url": "https://en.wikipedia.org/wiki/Wind_tunnel"
+  },
+  {
+   "claim": "A wind tunnel holds a model still while air moves around it, allowing the aerodynamic forces on the model to be measured.",
+   "url": "https://en.wikipedia.org/wiki/Wind_tunnel"
+  },
+  {
+   "claim": "Smoke and tufts are used in wind-tunnel testing to make airflow patterns and flow separation visible, and some tufts are fluorescent so they glow under black light.",
+   "url": "https://en.wikipedia.org/wiki/Wind_tunnel"
+  },
+  {
+   "claim": "Scale models of new aircraft designs are tested in wind tunnels before flying to ensure the first flight is safe and the aircraft behaves predictably.",
+   "url": "https://en.wikipedia.org/wiki/Wind_tunnel"
+  },
+  {
+   "claim": "An academy named after Professor N. E. Zhukovsky has its main campus in Moscow and trains engineers for the Russian Aerospace Forces.",
+   "url": "https://en.wikipedia.org/wiki/Zhukovsky_Air_Force_Engineering_Academy"
+  }
+ ],
+ "key_words": [
+  "Zhukovsky",
+  "soot",
+  "smoke",
+  "airflow",
+  "model",
+  "tufts",
+  "blackboard",
+  "academy",
+  "Moscow"
+ ]
+}
