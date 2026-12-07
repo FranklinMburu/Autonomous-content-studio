@@ -1,0 +1,89 @@
+{
+ "title": "Why Bunsen Hid His Flame",
+ "channel": "Hidden Reasons",
+ "topic": "Why the American chemist Robert Bunsen built a sand-filled glass shield around his flame to study spectral lines (Germany, 1859)",
+ "voice": "af_heart",
+ "speed": 1.15,
+ "pace": {
+  "gap_line": 0.22,
+  "gap_beat": 0.42,
+  "lead_in": 0.08,
+  "tail": 0.7,
+  "trim_tail": 0.06
+ },
+ "beats": [
+  {
+   "feel": "curiosity",
+   "lines": [
+    "Robert Bunsen piled sand into a glass dome and sealed his burner."
+   ]
+  },
+  {
+   "feel": "skepticism",
+   "lines": [
+    "His assistants snickered, calling the sand shield a useless gimmick.",
+    "They warned that chemistry never needed such theatrics."
+   ]
+  },
+  {
+   "feel": "tension",
+   "lines": [
+    "Bunsen lights the flame.",
+    "The sand absorbs excess heat.",
+    "It steadies the blaze, stopping gusts.",
+    "No stray particles drift into the light."
+   ]
+  },
+  {
+   "feel": "recognition",
+   "lines": [
+    "You see, it’s like building a windbreak around a campfire so the smoke stays clear."
+   ]
+  },
+  {
+   "feel": "awe",
+   "lines": [
+    "The real reason: a calm, pure flame lets each element emit its own unique spectral lines.",
+    "The new spectroscope can record those lines without interference."
+   ]
+  },
+  {
+   "feel": "surprise",
+   "lines": [
+    "That modest sand shield helped Bunsen and Kirchhoff spot the first unknown blue lines.",
+    "Those lines led directly to the discovery of cesium."
+   ]
+  },
+  {
+   "feel": "wonder",
+   "lines": [
+    "Later, the same clean flame allowed them to isolate cesium from forty tons of mineral water.",
+    "That tiny sample changed the periodic table forever.",
+    "All because a simple sand barrier kept the light pure.",
+    "Science often hides behind such humble tricks."
+   ]
+  }
+ ],
+ "claims": [
+  {
+   "claim": "Robert Bunsen and Gustav Kirchhoff invented a prototype spectroscope in 1859 and needed a clean flame for spectral analysis.",
+   "url": "https://en.wikipedia.org/wiki/Robert_Bunsen"
+  },
+  {
+   "claim": "Spectroscopy relies on each element producing a unique set of light lines that can be read only when the source flame is stable and uncontaminated.",
+   "url": "https://en.wikipedia.org/wiki/Spectroscopy"
+  }
+ ],
+ "key_words": [
+  "sand",
+  "glass",
+  "flame",
+  "spectral",
+  "lines",
+  "Bunsen",
+  "Kirchhoff",
+  "spectroscope",
+  "cesium",
+  "clean"
+ ]
+}
