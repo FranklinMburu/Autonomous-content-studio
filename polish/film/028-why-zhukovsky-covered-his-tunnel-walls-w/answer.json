@@ -1,0 +1,464 @@
+{
+ "script": {
+  "title": "Why Wenham Held the Wing Still",
+  "beats": [
+   {
+    "feel": "curiosity",
+    "lines": [
+     "A man held a wing still and made the air move around it."
+    ]
+   },
+   {
+    "feel": "confusion",
+    "lines": [
+     "Before him, inventors tested wings the other way round.",
+     "Benjamin Robins invented a whirling arm to measure drag.",
+     "George Cayley's whirling arm was 5 feet long."
+    ]
+   },
+   {
+    "feel": "frustration",
+    "lines": [
+     "But a whirling arm gave no reliable flow of air.",
+     "The wing kept moving through its own wake, the air it had just stirred.",
+     "Studying the airflow was difficult."
+    ]
+   },
+   {
+    "feel": "determination",
+    "lines": [
+     "In 1871, Francis Herbert Wenham invented the first enclosed wind tunnel."
+    ]
+   },
+   {
+    "feel": "recognition",
+    "lines": [
+     "You see, it's like standing in front of a fan. You stay still, and the wind comes to you."
+    ]
+   },
+   {
+    "feel": "wonder",
+    "lines": [
+     "The tunnel reversed the usual situation.",
+     "The wing was held still, and the air moved around it.",
+     "Now Wenham could study the wing in action, and measure the forces on it."
+    ]
+   },
+   {
+    "feel": "triumph",
+    "lines": [
+     "With his colleague John Browning, Wenham measured lift against drag.",
+     "They revealed the benefits of long, narrow wings."
+    ]
+   },
+   {
+    "feel": "surprise",
+    "lines": [
+     "In 1901, the Wright brothers used a simple wind tunnel while developing their Wright Flyer.",
+     "Today, scale models of new aircraft are tested before they fly, so the first flight is safe."
+    ]
+   }
+  ],
+  "key_words": [
+   "whirling",
+   "Robins",
+   "Cayley",
+   "wake",
+   "Wenham",
+   "tunnel",
+   "fan",
+   "still",
+   "Browning",
+   "narrow",
+   "Wright",
+   "safe"
+  ],
+  "claims": [
+   {
+    "claim": "Benjamin Robins invented a whirling arm apparatus to determine drag; George Cayley used a whirling arm 5 feet long to measure the drag and lift of airfoils.",
+    "url": "https://en.wikipedia.org/wiki/Wind_tunnel"
+   },
+   {
+    "claim": "Whirling arm tests do not produce a reliable flow of air, and the object moves in its own wake, so detailed examination of the airflow is difficult.",
+    "url": "https://en.wikipedia.org/wiki/Wind_tunnel"
+   },
+   {
+    "claim": "Francis Herbert Wenham invented, designed and operated the first enclosed wind tunnel in 1871.",
+    "url": "https://en.wikipedia.org/wiki/Wind_tunnel"
+   },
+   {
+    "claim": "The wind tunnel reversed the usual situation: the object is held still and the air moved around it, so a stationary observer could study it in action and measure the aerodynamic forces acting on it.",
+    "url": "https://en.wikipedia.org/wiki/Wind_tunnel"
+   },
+   {
+    "claim": "Wenham and his colleague John Browning are credited with the measurement of l/d ratios and the revelation of the beneficial effects of a high aspect ratio.",
+    "url": "https://en.wikipedia.org/wiki/Wind_tunnel"
+   },
+   {
+    "claim": "The Wright brothers used a simple wind tunnel in 1901 while developing their Wright Flyer.",
+    "url": "https://en.wikipedia.org/wiki/Wind_tunnel"
+   },
+   {
+    "claim": "Testing of scale models of a new aircraft design before it flies is done to ensure the first flight will be safe.",
+    "url": "https://en.wikipedia.org/wiki/Wind_tunnel"
+   }
+  ]
+ },
+ "film": {
+  "era": "1870s",
+  "cast": {
+   "wenham": "a 47 year old British inventor, sturdy build, a broad weathered face with bright blue eyes, wavy copper red hair, long copper red side whiskers joined to a moustache, wearing a rust orange tweed jacket over a cream waistcoat and a loose black necktie, 1870s",
+   "browning": "a 36 year old British instrument maker, thin build, a narrow pale face, bald head with a dark fringe, small gold half-moon spectacles, clean shaven, wearing a tan leather apron over a lavender striped shirt with rolled sleeves, 1870s",
+   "robins": "a 40 year old English military engineer, slim build, a long pale face with a pointed chin, a white powdered wig tied with a black bow, clean shaven, wearing a scarlet red coat with gold buttons and white lace cuffs, 1740s",
+   "cayley": "a 60 year old English gentleman inventor, stout build, a round rosy face with bushy white eyebrows, thinning white hair, clean shaven, wearing a dark plum tailcoat with a tall white collar and a silver grey waistcoat, 1830s"
+  },
+  "key_words": [
+   "still#1",
+   "air#1",
+   "Before#1",
+   "other#1",
+   "Benjamin#1",
+   "arm#1",
+   "George#1",
+   "5#1",
+   "But#1",
+   "flow#1",
+   "wing#2",
+   "wake#1",
+   "Studying#1",
+   "1871#1",
+   "invented#2",
+   "enclosed#1",
+   "You#1",
+   "standing#1",
+   "stay#1",
+   "wind#2",
+   "tunnel#2",
+   "wing#3",
+   "air#4",
+   "Wenham#2",
+   "action#1",
+   "forces#1",
+   "With#1",
+   "measured#1",
+   "They#1",
+   "long#2",
+   "1901#1",
+   "simple#1",
+   "developing#1",
+   "Today#1",
+   "tested#2",
+   "first#2"
+  ],
+  "music": "curious",
+  "shots": [
+   {
+    "name": "hook",
+    "at": 0,
+    "who": "wenham",
+    "prompt": "medium shot, a man gripping a small wooden wing held still on a stand while wind rushes past it, he is {wenham}, inside a long wooden tunnel, warm lamp light",
+    "check": "Is a man holding a wooden wing?",
+    "clip": true,
+    "motion": "his coat flutters in the rushing wind, slow camera push in"
+   },
+   {
+    "name": "still_wing",
+    "at": "still#1",
+    "prompt": "close-up of a small pale wooden wing fixed on a thin rod inside a wooden tunnel, perfectly still, warm lamp light",
+    "check": "Is there a small wooden wing on a rod?",
+    "move": "push"
+   },
+   {
+    "name": "air_moves",
+    "at": "air#1",
+    "prompt": "close-up, streaks of pale dust rushing past a small wooden wing inside a dim wooden tunnel, warm lamp light",
+    "check": "Are streaks of dust rushing past a wing?",
+    "clip": true,
+    "motion": "the dust streams past the wing, slow camera move right"
+   },
+   {
+    "name": "other_way",
+    "at": "Before#1",
+    "prompt": "wide shot, a group of men in tailcoats watching a long wooden arm swing in a circle across a grassy field, soft morning light",
+    "check": "Is there a long wooden arm swinging?",
+    "clip": true,
+    "motion": "the arm swings slowly around, slow camera move right",
+    "xfade": true
+   },
+   {
+    "name": "arm_tip",
+    "at": "other#1",
+    "prompt": "close-up, a small wooden wing on the end of a swinging wooden arm cutting through the air over a grassy field, morning light",
+    "check": "Is a small wing on the end of an arm?",
+    "clip": true,
+    "motion": "the wing sweeps past the camera, slow camera pan left"
+   },
+   {
+    "name": "robins",
+    "at": "Benjamin#1",
+    "who": "robins",
+    "prompt": "medium shot, a man turning a crank on a wooden whirling arm machine in a stone courtyard, he is {robins}, 1740s, grey daylight",
+    "check": "Is a man turning a crank?",
+    "clip": true,
+    "motion": "he turns the crank steadily, slow camera push in"
+   },
+   {
+    "name": "drag",
+    "at": "arm#1",
+    "prompt": "close-up, a small round wooden ball on the tip of a spinning arm, a ribbon tugged out behind it, stone courtyard, grey daylight",
+    "check": "Is there a wooden ball on an arm?",
+    "clip": true,
+    "motion": "the ribbon flaps behind the ball, slow camera push in"
+   },
+   {
+    "name": "cayley",
+    "at": "George#1",
+    "who": "cayley",
+    "prompt": "medium shot, a stout man pushing a long whirling arm around a wooden post in a barn, he is {cayley}, 1830s, dusty sunbeams",
+    "check": "Is a man pushing a long wooden arm?",
+    "clip": true,
+    "motion": "he pushes the arm around, slow camera move left"
+   },
+   {
+    "name": "five_feet",
+    "at": "5#1",
+    "prompt": "low angle wide shot of a long wooden whirling arm on a central post in a high barn, a small wing at its tip, dusty golden sunbeams",
+    "check": "Is there a long wooden arm on a post?",
+    "move": "up"
+   },
+   {
+    "name": "unreliable",
+    "at": "But#1",
+    "prompt": "medium shot, a whirling wooden arm spinning fast on a windy hillside lawn, grass and leaves swirling wildly around it, grey sky",
+    "check": "Is a wooden arm spinning?",
+    "clip": true,
+    "motion": "leaves swirl around the spinning arm, slow camera pull back",
+    "hit": "reliable#1",
+    "xfade": true
+   },
+   {
+    "name": "gusts",
+    "at": "flow#1",
+    "prompt": "wide shot of a windy hillside lawn with dry leaves blowing in tangled swirls under a grey sky",
+    "check": "Are leaves blowing on a hillside?",
+    "move": "left"
+   },
+   {
+    "name": "wake",
+    "at": "wing#2",
+    "prompt": "close-up, a small wooden wing on a spinning arm cutting through a swirl of leaves it stirred up, hillside, grey light",
+    "check": "Is a small wing moving through swirling leaves?",
+    "clip": true,
+    "motion": "the leaves swirl behind the wing, slow camera push in",
+    "hit": "wake#1"
+   },
+   {
+    "name": "stirred",
+    "at": "wake#1",
+    "prompt": "extreme close-up, dust and dry leaves churning in circles behind a passing wooden arm, gravel yard, grey light",
+    "check": "Are dust and leaves churning in circles?",
+    "move": "push"
+   },
+   {
+    "name": "difficult",
+    "at": "Studying#1",
+    "who": "cayley",
+    "prompt": "close-up, a stout man frowning and rubbing his forehead at a candlelit desk covered in wing sketches, he is {cayley}, 1830s study",
+    "check": "Is a man frowning?",
+    "clip": true,
+    "motion": "he rubs his forehead and shakes his head, slow camera push in"
+   },
+   {
+    "name": "wenham_1871",
+    "at": "1871#1",
+    "who": "wenham",
+    "prompt": "medium shot, a man rolling up his sleeves at a cluttered workbench, he is {wenham}, 1870s London workshop, grey window light",
+    "check": "Is a man rolling up his sleeves?",
+    "clip": true,
+    "motion": "he rolls up one sleeve, slow camera push in",
+    "xfade": true
+   },
+   {
+    "name": "designing",
+    "at": "invented#2",
+    "who": "wenham",
+    "prompt": "close-up, a man drawing a long box shape with a pencil on a large sheet of paper, he is {wenham}, drawing desk, oil lamp light",
+    "check": "Is a man drawing with a pencil?",
+    "clip": true,
+    "motion": "his pencil moves across the paper, slow camera push in"
+   },
+   {
+    "name": "tunnel",
+    "at": "enclosed#1",
+    "prompt": "wide shot, a long enclosed wooden wind tunnel box running the length of a brick hall, a big fan wheel at one end, 1870s, grey daylight",
+    "check": "Is there a long wooden box tunnel?",
+    "move": "push",
+    "hit": "tunnel#1"
+   },
+   {
+    "name": "fan",
+    "at": "You#1",
+    "prompt": "close-up of a big hand-cranked wooden fan wheel spinning in a sunny farmhouse kitchen, soft daylight",
+    "check": "Is a wooden fan wheel spinning?",
+    "clip": true,
+    "motion": "the fan blades spin, slow camera push in",
+    "xfade": true
+   },
+   {
+    "name": "fan_girl",
+    "at": "standing#1",
+    "prompt": "medium shot, a young woman in a long blue dress standing still in front of a spinning wooden fan wheel, her hair blowing back, sunny farmhouse kitchen",
+    "check": "Is a woman's hair blowing back?",
+    "clip": true,
+    "motion": "her hair and ribbons blow back, slow camera push in"
+   },
+   {
+    "name": "eyes_closed",
+    "at": "stay#1",
+    "prompt": "close-up, a smiling young woman closing her eyes as a breeze blows her loose hair back, sunny farmhouse kitchen, soft daylight",
+    "check": "Is a woman closing her eyes?",
+    "clip": true,
+    "motion": "her hair streams back gently, slow camera push in"
+   },
+   {
+    "name": "wind_comes",
+    "at": "wind#2",
+    "prompt": "medium shot, white linen curtains billowing inward through an open window toward a woman standing still, sunny cottage room",
+    "check": "Are curtains billowing through a window?",
+    "clip": true,
+    "motion": "the curtains billow inward, slow camera pull back"
+   },
+   {
+    "name": "reversed",
+    "at": "tunnel#2",
+    "who": "wenham",
+    "prompt": "medium shot, a man cranking a large wooden fan wheel at the end of a long tunnel, he is {wenham}, brick hall, warm lamp light",
+    "check": "Is a man cranking a fan wheel?",
+    "clip": true,
+    "motion": "he turns the crank, the fan spins, slow camera push in"
+   },
+   {
+    "name": "held",
+    "at": "wing#3",
+    "prompt": "close-up of a small flat wooden wing on a brass stand, perfectly still inside a wooden tunnel, warm lamp light",
+    "check": "Is there a wooden wing on a brass stand?",
+    "move": "push",
+    "hit": "still#3"
+   },
+   {
+    "name": "threads",
+    "at": "air#4",
+    "prompt": "extreme close-up, thin white threads tied to a wooden wing streaming straight back in rushing air, dim tunnel, warm lamp light",
+    "check": "Are white threads streaming back?",
+    "clip": true,
+    "motion": "the threads flutter in the air, slow camera push in"
+   },
+   {
+    "name": "study",
+    "at": "Wenham#2",
+    "who": "wenham",
+    "prompt": "close-up, a man peering through a small glass window in the side of a wooden tunnel, he is {wenham}, brick hall, warm lamp light",
+    "check": "Is a man peering through a small window?",
+    "clip": true,
+    "motion": "he leans closer to the glass, slow camera push in"
+   },
+   {
+    "name": "action",
+    "at": "action#1",
+    "prompt": "close-up, a small wooden wing tilting upward on its brass stand in a rushing air stream, inside a dim tunnel",
+    "check": "Is a small wing tilting up?",
+    "clip": true,
+    "motion": "the wing tilts up slightly, slow camera push in"
+   },
+   {
+    "name": "forces",
+    "at": "forces#1",
+    "prompt": "extreme close-up, a brass balance needle swinging on a curved brass scale, workbench, warm lamp light",
+    "check": "Is there a brass balance needle?",
+    "clip": true,
+    "motion": "the needle swings and settles, slow camera push in"
+   },
+   {
+    "name": "browning",
+    "at": "With#1",
+    "who": "browning",
+    "prompt": "medium shot, a thin man writing figures in a notebook at a workbench, he is {browning}, 1870s instrument shop, warm lamp light",
+    "check": "Is a man writing in a notebook?",
+    "clip": true,
+    "motion": "his pen moves quickly across the page, slow camera push in"
+   },
+   {
+    "name": "lift_drag",
+    "at": "measured#1",
+    "prompt": "close-up, two hands placing small brass weights on a brass balance pan, instrument shop, warm lamp light",
+    "check": "Are hands placing weights on a balance?",
+    "clip": true,
+    "motion": "a hand sets down a weight, slow camera push in"
+   },
+   {
+    "name": "wings_bench",
+    "at": "They#1",
+    "prompt": "close-up, a hand laying a row of carved wooden wings of different shapes on a workbench, instrument shop, warm lamp light",
+    "check": "Is a hand laying wooden wings on a bench?",
+    "clip": true,
+    "motion": "the hand sets down a wing, slow camera move right"
+   },
+   {
+    "name": "narrow",
+    "at": "long#2",
+    "who": "wenham",
+    "prompt": "close-up, a man holding up a long narrow wooden wing beside a short wide one, comparing them, he is {wenham}, workshop window, grey daylight",
+    "check": "Is a man holding up a long narrow wing?",
+    "clip": true,
+    "motion": "he lifts the long wing higher, slow camera push in",
+    "hit": "narrow#1"
+   },
+   {
+    "name": "wright_1901",
+    "at": "1901#1",
+    "prompt": "medium shot, two men in waistcoats and caps bending over a small wooden box tunnel on a bicycle shop bench, window light",
+    "check": "Are two men bending over a wooden box?",
+    "clip": true,
+    "motion": "they lean closer to the box, slow camera push in",
+    "xfade": true
+   },
+   {
+    "name": "small_tunnel",
+    "at": "simple#1",
+    "prompt": "close-up of a small wooden box tunnel with a glass top on a bench, tiny metal wing shapes inside, bicycle shop, window light",
+    "check": "Is there a small wooden box with a glass top?",
+    "move": "push"
+   },
+   {
+    "name": "flyer",
+    "at": "developing#1",
+    "prompt": "wide shot of an early wooden biplane with white cloth wings resting on sand dunes under a pale sky",
+    "check": "Is there an early biplane on sand?",
+    "move": "right"
+   },
+   {
+    "name": "scale_model",
+    "at": "Today#1",
+    "prompt": "close-up of a small carved wooden airplane model held still on a thin rod inside a wooden tunnel, streams of white mist flowing past, lamp light",
+    "check": "Is there a small airplane model on a rod?",
+    "move": "push"
+   },
+   {
+    "name": "mist",
+    "at": "tested#2",
+    "prompt": "extreme close-up, thin lines of white mist curling smoothly over the wooden wing of a small airplane model, warm lamp light",
+    "check": "Is white mist flowing over a wing?",
+    "clip": true,
+    "motion": "the mist flows over the wing, slow camera move right"
+   },
+   {
+    "name": "first_flight",
+    "at": "first#2",
+    "prompt": "wide shot of a small wooden biplane lifting gently off a grassy field into a clear morning sky",
+    "check": "Is a biplane lifting off a field?",
+    "move": "up",
+    "hit": "safe#1"
+   }
+  ]
+ }
+}
