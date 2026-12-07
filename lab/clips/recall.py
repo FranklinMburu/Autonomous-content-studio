@@ -31,7 +31,10 @@ def peaks(score, k, gap=45):
 POOL_FILL = 0.5   # 6 Dec 2026 (Clipping Lab): share of the judge's pool kept from the signals; the rest fills the largest gaps
 
 
-def fill_gaps(first, size, n):
+POOL_PLACE = "mid"  # 7 Dec 2026: where a gap point goes: "mid" (the middle), "peak" (strongest fused second in the middle third)
+
+
+def fill_gaps(first, size, n, place="mid", score=None, rng=None):
     """6 Dec 2026: keep the signal picks `first`, then add points one at a time at the middle of the largest gap left
     (a gap at either end of the stream counts double: it is covered from one side only) until the pool has `size`
     points. On 5 Dec an evenly spaced grid of the same size reached more fan clips than the signal pool on gaming and
@@ -45,6 +48,12 @@ def fill_gaps(first, size, n):
             w = 2 * g if (i == 0 or i == len(edges) - 2) else g
             if w > best:
                 best, at = w, (edges[i] + edges[i + 1]) // 2
+                lo, hi = edges[i] + g // 3, edges[i + 1] - g // 3   # 7 Dec: the middle third of that gap
+        if at is not None and place != "mid" and hi > lo:
+            if place == "peak" and score is not None:
+                at = lo + int(np.argmax(score[lo:hi]))
+            elif place == "rand" and rng is not None:
+                at = int(rng.integers(lo, hi))
         if at is None or at in pts:
             break
         pts = sorted(pts + [at])
@@ -140,11 +149,11 @@ def main():
                 out.append(t)
         return out                          # in order of priority (not sorted)
 
-    def make_pool(f=POOL_FILL):
+    def make_pool(f=POOL_FILL, place=POOL_PLACE, rng=None):
         order = signal_order()
         if f >= 1:
             return sorted(order)
-        return fill_gaps(order[:int(round(f * len(order)))], len(order), n)
+        return fill_gaps(order[:int(round(f * len(order)))], len(order), n, place=place, score=fams["ALL TOGETHER"], rng=rng)
 
     if a.cands_out:
         cands = make_pool()
@@ -266,10 +275,20 @@ def main():
         for f in (0.3, 0.5, 0.7):
             pools[f"signals {f:.0%} + fill gaps" + (" (chosen)" if f == POOL_FILL else "")] = make_pool(f)
         pools[f"even grid, {m}"] = [int((i + 0.5) * n / m) for i in range(m)]
+        # 7 Dec: where inside a gap the fill point goes (same f): the middle, the strongest fused second in the middle
+        # third, or a random second in the middle third (the dumb baseline; 5 seeds, mean printed after)
+        pools["7Dec fill at middle"] = make_pool(POOL_FILL, "mid")
+        pools["7Dec fill at peak, middle third"] = make_pool(POOL_FILL, "peak")
+        rand_w, rand_c = [], []
+        for seed in range(5):
+            rp = make_pool(POOL_FILL, "rand", np.random.default_rng(seed))
+            pools[f"7Dec fill random mid-third s{seed}"] = rp
+            rand_w.append(sum(near(rp, k, 75) for k in key)); rand_c.append(sum(near(rp, k, 30) for k in key))
         for nm, pool in pools.items():
             gap = max(np.diff([0] + sorted(pool) + [n]))
             print(f"  POOL  {nm:32s} {len(pool):>3} candidates ({len(pool) / (n / 3600):.0f}/h, largest gap {gap} s); "
                   f"watch {score([k for k in key if near(pool, k, 75)])}; close {score([k for k in key if near(pool, k, 30)])}")
+        print(f"  7DEC RANDOM MID-THIRD mean of 5 seeds: watch {np.mean(rand_w):.1f}/{len(key)}, close {np.mean(rand_c):.1f}/{len(key)}")
         sp = n / m   # chance: a random point every sp seconds lands in a clip's window with p = window / spacing
         for lab, mm in (("watch", 75), ("close", 30)):
             ch = sum(min(1.0, ((k.get("duration") or 30) + 2 * mm) / sp) for k in key)

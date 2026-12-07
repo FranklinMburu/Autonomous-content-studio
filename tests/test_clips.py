@@ -219,6 +219,14 @@ def test_pool_fills_the_largest_gaps():
     check(len(pts) == 8 and {100, 110, 120} <= set(pts), "gap fill keeps the signal picks and reaches the pool size")
     check(max(b - a for a, b in zip([0] + pts, pts + [1000])) <= 220, "gap fill leaves no gap wider than 220 s here")
     check(r.fill_gaps([], 0, 1000) == [], "an empty pool stays empty")
+    # 7 Dec: "peak" puts each gap point on the strongest fused second inside the middle third of that gap
+    import numpy as np
+    sc = np.zeros(1000); sc[600] = 5.0
+    pk = r.fill_gaps([100], 2, 1000, place="peak", score=sc)
+    check(pk == [100, 600], f"peak placement lands on the loud second in the gap's middle third ({pk})")
+    sc2 = np.zeros(1000); sc2[990] = 5.0
+    pk2 = r.fill_gaps([100], 2, 1000, place="peak", score=sc2)
+    check(len(pk2) == 2 and 400 <= pk2[1] <= 700, f"peak placement never leaves the middle third ({pk2})")
 
 
 if __name__ == "__main__":
