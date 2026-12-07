@@ -11,4 +11,4 @@ Problems left by the free models (the copy-paste polish fixes them):
 - script: not supported by the sources, fix or remove: That tiny sample changed the periodic table forever.
 - script: not supported by the sources, fix or remove: All because a simple sand barrier kept the light pure.
 - script: not supported by the sources, fix or remove: Science often hides behind such humble tricks.
-- the free models could not write the shots for part 1
+- the free models could not write the shots for part 3
