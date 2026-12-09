@@ -1,0 +1,417 @@
+{
+ "script": {
+  "title": "Why Renaissance Women Wore High Heels",
+  "beats": [
+   {
+    "feel": "curiosity",
+    "lines": [
+     "A woman in a long silk gown stepped up onto tall heeled shoes."
+    ]
+   },
+   {
+    "feel": "awe",
+    "lines": [
+     "This was Renaissance Italy.",
+     "Florence, Venice and Milan made velvet, silk and wool.",
+     "Italian fashion was extravagant and expensive.",
+     "The Medicis of Florence, one of the most powerful families in Italy, preferred it."
+    ]
+   },
+   {
+    "feel": "amusement",
+    "lines": [
+     "Women's fashion came down to one word: fullness.",
+     "The waist had to look like the tiniest part of the body.",
+     "Below it, skirts were made to look as full as possible.",
+     "Women wore about 5 layers every day.",
+     "The long gown on top, the giornea, covered their feet."
+    ]
+   },
+   {
+    "feel": "dread",
+    "lines": [
+     "But the streets outside were damp and dirty.",
+     "Every long hem would drag along them."
+    ]
+   },
+   {
+    "feel": "recognition",
+    "lines": [
+     "You see, it's like rolling up your trousers to step over a puddle."
+    ]
+   },
+   {
+    "feel": "surprise",
+    "lines": [
+     "So women wore high heels called Pianelle.",
+     "The heels were worn less for fashion, and more for function.",
+     "They kept the dresses from dragging on the damp, dirty streets."
+    ]
+   },
+   {
+    "feel": "delight",
+    "lines": [
+     "Clothing was not about comfort.",
+     "Sleeves came off, so wealthy people owned many pairs to match their dresses."
+    ]
+   }
+  ],
+  "key_words": [
+   "silk",
+   "heeled",
+   "Renaissance",
+   "velvet",
+   "Medicis",
+   "fullness",
+   "layers",
+   "giornea",
+   "dirty",
+   "puddle",
+   "Pianelle",
+   "function",
+   "Sleeves"
+  ],
+  "claims": [
+   {
+    "claim": "Women wore heeled shoes to keep their dresses from dragging on the damp and dirty streets.",
+    "url": "https://en.wikipedia.org/wiki/History_of_Italian_fashion"
+   },
+   {
+    "claim": "Women wore high heels called Pianelle; heels were worn less for fashion at the time and more for functionality.",
+    "url": "https://en.wikipedia.org/wiki/History_of_Italian_fashion"
+   },
+   {
+    "claim": "The cities of Venice, Milan, Florence, Palermo, Naples, and Rome produced textiles such as velvet, silk, and wool.",
+    "url": "https://en.wikipedia.org/wiki/History_of_Italian_fashion"
+   },
+   {
+    "claim": "Italian fashion was extravagant and expensive.",
+    "url": "https://en.wikipedia.org/wiki/History_of_Italian_fashion"
+   },
+   {
+    "claim": "Italian fashion was preferred by one of the most powerful families in Italy, the Medicis of Florence.",
+    "url": "https://en.wikipedia.org/wiki/History_of_Italian_fashion"
+   },
+   {
+    "claim": "Women's fashion at the time could be defined by one word: fullness.",
+    "url": "https://en.wikipedia.org/wiki/History_of_Italian_fashion"
+   },
+   {
+    "claim": "The waist was to be accentuated as the tiniest part of the body; the bottom half was made to look as full as possible.",
+    "url": "https://en.wikipedia.org/wiki/History_of_Italian_fashion"
+   },
+   {
+    "claim": "Women would typically wear about 5 layers on an everyday basis.",
+    "url": "https://en.wikipedia.org/wiki/History_of_Italian_fashion"
+   },
+   {
+    "claim": "The women's giornea covered their feet.",
+    "url": "https://en.wikipedia.org/wiki/History_of_Italian_fashion"
+   },
+   {
+    "claim": "Clothing was not about comfort or convenience.",
+    "url": "https://en.wikipedia.org/wiki/History_of_Italian_fashion"
+   },
+   {
+    "claim": "Outer clothes had detachable sleeves; wealthy people owned many different pairs of sleeves to match their overcoats and dresses.",
+    "url": "https://en.wikipedia.org/wiki/History_of_Italian_fashion"
+   },
+   {
+    "claim": "Silk manufacturing was an important industry in the medieval times.",
+    "url": "https://en.wikipedia.org/wiki/Metropolitan_City_of_Florence"
+   }
+  ]
+ },
+ "film": {
+  "era": "1400s",
+  "cast": {
+   "lady": "a 24 year old Italian noblewoman with olive skin, dark brown eyes, black hair in long tight braids wound with pearls, a very full sky blue silk gown with wide puffed sleeves, 1400s",
+   "maid": "a 50 year old stout Italian servant woman with a ruddy round face, grey hair under a plain white linen coif, a brown wool dress and a rough grey apron, 1400s",
+   "medici": "a 45 year old Florentine nobleman with a long hooked nose, clean-shaven, chin-length straight black hair under a red velvet cap, a dark green brocade overcoat lined with gold, 1400s",
+   "tailor": "a 35 year old thin Italian tailor with a shaved head, a short brown beard, a mustard ochre wool tunic and a cord measuring line around his neck, 1400s"
+  },
+  "key_words": [
+   "silk#1",
+   "heeled#1",
+   "Renaissance#1",
+   "velvet#1",
+   "Medicis#1",
+   "fullness#1",
+   "layers#1",
+   "giornea#1",
+   "dirty#1",
+   "puddle#1",
+   "Pianelle#1",
+   "function#1",
+   "Sleeves#1"
+  ],
+  "music": "curious",
+  "shots": [
+   {
+    "name": "hook",
+    "at": 0,
+    "who": "lady",
+    "clip": true,
+    "prompt": "close-up, a young woman lifting the hem of her silk gown with both hands, she is {lady}, 1400s Italian palace doorway, warm morning light",
+    "motion": "she lifts the hem a little higher, slow camera push in",
+    "check": "Is a woman lifting the hem of a gown?"
+   },
+   {
+    "name": "stepup",
+    "at": "stepped#1",
+    "clip": true,
+    "prompt": "close-up, a woman's foot in a silk slipper stepping up onto a tall wooden platform shoe on a stone floor, blue silk hem above it, warm morning light",
+    "motion": "the foot presses down onto the platform, slow camera push in",
+    "check": "Is a foot stepping onto a tall shoe?"
+   },
+   {
+    "name": "italy",
+    "at": "This#1",
+    "move": "pull",
+    "xfade": true,
+    "prompt": "wide shot of green Italian hills with cypress trees and a walled stone hill town, 1400s, golden sunlight",
+    "check": "Is there a walled town on a hill?",
+    "clip": false
+   },
+   {
+    "name": "florence",
+    "at": "Florence#1",
+    "move": "push",
+    "prompt": "wide shot of a 1400s Italian city with a great red brick dome and stone towers beside a river, golden sunlight",
+    "check": "Is there a city with a large dome?",
+    "clip": false
+   },
+   {
+    "name": "velvet",
+    "at": "velvet#1",
+    "clip": true,
+    "prompt": "close-up, two hands unrolling a bolt of deep red velvet across a wooden market table beside bolts of silk, 1400s Italian market, bright daylight",
+    "motion": "the hands roll the velvet open, slow camera push in",
+    "check": "Are hands unrolling red velvet?"
+   },
+   {
+    "name": "pearls",
+    "at": "Italian#1",
+    "who": "maid",
+    "clip": true,
+    "prompt": "close-up, a woman sewing shiny pearls onto a gold brocade sleeve, she is {maid}, 1400s Italian sewing room, candle light",
+    "motion": "her needle pulls the thread through, slow camera push in",
+    "check": "Is a woman sewing pearls onto cloth?"
+   },
+   {
+    "name": "medici",
+    "at": "Medicis#1",
+    "who": "medici",
+    "clip": true,
+    "prompt": "medium shot, a nobleman holding up a rich brocade overcoat and admiring it, he is {medici}, a 1400s Florentine palace hall with painted walls, warm light",
+    "motion": "he turns the coat in the light, slow camera push in",
+    "check": "Is a man holding up a coat?"
+   },
+   {
+    "name": "tailor",
+    "at": "powerful#1",
+    "who": "tailor",
+    "clip": true,
+    "prompt": "medium shot, a tailor bowing low and offering a folded gold cloth with both hands, he is {tailor}, a 1400s Italian palace hall, warm light",
+    "motion": "he bows lower, slow camera push in",
+    "check": "Is a man bowing and holding out cloth?"
+   },
+   {
+    "name": "dressing",
+    "at": "Women's#1",
+    "clip": true,
+    "xfade": true,
+    "prompt": "medium shot, a stout servant woman draping a long pleated blue skirt around a young noblewoman, 1400s Italian palace bedroom, soft window light",
+    "motion": "the servant lets the skirt fall, slow camera push in",
+    "check": "Is a woman draping a skirt?"
+   },
+   {
+    "name": "fullness",
+    "at": "one#2",
+    "who": "lady",
+    "clip": true,
+    "hit": "fullness#1",
+    "prompt": "wide shot, a young woman turning slowly in a huge wide pleated gown, she is {lady}, a 1400s Italian palace bedroom with a painted ceiling, soft window light",
+    "motion": "she turns slowly and the skirt swings, slow camera pull back",
+    "check": "Is a woman in a wide gown turning?"
+   },
+   {
+    "name": "waist",
+    "at": "waist#1",
+    "clip": true,
+    "prompt": "close-up, a stout servant woman pulling the laces tight on the back of a blue silk bodice, 1400s Italian bedroom, soft window light",
+    "motion": "she tugs the laces tighter, slow camera push in",
+    "check": "Is a woman pulling laces on a bodice?"
+   },
+   {
+    "name": "belt",
+    "at": "tiniest#1",
+    "move": "up",
+    "prompt": "close-up of a thin gold belt around the very narrow waist of a blue silk gown, a full skirt flaring below, soft window light",
+    "check": "Is there a gold belt around a narrow waist?",
+    "clip": false
+   },
+   {
+    "name": "skirt",
+    "at": "skirts#1",
+    "clip": true,
+    "prompt": "low angle, a servant woman kneeling and spreading out a huge pleated blue silk skirt on a stone floor, 1400s Italian bedroom, soft window light",
+    "motion": "she smooths the pleats outward, slow camera push in",
+    "check": "Is a woman spreading out a big skirt?"
+   },
+   {
+    "name": "round",
+    "at": "full#1",
+    "move": "down",
+    "prompt": "high angle of a huge round pleated blue silk skirt spread in a wide circle on a polished stone floor, soft window light",
+    "check": "Is a huge round skirt spread on the floor?",
+    "clip": false
+   },
+   {
+    "name": "layers",
+    "at": "layers#1",
+    "move": "push",
+    "prompt": "high angle of a wooden bed piled with gowns and dresses in blue, white, green and gold silk, 1400s Italian bedroom, soft window light",
+    "check": "Are several gowns piled on a bed?",
+    "clip": false
+   },
+   {
+    "name": "overgown",
+    "at": "gown#2",
+    "clip": true,
+    "prompt": "medium shot, a stout servant woman lowering a long blue outer gown over a young woman's shoulders, 1400s Italian bedroom, candle light",
+    "motion": "the gown slides down over the shoulders, slow camera push in",
+    "check": "Is a woman putting a gown on another woman?"
+   },
+   {
+    "name": "hem",
+    "at": "covered#1",
+    "clip": true,
+    "prompt": "low angle, the long hem of a blue silk gown sweeping across a polished stone floor, covering a woman's feet, 1400s Italian palace hall, warm light",
+    "motion": "the hem slides forward across the floor, slow camera push in",
+    "check": "Is a long gown hem on the floor?"
+   },
+   {
+    "name": "street",
+    "at": "streets#1",
+    "move": "push",
+    "xfade": true,
+    "hit": "dirty#1",
+    "prompt": "wide shot of a narrow muddy 1400s Italian street with dark puddles between stone houses, grey overcast light",
+    "check": "Is there a muddy street with puddles?",
+    "clip": false
+   },
+   {
+    "name": "drag",
+    "at": "Every#2",
+    "clip": true,
+    "prompt": "close-up, the hem of a long green wool dress dragging through brown mud on wet cobbles, 1400s Italian street, grey overcast light",
+    "motion": "the hem drags through the mud, slow camera push in",
+    "check": "Is a dress hem dragging in mud?"
+   },
+   {
+    "name": "boy",
+    "at": "You#1",
+    "clip": true,
+    "xfade": true,
+    "prompt": "medium shot, a small boy looking down at a big puddle on a stone lane, 1400s Italian town, grey light",
+    "motion": "he leans forward to look at the water, slow camera push in",
+    "check": "Is a boy looking at a puddle?"
+   },
+   {
+    "name": "roll",
+    "at": "rolling#1",
+    "clip": true,
+    "prompt": "close-up, a boy rolling up his brown trouser legs beside a puddle on a stone lane, 1400s Italian town, grey light",
+    "motion": "he rolls the cloth up his shin, slow camera push in",
+    "check": "Is a boy rolling up his trousers?"
+   },
+   {
+    "name": "step",
+    "at": "step#1",
+    "clip": true,
+    "prompt": "close-up, a bare foot stepping over a wide puddle on wet cobbles, 1400s Italian lane, grey light",
+    "motion": "the foot lifts over the water, slow camera push in",
+    "check": "Is a foot stepping over a puddle?"
+   },
+   {
+    "name": "heels",
+    "at": "So#1",
+    "clip": true,
+    "xfade": true,
+    "prompt": "low angle, a woman's feet in tall wooden platform shoes standing on wet cobbles, a blue silk hem above them, 1400s Italian street, grey morning light",
+    "motion": "one foot lifts slightly, slow camera push in",
+    "check": "Are there feet in tall platform shoes?"
+   },
+   {
+    "name": "pianelle",
+    "at": "Pianelle#1",
+    "move": "push",
+    "hit": "Pianelle#1",
+    "prompt": "close-up of a pair of tall cork platform shoes covered in red velvet on a wooden shelf, 1400s Italian shoemaker shop, warm lamp light",
+    "check": "Are there tall platform shoes?",
+    "clip": false
+   },
+   {
+    "name": "walk",
+    "at": "worn#1",
+    "who": "lady",
+    "clip": true,
+    "prompt": "medium shot, a young woman walking carefully on tall platform shoes along a wet street, she is {lady}, 1400s Italian town, grey morning light",
+    "motion": "she takes one careful step, slow camera push in",
+    "check": "Is a woman walking on tall shoes?"
+   },
+   {
+    "name": "clean",
+    "at": "function#1",
+    "clip": true,
+    "prompt": "low angle, a clean blue silk hem floating just above wet muddy cobbles on tall wooden shoes, 1400s Italian street, grey light",
+    "motion": "the hem sways above the mud, slow camera push in",
+    "check": "Is a silk hem above muddy cobbles?"
+   },
+   {
+    "name": "cross",
+    "at": "dragging#1",
+    "move": "left",
+    "prompt": "wide shot, a woman on tall shoes crossing a muddy street, her long blue hem high above the puddles, stone houses, 1400s Italian town, grey light",
+    "check": "Is a woman crossing a muddy street?",
+    "clip": false
+   },
+   {
+    "name": "comfort",
+    "at": "Clothing#1",
+    "who": "lady",
+    "clip": true,
+    "xfade": true,
+    "prompt": "close-up, a young woman sighing and loosening her tight collar, she is {lady}, 1400s Italian palace bedroom, candle light",
+    "motion": "she tugs her collar and sighs, slow camera push in",
+    "check": "Is a woman tugging her collar?"
+   },
+   {
+    "name": "sleeves",
+    "at": "Sleeves#1",
+    "clip": true,
+    "prompt": "close-up, a servant woman lifting a red puffed sleeve off a blue silk gown, 1400s Italian bedroom, candle light",
+    "motion": "she lifts the sleeve away, slow camera push in",
+    "check": "Is a woman lifting a red sleeve?"
+   },
+   {
+    "name": "chest",
+    "at": "wealthy#1",
+    "move": "push",
+    "prompt": "high angle of an open wooden chest full of puffed sleeves in red, gold, green and white silk, 1400s Italian bedroom, candle light",
+    "check": "Is there a chest full of sleeves?",
+    "clip": false
+   },
+   {
+    "name": "match",
+    "at": "match#1",
+    "who": "lady",
+    "clip": true,
+    "prompt": "close-up, a young woman holding a gold sleeve against her blue gown and smiling, she is {lady}, 1400s Italian palace bedroom, candle light",
+    "motion": "she turns the sleeve to the light and smiles, slow camera push in",
+    "check": "Is a woman holding a sleeve to her gown?"
+   }
+  ]
+ }
+}
