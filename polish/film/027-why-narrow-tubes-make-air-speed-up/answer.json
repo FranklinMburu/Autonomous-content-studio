@@ -1,0 +1,487 @@
+{
+ "script": {
+  "title": "Why Narrow Tubes Make Air Speed Up",
+  "beats": [
+   {
+    "lines": [
+     "People gripped ropes just to cross a plaza between two towers.",
+     "Gusts at the original World Trade Center were that high."
+    ],
+    "feel": "shock"
+   },
+   {
+    "lines": [
+     "The wind was forced through the gap between the Twin Towers.",
+     "And squeezed air speeds up."
+    ],
+    "feel": "curiosity"
+   },
+   {
+    "lines": [
+     "People used this squeeze long before skyscrapers.",
+     "In the south of Iraq, ancient Sumerians built a flume, a water channel, at Girsu.",
+     "It forced a nineteen kilometre canal through a narrow neck.",
+     "That sent water off to farmland.",
+     "The flume is 4000 years old."
+    ],
+    "feel": "wonder"
+   },
+   {
+    "lines": [
+     "In 1797, the Italian physicist Giovanni Battista Venturi published the rule.",
+     "Today we call it the Venturi effect."
+    ],
+    "feel": "respect"
+   },
+   {
+    "lines": [
+     "When a moving fluid is funneled into a smaller pipe, it speeds up.",
+     "And as it speeds up, its pressure drops."
+    ],
+    "feel": "clarity"
+   },
+   {
+    "lines": [
+     "You see, it's like putting your thumb over a garden hose.",
+     "The opening gets smaller, and the water shoots out faster."
+    ],
+    "feel": "recognition"
+   },
+   {
+    "lines": [
+     "That pressure drop can pull in another fluid.",
+     "Carburetors use it to force gasoline into an engine's air."
+    ],
+    "feel": "surprise"
+   },
+   {
+    "lines": [
+     "Even ships feel it.",
+     "When two ships sail side by side, each helmsman must keep steering away.",
+     "Otherwise, they collide."
+    ],
+    "feel": "tension"
+   },
+   {
+    "lines": [
+     "Engineers build wind tunnels on this same squeeze.",
+     "The gap between the Twin Towers worked like one, right where people walked."
+    ],
+    "feel": "irony"
+   }
+  ],
+  "key_words": [
+   "ropes",
+   "Twin Towers",
+   "squeeze",
+   "Sumerians",
+   "Venturi",
+   "pressure",
+   "hose",
+   "collide"
+  ],
+  "claims": [
+   {
+    "claim": "The gap between the Twin Towers of the original World Trade Center was an extreme example of wind forced between buildings; the ground level plaza was notoriously windswept and some gusts were so high that pedestrian travel had to be aided by ropes.",
+    "url": "https://en.wikipedia.org/wiki/Venturi_effect"
+   },
+   {
+    "claim": "As a fluid flows into a smaller area, its velocity increases while its static pressure decreases.",
+    "url": "https://en.wikipedia.org/wiki/Venturi_effect"
+   },
+   {
+    "claim": "In the south of Iraq, a 4000-year-old flume structure was discovered at the ancient site of Girsu; the Sumerians forced the contents of a nineteen kilometre canal through a constriction to side-channel water off to agricultural lands.",
+    "url": "https://en.wikipedia.org/wiki/Venturi_effect"
+   },
+   {
+    "claim": "The Venturi effect is named after its discoverer, the Italian physicist Giovanni Battista Venturi, and was first published in 1797.",
+    "url": "https://en.wikipedia.org/wiki/Venturi_effect"
+   },
+   {
+    "claim": "The Venturi effect is the reduction in fluid pressure that results when a moving fluid speeds up as it is funneled into a smaller section of a pipe.",
+    "url": "https://en.wikipedia.org/wiki/Venturi_effect"
+   },
+   {
+    "claim": "The reduction in pressure inside the constriction can be used for moving other fluids.",
+    "url": "https://en.wikipedia.org/wiki/Venturi_effect"
+   },
+   {
+    "claim": "Carburetors can use the effect to force gasoline into an engine's intake air stream at the throat.",
+    "url": "https://en.wikipedia.org/wiki/Venturi_effect"
+   },
+   {
+    "claim": "During underway replenishment the helmsman of each ship must constantly steer away from the other ship due to the Venturi effect, otherwise they will collide.",
+    "url": "https://en.wikipedia.org/wiki/Venturi_effect"
+   },
+   {
+    "claim": "Low-speed wind tunnels can be considered very large Venturis because they use the Venturi effect to increase velocity and decrease pressure.",
+    "url": "https://en.wikipedia.org/wiki/Venturi_effect"
+   }
+  ]
+ },
+ "film": {
+  "era": "1790s",
+  "cast": {
+   "walker": "a 40 year old American office worker, a tall Black woman with a short rounded afro, small gold stud earrings, wearing a mustard yellow belted trench coat over a navy blue dress, 1970s",
+   "sumerian": "a 30 year old ancient Sumerian farmer, wiry and sun-darkened, a shaved head, a long black beard in tight curls, bare-chested, wearing a white fringed wool kilt wrapped at the waist, ancient Mesopotamia",
+   "venturi": "a 50 year old Italian physicist, short and round, a smooth olive face with bushy black eyebrows, powdered grey hair tied back with a black ribbon, clean shaven, wearing a plum frock coat over a cream waistcoat, 1790s",
+   "mechanic": "a 26 year old mechanic, stocky, a broad freckled face, curly ginger hair under a grey newsboy cap, ginger stubble, wearing oil-stained khaki coveralls, 1920s",
+   "helmsman": "a 45 year old navy helmsman, lean, a weathered tan face, a grey crew cut, a thick salt-and-pepper moustache, wearing a light blue chambray work shirt and a dark blue ball cap, 1960s",
+   "engineer": "a 37 year old wind tunnel engineer, a slim East Asian woman, a sleek black chin-length bob, red rimmed glasses, wearing a white short-sleeved blouse and a grey pencil skirt, 1950s"
+  },
+  "key_words": [
+   "ropes#1",
+   "towers#2",
+   "squeezed#1",
+   "4000#1",
+   "Venturi#1",
+   "drops#1",
+   "hose#1",
+   "collide#1"
+  ],
+  "music": "curious",
+  "shots": [
+   {
+    "name": "hook",
+    "at": 0,
+    "who": "walker",
+    "modern": true,
+    "clip": true,
+    "prompt": "medium shot, a woman gripping a taut rope with both hands and leaning hard into a fierce wind on a wide open stone plaza, she is {walker}, her coat whipping, grey windy daylight",
+    "motion": "she pulls herself one small step along the rope as her coat flaps, slow camera push in",
+    "check": "Is a woman gripping a rope?"
+   },
+   {
+    "name": "rope_line",
+    "at": "cross#1",
+    "modern": true,
+    "clip": true,
+    "prompt": "wide shot, office workers in long coats pulling themselves along a rope line across a huge empty windswept stone plaza, grey sky, 1970s",
+    "motion": "the coats flap hard in the wind as they edge forward, slow camera pan right",
+    "check": "Are people holding a long rope?"
+   },
+   {
+    "name": "towers",
+    "at": "between#1",
+    "modern": true,
+    "move": "up",
+    "prompt": "low angle wide shot of two identical giant silver skyscrapers standing side by side against fast grey clouds, a wide stone plaza at their base, 1970s",
+    "check": "Are there two tall skyscrapers?"
+   },
+   {
+    "name": "gusts",
+    "at": "gusts#1",
+    "who": "walker",
+    "modern": true,
+    "clip": true,
+    "prompt": "close-up, a woman squinting and holding her collar shut against a blasting wind, she is {walker}, her coat flapping, cold grey daylight",
+    "motion": "the wind whips her coat collar and she squints, slow camera push in",
+    "check": "Is a woman squinting in strong wind?"
+   },
+   {
+    "name": "plaza_wide",
+    "at": "world#1",
+    "modern": true,
+    "hit": "high#1",
+    "move": "pull",
+    "prompt": "high angle wide shot of a vast windswept stone plaza with a round fountain at the foot of two giant towers, tiny people bent against the wind, overcast",
+    "check": "Is there a wide stone plaza?"
+   },
+   {
+    "name": "trees_bend",
+    "at": "wind#1",
+    "modern": true,
+    "xfade": true,
+    "clip": true,
+    "prompt": "close-up of young trees bending hard sideways in a violent gust beside a tall glass and steel wall, leaves tearing off, grey daylight",
+    "motion": "the trees bend further as the gust hits, slow camera push in",
+    "check": "Are trees bending in the wind?"
+   },
+   {
+    "name": "gap",
+    "at": "gap#1",
+    "modern": true,
+    "move": "down",
+    "prompt": "high angle shot looking down the narrow canyon of air between two giant silver skyscrapers, the plaza far below, swirling grey clouds",
+    "check": "Is there a narrow gap between skyscrapers?"
+   },
+   {
+    "name": "squeezed",
+    "at": "squeezed#1",
+    "modern": true,
+    "clip": true,
+    "prompt": "medium shot, a businessman in a grey suit leaning forward into the wind with his tie blown over his shoulder, on a stone plaza, grey daylight, 1970s",
+    "motion": "his tie and jacket flap wildly as he leans in, slow camera push in",
+    "check": "Is a man leaning into the wind?"
+   },
+   {
+    "name": "ancient_town",
+    "at": "people#2",
+    "xfade": true,
+    "move": "right",
+    "prompt": "wide shot of an ancient mud brick town with a stepped temple beside a wide brown river, date palms, golden sunset, ancient Mesopotamia",
+    "check": "Is there a mud brick town by a river?"
+   },
+   {
+    "name": "plain",
+    "at": "in#1",
+    "move": "left",
+    "prompt": "wide shot of a flat green river plain with date palms and reed huts under a huge blue sky, a farmer walking along a canal bank, ancient Mesopotamia",
+    "check": "Is there a flat green plain with palms?"
+   },
+   {
+    "name": "builders",
+    "at": "sumerians#1",
+    "who": "sumerian",
+    "clip": true,
+    "prompt": "medium shot, a farmer stacking mud bricks along the side of a water channel, he is {sumerian}, other workers carrying baskets behind him, hot afternoon sun, ancient Mesopotamia",
+    "motion": "he presses a mud brick into place, slow camera push in",
+    "check": "Is a man stacking mud bricks?"
+   },
+   {
+    "name": "flume",
+    "at": "water#1",
+    "move": "push",
+    "prompt": "close-up of brown river water rushing along a brick-lined channel that narrows ahead, splashing foam, bright sun, ancient Mesopotamia",
+    "check": "Is water rushing along a brick channel?"
+   },
+   {
+    "name": "canal",
+    "at": "forced#2",
+    "move": "pull",
+    "prompt": "aerial wide shot of a long straight canal cutting across a flat brown plain to the horizon, palms along its banks, hazy morning light, ancient Mesopotamia",
+    "check": "Is there a long straight canal?"
+   },
+   {
+    "name": "neck",
+    "at": "narrow#1",
+    "clip": true,
+    "prompt": "close-up of muddy water squeezing through a narrow brick neck in a channel and shooting out fast, white foam, bright sun, ancient Mesopotamia",
+    "motion": "the water surges faster through the narrow neck, slow camera push in",
+    "check": "Is water rushing through a narrow channel?"
+   },
+   {
+    "name": "farmland",
+    "at": "sent#1",
+    "who": "sumerian",
+    "clip": true,
+    "prompt": "medium shot, a farmer lifting a wooden board so water floods into a green barley field, he is {sumerian}, early morning light, ancient Mesopotamia",
+    "motion": "he lifts the board and water flows into the field, slow camera push in",
+    "check": "Is water flowing into a green field?"
+   },
+   {
+    "name": "ruins",
+    "at": "flume#2",
+    "hit": "4000#1",
+    "move": "push",
+    "prompt": "wide shot of crumbling ancient brick channel walls half buried in pale desert sand, long shadows at sunset",
+    "check": "Are there ancient brick ruins in sand?"
+   },
+   {
+    "name": "venturi_desk",
+    "at": "1797#1",
+    "who": "venturi",
+    "xfade": true,
+    "clip": true,
+    "prompt": "medium shot, a physicist dipping a quill into ink at a wooden desk piled with glass tubes, he is {venturi}, candlelit Italian study, 1790s",
+    "motion": "he dips the quill and begins to write, candle flickers, slow camera push in",
+    "check": "Is a man writing with a quill?"
+   },
+   {
+    "name": "venturi_tube",
+    "at": "giovanni#1",
+    "who": "venturi",
+    "clip": true,
+    "prompt": "medium close-up, a physicist pouring water from a jug into a glass tube that pinches narrow in the middle, he is {venturi}, warm candlelight, 1790s laboratory",
+    "motion": "he pours slowly and watches the water run through, slow camera push in",
+    "check": "Is a man pouring water into a glass tube?"
+   },
+   {
+    "name": "glass_tube",
+    "at": "today#1",
+    "move": "push",
+    "prompt": "close-up of a clear glass tube, wide at both ends and pinched narrow in the middle, water flowing through it, polished wooden table, warm light",
+    "check": "Is there a glass tube with a narrow middle?"
+   },
+   {
+    "name": "pipe_narrows",
+    "at": "when#1",
+    "clip": true,
+    "prompt": "close-up of a wide copper pipe tapering into a narrow throat, blue water racing through a glass window in its side, dark workshop, soft side light",
+    "motion": "the blue water speeds up inside the narrow throat, slow camera push in",
+    "check": "Is there a copper pipe that narrows?"
+   },
+   {
+    "name": "fast_water",
+    "at": "smaller#1",
+    "clip": true,
+    "prompt": "extreme close-up of a fast stream of blue water racing through the tight neck of a clear glass tube, streaks of bubbles, dark background, side light",
+    "motion": "bubbles streak faster through the narrow neck, slow camera push in",
+    "check": "Is water racing through a glass tube?"
+   },
+   {
+    "name": "level_drops",
+    "at": "as#1",
+    "hit": "drops#1",
+    "clip": true,
+    "prompt": "extreme close-up of a thin upright glass tube on top of a water pipe, the blue water level inside it sinking down, laboratory bench, warm light",
+    "motion": "the blue water level inside the thin tube sinks down, slow camera push in",
+    "check": "Is there a thin upright glass tube?"
+   },
+   {
+    "name": "hose_garden",
+    "at": "you#1",
+    "modern": true,
+    "xfade": true,
+    "clip": true,
+    "prompt": "medium shot, a boy watering flowers with a green garden hose, water gently pouring out, sunny backyard garden, bright daylight",
+    "motion": "he sways the hose over the flowers, slow camera push in",
+    "check": "Is a boy holding a garden hose?"
+   },
+   {
+    "name": "thumb",
+    "at": "thumb#1",
+    "modern": true,
+    "clip": true,
+    "prompt": "extreme close-up, a thumb pressing over the end of a green garden hose, water spraying out in a fan, sunny garden, bright daylight",
+    "motion": "the thumb presses harder and the spray sharpens, slow camera push in",
+    "check": "Is a thumb pressing on a hose end?"
+   },
+   {
+    "name": "jet",
+    "at": "opening#1",
+    "modern": true,
+    "clip": true,
+    "prompt": "close-up of a thin hard jet of water blasting from a squeezed garden hose, droplets sparkling in sunlight, green lawn behind",
+    "motion": "the jet of water pulses and sparkles, slow camera move right",
+    "check": "Is a jet of water shooting out?"
+   },
+   {
+    "name": "jet_far",
+    "at": "shoots#1",
+    "modern": true,
+    "move": "left",
+    "prompt": "wide shot of a long arc of water shooting across a green lawn and splashing against a white wooden fence, sunny afternoon",
+    "check": "Is water splashing on a fence?"
+   },
+   {
+    "name": "side_tube",
+    "at": "that#3",
+    "move": "push",
+    "prompt": "close-up of a brass pipe with a narrow throat and a thin glass side tube dipping down into a small dish of amber liquid, workshop bench, warm lamp light",
+    "check": "Is there a brass pipe with a glass side tube?"
+   },
+   {
+    "name": "pulled_up",
+    "at": "pull#1",
+    "clip": true,
+    "prompt": "extreme close-up of amber liquid climbing up a thin glass tube toward a rushing brass pipe, workshop bench, warm lamp light",
+    "motion": "the amber liquid climbs steadily up the thin tube, slow camera push up",
+    "check": "Is amber liquid climbing a glass tube?"
+   },
+   {
+    "name": "mechanic",
+    "at": "carburetors#1",
+    "who": "mechanic",
+    "modern": true,
+    "clip": true,
+    "prompt": "medium shot, a mechanic leaning over an open car engine turning a screw on a brass carburetor, he is {mechanic}, brick garage, 1920s daylight",
+    "motion": "he turns the screwdriver a little and listens, slow camera push in",
+    "check": "Is a man leaning over a car engine?"
+   },
+   {
+    "name": "fuel_mist",
+    "at": "gasoline#1",
+    "modern": true,
+    "clip": true,
+    "prompt": "extreme close-up of a fine golden mist of fuel spraying from a tiny brass jet into a narrow metal throat, dim garage light, 1920s",
+    "motion": "the golden mist puffs out in pulses, slow camera push in",
+    "check": "Is a fine mist spraying from a brass jet?"
+   },
+   {
+    "name": "hull_gap",
+    "at": "even#1",
+    "modern": true,
+    "xfade": true,
+    "clip": true,
+    "prompt": "close-up of dark sea water churning white in a narrow gap between two grey steel ship hulls, spray flying, overcast sea",
+    "motion": "the water churns and sprays in the narrow gap, slow camera push in",
+    "check": "Is water churning between two ship hulls?"
+   },
+   {
+    "name": "two_ships",
+    "at": "two#2",
+    "modern": true,
+    "move": "right",
+    "prompt": "aerial wide shot of two grey navy ships sailing very close side by side on a dark blue ocean, long white wakes, cloudy daylight, 1960s",
+    "check": "Are two ships sailing side by side?"
+   },
+   {
+    "name": "helmsman",
+    "at": "helmsman#1",
+    "who": "helmsman",
+    "modern": true,
+    "clip": true,
+    "prompt": "medium close-up, a helmsman turning a steel ship's wheel hard with both hands, eyes fixed ahead, he is {helmsman}, grey navy bridge, sea through the windows, 1960s",
+    "motion": "he turns the wheel firmly a little further, slow camera push in",
+    "check": "Is a man turning a ship's wheel?"
+   },
+   {
+    "name": "near_miss",
+    "at": "otherwise#1",
+    "modern": true,
+    "hit": "collide#1",
+    "move": "push",
+    "prompt": "low angle close-up of two steel ship hulls almost touching, white spray bursting up between them, stormy grey sea, 1960s",
+    "check": "Are two ship hulls almost touching?"
+   },
+   {
+    "name": "tunnel_eng",
+    "at": "engineers#1",
+    "who": "engineer",
+    "modern": true,
+    "xfade": true,
+    "clip": true,
+    "prompt": "medium shot, an engineer adjusting a silver model airplane on a stand inside a huge round wind tunnel, she is {engineer}, cool white light, 1950s",
+    "motion": "she tilts the model wing slightly, slow camera push in",
+    "check": "Is a woman adjusting a model airplane?"
+   },
+   {
+    "name": "tunnel_fan",
+    "at": "same#1",
+    "modern": true,
+    "clip": true,
+    "prompt": "wide shot of a giant fan spinning at the end of a huge round concrete wind tunnel that narrows toward the camera, 1950s, cool light",
+    "motion": "the giant fan blades spin fast, slow camera push in",
+    "check": "Is there a giant fan in a tunnel?"
+   },
+   {
+    "name": "towers_end",
+    "at": "the#12",
+    "modern": true,
+    "move": "up",
+    "prompt": "low angle wide shot from a windy stone plaza up between two giant silver skyscrapers, clouds racing overhead, dramatic grey light, 1970s",
+    "check": "Are there two giant skyscrapers?"
+   },
+   {
+    "name": "plaza_gust",
+    "at": "worked#1",
+    "modern": true,
+    "clip": true,
+    "prompt": "wide shot, dry leaves and dust whirling across a huge empty stone plaza at the foot of a giant silver skyscraper, people bent double, grey windy daylight, 1970s",
+    "motion": "the leaves whirl across the plaza in a gust, slow camera pan left",
+    "check": "Are leaves whirling across a plaza?"
+   },
+   {
+    "name": "last_walk",
+    "at": "right#1",
+    "who": "walker",
+    "modern": true,
+    "clip": true,
+    "prompt": "medium shot, a woman walking along a rope across a windy stone plaza, gripping it tight, she is {walker}, coat blowing sideways, grey daylight, 1970s",
+    "motion": "she grips the rope and leans into the gust, slow camera pull back",
+    "check": "Is a woman holding a rope?"
+   }
+  ]
+ }
+}

@@ -1,0 +1,477 @@
+{
+ "script": {
+  "title": "Why Abel Tasman Named Murderers' Bay",
+  "beats": [
+   {
+    "feel": "shock",
+    "lines": [
+     "A Dutch ship fired on a man holding a small white flag."
+    ]
+   },
+   {
+    "feel": "wonder",
+    "lines": [
+     "In 1642, Abel Tasman led two small ships.",
+     "They entered the Roaring Forties to make a fast eastward crossing."
+    ]
+   },
+   {
+    "feel": "awe",
+    "lines": [
+     "On 13 December 1642, Tasman's crew became the first Europeans to reach New Zealand."
+    ]
+   },
+   {
+    "feel": "unease",
+    "lines": [
+     "The ships anchored in a bay.",
+     "Māori in two canoes called out in gruff, hollow voices.",
+     "They blew an instrument like a trumpet.",
+     "A Dutch sailor played tunes back."
+    ]
+   },
+   {
+    "feel": "dread",
+    "lines": [
+     "Next, Māori paddled out in a waka, a canoe.",
+     "They attacked sailors rowing between the two Dutch ships.",
+     "Four sailors were clubbed to death."
+    ]
+   },
+   {
+    "feel": "tension",
+    "lines": [
+     "As Tasman sailed out, eleven waka swarming with people came toward the ships.",
+     "One ship, the Zeehaen, fired.",
+     "Its shot hit a man in the largest waka, holding a small white flag."
+    ]
+   },
+   {
+    "feel": "curiosity",
+    "lines": [
+     "Why did the Māori attack?",
+     "Archaeologist Ian Barber suggests local Māori were trying to secure a cultivation field under ritual protection.",
+     "Those Māori believed the Dutch were attempting to land there.",
+     "December was the mid-point of the sweet potato growing season."
+    ]
+   },
+   {
+    "feel": "recognition",
+    "lines": [
+     "You see, it's like strangers trampling your garden just as the plants come up."
+    ]
+   },
+   {
+    "feel": "irony",
+    "lines": [
+     "Tasman named the area Murderers' Bay.",
+     "Today, it is called Golden Bay."
+    ]
+   }
+  ],
+  "key_words": [
+   "fired",
+   "white",
+   "flag",
+   "Roaring",
+   "Europeans",
+   "trumpet",
+   "clubbed",
+   "Zeehaen",
+   "ritual",
+   "potato",
+   "Murderers'",
+   "Golden"
+  ],
+  "claims": [
+   {
+    "claim": "The waka approached the Zeehaen, which fired and hit a man in the largest waka holding a small white flag.",
+    "url": "https://en.wikipedia.org/wiki/Abel_Tasman"
+   },
+   {
+    "claim": "In 1642 Tasman led an expedition with two small ships, Heemskerck and Zeehaen, which entered the Roaring Forties to make a fast eastward crossing.",
+    "url": "https://en.wikipedia.org/wiki/Abel_Tasman"
+   },
+   {
+    "claim": "On 13 December 1642 Tasman and his crew became the first Europeans to reach New Zealand.",
+    "url": "https://en.wikipedia.org/wiki/Abel_Tasman"
+   },
+   {
+    "claim": "The expedition anchored off what is now Golden Bay; people in two canoes called out in gruff, hollow voices and blew an instrument like the moors' trumpets, and a Dutch sailor played some tunes on the trumpet in answer.",
+    "url": "https://en.wikipedia.org/wiki/Abel_Tasman"
+   },
+   {
+    "claim": "A group of Maori paddled out in a waka (canoe) and attacked some sailors who were rowing between the two Dutch vessels; four sailors were clubbed to death.",
+    "url": "https://en.wikipedia.org/wiki/Abel_Tasman"
+   },
+   {
+    "claim": "As Tasman sailed out of the bay, eleven waka swarming with people came off towards the ships.",
+    "url": "https://en.wikipedia.org/wiki/Abel_Tasman"
+   },
+   {
+    "claim": "Archaeologist Ian Barber suggests that local Maori were trying to secure a cultivation field under ritual protection (tapu) where they believed the Dutch were attempting to land.",
+    "url": "https://en.wikipedia.org/wiki/Abel_Tasman"
+   },
+   {
+    "claim": "December was at the mid-point of the sweet potato (kumara) growing season.",
+    "url": "https://en.wikipedia.org/wiki/Abel_Tasman"
+   },
+   {
+    "claim": "Tasman named the area Murderers' Bay; it is what is now Golden Bay.",
+    "url": "https://en.wikipedia.org/wiki/Abel_Tasman"
+   }
+  ]
+ },
+ "film": {
+  "era": "1640s",
+  "cast": {
+   "tasman": "a 39 year old Dutch sea captain, lean and upright, a long pale face with deep-set grey eyes, shoulder length dark brown hair, a neat dark moustache and a short pointed goatee, wearing a black wool doublet with a wide white lace collar and a wide-brimmed black hat, 1640s",
+   "gunner": "a 32 year old Dutch sailor, stocky and broad, a round ruddy face with a thick red beard, sandy hair under a knitted brown wool cap, wearing a faded sky blue wool smock with a red sash, 1640s",
+   "trumpeter": "a 20 year old Dutch sailor, slim, a narrow freckled face, curly pale blond hair, clean shaven, wearing a short mustard yellow jacket over a white shirt and grey breeches, 1640s",
+   "flagman": "a 45 year old Maori man, tall and broad shouldered, a weathered brown face covered in bold dark moko tattoos, long black hair tied in a topknot with a white feather, wearing a tan woven flax cloak, 1640s New Zealand",
+   "gardener": "a 35 year old Maori woman, slender, a round brown face with a dark moko tattoo on her chin, long black hair tied back with a flax cord, wearing a woven flax skirt and a short brown flax cape, 1640s New Zealand"
+  },
+  "music": "tense",
+  "key_words": [
+   "fired",
+   "white",
+   "flag",
+   "Roaring",
+   "Europeans",
+   "trumpet",
+   "clubbed",
+   "Zeehaen",
+   "ritual",
+   "potato",
+   "Murderers'",
+   "Golden"
+  ],
+  "shots": [
+   {
+    "name": "hook",
+    "at": 0,
+    "prompt": "close-up, a bronze cannon firing from the wooden side of a 1640s Dutch sailing ship, orange flash and thick white smoke, grey sea behind, overcast light",
+    "check": "Is a cannon firing with smoke?",
+    "clip": true,
+    "motion": "the cannon flashes and white smoke billows out, slow camera push in",
+    "hit": "fired#1"
+   },
+   {
+    "name": "flagman",
+    "at": "man#1",
+    "prompt": "medium shot, a man standing in a long wooden canoe holding up a small white flag on a short pole, he is {flagman}, calm grey bay and green hills behind, soft daylight",
+    "check": "Is a man holding up a small white flag?",
+    "clip": true,
+    "motion": "he lifts the small white flag higher as the canoe rocks, slow camera push in",
+    "who": "flagman"
+   },
+   {
+    "name": "captain",
+    "at": "1642#1",
+    "prompt": "medium shot, a sea captain gripping the wooden rail of a small sailing ship and staring ahead, he is {tasman}, grey ocean behind, cold morning light",
+    "check": "Is a man gripping a ship rail?",
+    "clip": true,
+    "motion": "he tightens his grip on the rail and squints ahead, slow camera push in",
+    "who": "tasman",
+    "xfade": true
+   },
+   {
+    "name": "two_ships",
+    "at": "two#1",
+    "prompt": "wide shot, two small wooden sailing ships with square sails crossing a vast grey ocean side by side, 1640s, pale dawn light",
+    "check": "Are there two sailing ships on the sea?",
+    "move": "right"
+   },
+   {
+    "name": "roaring",
+    "at": "roaring#1",
+    "prompt": "close-up, a towering dark green wave crashing over the wooden bow of a small sailing ship, white spray flying, stormy grey light",
+    "check": "Is a big wave crashing over a ship?",
+    "clip": true,
+    "motion": "the wave breaks over the bow and spray flies, slow camera push in"
+   },
+   {
+    "name": "eastward",
+    "at": "eastward#1",
+    "prompt": "wide shot, a small wooden sailing ship with full billowing sails racing over long rolling ocean swells toward a pale sunrise, 1640s",
+    "check": "Is a sailing ship with full sails on the sea?",
+    "clip": true,
+    "motion": "the sails billow and the bow rises on a swell, slow camera push in"
+   },
+   {
+    "name": "lookout",
+    "at": "13#1",
+    "prompt": "medium shot, a young sailor climbing the ship rigging and pointing one arm toward the horizon, he is {trumpeter}, 1640s sailing ship, bright grey daylight",
+    "check": "Is a man in the rigging pointing?",
+    "clip": true,
+    "motion": "he stretches his arm out pointing as the ship rolls, slow camera push in",
+    "who": "trumpeter",
+    "xfade": true
+   },
+   {
+    "name": "crew",
+    "at": "crew#1",
+    "prompt": "medium shot, a group of 1640s Dutch sailors on a wooden deck waving their hats in the air and cheering, grey overcast light",
+    "check": "Are sailors waving hats on a deck?",
+    "clip": true,
+    "motion": "the sailors wave their hats, slow camera push in"
+   },
+   {
+    "name": "coast",
+    "at": "europeans#1",
+    "prompt": "wide shot, steep green forested mountains rising from a rugged coastline seen across grey sea, low clouds, 1640s, soft light",
+    "check": "Is there a green mountain coastline?",
+    "move": "push"
+   },
+   {
+    "name": "anchored",
+    "at": "ships#2",
+    "prompt": "wide shot, two small wooden sailing ships anchored in a calm bay at dusk, sails furled, dark green hills behind, orange sunset glow",
+    "check": "Are two ships anchored in a bay?",
+    "move": "pull"
+   },
+   {
+    "name": "canoes",
+    "at": "māori#1",
+    "prompt": "wide shot, two long wooden canoes full of paddlers on dark calm water at dusk, small fires glowing on the shore behind, deep blue light",
+    "check": "Are there two canoes on dark water?",
+    "move": "right"
+   },
+   {
+    "name": "calling",
+    "at": "gruff#1",
+    "prompt": "close-up, a tattooed Maori warrior standing in a canoe shouting with his mouth wide open, flax cloak, dusk light, dark water behind",
+    "check": "Is a man shouting with his mouth open?",
+    "clip": true,
+    "motion": "he shouts and lifts his chin, slow camera push in"
+   },
+   {
+    "name": "horn",
+    "at": "blew#1",
+    "prompt": "close-up, a Maori man blowing into a long carved wooden horn in a canoe at dusk, cheeks puffed, dark water behind",
+    "check": "Is a man blowing into a long wooden horn?",
+    "clip": true,
+    "motion": "his cheeks puff as he blows the horn, slow camera push in"
+   },
+   {
+    "name": "trumpeter",
+    "at": "dutch#2",
+    "prompt": "medium shot, a young sailor playing a brass trumpet at the rail of a wooden ship at dusk, he is {trumpeter}, lantern glow, dark bay behind",
+    "check": "Is a man playing a brass trumpet?",
+    "clip": true,
+    "motion": "he plays the trumpet and sways slightly, slow camera push in",
+    "who": "trumpeter"
+   },
+   {
+    "name": "paddling",
+    "at": "next#1",
+    "prompt": "wide shot, a long wooden war canoe full of paddlers racing across a grey bay in morning light, spray at the bow, green hills behind",
+    "check": "Is a canoe full of paddlers on the water?",
+    "move": "left",
+    "xfade": true
+   },
+   {
+    "name": "paddles",
+    "at": "waka#1",
+    "prompt": "extreme close-up, carved wooden paddles digging hard into grey sea water, splashing, morning light",
+    "check": "Are wooden paddles digging into water?",
+    "clip": true,
+    "motion": "the paddles pull through the water, slow camera push in"
+   },
+   {
+    "name": "attack",
+    "at": "attacked#1",
+    "prompt": "medium shot, a long canoe of warriors surging toward a small wooden rowing boat of Dutch sailors on grey water, sailors raising their oars, morning light",
+    "check": "Is a canoe coming at a small rowing boat?",
+    "clip": true,
+    "motion": "the canoe surges forward as sailors raise oars, slow camera push in",
+    "hit": "attacked#1"
+   },
+   {
+    "name": "between",
+    "at": "between#1",
+    "prompt": "high angle wide shot, a small rowing boat on grey water between two large anchored wooden sailing ships, morning haze",
+    "check": "Is a small rowing boat between two ships?",
+    "move": "down"
+   },
+   {
+    "name": "empty_boat",
+    "at": "four#1",
+    "prompt": "close-up, an empty wooden rowing boat drifting on grey water, oars trailing loose in the water, cold grey light",
+    "check": "Is there an empty rowing boat?",
+    "move": "push",
+    "hit": "four#1"
+   },
+   {
+    "name": "leaving",
+    "at": "as#1",
+    "prompt": "medium shot, a sea captain at the stern of a sailing ship looking back over his shoulder at a green bay, he is {tasman}, grey daylight, wind in his hair",
+    "check": "Is a man looking back over his shoulder?",
+    "clip": true,
+    "motion": "he turns his head to look back, slow camera push in",
+    "who": "tasman",
+    "xfade": true
+   },
+   {
+    "name": "eleven",
+    "at": "eleven#1",
+    "prompt": "wide shot, many long wooden canoes crowded with people paddling across a bay toward a sailing ship, green hills behind, bright daylight",
+    "check": "Are many canoes paddling across a bay?",
+    "move": "right"
+   },
+   {
+    "name": "swarm",
+    "at": "people#1",
+    "prompt": "medium shot, a long canoe crowded with paddling Maori men surging toward the camera across a bright bay, spray at the bow, daylight",
+    "check": "Is a crowded canoe paddling forward?",
+    "clip": true,
+    "motion": "the paddlers pull hard together, slow camera push in"
+   },
+   {
+    "name": "gunner",
+    "at": "one#1",
+    "prompt": "medium shot, a stocky sailor lowering a burning match to a bronze cannon on a ship deck, he is {gunner}, grey daylight, white sails behind",
+    "check": "Is a man lighting a cannon?",
+    "clip": true,
+    "motion": "he lowers the burning match toward the cannon, slow camera push in",
+    "who": "gunner"
+   },
+   {
+    "name": "fire",
+    "at": "fired#2",
+    "prompt": "wide shot, a 1640s sailing ship firing a cannon from its side, bright orange flash and white smoke rolling over the water, grey daylight",
+    "check": "Is a ship firing a cannon?",
+    "clip": true,
+    "motion": "smoke rolls out across the water, slow camera pull back",
+    "hit": "fired#2"
+   },
+   {
+    "name": "hit",
+    "at": "man#2",
+    "prompt": "medium shot, a tall man in a canoe recoiling backward, his small white flag tilting, he is {flagman}, grey bay water, overcast light",
+    "check": "Is a man in a canoe falling backward?",
+    "clip": true,
+    "motion": "he recoils backward as the flag tips, slow camera push in",
+    "who": "flagman"
+   },
+   {
+    "name": "flag_falls",
+    "at": "holding#2",
+    "prompt": "close-up, a small white flag on a wooden pole falling into grey sea water beside a canoe, splash, overcast light",
+    "check": "Is a small white flag falling into water?",
+    "clip": true,
+    "motion": "the flag tips and splashes into the water, slow camera push in"
+   },
+   {
+    "name": "field",
+    "at": "why#1",
+    "prompt": "wide shot, a coastal garden of neat rows of earth mounds on a gentle slope above a bay, forest behind, soft morning light",
+    "check": "Are there rows of earth mounds in a field?",
+    "move": "push",
+    "xfade": true
+   },
+   {
+    "name": "trowel",
+    "at": "archaeologist#1",
+    "prompt": "close-up, a hand scraping dark earth with a small metal trowel at an old garden site, soft daylight",
+    "check": "Is a hand scraping earth with a trowel?",
+    "clip": true,
+    "motion": "the trowel scrapes away a thin layer of soil, slow camera push in"
+   },
+   {
+    "name": "gardener",
+    "at": "local#1",
+    "prompt": "medium shot, a woman kneeling and digging an earth mound with a wooden stick, she is {gardener}, coastal garden of earth mounds, bright morning light",
+    "check": "Is a woman kneeling and digging?",
+    "clip": true,
+    "motion": "she pushes the digging stick into the soil, slow camera push in",
+    "who": "gardener"
+   },
+   {
+    "name": "mounds",
+    "at": "cultivation#1",
+    "prompt": "high angle wide shot, several people with digging sticks tending long rows of earth mounds in a coastal garden, forest edge behind, morning light",
+    "check": "Are people tending rows of earth mounds?",
+    "move": "down"
+   },
+   {
+    "name": "ritual",
+    "at": "ritual#1",
+    "prompt": "medium shot, an elderly tattooed Maori man in a feather cloak raising both arms over a garden of earth mounds, chanting, morning light",
+    "check": "Is an old man raising both arms?",
+    "clip": true,
+    "motion": "he raises his arms slowly as his cloak lifts in the wind, slow camera push in"
+   },
+   {
+    "name": "ship_offshore",
+    "at": "dutch#4",
+    "prompt": "wide shot, a Dutch sailing ship anchored just off a beach seen from a hillside garden of earth mounds, grey overcast daylight",
+    "check": "Is a sailing ship anchored off a beach?",
+    "move": "left"
+   },
+   {
+    "name": "vines",
+    "at": "december#2",
+    "prompt": "close-up, green leafy vines spreading over dark earth mounds in a sunny garden, leaves moving in a light breeze, summer light",
+    "check": "Are green leafy vines growing on earth mounds?",
+    "clip": true,
+    "motion": "the leaves sway in the breeze, slow camera push in"
+   },
+   {
+    "name": "sprout",
+    "at": "sweet#1",
+    "prompt": "extreme close-up, two hands cupping young sweet potato leaves sprouting from a dark soil mound, warm sunlight",
+    "check": "Are hands cupping young green leaves?",
+    "clip": true,
+    "motion": "the hands gently cup the leaves, slow camera push in"
+   },
+   {
+    "name": "seedlings",
+    "at": "you#1",
+    "prompt": "close-up, neat rows of young green seedlings growing in a dark soil garden bed, morning dew, soft sunlight",
+    "check": "Are there rows of young green seedlings?",
+    "move": "push",
+    "xfade": true
+   },
+   {
+    "name": "trample",
+    "at": "trampling#1",
+    "prompt": "close-up, a heavy muddy leather boot stepping down onto rows of young green seedlings in a garden bed, bright daylight",
+    "check": "Is a boot stepping on young plants?",
+    "clip": true,
+    "motion": "the boot presses down on the seedlings, slow camera push in"
+   },
+   {
+    "name": "crushed",
+    "at": "plants#1",
+    "prompt": "close-up of flattened and broken young green seedlings pressed into wet dark soil, soft daylight",
+    "check": "Are there crushed young plants in soil?",
+    "move": "down"
+   },
+   {
+    "name": "journal",
+    "at": "tasman#3",
+    "prompt": "medium close-up, a sea captain dipping a quill and writing in a thick journal by candlelight in a cramped ship cabin, he is {tasman}, warm candle glow",
+    "check": "Is a man writing with a quill?",
+    "clip": true,
+    "motion": "his quill moves across the page, the candle flickers, slow camera push in",
+    "who": "tasman"
+   },
+   {
+    "name": "dark_bay",
+    "at": "Murderers'#1",
+    "prompt": "wide shot, a bleak grey bay under dark storm clouds with a lone sailing ship near a rocky shore, cold dim light",
+    "check": "Is there a lone ship in a dark bay?",
+    "move": "push",
+    "hit": "Murderers'#1"
+   },
+   {
+    "name": "golden",
+    "at": "golden#1",
+    "prompt": "wide shot, golden sunlight glittering across a calm blue bay with a pale sandy beach and green hills, clear sky",
+    "check": "Is there golden sunlight on a calm bay?",
+    "move": "pull"
+   }
+  ]
+ }
+}
