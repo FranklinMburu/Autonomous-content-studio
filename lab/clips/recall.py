@@ -28,6 +28,29 @@ def peaks(score, k, gap=45):
     return sorted(out)
 
 
+POOL_FILL = 0.5   # 6 Dec 2026 (Clipping Lab): share of the judge's pool kept from the signals; the rest fills the largest gaps
+
+
+def fill_gaps(first, size, n):
+    """6 Dec 2026: keep the signal picks `first`, then add points one at a time at the middle of the largest gap left
+    (a gap at either end of the stream counts double: it is covered from one side only) until the pool has `size`
+    points. On 5 Dec an evenly spaced grid of the same size reached more fan clips than the signal pool on gaming and
+    party; the signals only won on timing on IRL. This keeps the signals' best picks and the grid's coverage."""
+    pts = sorted(set(int(t) for t in first))
+    while len(pts) < size:
+        edges = [0] + pts + [n]
+        best, at = -1.0, None
+        for i in range(len(edges) - 1):
+            g = edges[i + 1] - edges[i]
+            w = 2 * g if (i == 0 or i == len(edges) - 2) else g
+            if w > best:
+                best, at = w, (edges[i] + edges[i + 1]) // 2
+        if at is None or at in pts:
+            break
+        pts = sorted(pts + [at])
+    return pts
+
+
 def zz(x):
     return S.z(np.asarray(x, float))
 
@@ -55,6 +78,8 @@ def main():
     ap.add_argument("--eyes", help="AI eyes moments (lab/clips/ai_pass.py eyes)")
     ap.add_argument("--judged", help="AI judge scores (lab/clips/ai_pass.py judge); adds the final finder")
     ap.add_argument("--cands-out", help="write the candidates for the AI judge here (ALL top 40 + strong eyes moments)")
+    ap.add_argument("--pool-arms", action="store_true", help="6 Dec: the judge's candidate pool side by side (signals only, "
+                    "signals + gap fill at 30/50/70%%, an even grid of the same size, and chance)")
     ap.add_argument("--cands", help="23 Nov: the candidates the judge was given; the ones it did not answer keep a place "
                                     "(scored at a percentile of the answered scores) instead of vanishing")
     a = ap.parse_args()
@@ -102,20 +127,29 @@ def main():
         fire.append(np.convolve(hit, np.ones(9), "same") > 0)       # fired within +-4 s
     together = np.sum(fire, axis=0) if fire else np.zeros(n)
     fams["ALL + AGREEMENT BONUS"] = fams["ALL TOGETHER"] + 1.5 * (together >= 2) + 1.5 * (together >= 3)
-    if a.cands_out:
+    def signal_order():
         # signals are for RECALL, the judge for PRECISION: the judge sees what ANY signal flags, not only the fused top
         pool = list(peaks(fams["ALL TOGETHER"], 30)) + list(peaks(fams["ALL + AGREEMENT BONUS"], 20))
         for name, sc in fams.items():
             if not name.startswith("ALL"):
                 pool += peaks(sc, 12)
         pool += [int(m["t"]) for m in sorted(eyes, key=lambda m: -m["score"]) if m["score"] >= 7][:40]
-        cands = []
+        out = []
         for t in pool:                      # first come first kept (fused, then each family, then eyes), 30 s apart
-            if all(abs(t - c) > 30 for c in cands):
-                cands.append(t)
-        cands = sorted(cands)
+            if all(abs(t - c) > 30 for c in out):
+                out.append(t)
+        return out                          # in order of priority (not sorted)
+
+    def make_pool(f=POOL_FILL):
+        order = signal_order()
+        if f >= 1:
+            return sorted(order)
+        return fill_gaps(order[:int(round(f * len(order)))], len(order), n)
+
+    if a.cands_out:
+        cands = make_pool()
         Path(a.cands_out).write_text(json.dumps([{"t": t} for t in cands]))
-        print(f"candidates for the AI judge: {len(cands)}")
+        print(f"candidates for the AI judge: {len(cands)} ({POOL_FILL:.0%} from the signals, the rest fill the largest gaps)")
     judged = json.loads(Path(a.judged).read_text())["judged"] if a.judged and Path(a.judged).exists() else []
     # 16 Nov: when the judge says where the payoff really is ("peak"), the pick goes there, not to the candidate's t
     for m in judged:
@@ -218,6 +252,28 @@ def main():
             inwin = [(i + 1, sc, t) for i, (sc, t) in enumerate(order) if k["offset"] - 120 <= t <= k["offset"] + (k.get("duration") or 30) + 60]
             r = f"rank {inwin[0][0]} of {len(order)}, score {inwin[0][1]}" if inwin else "never reached the judge"
             print(f"  {k['views']:>7,}  {k['title'][:45]:45s} {r}")
+    if a.pool_arms:
+        def score(hits):
+            return f"{len(hits):>2}/{len(key)} {sum(k['views'] for k in hits) / max(1, total_views):>4.0%}"
+
+        def near(pool, k, m):
+            return any(k["offset"] - m <= t <= k["offset"] + (k.get("duration") or 30) + m for t in pool)
+        print("\n================ POOL ARMS (6 Dec; same saved signals, zero AI calls) ================")
+        print("watch = a candidate within 75 s of the fan clip (the judge watches t +- 75 s); close = within 30 s")
+        whole = make_pool(1.0)
+        m = len(whole)
+        pools = {"signals only (5 Dec)": whole}
+        for f in (0.3, 0.5, 0.7):
+            pools[f"signals {f:.0%} + fill gaps" + (" (chosen)" if f == POOL_FILL else "")] = make_pool(f)
+        pools[f"even grid, {m}"] = [int((i + 0.5) * n / m) for i in range(m)]
+        for nm, pool in pools.items():
+            gap = max(np.diff([0] + sorted(pool) + [n]))
+            print(f"  POOL  {nm:32s} {len(pool):>3} candidates ({len(pool) / (n / 3600):.0f}/h, largest gap {gap} s); "
+                  f"watch {score([k for k in key if near(pool, k, 75)])}; close {score([k for k in key if near(pool, k, 30)])}")
+        sp = n / m   # chance: a random point every sp seconds lands in a clip's window with p = window / spacing
+        for lab, mm in (("watch", 75), ("close", 30)):
+            ch = sum(min(1.0, ((k.get("duration") or 30) + 2 * mm) / sp) for k in key)
+            print(f"  CHANCE {lab}: {ch:.1f}/{len(key)} expected from random points at this pool size (spacing {sp:.0f} s)")
     print(f"\nPer fan clip (found by {best}?):")
     for k in sorted(key, key=lambda k: -k["views"]):
         print(f"  {'YES' if found(allpk, k) else 'no '}  {k['views']:>7,} views  @{k['offset']//60:>3d}:{k['offset']%60:02d}  {k['title'][:60]}")
