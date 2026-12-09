@@ -1,364 +1,348 @@
 {
- "era": "1950s-1990s",
+ "era": "1950s",
  "cast": {
-  "mogi": "a 30 year old Japanese volcanologist, lean build, a narrow oval face with sharp cheekbones, short black hair combed back, thin black-rimmed round glasses, clean shaven, wearing a grey tweed suit jacket over a white shirt and a dark blue tie, 1950s",
-  "mogi_late": "a 68 year old Japanese volcanologist, tall and thin, a lined oval face with heavy brows and deep-set dark eyes, short silver white hair, clean shaven, wearing a charcoal grey suit with a crisp white shirt and a plain dark tie, 1990s",
-  "yamakawa": "a 48 year old Japanese mathematician, stocky build, a broad round face with a bulbous nose, short black hair greying at the temples, small round wire spectacles, wearing a deep indigo three-piece suit with a white shirt, 1950s",
-  "field": "a 31 year old Japanese field surveyor, wiry and sun-tanned, a sharp angular face, short black hair under a beige field hat, wearing a dusty olive cotton work jacket and grey trousers, 1950s",
-  "official": "a 56 year old Japanese government official, tall and broad, a heavy square face with thick dark eyebrows, short greying black hair, wearing a dark navy suit with a white shirt and a maroon tie, 1990s",
-  "modern": "a 34 year old modern Japanese volcanologist, average build, a round friendly face with short dark hair, wearing a teal fleece jacket over a grey shirt, today"
+  "mogi": "a 30 year old Japanese geophysicist, slender, a narrow oval face with dark eyes, neat short black hair parted on the side, wire-rimmed glasses, clean shaven, wearing a charcoal grey suit over a crisp white shirt and dark blue tie, 1950s",
+  "yamakawa": "a 42 year old Japanese mathematician, slim, a pale rectangular face with heavy dark eyebrows, short black hair, clean shaven, wearing a dark brown wool blazer over a cream knit vest and white shirt, 1950s",
+  "official": "a 58 year old Japanese government official, stout build, a broad ruddy face, short greying black hair swept back, gold-rimmed glasses, clean shaven, wearing a navy blue business suit with a red silk tie, 1990s",
+  "researcher": "a 27 year old Japanese field technician, lean build, a sun-tanned square face, short cropped black hair, wearing a light blue work shirt with rolled sleeves and dark trousers, 1970s"
  },
  "music": "curious",
  "key_words": [
-  "Mogi",
-  "volcano",
-  "swelling",
-  "mathematical",
-  "pressure",
-  "Yamakawa",
-  "1955",
-  "data",
-  "1958",
-  "model",
-  "magma",
-  "chamber",
-  "Seismometers",
-  "boreholes",
-  "foundation",
-  "Hamaoka",
-  "1969",
-  "1996",
-  "uncertainty"
+  "Mogi#1",
+  "swelling#1",
+  "mathematical#1",
+  "eruptions#1",
+  "1955#1",
+  "Yamakawa#1",
+  "1958#1",
+  "model#1",
+  "magma#1",
+  "chest#1",
+  "boreholes#1",
+  "Hamaoka#1",
+  "predicted#1",
+  "quit#1"
  ],
  "shots": [
   {
-   "name": "hook",
+   "name": "sketch",
    "at": 0,
    "who": "mogi",
-   "xfade": true,
    "clip": true,
-   "prompt": "medium shot, a man raising his arm to point up at a towering grey volcano with a bulging flank, he is {mogi}, 1950s Japan, clear morning light",
-   "motion": "he raises his arm and points at the summit, slow camera push in",
-   "check": "Is a man pointing at a volcano?"
+   "prompt": "medium close-up, a man with glasses drawing a smooth curved arch on a topographic mountain chart with a pencil, he is {mogi}, 1950s office, warm lamp light",
+   "motion": "he carefully draws a smooth line on the paper chart, slow camera push in",
+   "check": "Is a man drawing on a paper chart?"
   },
   {
    "name": "swelling",
    "at": "swelling#1",
-   "move": "push",
-   "prompt": "low angle wide shot, a huge grey volcano cone with a smooth swollen dome bulging from its flank, faint steam wisps rising, 1950s Japan, hazy daylight",
-   "hit": "swelling#1",
-   "check": "Is there a volcano with a bulging flank?"
+   "clip": true,
+   "prompt": "close-up of hands holding silver calipers to measure the rounded peak of a grey clay mountain model, dark wooden table, warm light",
+   "motion": "the metal calipers gently touch the top of the clay model, slow camera push in",
+   "check": "Are hands holding silver calipers near a mountain model?"
   },
   {
    "name": "eruption",
    "at": "Volcanic#1",
-   "move": "push",
-   "prompt": "wide shot, a volcano erupting violently with a towering grey ash column and glowing orange lava spilling down its slope, 1950s Japan, stormy daylight",
-   "hit": "destructive#1",
-   "check": "Is a volcano erupting with lava and ash?"
+   "move": "up",
+   "prompt": "wide shot of a massive volcanic ash cloud erupting into a dark sky with glowing red lava streaming down black rocky slopes",
+   "check": "Is there a volcanic eruption?"
   },
   {
-   "name": "read",
-   "at": "Mogi#2",
+   "name": "desolation",
+   "at": "destructive#1",
+   "move": "right",
+   "prompt": "wide shot of a desolate rocky field covered in grey volcanic ash with burnt tree trunks under a hazy smoky sky",
+   "check": "Is there an ash-covered field?"
+  },
+  {
+   "name": "measure",
+   "at": "pressure#1",
    "who": "mogi",
    "clip": true,
-   "prompt": "medium shot, a man standing on a rocky slope pointing toward a vast mountain summit while holding an open field notebook, he is {mogi}, 1950s Japan, late afternoon light",
-   "motion": "he points toward the summit and glances down at the notebook, slow camera push in",
-   "check": "Is a man pointing toward a mountain?"
-  },
-  {
-   "name": "inside",
-   "at": "inside#1",
-   "move": "push",
-   "prompt": "cutaway view of a volcano's interior, a glowing orange magma chamber deep underground beneath a grey rocky summit, dark background, scientific model look",
-   "check": "Is there a glowing magma chamber under a volcano?"
+   "prompt": "medium shot, a man kneeling on rocky ground adjusting a brass instrument on a tripod, he is {mogi}, a smoking volcanic ridge behind him, daylight",
+   "motion": "he turns a small knob on the brass instrument, slow camera push in",
+   "hit": "pressure#1",
+   "check": "Is a man kneeling near a brass instrument on a tripod?"
   },
   {
    "name": "yamakawa_math",
    "at": "In#1",
    "who": "yamakawa",
    "clip": true,
-   "prompt": "medium shot, a stocky mathematician writing equations with a pencil on gridded paper at a wooden desk, he is {yamakawa}, a 1955 university office with stacked books, warm lamp light",
-   "motion": "his hand writes a line of equations, slow camera push in",
-   "check": "Is a man writing equations?"
+   "xfade": true,
+   "prompt": "medium shot, a mathematician writing equations with chalk on a large blackboard, he is {yamakawa}, a 1950s Japanese university office with a wooden desk, soft daylight from tall windows",
+   "motion": "he writes a line of equations and pauses, slow camera push in",
+   "check": "Is a man writing on a blackboard?"
   },
   {
-   "name": "blackboard",
+   "name": "cone_drawn",
    "at": "Yamakawa#1",
    "who": "yamakawa",
    "clip": true,
-   "prompt": "medium shot, a mathematician pointing with one finger at smooth curves drawn on a large blackboard, he is {yamakawa}, a 1955 university lecture room, warm light",
-   "motion": "he taps the board and traces a curve, slow camera push in",
-   "check": "Is a man pointing at a blackboard?"
+   "prompt": "medium close-up, a mathematician drawing a tall cone outline and a smooth curve on large paper with a pencil, he is {yamakawa}, a 1950s university office, warm daylight",
+   "motion": "his pencil traces the cone outline, slow camera push in",
+   "check": "Is a man drawing a cone on paper?"
   },
   {
-   "name": "curve",
-   "at": "solution#1",
-   "clip": true,
-   "prompt": "close-up of hands drawing a smooth rising curve on cream gridded paper with a pencil, a wooden desk, warm lamp light",
-   "motion": "the pencil draws the curve steadily, slow camera push in",
-   "check": "Is a hand drawing a curve on graph paper?"
-  },
-  {
-   "name": "field_test",
+   "name": "mogi_measuring",
    "at": "Mogi#3",
    "who": "mogi",
    "clip": true,
-   "prompt": "medium shot, a volcanologist setting a small measuring instrument on grey volcanic ground, he is {mogi}, a bare steaming volcano cone behind him, overcast daylight",
-   "motion": "he adjusts the instrument on the ground, slow camera push in",
-   "hit": "Mogi#3",
-   "xfade": true,
-   "check": "Is a man setting an instrument on the ground?"
+   "prompt": "medium shot, a man adjusting a surveying instrument on a tripod on a grey volcanic slope, he is {mogi}, a steaming volcano cone behind him, clear daylight",
+   "motion": "he turns the instrument knob and leans toward the eyepiece, slow camera push in",
+   "check": "Is a man adjusting an instrument on a tripod?"
   },
   {
-   "name": "survey",
+   "name": "swelling_8",
    "at": "changing#1",
-   "who": "field",
-   "clip": true,
-   "prompt": "medium shot, a field surveyor crouching beside a tilted wooden survey stake in grey volcanic ash, reading its marker, he is {field}, a wide barren volcano slope, overcast daylight",
-   "motion": "he crouches and reads the marker, slow camera push in",
-   "check": "Is a man crouching beside a survey stake?"
+   "move": "pull",
+   "hit": "changing#1",
+   "prompt": "wide shot, a grey volcano cone with one flank visibly bulged and tilted, thin steam drifting from its crater, bare ash slopes, clear daylight",
+   "check": "Is there a volcano with a tilted bulging flank?"
   },
   {
-   "name": "records",
-   "at": "data#1",
-   "who": "mogi",
-   "clip": true,
-   "prompt": "medium shot, a volcanologist pointing along a paper chart on a desk covered with several rolled record sheets, he is {mogi}, a 1955 office with a brass drum recorder, warm lamp light",
-   "motion": "he points along the chart line, slow camera push in",
-   "hit": "data#1",
-   "check": "Is a man pointing at a chart?"
+   "name": "curve",
+   "at": "hold#1",
+   "move": "push",
+   "prompt": "extreme close-up, a smooth rising curve drawn in pencil across squared graph paper covered in plotted dots, a wooden desk, warm lamp light",
+   "check": "Is there a curve drawn on graph paper?"
   },
   {
-   "name": "blackboard_11",
+   "name": "sources",
+   "at": "sources#1",
+   "who": "researcher",
+   "clip": true,
+   "hit": "sources#1",
+   "prompt": "medium shot, a field technician writing readings in a field notebook beside a white measuring pipe set in grey volcanic ground, he is {researcher}, a volcano slope in daylight",
+   "motion": "he writes a reading and looks up at the slope, slow camera push in",
+   "check": "Is a man writing in a notebook beside a white pipe?"
+  },
+  {
+   "name": "solution",
    "at": "In#2",
    "who": "mogi",
-   "xfade": true,
    "clip": true,
-   "prompt": "medium shot, a man pointing a wooden pointer at a large chalk drawing of a smooth volcano cone curve on a blackboard, he is {mogi}, a 1950s university lecture room, warm lamp light",
-   "motion": "he shifts the pointer along the chalk curve, slow camera push in",
-   "check": "Is a man pointing at a chalk drawing on a blackboard?"
+   "prompt": "medium shot, a geophysicist pointing at a large paper drawing of a volcano profile on a wooden desk, he is {mogi}, a 1950s university office, warm window light",
+   "motion": "he traces the curve on the drawing with one finger, slow camera push in",
+   "check": "Is a man pointing at a drawing of a volcano?"
   },
   {
-   "name": "curve_12",
-   "at": "Mogi#4",
+   "name": "field",
+   "at": "the#3",
+   "who": "researcher",
    "clip": true,
-   "prompt": "extreme close-up of a hand tracing a smooth rising curve on large graph paper with a pencil, a wooden desk and brass compass beside it, 1950s, warm window light",
-   "motion": "the pencil traces the smooth curve, slow camera push in",
-   "check": "Is a hand drawing a smooth curve on graph paper?"
-  },
-  {
-   "name": "survey_13",
-   "at": "worked#1",
-   "who": "field",
-   "clip": true,
-   "prompt": "medium shot, a man kneeling on a rocky slope beside a tripod surveying instrument, writing in a small notebook, a steaming volcano cone behind him, he is {field}, clear morning light",
-   "motion": "he writes in the notebook and glances up at the volcano, slow camera push in",
-   "hit": "worked#1",
-   "check": "Is a man kneeling with a notebook on a rocky slope?"
+   "prompt": "medium shot, a field technician kneeling on grey volcanic ash, pressing a small brass measuring instrument into the slope, he is {researcher}, a barren volcano cone behind him, overcast daylight",
+   "motion": "he presses the instrument into the ash and holds it steady, slow camera push in",
+   "check": "Is a man kneeling on a volcano slope?"
   },
   {
    "name": "model",
-   "at": "model#1",
-   "xfade": true,
-   "move": "push",
-   "prompt": "close-up of a smooth pale cone-shaped model of a volcano on a wooden desk, its surface gently bulging near the top, warm lamp light, 1950s",
-   "check": "Is there a smooth cone-shaped model on a desk?"
-  },
-  {
-   "name": "chart",
-   "at": "way#1",
-   "who": "mogi_late",
+   "at": "That#1",
+   "who": "mogi",
    "clip": true,
-   "prompt": "medium shot, an older man pointing at a large wall chart showing a smooth curve over a volcano outline, he is {mogi_late}, a 1990s volcanology office, daylight from tall windows",
-   "motion": "he points along the smooth curve, slow camera push in",
-   "check": "Is an older man pointing at a large wall chart?"
+   "prompt": "medium close-up, a geophysicist lifting a small plaster model of a volcano cone in both hands, he is {mogi}, a 1950s university laboratory with instrument shelves, warm lamp light",
+   "motion": "he lifts the model and turns it slowly, slow camera push in",
+   "check": "Is a man holding a model of a volcano?"
   },
   {
-   "name": "office",
-   "at": "Volcanologists#1",
-   "xfade": true,
+   "name": "first",
+   "at": "first#1",
+   "move": "right",
+   "hit": "first#1",
+   "prompt": "wide shot, a 1950s university calculation room with many researchers working at long wooden tables covered with papers and mechanical calculators, tall windows, cool daylight",
+   "check": "Are there researchers working at long tables?"
+  },
+  {
+   "name": "calculate",
+   "at": "volcano#2",
    "clip": true,
-   "prompt": "wide shot of a 1990s volcanology office where several researchers sit at long desks covered with plotted charts, a beige computer on one desk, tall windows, daylight",
-   "motion": "researchers write and point at charts, slow camera move right",
-   "check": "Are several people working at desks in an office?"
+   "hit": "volcano#2",
+   "prompt": "close-up of hands sliding a brass slide rule across a paper drawing of a volcano profile, a wooden desk at night, warm lamp light",
+   "motion": "the hands slide the rule along the drawing, slow camera push in",
+   "check": "Is this a close-up of hands with a slide rule?"
   },
   {
-   "name": "chamber",
-   "at": "pressure#2",
+   "name": "observatory",
+   "at": "now#1",
+   "who": "mogi",
+   "clip": true,
+   "prompt": "medium shot, a geophysicist pointing at a large wall map of a volcano marked with concentric rings, he is {mogi}, a 1950s volcano observatory, daylight through tall windows",
+   "motion": "he taps the rings on the map, slow camera push in",
+   "check": "Is a man pointing at a large map?"
+  },
+  {
+   "name": "reshape",
+   "at": "reshapes#1",
    "move": "push",
-   "prompt": "close-up of a wooden cutaway model of a volcano, a glowing red magma chamber below pushing the grey surface into a raised dome, warm light",
-   "check": "Is there a cutaway volcano model with red magma below?",
-   "hit": "pressure#2"
+   "hit": "reshapes#1",
+   "prompt": "close-up of a cut-away plaster model of a volcano with a glowing red magma chamber swelling beneath a bulged flank, on a wooden table, warm light",
+   "check": "Is there a cut-away model of a volcano?"
   },
   {
-   "name": "feeling_chest",
+   "name": "breath_analogy",
    "at": "You#1",
-   "who": "modern",
+   "who": "mogi",
    "clip": true,
    "xfade": true,
-   "prompt": "medium close-up, a man placing his open hand flat on his chest and taking a slow breath, he is {modern}, a windswept volcanic ridge with a steaming cone behind him, cool morning light",
-   "motion": "his hand presses lightly on his chest as he inhales, steam drifts behind him, slow camera push in",
-   "check": "Is a man with a hand on his chest?"
+   "prompt": "medium close-up, a slim man in a charcoal grey suit placing his hand on his chest and inhaling deeply with eyes closed, he is {mogi}, a quiet 1950s Japanese office, soft daylight through a window",
+   "motion": "he breathes in slowly and his hand presses gently on his chest, slow camera push in",
+   "check": "Is a man placing his hand on his chest?"
   },
   {
    "name": "chest_rise",
    "at": "rise#1",
    "clip": true,
-   "prompt": "extreme close-up of a man's chest rising under a teal fleece jacket as he draws a deep breath, cool morning light, blurred volcanic rock behind him",
-   "motion": "his chest lifts slowly and his shoulders rise, slow camera push in",
-   "check": "Is a chest rising under a teal jacket?"
+   "prompt": "extreme close-up of a man's chest rising under a crisp white shirt and dark blue tie as he takes a deep breath, soft window light, blurred 1950s office background",
+   "motion": "his chest rises slowly with a deep inhale, slow camera push in",
+   "check": "Is a chest rising under a shirt?"
   },
   {
-   "name": "chamber_20",
+   "name": "chamber",
    "at": "The#6",
-   "move": "down",
-   "prompt": "a tabletop cutaway model of a volcano with a glowing red magma chamber under the cone, warm lamp light on a wooden desk",
-   "check": "Is there a cutaway volcano model with a red magma chamber?"
+   "clip": true,
+   "prompt": "wide shot, a cutaway view of a grey volcano cone with a glowing orange magma chamber deep underground, dark rock layers, dramatic light",
+   "motion": "the magma glows and churns slowly, slow camera push in",
+   "check": "Is there a glowing magma chamber under a volcano?"
   },
   {
    "name": "pressure",
    "at": "pressure#3",
    "clip": true,
-   "prompt": "close-up of a hand pointing at a red magma chamber inside a cutaway rock model, finger touching the grey layer above the magma, warm lamp light",
-   "motion": "the finger taps the rock layer above the magma, slow camera push in",
-   "check": "Is a finger pointing at a red magma chamber?"
+   "prompt": "close-up, a rounded grey rock surface bulging upward with hairline cracks and wisps of steam, dim underground light",
+   "motion": "the rock bulges slightly and steam wisps drift, slow camera push in",
+   "check": "Is a rock surface bulging with cracks?"
   },
   {
-   "name": "deform",
-   "at": "deform#1",
+   "name": "magma",
+   "at": "chamber#1",
    "move": "pull",
-   "prompt": "wide shot of a grey volcano cone with a bulging cracked flank and a steaming crater, clear daylight, distant mountain ridge",
-   "hit": "deform#1",
-   "check": "Is there a volcano with a bulging cracked flank?"
+   "prompt": "wide shot, a huge glowing orange magma chamber churning between black rock walls in a dark cavern",
+   "check": "Is there a glowing magma chamber in dark rock?"
   },
   {
-   "name": "measuring",
+   "name": "measure_23",
    "at": "Measuring#1",
-   "who": "field",
+   "who": "researcher",
    "clip": true,
-   "prompt": "a man planting a long white levelling staff upright on a grey volcanic slope, he is {field}, overcast daylight, low volcanic ridge",
-   "motion": "he pushes the staff firmly into the ground and steadies it, slow camera push in",
-   "xfade": true,
-   "check": "Is a man holding a long staff on a slope?"
+   "prompt": "medium shot, a technician kneeling on a grassy volcano slope pressing a long silver measuring rod into the ground, he is {researcher}, overcast daylight",
+   "motion": "he pushes the rod deeper into the soil, slow camera push in",
+   "check": "Is a man kneeling and pushing a rod into the ground?"
   },
   {
-   "name": "scientists",
-   "at": "scientists#1",
-   "who": "modern",
+   "name": "predict",
+   "at": "predict#1",
+   "who": "mogi",
    "clip": true,
-   "prompt": "a man pointing at a large paper profile drawing of a volcano on a desk, he is {modern}, a bright modern office, daylight",
-   "motion": "he traces the rising curve of the drawing with one finger, slow camera push in",
-   "check": "Is a man pointing at a volcano drawing?"
+   "hit": "predict#1",
+   "prompt": "medium shot, a geophysicist pointing at concentric rings drawn on a large blank paper chart on a wooden desk, he is {mogi}, 1950s university office, warm lamp light",
+   "motion": "he taps the rings with one finger, slow camera push in",
+   "check": "Is a man pointing at rings on a chart?"
   },
   {
    "name": "seismometer",
    "at": "Seismometers#1",
-   "who": "modern",
-   "clip": true,
-   "prompt": "a man kneeling on a concrete pad setting down a silver cylinder instrument, he is {modern}, a small concrete station room, daylight",
-   "motion": "he lowers the instrument into place and presses it steady, slow camera push in",
-   "xfade": true,
+   "move": "push",
    "hit": "Seismometers#1",
-   "check": "Is a man kneeling with a silver cylinder instrument?"
+   "prompt": "close-up, a heavy metal seismometer bolted to a concrete pier on bare grey rock, overcast daylight",
+   "check": "Is there a seismometer on a concrete pier?"
   },
   {
    "name": "movements",
    "at": "movements#1",
    "clip": true,
-   "prompt": "extreme close-up of a fine pen arm scratching a thin wavy line onto a rotating paper drum, dim workshop lamp light",
-   "motion": "the pen arm traces a small wavy line, slow camera push in",
-   "check": "Is a pen arm drawing a wavy line on paper?"
+   "prompt": "close-up of a seismometer needle vibrating slightly as it draws a wiggly ink line on a revolving paper drum, warm laboratory light",
+   "motion": "the needle vibrates and draws a line, slow camera push in",
+   "check": "Is a needle drawing a line on a paper drum?"
   },
   {
    "name": "borehole",
    "at": "deep#2",
-   "who": "modern",
-   "clip": true,
-   "prompt": "a man standing on a concrete floor lowering a long cylindrical sensor on a cable into a deep borehole, he is {modern}, a bright station room, daylight",
-   "motion": "he feeds the cable down into the hole, slow camera push in",
-   "hit": "deep#2",
-   "check": "Is a man lowering a sensor into a deep hole?"
+   "move": "down",
+   "prompt": "low angle close-up, a cylindrical metal instrument lowered on a cable into a deep steel-cased borehole set in a concrete floor, dim light",
+   "check": "Is a metal instrument lowered into a deep hole?"
   },
   {
    "name": "foundation",
    "at": "critical#1",
-   "move": "push",
-   "prompt": "close-up of a thick concrete foundation block bolted onto grey bedrock with a metal instrument on top, clear daylight",
+   "who": "researcher",
+   "clip": true,
    "hit": "critical#1",
-   "check": "Is a concrete block bolted onto grey bedrock?"
+   "prompt": "medium shot, a technician tightening bolts on a steel plate set into a concrete pier on bare bedrock, he is {researcher}, mountain ridge, overcast daylight",
+   "motion": "he tightens a bolt with a wrench, slow camera push in",
+   "check": "Is a man bolting a plate to a concrete pier?"
   },
   {
-   "name": "today_model",
+   "name": "model_today",
    "at": "The#10",
-   "who": "modern",
    "clip": true,
-   "prompt": "medium close-up, a scientist pointing at a digital glowing volcano model on a sleek monitor, she is {modern}, modern laboratory room, soft indoor light",
-   "motion": "she points at the screen and nods, slow camera push in",
-   "check": "Is a scientist pointing at a computer screen?",
-   "xfade": true
+   "xfade": true,
+   "prompt": "close-up, a hand pointing at a smooth white cone-shaped volcano model on a wooden table, bright modern laboratory light, plain grey background",
+   "motion": "the finger taps the model's slope, slow camera push in",
+   "check": "Is a hand pointing at a white cone-shaped model?"
   },
   {
-   "name": "press_call",
+   "name": "call_close",
    "at": "Later#1",
-   "who": "mogi_late",
+   "who": "mogi",
    "clip": true,
-   "prompt": "medium shot, an older man speaking urgently into several microphones on a wooden lectern, he is {mogi_late}, 1990s press conference hall, soft interior light",
-   "motion": "he speaks urgently into the microphones, slow camera push in",
-   "check": "Is an older man speaking at a lectern?"
+   "xfade": true,
+   "prompt": "medium shot, a man in a charcoal grey suit standing at a table with microphones raising one hand firmly, he is {mogi}, 1990s conference room, cool fluorescent light",
+   "motion": "he raises his hand and speaks firmly, slow camera push in",
+   "check": "Is a man raising his hand at a table with microphones?"
   },
   {
    "name": "plant",
-   "at": "nuclear#1",
-   "move": "push",
-   "prompt": "wide shot, a coastal nuclear power plant with white reactor domes standing beside grey ocean waves under an overcast sky, 1990s Japan coast",
-   "check": "Is there a nuclear power plant near water?"
+   "at": "Hamaoka#1",
+   "move": "pull",
+   "hit": "nuclear#1",
+   "prompt": "wide shot, a coastal nuclear power plant with a tall white cooling tower and a domed reactor building beside a blue sea, clear daylight",
+   "check": "Is there a nuclear power plant by the sea?"
   },
   {
-   "name": "quake_map",
+   "name": "closed",
+   "at": "close#1",
+   "move": "push",
+   "hit": "close#1",
+   "prompt": "wide shot, an idle nuclear plant with a tall white cooling tower behind a closed chain-link gate under a grey overcast sky",
+   "check": "Is there a cooling tower behind a closed gate?"
+  },
+  {
+   "name": "quake_zone",
    "at": "Hamaoka#2",
-   "clip": true,
-   "prompt": "close-up of a hand unrolling a paper map of a coastline with a bold red line drawn on it, wooden desk, warm lamp light",
-   "motion": "the hand unrolls the paper map flat, slow camera push in",
-   "check": "Is a hand unrolling a map?"
+   "move": "down",
+   "prompt": "high angle wide shot, a coastal power plant with grey domed buildings squeezed between a blue bay and a steep forested mountain ridge, clear daylight",
+   "check": "Is there a power plant below a steep mountain?"
   },
   {
    "name": "prediction",
    "at": "predicted#1",
-   "who": "mogi_late",
+   "who": "mogi",
    "clip": true,
-   "prompt": "close-up, an older man examining a printed chart with a magnifying glass, he is {mogi_late}, wooden desk, indoor light",
-   "motion": "he shifts the magnifying glass slowly over the paper, slow camera push in",
-   "check": "Is an older man holding a magnifying glass?"
+   "hit": "predicted#1",
+   "prompt": "medium shot, a man pointing at a plain folded map on a wooden table in a 1960s office, he is {mogi}, warm lamp light",
+   "motion": "he taps the map and leans over it, slow camera push in",
+   "check": "Is a man pointing at a map?"
   },
   {
-   "name": "quit",
+   "name": "quits",
    "at": "Mogi#9",
-   "who": "mogi_late",
+   "who": "mogi",
    "clip": true,
-   "prompt": "medium shot, an older man placing a small metal key onto a wooden desk and stepping back, he is {mogi_late}, 1990s office room, daylight through window",
-   "motion": "he places the key on the table and steps away, slow camera move back",
+   "prompt": "medium shot, a man in a charcoal grey suit lifting a cardboard box onto a chair and turning toward the door, he is {mogi}, 1990s office, daylight",
+   "motion": "he lifts the box onto the chair, slow camera push in",
    "hit": "quit#1",
-   "check": "Is an older man placing a key on a desk?"
+   "check": "Is a man lifting a cardboard box?"
   },
   {
-   "name": "officials",
+   "name": "refusal",
    "at": "officials#1",
    "who": "official",
    "clip": true,
-   "prompt": "medium shot, a stern government official with arms crossed sitting at a long polished conference table, he is {official}, 1990s meeting room, formal light",
-   "motion": "he shakes his head firmly with arms crossed, slow camera push in",
-   "check": "Is a man in a dark suit crossing his arms?"
-  },
-  {
-   "name": "uncertainty",
-   "at": "uncertainty#1",
-   "who": "mogi_late",
-   "clip": true,
-   "prompt": "close-up, an older silver-haired man looking out a high window towards cloudy skies with a serious expression, he is {mogi_late}, soft window light",
-   "motion": "he turns his face slightly toward the light, slow camera push in",
+   "prompt": "medium shot, a stout man in a navy blue suit raising his open palm in refusal across a meeting table, he is {official}, 1990s government office, fluorescent light",
+   "motion": "he raises his palm and shakes his head, slow camera push in",
    "hit": "uncertainty#1",
-   "check": "Is an older man looking out a window?"
+   "check": "Is a man raising his hand in refusal?"
   }
  ]
 }

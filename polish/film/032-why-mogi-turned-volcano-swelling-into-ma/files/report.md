@@ -7,4 +7,4 @@ Topic: Why the Japanese seismologist Kiyoo Mogi installed deep borehole seismome
 - Logic check issues found: 0
 - Words: 182, length 72.8s, 150 words/min, 8 words in first 3 s
 - Fact check: {'partial': 0, 'supported': 13, 'unsupported': 6}
-- Film shot list: 37 shots, 7 problem(s) left for the polish step (NEEDS_POLISH.md)
+- Film shot list: 37 shots, 6 problem(s) left for the polish step (NEEDS_POLISH.md)
