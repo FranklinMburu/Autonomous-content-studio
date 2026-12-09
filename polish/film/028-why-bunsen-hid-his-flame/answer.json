@@ -1,0 +1,473 @@
+{
+ "script": {
+  "title": "Why Bunsen Distilled Forty Tons of Water",
+  "beats": [
+   {
+    "feel": "curiosity",
+    "lines": [
+     "Robert Bunsen distilled forty tons of mineral water, chasing unknown blue lines."
+    ]
+   },
+   {
+    "feel": "grit",
+    "lines": [
+     "An explosion had already cost Bunsen the sight in his right eye."
+    ]
+   },
+   {
+    "feel": "determination",
+    "lines": [
+     "Heated elements show their own colors.",
+     "But earlier studies were not systematic.",
+     "So Bunsen and his assistant, Peter Desaga, perfected a special gas burner.",
+     "It gave a very hot and clean flame."
+    ]
+   },
+   {
+    "feel": "wonder",
+    "lines": [
+     "In 1859, physicist Gustav Kirchhoff suggested splitting those colors with a prism.",
+     "By October, the two had invented a spectroscope.",
+     "It turned a flame's light into thin colored lines."
+    ]
+   },
+   {
+    "feel": "recognition",
+    "lines": [
+     "You see, it's like a fingerprint.",
+     "A clean one points to one person.",
+     "A smudged one points to no one."
+    ]
+   },
+   {
+    "feel": "suspense",
+    "lines": [
+     "Bunsen proved that very pure samples gave unique lines.",
+     "Then, in water from Dürkheim, he saw new blue lines.",
+     "He guessed they meant an element nobody had found.",
+     "So he distilled forty tons of that water."
+    ]
+   },
+   {
+    "feel": "triumph",
+    "lines": [
+     "In the spring of 1860, he isolated 17 grams of a new element.",
+     "He named it caesium, after the Latin word for deep blue."
+    ]
+   },
+   {
+    "feel": "surprise",
+    "lines": [
+     "Today, that burner is simply called the Bunsen burner.",
+     "And on principle, Bunsen never took out a patent."
+    ]
+   }
+  ],
+  "key_words": [
+   "Bunsen",
+   "distilled",
+   "forty tons",
+   "explosion",
+   "burner",
+   "clean flame",
+   "Kirchhoff",
+   "prism",
+   "spectroscope",
+   "fingerprint",
+   "Dürkheim",
+   "blue lines",
+   "17 grams",
+   "caesium",
+   "patent"
+  ],
+  "claims": [
+   {
+    "claim": "After careful distillation of forty tons of this water, in the spring of 1860 he was able to isolate 17 grams of a new element.",
+    "url": "https://en.wikipedia.org/wiki/Robert_Bunsen"
+   },
+   {
+    "claim": "Bunsen detected previously unknown new blue spectral emission lines in samples of mineral water from Dürkheim and guessed that these lines indicated the existence of an undiscovered chemical element.",
+    "url": "https://en.wikipedia.org/wiki/Robert_Bunsen"
+   },
+   {
+    "claim": "An explosion with cacodyl cost Bunsen sight in his right eye.",
+    "url": "https://en.wikipedia.org/wiki/Robert_Bunsen"
+   },
+   {
+    "claim": "There had been earlier studies of the characteristic colors of heated elements, but nothing systematic.",
+    "url": "https://en.wikipedia.org/wiki/Robert_Bunsen"
+   },
+   {
+    "claim": "Bunsen and his laboratory assistant, Peter Desaga, had perfected a special gas burner which provided a very hot and clean flame.",
+    "url": "https://en.wikipedia.org/wiki/Robert_Bunsen"
+   },
+   {
+    "claim": "In the summer of 1859, Kirchhoff suggested to Bunsen that he should try to form prismatic spectra of these colors; by October the two had invented a prototype spectroscope.",
+    "url": "https://en.wikipedia.org/wiki/Robert_Bunsen"
+   },
+   {
+    "claim": "Spectroscopy splits light with a prism to display a discrete line pattern, a spectrum, which is unique for each different type of element.",
+    "url": "https://en.wikipedia.org/wiki/Spectroscopy"
+   },
+   {
+    "claim": "After numerous laborious purifications, Bunsen proved that highly pure samples gave unique spectra.",
+    "url": "https://en.wikipedia.org/wiki/Robert_Bunsen"
+   },
+   {
+    "claim": "He named the element caesium, after the Latin word for deep blue.",
+    "url": "https://en.wikipedia.org/wiki/Robert_Bunsen"
+   },
+   {
+    "claim": "The newer design of Bunsen and Desaga is now called simply the Bunsen burner, a common item of laboratory equipment.",
+    "url": "https://en.wikipedia.org/wiki/Robert_Bunsen"
+   },
+   {
+    "claim": "As a matter of principle, Bunsen never took out a patent.",
+    "url": "https://en.wikipedia.org/wiki/Robert_Bunsen"
+   }
+  ]
+ },
+ "film": {
+  "era": "1850s",
+  "cast": {
+   "bunsen": "a 48 year old German chemist, heavyset and broad-shouldered, a broad clean-shaven pale face with full cheeks, short wavy light brown hair, thin side whiskers, wearing a long tan linen work smock over an olive green waistcoat, 1850s",
+   "kirchhoff": "a 35 year old German physicist, small and slight, a narrow pale face, round wire spectacles, dark hair combed flat, a short dark chin beard, wearing a black frock coat with a plum silk cravat, 1850s",
+   "desaga": "a 30 year old German instrument maker, wiry, a long freckled face, bright red curly hair, a short red stubble beard, wearing a brown leather apron over a blue striped shirt with rolled sleeves, 1850s"
+  },
+  "music": "curious",
+  "key_words": [
+   "bunsen#1",
+   "distilled#1",
+   "tons#1",
+   "explosion#1",
+   "eye#1",
+   "burner#1",
+   "clean#1",
+   "kirchhoff#1",
+   "prism#1",
+   "spectroscope#1",
+   "fingerprint#1",
+   "smudged#1",
+   "dürkheim#1",
+   "blue#2",
+   "distilled#2",
+   "17#1",
+   "caesium#1",
+   "patent#1"
+  ],
+  "shots": [
+   {
+    "name": "hook",
+    "at": 0,
+    "prompt": "medium shot, a heavyset chemist stirring a huge steaming copper vat of water with a long wooden paddle, he is {bunsen}, 1850s brick workshop, warm lamp light and steam",
+    "check": "Is a man stirring a steaming copper vat?",
+    "clip": true,
+    "motion": "he stirs the water slowly with the paddle, slow camera push in",
+    "who": "bunsen"
+   },
+   {
+    "name": "barrels",
+    "at": "tons#1",
+    "prompt": "wide shot of rows of big wooden water barrels stacked in a cobbled courtyard beside a brick workshop, 1850s, grey morning light",
+    "check": "Are there rows of wooden barrels?",
+    "move": "right"
+   },
+   {
+    "name": "bluelines",
+    "at": "blue#1",
+    "prompt": "extreme close-up of two thin bright blue lines of light glowing on a black background",
+    "check": "Are there thin blue lines of light?",
+    "move": "push",
+    "hit": "blue#1"
+   },
+   {
+    "name": "blast",
+    "at": "explosion#1",
+    "prompt": "medium shot of a glass flask bursting into orange flame and smoke on a wooden lab bench, 1850s laboratory, dark room",
+    "check": "Is a glass flask bursting into flame?",
+    "move": "push",
+    "hit": "explosion#1"
+   },
+   {
+    "name": "eye",
+    "at": "sight#1",
+    "prompt": "close-up, a chemist pressing a hand over his right eye and wincing, he is {bunsen}, 1850s stone laboratory, dim lamp light",
+    "check": "Is a man pressing a hand over one eye?",
+    "clip": true,
+    "motion": "he presses his hand over the eye and lowers his head, slow camera push in",
+    "who": "bunsen"
+   },
+   {
+    "name": "wireflame",
+    "at": "heated#1",
+    "prompt": "close-up of a thin metal wire loop holding a pinch of white powder in a small bright orange flame, dark laboratory",
+    "check": "Is a wire loop held in a flame?",
+    "clip": true,
+    "motion": "the flame flickers around the wire loop, slow camera push in"
+   },
+   {
+    "name": "threeflames",
+    "at": "colors#1",
+    "prompt": "close-up of three small flames burning side by side in yellow, red and violet on a dark wooden bench, 1850s laboratory",
+    "check": "Are there three flames in different colours?",
+    "clip": true,
+    "motion": "the three flames flicker gently, slow camera move left"
+   },
+   {
+    "name": "puzzled",
+    "at": "earlier#1",
+    "prompt": "medium shot, a chemist scratching his head over a cluttered bench of glass bottles and flasks, he is {bunsen}, 1850s stone chemistry laboratory, warm lamp light",
+    "check": "Is a man scratching his head?",
+    "clip": true,
+    "motion": "he scratches his head and frowns, slow camera pull out",
+    "who": "bunsen"
+   },
+   {
+    "name": "bench",
+    "at": "bunsen#3",
+    "prompt": "medium shot, two men leaning over a workbench covered with brass tubes and tools in a small 1850s instrument workshop, one heavyset in a tan smock, one red-haired in a leather apron, warm lamp light",
+    "check": "Are two men leaning over a workbench?",
+    "clip": true,
+    "motion": "they lean closer over the bench, slow camera push in"
+   },
+   {
+    "name": "desaga",
+    "at": "peter#1",
+    "prompt": "close-up, a wiry red-haired man tightening a brass tube with a small wrench, he is {desaga}, 1850s instrument workshop, warm lamp light",
+    "check": "Is a man holding a small wrench?",
+    "clip": true,
+    "motion": "he turns the wrench a little, slow camera push in",
+    "who": "desaga"
+   },
+   {
+    "name": "burner",
+    "at": "burner#1",
+    "prompt": "close-up of a brass gas burner standing on a wooden bench with a pale blue flame, 1850s workshop, dim light",
+    "check": "Is there a brass burner with a blue flame?",
+    "clip": true,
+    "motion": "the blue flame flickers softly, slow camera push in"
+   },
+   {
+    "name": "cleanflame",
+    "at": "hot#1",
+    "prompt": "extreme close-up of a clean pale blue flame with a bright inner cone, dark background",
+    "check": "Is there a pale blue flame?",
+    "clip": true,
+    "motion": "the flame flickers softly, slow camera push in"
+   },
+   {
+    "name": "town",
+    "at": "1859#1",
+    "prompt": "wide shot of an old German university town with a red sandstone bridge over a river and wooded hills, summer, 1850s, sunny afternoon",
+    "check": "Is there a stone bridge over a river?",
+    "move": "right",
+    "xfade": true
+   },
+   {
+    "name": "kirchhoff",
+    "at": "kirchhoff#1",
+    "prompt": "medium shot, a slight man holding up a glass prism to a bright window, he is {kirchhoff}, 1850s study with bookshelves, sunlight",
+    "check": "Is a man holding up a glass prism?",
+    "clip": true,
+    "motion": "he turns the prism slowly in the light, slow camera push in",
+    "who": "kirchhoff"
+   },
+   {
+    "name": "rainbow",
+    "at": "prism#1",
+    "prompt": "close-up of a glass prism on a wooden table splitting a beam of sunlight into a rainbow, 1850s study, dusty sunlight",
+    "check": "Is a prism making a rainbow?",
+    "clip": true,
+    "motion": "the rainbow light shimmers on the table, slow camera push in"
+   },
+   {
+    "name": "instrument",
+    "at": "invented#1",
+    "prompt": "medium shot, two men bending over a brass instrument with two small telescope tubes on a wooden table, one slight with spectacles, one heavyset in a tan smock, 1850s stone chemistry laboratory, warm lamp light",
+    "check": "Are two men bending over a brass instrument?",
+    "clip": true,
+    "motion": "they bend closer to the instrument, slow camera push in"
+   },
+   {
+    "name": "eyepiece",
+    "at": "turned#1",
+    "prompt": "close-up, a heavyset man pressing his eye to the eyepiece of a small brass telescope tube, he is {bunsen}, 1850s laboratory, dim lamp light",
+    "check": "Is a man looking into a brass tube?",
+    "clip": true,
+    "motion": "he leans in to the eyepiece, slow camera push in",
+    "who": "bunsen"
+   },
+   {
+    "name": "spectrum",
+    "at": "lines#2",
+    "prompt": "extreme close-up of thin bright lines of yellow, red and violet light in a row on a black background",
+    "check": "Are there thin coloured lines of light?",
+    "move": "push"
+   },
+   {
+    "name": "fingerprint",
+    "at": "fingerprint#1",
+    "prompt": "extreme close-up of a sharp clear fingerprint on a clean pane of glass, soft side light",
+    "check": "Is there a fingerprint on glass?",
+    "move": "push",
+    "xfade": true
+   },
+   {
+    "name": "person",
+    "at": "person#1",
+    "prompt": "medium shot, a young woman holding up her open palm toward the camera and smiling, 1850s parlour, soft window light",
+    "check": "Is a woman holding up her open palm?",
+    "clip": true,
+    "motion": "she raises her palm a little higher, slow camera push in"
+   },
+   {
+    "name": "smudge",
+    "at": "smudged#1",
+    "prompt": "extreme close-up of a blurry greasy smudge on a pane of glass, soft side light",
+    "check": "Is there a smudge on glass?",
+    "move": "pull"
+   },
+   {
+    "name": "pouring",
+    "at": "bunsen#4",
+    "prompt": "medium shot, a chemist pouring clear liquid from one glass beaker into another over a stone bench, he is {bunsen}, 1850s stone chemistry laboratory, warm lamp light",
+    "check": "Is a man pouring liquid between two beakers?",
+    "clip": true,
+    "motion": "he pours a thin stream of liquid, slow camera push in",
+    "who": "bunsen",
+    "xfade": true
+   },
+   {
+    "name": "vial",
+    "at": "unique#1",
+    "prompt": "close-up, a hand holding a small glass vial of clear liquid up to a lamp, 1850s laboratory, warm glow",
+    "check": "Is a hand holding up a glass vial?",
+    "clip": true,
+    "motion": "the hand tilts the vial gently, slow camera push in"
+   },
+   {
+    "name": "durkheim",
+    "at": "then#1",
+    "prompt": "wide shot of a small German spa town with vineyards on green hills and a stone fountain in the square, 1850s, bright day",
+    "check": "Are there vineyards on hills behind a town?",
+    "move": "left"
+   },
+   {
+    "name": "newblue",
+    "at": "blue#2",
+    "prompt": "extreme close-up of two bright blue lines of light beside faint yellow lines on a black background",
+    "check": "Are there bright blue lines of light?",
+    "move": "push",
+    "hit": "blue#2"
+   },
+   {
+    "name": "guess",
+    "at": "guessed#1",
+    "prompt": "close-up, a heavyset chemist raising one finger with wide surprised eyes, he is {bunsen}, 1850s laboratory, dim lamp light",
+    "check": "Is a man raising one finger?",
+    "clip": true,
+    "motion": "he lifts his finger and his eyes widen, slow camera push in",
+    "who": "bunsen"
+   },
+   {
+    "name": "emptydish",
+    "at": "element#1",
+    "prompt": "close-up of an empty small glass dish on a dark stone bench under a single lamp",
+    "check": "Is there an empty glass dish?",
+    "move": "push"
+   },
+   {
+    "name": "stills",
+    "at": "distilled#2",
+    "prompt": "wide shot of a row of big copper stills puffing steam in a long brick hall, workers in caps tending the fires, 1850s, orange firelight",
+    "check": "Are there copper stills with steam?",
+    "clip": true,
+    "motion": "steam rises from the stills, slow camera move right"
+   },
+   {
+    "name": "bucket",
+    "at": "water#3",
+    "prompt": "close-up, a worker in a cloth cap pouring a big wooden bucket of water into a copper vat, 1850s brick hall, firelight",
+    "check": "Is a man pouring a bucket of water?",
+    "clip": true,
+    "motion": "the water pours from the bucket, slow camera push in"
+   },
+   {
+    "name": "spring",
+    "at": "spring#1",
+    "prompt": "wide shot of white blossoming fruit trees in front of an old stone laboratory building, spring, 1860s, soft morning light",
+    "check": "Are there blossoming trees?",
+    "move": "up"
+   },
+   {
+    "name": "powder",
+    "at": "isolated#1",
+    "prompt": "close-up, a heavyset chemist holding up a small glass dish with a pinch of white powder, he is {bunsen}, 1860s laboratory, warm lamp light",
+    "check": "Is a man holding up a small glass dish?",
+    "clip": true,
+    "motion": "he lifts the dish closer to his face, slow camera push in",
+    "who": "bunsen",
+    "hit": "17#1"
+   },
+   {
+    "name": "scale",
+    "at": "new#2",
+    "prompt": "extreme close-up of a small pile of white powder on the pan of a brass balance scale, 1860s laboratory, lamp light",
+    "check": "Is there white powder on a brass scale?",
+    "move": "push"
+   },
+   {
+    "name": "quill",
+    "at": "named#1",
+    "prompt": "close-up, a chemist dipping a quill pen into an inkpot at a wooden desk, he is {bunsen}, 1860s study, candle light",
+    "check": "Is a man dipping a quill pen?",
+    "clip": true,
+    "motion": "he dips the quill and lifts it, slow camera push in",
+    "who": "bunsen"
+   },
+   {
+    "name": "deepblue",
+    "at": "latin#1",
+    "prompt": "close-up of a brass burner flame glowing a deep blue in a dark laboratory",
+    "check": "Is there a deep blue flame?",
+    "hit": "blue#3",
+    "clip": true,
+    "motion": "the deep blue flame flickers, slow camera push in"
+   },
+   {
+    "name": "rows",
+    "at": "today#1",
+    "prompt": "wide shot of rows of brass gas burners with small blue flames along a long wooden laboratory bench, warm light",
+    "check": "Are there rows of burners with blue flames?",
+    "move": "left",
+    "xfade": true
+   },
+   {
+    "name": "onebunsen",
+    "at": "simply#1",
+    "prompt": "close-up of a single brass gas burner with a steady blue flame on a wooden bench",
+    "check": "Is there a brass burner with a blue flame?",
+    "clip": true,
+    "motion": "the flame burns steadily, slow camera push in"
+   },
+   {
+    "name": "refuse",
+    "at": "principle#1",
+    "prompt": "medium shot, a heavyset chemist pushing a sheet of paper back across a desk and shaking his head, he is {bunsen}, 1860s study, lamp light",
+    "check": "Is a man pushing a sheet of paper away?",
+    "clip": true,
+    "motion": "he slides the paper away and shakes his head, slow camera push in",
+    "who": "bunsen"
+   },
+   {
+    "name": "last",
+    "at": "took#1",
+    "prompt": "close-up, a heavyset chemist smiling and turning back to his small blue burner flame, he is {bunsen}, 1850s stone chemistry laboratory, warm lamp light",
+    "check": "Is a man smiling beside a blue flame?",
+    "clip": true,
+    "motion": "he smiles and leans toward the flame, slow camera push in",
+    "who": "bunsen"
+   }
+  ]
+ }
+}
