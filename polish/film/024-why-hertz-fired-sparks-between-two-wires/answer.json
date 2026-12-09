@@ -214,6 +214,14 @@
     "xfade": true
    },
    {
+    "name": "predict",
+    "at": "predicted#1",
+    "prompt": "extreme close-up, a hand drawing long wavy curved lines in black ink across a sheet of paper with a quill, 1860s wooden desk, soft window light",
+    "check": "Is a hand drawing wavy lines with a quill?",
+    "clip": true,
+    "motion": "the quill traces a slow wavy line across the paper, slow camera drift right"
+   },
+   {
     "name": "ripples",
     "at": "travel#1",
     "prompt": "wide shot of rings of ripples spreading across a still dark lake under a starry night sky",

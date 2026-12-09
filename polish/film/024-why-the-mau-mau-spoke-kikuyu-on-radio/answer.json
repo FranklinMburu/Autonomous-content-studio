@@ -1,0 +1,475 @@
+{
+ "script": {
+  "title": "Why Mau Mau Detainees Spread the Kinongo Times",
+  "beats": [
+   {
+    "feel": "defiance",
+    "lines": [
+     "Talking was forbidden outside the huts, though improvised communication was rife."
+    ]
+   },
+   {
+    "feel": "dread",
+    "lines": [
+     "From 1952, the Mau Mau fought British rule in Kenya.",
+     "In 1954, Operation Anvil sealed off Nairobi.",
+     "20,000 Mau Mau suspects were taken to Langata."
+    ]
+   },
+   {
+    "feel": "suffering",
+    "lines": [
+     "Detainees were moved up and down a detention system called the Pipeline.",
+     "A journey along the Pipeline could last days, with little or no food and water."
+    ]
+   },
+   {
+    "feel": "tension",
+    "lines": [
+     "Officials screened them again and again.",
+     "Would they confess their Mau Mau oath?",
+     "Cooperative detainees went back to the reserves.",
+     "The hard core went to special detention camps."
+    ]
+   },
+   {
+    "feel": "cunning",
+    "lines": [
+     "So the detainees spread their own propaganda, under names like the Kinongo Times.",
+     "It encouraged fellow detainees not to give up hope.",
+     "The goal was fewer detainees confessing their oath."
+    ]
+   },
+   {
+    "feel": "recognition",
+    "lines": [
+     "You see, it's like a losing team in a huddle.",
+     "One voice stops everyone from quitting."
+    ]
+   },
+   {
+    "feel": "sorrow",
+    "lines": [
+     "In the first year after Anvil, officials had little success forcing detainees to co-operate.",
+     "But family outside led many detainees to confess."
+    ]
+   },
+   {
+    "feel": "pride",
+    "lines": [
+     "Gakaara wa Wanjaũ wrote a book called Mau Mau Author in Detention.",
+     "In 1984, it won a Noma Award."
+    ]
+   }
+  ],
+  "key_words": [
+   "forbidden",
+   "talking",
+   "Anvil",
+   "Langata",
+   "Pipeline",
+   "confess",
+   "oath",
+   "Kinongo",
+   "hope",
+   "huddle",
+   "family",
+   "Detention"
+  ],
+  "claims": [
+   {
+    "claim": "Talking was forbidden outside the detainees' accommodation huts, though improvised communication was rife.",
+    "url": "https://en.wikipedia.org/wiki/Mau_Mau_rebellion"
+   },
+   {
+    "claim": "The Mau Mau rebellion (1952–1960) was an armed conflict in the British Colony of Kenya between the Kenya Land and Freedom Army (the Mau Mau) and the British colonial authorities.",
+    "url": "https://en.wikipedia.org/wiki/Mau_Mau_rebellion"
+   },
+   {
+    "claim": "Operation Anvil commenced on 24 April 1954; Nairobi was sealed off and underwent a sector-by-sector purge.",
+    "url": "https://en.wikipedia.org/wiki/Mau_Mau_rebellion"
+   },
+   {
+    "claim": "20,000 Mau Mau suspects had been taken to Langata.",
+    "url": "https://en.wikipedia.org/wiki/Mau_Mau_rebellion"
+   },
+   {
+    "claim": "Thomas Askwith termed his 'detention and rehabilitation' system the Pipeline; 'greys' were moved down the Pipeline to works camps and 'blacks' were moved up the Pipeline to special detention camps.",
+    "url": "https://en.wikipedia.org/wiki/Mau_Mau_rebellion"
+   },
+   {
+    "claim": "A detainee's journey between two locations along the Pipeline could sometimes last days, with frequently little or no food and water provided.",
+    "url": "https://en.wikipedia.org/wiki/Mau_Mau_rebellion"
+   },
+   {
+    "claim": "Detainees were screened and re-screened for confessions; cooperation was defined in terms of a detainee's readiness to confess their Mau Mau oath.",
+    "url": "https://en.wikipedia.org/wiki/Mau_Mau_rebellion"
+   },
+   {
+    "claim": "'Whites' were co-operative detainees and were repatriated back to the reserves; 'blacks' were the 'hard core' of Mau Mau and were moved to special detention camps.",
+    "url": "https://en.wikipedia.org/wiki/Mau_Mau_rebellion"
+   },
+   {
+    "claim": "Improvised communication included propaganda and disinformation with names such as the Kinongo Times, designed to encourage fellow detainees not to give up hope and so to minimise the number of those who confessed their oath.",
+    "url": "https://en.wikipedia.org/wiki/Mau_Mau_rebellion"
+   },
+   {
+    "claim": "During the first year after Operation Anvil, colonial authorities had little success in forcing detainees to co-operate.",
+    "url": "https://en.wikipedia.org/wiki/Mau_Mau_rebellion"
+   },
+   {
+    "claim": "Family outside and other considerations led many detainees to confess.",
+    "url": "https://en.wikipedia.org/wiki/Mau_Mau_rebellion"
+   },
+   {
+    "claim": "Gakaara wa Wanjaũ wrote his popular book, Mau Mau Author in Detention, which won a Noma Award in 1984.",
+    "url": "https://en.wikipedia.org/wiki/Kikuyu_language"
+   }
+  ]
+ },
+ "film": {
+  "era": "1950s",
+  "cast": {
+   "prisoner": "a 30 year old Kikuyu man, tall and very thin, a gaunt dark brown face with high cheekbones, a shaved head, a short black beard, wearing a torn off-white cotton shirt and baggy khaki shorts, barefoot, 1950s Kenya",
+   "elder": "a 58 year old Kikuyu man, short and stooped, a deeply wrinkled dark face, a white woolly beard and close white hair, wearing a faded grey striped tunic with a tattered brown blanket over one shoulder, 1950s Kenya",
+   "officer": "a 40 year old British settler official, heavy build, a sunburnt red face, very short sandy blond hair, a bushy ginger moustache, wearing a sweat-stained khaki safari shirt, khaki shorts, long socks and a slouch hat, 1950s Kenya",
+   "wife": "a 27 year old Kikuyu woman, slender, a smooth dark brown face with large eyes, short cropped black hair, wearing a faded orange cotton wrap dress with a dark green cloth tied at the waist, 1950s Kenya",
+   "author": "a 60 year old Kenyan writer, round and plump, a smiling dark brown face, short grey hair, thick black-framed glasses, wearing a beige safari suit over a dark brown shirt, 1980s Kenya"
+  },
+  "music": "tense",
+  "key_words": [
+   "forbidden#1",
+   "Talking#1",
+   "Anvil#1",
+   "Langata#1",
+   "Pipeline#1",
+   "confess#1",
+   "oath#1",
+   "Kinongo#1",
+   "hope#1",
+   "huddle#1",
+   "family#1",
+   "Detention#1"
+  ],
+  "shots": [
+   {
+    "name": "hook",
+    "at": 0,
+    "who": "prisoner",
+    "prompt": "medium shot, a thin prisoner leaning out of a hut doorway whispering toward the next hut, he is {prisoner}, 1950s barbed-wire detention camp in Kenya, dusk light",
+    "check": "Is a man leaning out of a hut doorway?",
+    "clip": true,
+    "motion": "he leans out and whispers, slow camera push in"
+   },
+   {
+    "name": "huts",
+    "at": "huts#1",
+    "prompt": "wide shot of rows of low tin-roofed huts behind tall barbed-wire fences, a wooden watchtower, 1950s Kenyan detention camp, red dusk light",
+    "check": "Are there rows of huts behind barbed wire?",
+    "move": "right"
+   },
+   {
+    "name": "forest",
+    "at": "From#1",
+    "prompt": "wide shot, armed fighters in ragged clothes creeping through a dense misty mountain forest, 1950s Kenya, grey morning light",
+    "check": "Are armed men moving through a forest?",
+    "clip": true,
+    "motion": "they creep forward between the trees, slow camera push in",
+    "xfade": true
+   },
+   {
+    "name": "troops",
+    "at": "British#1",
+    "prompt": "medium shot, British soldiers in khaki uniforms marching along a red dirt road, 1950s Kenya, hot midday sun",
+    "check": "Are soldiers marching on a dirt road?",
+    "clip": true,
+    "motion": "they march forward in step, slow camera pan"
+   },
+   {
+    "name": "city",
+    "at": "In#2",
+    "prompt": "wide shot of a 1950s Nairobi street of low stone shops with army trucks parked across it, dust in the air, harsh morning light",
+    "check": "Are army trucks parked across a street?",
+    "move": "push"
+   },
+   {
+    "name": "wire",
+    "at": "sealed#1",
+    "prompt": "medium shot, soldiers unrolling a coil of barbed wire across a city street, 1950s Nairobi, harsh morning light",
+    "check": "Are soldiers unrolling barbed wire?",
+    "clip": true,
+    "motion": "they pull the wire coil across the road, slow camera push in",
+    "hit": "sealed#1"
+   },
+   {
+    "name": "crowd",
+    "at": "20,000#1",
+    "prompt": "high angle wide shot of a huge crowd of men standing inside a barbed-wire enclosure on bare red earth, 1950s Kenya, hazy light",
+    "check": "Is there a big crowd inside a barbed-wire fence?",
+    "move": "down"
+   },
+   {
+    "name": "trucks",
+    "at": "taken#1",
+    "prompt": "medium shot, men climbing into the back of an open army truck under guard, 1950s Kenya, dusty afternoon light",
+    "check": "Are men climbing into an army truck?",
+    "clip": true,
+    "motion": "a man pulls himself up into the truck, slow camera push in"
+   },
+   {
+    "name": "line",
+    "at": "Detainees#1",
+    "who": "prisoner",
+    "prompt": "medium shot, a thin man walking barefoot in a long line of detainees along a dusty road, he is {prisoner}, 1950s Kenya, pale hot light",
+    "check": "Is a barefoot man walking in a line of people?",
+    "clip": true,
+    "motion": "he trudges forward with his head low, slow camera pull",
+    "xfade": true
+   },
+   {
+    "name": "chain",
+    "at": "detention#1",
+    "prompt": "wide shot of a long dusty road linking distant fenced camps across a dry plain, 1950s Kenya, pale hot light",
+    "check": "Is there a long dusty road across a plain?",
+    "move": "pull"
+   },
+   {
+    "name": "camps",
+    "at": "Pipeline#1",
+    "prompt": "wide shot of several fenced camp compounds stretching across a dry plain, smoke rising from cooking fires, 1950s Kenya, late afternoon light",
+    "check": "Are there fenced camps on a dry plain?",
+    "move": "left"
+   },
+   {
+    "name": "journey",
+    "at": "journey#1",
+    "prompt": "medium shot, exhausted men crammed together in the back of a bouncing truck on a dirt road, 1950s Kenya, harsh sun",
+    "check": "Are men crammed in the back of a truck?",
+    "clip": true,
+    "motion": "the men sway as the truck bumps, slow camera push in"
+   },
+   {
+    "name": "cup",
+    "at": "little#1",
+    "prompt": "close-up, thin hands tipping an empty tin cup upside down, 1950s Kenyan camp, harsh sunlight",
+    "check": "Are hands holding an empty tin cup?",
+    "clip": true,
+    "motion": "the hands tip the empty cup, slow camera push in"
+   },
+   {
+    "name": "screen",
+    "at": "Officials#1",
+    "who": "officer",
+    "prompt": "medium shot, an official leaning over a wooden table and questioning a seated detainee, he is {officer}, 1950s camp office, hot window light",
+    "check": "Is a man leaning over a table?",
+    "clip": true,
+    "motion": "he leans forward and taps the table, slow camera push in"
+   },
+   {
+    "name": "again",
+    "at": "again#1",
+    "who": "officer",
+    "prompt": "close-up, a red-faced man jabbing his finger toward someone across a table, he is {officer}, 1950s camp office, harsh window light",
+    "check": "Is a man jabbing his finger?",
+    "clip": true,
+    "motion": "he jabs his finger forward, slow camera push in"
+   },
+   {
+    "name": "would",
+    "at": "Would#1",
+    "who": "prisoner",
+    "prompt": "close-up, a gaunt man sweating and staring down at a table, he is {prisoner}, 1950s camp office, harsh window light",
+    "check": "Is a sweating man staring down?",
+    "clip": true,
+    "motion": "a bead of sweat runs down his cheek, slow camera push in",
+    "hit": "oath#1"
+   },
+   {
+    "name": "home",
+    "at": "Cooperative#1",
+    "prompt": "medium shot, detainees climbing down from a truck onto a red dirt track beside green fields, 1950s Kenya, soft morning light",
+    "check": "Are people climbing down from a truck?",
+    "clip": true,
+    "motion": "a man steps down from the truck, slow camera push in"
+   },
+   {
+    "name": "reserves",
+    "at": "reserves#1",
+    "prompt": "wide shot of crowded round thatched huts on green terraced hills, 1950s Kenya, soft morning light",
+    "check": "Are there thatched huts on green hills?",
+    "move": "up"
+   },
+   {
+    "name": "gate",
+    "at": "hard#1",
+    "prompt": "medium shot, a guard swinging shut a heavy iron gate topped with barbed wire, 1950s Kenyan camp, cold grey light",
+    "check": "Is a heavy iron gate closing?",
+    "clip": true,
+    "motion": "the gate swings shut, slow camera push in",
+    "hit": "hard#1"
+   },
+   {
+    "name": "whisper",
+    "at": "So#1",
+    "who": "elder",
+    "prompt": "medium shot, an old man crouching inside a dim hut and whispering, he is {elder}, 1950s Kenyan detention hut, thin light through cracks",
+    "check": "Is an old man crouching and whispering?",
+    "clip": true,
+    "motion": "he whispers and nods slowly, slow camera push in",
+    "xfade": true
+   },
+   {
+    "name": "huddle",
+    "at": "propaganda#1",
+    "prompt": "close-up, three thin men leaning their heads close together in a dark hut, 1950s Kenyan detention camp, a thin shaft of light",
+    "check": "Are men leaning their heads together?",
+    "clip": true,
+    "motion": "they lean closer together, slow camera push in"
+   },
+   {
+    "name": "ear",
+    "at": "Kinongo#1",
+    "prompt": "extreme close-up, an old man's hand cupped beside a young man's ear in the dark, 1950s Kenyan detention hut, a thin shaft of light",
+    "check": "Is a hand cupped beside an ear?",
+    "clip": true,
+    "motion": "the lips move behind the cupped hand, slow camera push in",
+    "hit": "Kinongo#1"
+   },
+   {
+    "name": "shoulder",
+    "at": "encouraged#1",
+    "who": "elder",
+    "prompt": "medium shot, an old man gripping a young man's shoulder, he is {elder}, 1950s Kenyan detention hut, warm light through a doorway",
+    "check": "Is an old man gripping a shoulder?",
+    "clip": true,
+    "motion": "he squeezes the shoulder firmly, slow camera push in"
+   },
+   {
+    "name": "hope",
+    "at": "hope#1",
+    "who": "prisoner",
+    "prompt": "close-up, a gaunt man lifting his head toward light, he is {prisoner}, 1950s Kenyan detention hut doorway, golden dawn light",
+    "check": "Is a man lifting his head?",
+    "clip": true,
+    "motion": "he lifts his chin and breathes in, slow camera push in"
+   },
+   {
+    "name": "forms",
+    "at": "goal#1",
+    "prompt": "close-up of a tall stack of blank paper forms on a wooden desk beside an unused pen, 1950s camp office, dusty light",
+    "check": "Is there a stack of blank papers?",
+    "move": "push"
+   },
+   {
+    "name": "losing",
+    "at": "You#1",
+    "prompt": "medium shot, muddy schoolboys in shorts slumping with heads down on a dusty football field, 1950s Kenya, evening light",
+    "check": "Are boys slumping with heads down?",
+    "clip": true,
+    "motion": "they drop their heads lower, slow camera push in",
+    "xfade": true
+   },
+   {
+    "name": "team",
+    "at": "team#1",
+    "prompt": "medium shot, muddy schoolboys in shorts crouching in a tight huddle on a dusty football field, 1950s Kenya, evening light",
+    "check": "Are boys crouching in a huddle?",
+    "clip": true,
+    "motion": "they lean in closer, slow camera push in"
+   },
+   {
+    "name": "captain",
+    "at": "One#1",
+    "prompt": "close-up, a muddy boy shouting and pumping his fist inside a huddle of teammates, 1950s dusty football field, evening light",
+    "check": "Is a boy pumping his fist?",
+    "clip": true,
+    "motion": "he pumps his fist and shouts, slow camera push in"
+   },
+   {
+    "name": "desk",
+    "at": "In#4",
+    "who": "officer",
+    "prompt": "medium shot, a red-faced official slamming his palm down on a cluttered desk, he is {officer}, 1950s camp office, hot window light",
+    "check": "Is a man slamming his hand on a desk?",
+    "clip": true,
+    "motion": "he slams his palm down, slow camera push in"
+   },
+   {
+    "name": "throw",
+    "at": "little#2",
+    "who": "officer",
+    "prompt": "close-up, a frustrated man tossing papers onto a desk, he is {officer}, 1950s camp office, harsh light",
+    "check": "Is a man tossing papers?",
+    "clip": true,
+    "motion": "he tosses the papers down, slow camera push in"
+   },
+   {
+    "name": "family",
+    "at": "But#1",
+    "who": "wife",
+    "prompt": "medium shot, a young woman pressing her hands against a barbed-wire fence and looking in, she is {wife}, 1950s Kenyan camp fence, cloudy light",
+    "check": "Is a woman standing at a barbed-wire fence?",
+    "clip": true,
+    "motion": "she presses closer to the wire, slow camera push in"
+   },
+   {
+    "name": "sign",
+    "at": "detainees#7",
+    "prompt": "close-up, a thin dark hand slowly signing a paper with a pen on a wooden table, 1950s camp office, dim light",
+    "check": "Is a hand signing a paper?",
+    "clip": true,
+    "motion": "the hand drags the pen across the paper, slow camera push in",
+    "hit": "confess#2"
+   },
+   {
+    "name": "writer",
+    "at": "Gakaara#1",
+    "who": "author",
+    "prompt": "medium shot, a plump man typing on a black typewriter at a wooden desk, he is {author}, 1980s Nairobi study, warm lamp light",
+    "check": "Is a man typing on a typewriter?",
+    "clip": true,
+    "motion": "he types steadily, slow camera push in",
+    "xfade": true
+   },
+   {
+    "name": "pages",
+    "at": "wrote#1",
+    "prompt": "close-up, two hands stacking freshly typed pages beside a typewriter, 1980s study, warm lamp light",
+    "check": "Are hands stacking pages?",
+    "move": "right"
+   },
+   {
+    "name": "book",
+    "at": "called#2",
+    "who": "author",
+    "prompt": "close-up, a smiling plump man holding up a plain hardback book, he is {author}, 1980s Nairobi study, warm lamp light",
+    "check": "Is a man holding up a book?",
+    "clip": true,
+    "motion": "he lifts the book higher, slow camera push in"
+   },
+   {
+    "name": "cover",
+    "at": "Author#1",
+    "prompt": "close-up of a plain hardback book lying on a polished wooden table, 1980s, warm lamp light",
+    "check": "Is there a book on a table?",
+    "move": "push"
+   },
+   {
+    "name": "award",
+    "at": "In#6",
+    "who": "author",
+    "prompt": "medium shot, a plump man accepting a small bronze trophy on a stage and smiling, he is {author}, 1980s hall, warm stage light",
+    "check": "Is a man holding a trophy?",
+    "clip": true,
+    "motion": "he raises the trophy, slow camera push in"
+   },
+   {
+    "name": "crowd2",
+    "at": "Noma#1",
+    "prompt": "wide shot, an audience in a 1980s hall standing and clapping toward a stage, warm stage light",
+    "check": "Are people clapping?",
+    "move": "push"
+   }
+  ]
+ }
+}
