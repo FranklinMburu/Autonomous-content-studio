@@ -64,6 +64,14 @@ A clipping engine inside the existing Creator Studio pipeline, isolated like Tec
 - Not yet shown: the judge's ranking with the new candidates (gap points have no saved answers). Prove it on the next
   fresh judge run.
 
+- 11 Dec 2026 (Clipping Lab): the judge's pool is now an evenly spaced grid (`POOL_FILL = 0`); the signals only set
+  its size. Holdout for the 6 Dec gap fill on a fresh gaming stream (TimTheTatman, Twitch 2945350788, 6.6 h, 11 fan
+  clips all matched by sound; no AI eyes, no transcript, zero AI calls; run 48769625912): signals only 4/11, gap fill
+  50% 4/11 (close 1/11), even grid 9/11 (close 2/11), chance 5.7. Bar set before the run: grid beats the gap fill by 2+
+  -> use the plain grid. All four streams (watch): grid 39/45, gap fill 36/45. Costs: Japan timing within 30 s falls
+  (grid 5-7/10 vs 8/10), and this key is weak (51-448 views per clip, 7 of 11 in the first 72 min). Still unshown: how
+  the judge ranks grid candidates.
+
 ## Open items
 
 - Does Gemini's free daily allowance cover a whole stream? If not: Kaggle's open vision model, or fewer frames.

@@ -221,6 +221,17 @@ def test_pool_fills_the_largest_gaps():
     check(r.fill_gaps([], 0, 1000) == [], "an empty pool stays empty")
 
 
+def test_pool_is_an_even_grid():
+    # 11 Dec 2026 (Clipping Lab): the judge's pool is an evenly spaced grid; the signals only set its size
+    import importlib.util
+    spec = importlib.util.spec_from_file_location("recall", Path(__file__).resolve().parents[1] / "lab/clips/recall.py")
+    r = importlib.util.module_from_spec(spec); spec.loader.exec_module(r)
+    check(r.POOL_FILL == 0, "the pool's default is the even grid")
+    g = r.even_grid(10, 1000)
+    check(g == [50, 150, 250, 350, 450, 550, 650, 750, 850, 950], "even grid: one point in the middle of each slice")
+    check(r.even_grid(0, 1000) == [], "an empty grid stays empty")
+
+
 if __name__ == "__main__":
     for name, fn in list(globals().items()):
         if name.startswith("test_") and callable(fn):

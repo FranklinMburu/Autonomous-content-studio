@@ -28,7 +28,15 @@ def peaks(score, k, gap=45):
     return sorted(out)
 
 
-POOL_FILL = 0.5   # 6 Dec 2026 (Clipping Lab): share of the judge's pool kept from the signals; the rest fills the largest gaps
+POOL_FILL = 0.0   # share of the judge's pool kept from the signals; the rest fills the largest gaps. 0 = an evenly spaced grid.
+# 6 Dec 2026 (Clipping Lab): 0.5. 11 Dec 2026: 0, because on a fresh gaming stream (TimTheTatman, run 48769625912) the
+# 50% gap fill reached 4/11 fan clips (below chance, 5.7) while the even grid reached 9/11; across all four test streams
+# the grid reaches 39/45 against the gap fill's 36/45, with no signals at all.
+
+
+def even_grid(size, n):
+    """11 Dec 2026: `size` points evenly spaced over an n-second stream, one in the middle of each equal slice."""
+    return [int((i + 0.5) * n / size) for i in range(size)] if size > 0 else []
 
 
 def fill_gaps(first, size, n):
@@ -144,12 +152,14 @@ def main():
         order = signal_order()
         if f >= 1:
             return sorted(order)
+        if f <= 0:
+            return even_grid(len(order), n)   # 11 Dec: the signals still set the pool's size, not where it goes
         return fill_gaps(order[:int(round(f * len(order)))], len(order), n)
 
     if a.cands_out:
         cands = make_pool()
         Path(a.cands_out).write_text(json.dumps([{"t": t} for t in cands]))
-        print(f"candidates for the AI judge: {len(cands)} ({POOL_FILL:.0%} from the signals, the rest fill the largest gaps)")
+        print(f"candidates for the AI judge: {len(cands)} " + (f"(an even grid, one every {n / max(1, len(cands)):.0f} s)" if POOL_FILL <= 0 else f"({POOL_FILL:.0%} from the signals, the rest fill the largest gaps)"))
     judged = json.loads(Path(a.judged).read_text())["judged"] if a.judged and Path(a.judged).exists() else []
     # 16 Nov: when the judge says where the payoff really is ("peak"), the pick goes there, not to the candidate's t
     for m in judged:
@@ -265,7 +275,7 @@ def main():
         pools = {"signals only (5 Dec)": whole}
         for f in (0.3, 0.5, 0.7):
             pools[f"signals {f:.0%} + fill gaps" + (" (chosen)" if f == POOL_FILL else "")] = make_pool(f)
-        pools[f"even grid, {m}"] = [int((i + 0.5) * n / m) for i in range(m)]
+        pools[f"even grid, {m}" + (" (chosen)" if POOL_FILL <= 0 else "")] = even_grid(m, n)
         for nm, pool in pools.items():
             gap = max(np.diff([0] + sorted(pool) + [n]))
             print(f"  POOL  {nm:32s} {len(pool):>3} candidates ({len(pool) / (n / 3600):.0f}/h, largest gap {gap} s); "
