@@ -18,9 +18,9 @@ env:
   JUDGE_MODEL: ""           # e.g. gemma-4-31b-it: the judge on Gemma's own allowance (frames + transcript); "" = the Gemini Flash default
   TW_VOD: ""                # 11 Dec: pick the gaming VOD with the most fan clips from TW_CHANNELS
   TW_CHANNEL: ""
-  TW_CHANNELS: "jynxzi,caseoh_,tarik,stableronaldo"   # 11 Dec holdout for PR #267: gaming streamers, NOT SypherPK
+  TW_CHANNELS: "lacy,xqc,clix,timthetatman"   # 11 Dec retry: first pick (jynxzi, caseoh_, tarik, stableronaldo) had at most 6 fan clips per VOD (run 48766898524, void)
   TW_DATE: ""                # 1 Dec: any date (30 Nov: 20261115 had only 2 fan clips)
-  TW_LAST: "6"               # newest VODs per channel to consider
+  TW_LAST: "10"              # newest VODs per channel to consider
   SKIP_JUDGE: "1"            # 30 Nov: measure the finder only (#1); no judge, zero Flash
   MIN_MATCHED: "8"           # valid key needs this many fan clips matched by sound, else stop before the AI eyes
   STREAMER: ""
