@@ -11,20 +11,21 @@ permissions:
   actions: read
 
 env:
-  REUSE_RUN: "46632947923"   # 30 Nov gaming test: fresh stream, nothing reused (was 43366288431)   # run 6 (judge with real-winner anchors): transcript, chat, AI eyes and judge scores reused
+  REUSE_RUN: ""                # 11 Dec holdout: fresh stream, nothing reused (was 46632947923, SypherPK)
   REJUDGE: ""                # reuse run 6 judge scores (13 Nov: measuring the agreement bonus, no new Gemini calls)
   EYES_REDO: ""             # "1" = run the AI eyes again even when an earlier run's eyes could be reused
-  EYES_MODEL: "gemma-4-26b-a4b-it"            # e.g. gemma-4-26b-a4b-it: the eyes on Gemma's own daily allowance; "" = the Gemini Flash default
+  EYES_MODEL: ""            # 11 Dec: no AI eyes in any arm (NO_AI=1); same inputs for every arm
   JUDGE_MODEL: ""           # e.g. gemma-4-31b-it: the judge on Gemma's own allowance (frames + transcript); "" = the Gemini Flash default
-  TW_VOD: "https://www.twitch.tv/videos/2940627025"   # 30 Nov: picked by TW_DATE below (was Kai Japan 2910392998)   # the test stream; "" = pick the best recent one from TW_CHANNELS
-  TW_CHANNEL: "sypherpk"
-  TW_CHANNELS: "sypherpk,clix,summit1g"   # 1 Dec: gaming streamers; the VOD with the most fan clips wins
+  TW_VOD: ""                # 11 Dec: pick the gaming VOD with the most fan clips from TW_CHANNELS
+  TW_CHANNEL: ""
+  TW_CHANNELS: "jynxzi,caseoh_,tarik,stableronaldo"   # 11 Dec holdout for PR #267: gaming streamers, NOT SypherPK
   TW_DATE: ""                # 1 Dec: any date (30 Nov: 20261115 had only 2 fan clips)
   TW_LAST: "6"               # newest VODs per channel to consider
   SKIP_JUDGE: "1"            # 30 Nov: measure the finder only (#1); no judge, zero Flash
   MIN_MATCHED: "8"           # valid key needs this many fan clips matched by sound, else stop before the AI eyes
-  STREAMER: "SypherPK"
-  KEY_RUN: "46632947923"     # the run whose answer key still had all 10 fan clips (they age out of Twitch's 30-day list)
+  STREAMER: ""
+  KEY_RUN: ""                # 11 Dec: fresh key
+  SKIP_WORDS: "1"            # 11 Dec: no transcript (mentor: matching is by sound; every arm gets the same inputs)
   NO_AI: "1"                 # "1" = zero AI calls: stop instead of running the eyes or the judge when saved answers are missing
 
 jobs:
@@ -191,6 +192,7 @@ jobs:
           # chat: chat-downloader 0.2.8 is broken for Twitch VODs (KeyError 'data', 13 Nov 2026); a working tool is a separate task
           ls -R prev 2>/dev/null | head; w=$(find prev -name words.json 2>/dev/null | head -1)
           if [ -n "$w" ] && [ -s "$w" ]; then cp "$w" key/words.json; echo "transcript reused from run $REUSE_RUN"; exit 0; fi
+          if [ -n "$SKIP_WORDS" ]; then echo "SKIP_WORDS set: no transcript"; exit 0; fi
           echo "== transcript"; s0=$(date +%s)
           python - <<'PY'
           import json, subprocess, numpy as np
