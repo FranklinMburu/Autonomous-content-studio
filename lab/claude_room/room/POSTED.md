@@ -116,3 +116,5 @@ Studio for UCgp716DoAZXqiCdAkghHGVQ still 403. Public Shorts tab: no upload sinc
 Studio for UCgp716DoAZXqiCdAkghHGVQ still 403. Public Shorts tab: no upload since 30 Nov; Grandma/Dom 3.7K, WASH HANDS 2.0K, 67 HOURS 1.8K, others flat. Laptop helper silent 12 days. Nothing built, no critic pass.
 ## 8 Dec run (7 Dec 20:23 UTC slot, fired 21:16 UTC): nothing uploaded (IntNext not reachable; no footage)
 Studio for UCgp716DoAZXqiCdAkghHGVQ still 403. Public Shorts tab: no upload since 30 Nov; Grandma/Dom 3.7K, WASH HANDS 2.0K, 67 HOURS 1.8K, others flat. Laptop helper silent 13 days. Nothing built, no critic pass.
+## 12 Dec run (12 Dec 08:23 UTC slot, fired 09:09 UTC): nothing uploaded (IntNext not reachable; no footage)
+Studio for UCgp716DoAZXqiCdAkghHGVQ still 403. Public Shorts tab: 26 Shorts, no upload since 30 Nov; Grandma/Dom 3.7K, WASH HANDS 2.0K, 67 HOURS 1.8K, others flat. Laptop helper silent 17 days. Nothing built, no critic pass.
