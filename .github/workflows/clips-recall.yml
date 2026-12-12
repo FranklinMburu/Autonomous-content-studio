@@ -11,17 +11,17 @@ permissions:
   actions: read
 
 env:
-  REUSE_RUN: "43366288431"   # run 6 (judge with real-winner anchors): transcript, chat, AI eyes and judge scores reused
+  REUSE_RUN: "44722694992"   # run 6 (judge with real-winner anchors): transcript, chat, AI eyes and judge scores reused
   REJUDGE: ""                # reuse run 6 judge scores (13 Nov: measuring the agreement bonus, no new Gemini calls)
   EYES_REDO: ""             # "1" = run the AI eyes again even when an earlier run's eyes could be reused
   EYES_MODEL: ""            # e.g. gemma-4-26b-a4b-it: the eyes on Gemma's own daily allowance; "" = the Gemini Flash default
   JUDGE_MODEL: ""           # e.g. gemma-4-31b-it: the judge on Gemma's own allowance (frames + transcript); "" = the Gemini Flash default
-  TW_VOD: "https://www.twitch.tv/videos/2910392998"   # the test stream; "" = pick the best recent one from TW_CHANNELS
+  TW_VOD: "https://www.twitch.tv/videos/2915383492"   # the test stream; "" = pick the best recent one from TW_CHANNELS
   TW_CHANNEL: "kaicenat"
   TW_CHANNELS: "kaicenat,plaqueboymax,lacy,fanum,dukedennis"
   STREAMER: "Kai Cenat"
-  KEY_RUN: "43327666336"     # the run whose answer key still had all 10 fan clips (they age out of Twitch's 30-day list)
-  NO_AI: ""                 # "1" = zero AI calls: stop instead of running the eyes or the judge when saved answers are missing
+  KEY_RUN: "43834913377"     # the run whose answer key still had all 10 fan clips (they age out of Twitch's 30-day list)
+  NO_AI: "1"                # "1" = zero AI calls: stop instead of running the eyes or the judge when saved answers are missing
 
 jobs:
   recon:
@@ -157,7 +157,7 @@ jobs:
           python -c "import json; c=json.load(open('key/chat.json'))['comments']; print('chat messages', len(c), 'last at', c[-1]['content_offset_seconds'] if c else None)"
       - name: Media (audio only + 160p, whole stream) and transcript
         run: |
-          sudo apt-get install -y -qq ffmpeg > /dev/null 2>&1
+          sudo apt-get update -qq > /dev/null 2>&1 || true; sudo apt-get install -y -qq ffmpeg > /dev/null 2>&1
           pip install -q "numpy>=1.26" "opencv-python-headless==4.10.0.84" "faster-whisper==1.2.1"
           v=$(python -c "import json; print(json.load(open('key/twitch.json'))['vod']['url'])")
           s0=$(date +%s); yt-dlp -q -f "Audio_Only" -o key/audio.m4a "$v"; echo "audio $(( $(date +%s)-s0 )) s"; ls -la key/audio.m4a
@@ -216,7 +216,34 @@ jobs:
           if [ -n "$j" ] && [ -s "$j" ] && [ -z "$REJUDGE" ]; then cp "$j" ../key/judged.json; echo "judge scores reused from run $REUSE_RUN"; elif [ -n "$NO_AI" ]; then echo "NO_AI set and no saved judge answers: stopping"; exit 1; else python lab/clips/ai_pass.py judge --cands ../key/cands.json --words ../key/words.json --eyes ../key/eyes.json --video ../key/low.mp4 --audio ../key/audio.m4a --streamer "${STREAMER:-$(python -c "import json; print(json.load(open('../key/twitch.json'))['vod'].get('channel') or 'the streamer')")}" --out ../key/judged.json --pause 5 || true; fi
           echo "================ WITH THE AI JUDGE ================"
           python lab/clips/recall.py $A --judged ../key/judged.json --cands ../key/cands.json --out ../key/recall_twitch.json
+      - name: Grid probe (12 Dec; Gemma 4 31B judge on 6 fan + 6 control grid points, 25 min cap, no Flash)
+        continue-on-error: true
+        timeout-minutes: 30
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+        run: |
+          cd repo
+          python lab/clips/grid_probe.py select --key ../key/twitch.json --cands ../key/cands.json --judged ../key/judged.json --out ../key/probe.json
+          mkdir -p ../key/probe
+          end=$(( $(date +%s) + 1500 ))
+          python -c "import json; [print(i, p['t']) for i, p in enumerate(json.load(open('../key/probe.json'))['points'])]" > ../key/probe_list.txt
+          run_one() {
+            i=$1; t=$2
+            if [ "$(date +%s)" -ge "$end" ]; then echo "point $i (t=$t): skipped, 25 min cap reached"; return; fi
+            left=$(( end - $(date +%s) ))
+            echo "[{\"t\": $t}]" > ../key/probe/c$i.txt
+            s0=$(date +%s)
+            timeout $(( left < 420 ? left : 420 )) python lab/clips/ai_pass.py judge --model gemma-4-31b-it --cands ../key/probe/c$i.txt --words ../key/words.json --eyes ../key/eyes.json --video ../key/low.mp4 --audio ../key/audio.m4a --streamer "$STREAMER" --out ../key/probe/a$i.json --pause 0 > ../key/probe/log$i.txt 2>&1
+            echo "point $i (t=$t): exit $? after $(( $(date +%s) - s0 )) s; $(grep -h 'answers for' ../key/probe/log$i.txt | tail -1)"
+          }
+          export -f run_one; export end STREAMER
+          cat ../key/probe_list.txt | xargs -P 2 -L 1 bash -c 'run_one "$0" "$1"'
+          grep -h "429\|empty answer" ../key/probe/log*.txt | head -5 || true
+          mkdir -p ../key/probe_ans && cp ../key/probe/a*.json ../key/probe_ans/ 2>/dev/null || true
+          python lab/clips/grid_probe.py score --probe ../key/probe.json --answers ../key/probe_ans --judged ../key/judged.json
       - uses: actions/upload-artifact@v4
         with:
           name: recall-key
-          path: key/*.json
+          path: |
+            key/*.json
+            key/probe_ans/*.json
