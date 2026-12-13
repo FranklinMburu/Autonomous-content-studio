@@ -190,18 +190,56 @@ def eyes(a):
     Path(a.out).write_text(json.dumps({"model": model, "step": a.step, "moments": out}, indent=0))
 
 
+def loudness_pct(audio):
+    """13 Dec (Clipping Lab #2): the Gemma judge has no sound. Per-second loudness (90th percentile of 0.1 s RMS, as in
+    studio/clips/signals.py) turned into a percentile of the WHOLE stream, so party music doesn't make every slot
+    "loud". Cached next to the audio because each probe point runs in its own process."""
+    cache = Path(str(audio) + ".loud.json")
+    if cache.exists():
+        return json.loads(cache.read_text())
+    import numpy as np
+    p = subprocess.Popen(["ffmpeg", "-v", "error", "-i", str(audio), "-vn", "-ac", "1", "-ar", "16000", "-f", "s16le", "-"],
+                         stdout=subprocess.PIPE)
+    db = []
+    while True:
+        b = p.stdout.read(32000)
+        if not b:
+            break
+        x = np.frombuffer(b, np.int16).astype(np.float32) / 32768
+        fr = x[: len(x) // 1600 * 1600].reshape(-1, 1600)
+        db.append(float(20 * np.log10(np.percentile(np.sqrt((fr ** 2).mean(1) + 1e-10), 90))) if len(fr) else -100.0)
+    p.wait()
+    srt = np.sort(np.array(db))
+    pct = [int(round(100 * np.searchsorted(srt, d, side="right") / max(1, len(srt)))) for d in db]
+    tmp = cache.with_suffix(f".{os.getpid()}.tmp")
+    tmp.write_text(json.dumps(pct))
+    os.replace(tmp, cache)
+    return pct
+
+
+def sound_label(pct, words, t0, step):
+    """One line per frame: that slot's loudest second as a whole-stream percentile, and the words said in it."""
+    sl = pct[int(t0):int(t0) + step] if pct else []
+    p = max(sl) if sl else None
+    tag = "" if p is None else f" | sound p{p}" + (" VERY LOUD" if p >= 95 else " LOUD" if p >= 85 else " quiet" if p <= 30 else "")
+    said = " ".join(w["w"] for w in words if t0 <= w["start"] < t0 + step).strip()
+    return f"t={t0}{tag}" + (f" | said: {said[:200]}" if said else "")
+
+
 def judge(a):
     # 20 Nov (Clipping Lab #2): the party stream's judge ran entirely on flash-lite (Flash out of daily quota) and scored
     # the fan favourites 4. CLIPS_JUDGE_MODEL=gemma-4-31b-it puts the judge on Gemma's own allowance; Gemma gets frames
     # (it takes no mp4/audio here) and the transcript of the whole watched window instead.
     model = a.model or os.environ.get("CLIPS_JUDGE_MODEL") or pick_model()
     frames_mode = model.startswith("gemma")
+    sound = frames_mode and os.environ.get("CLIPS_JUDGE_SOUND") == "1" and a.audio and Path(a.audio).exists()
     FSTEP = int(os.environ.get("CLIPS_JUDGE_FSTEP", "3"))
     WIN = int(os.environ.get("CLIPS_JUDGE_WIN", "75"))
-    print(f"[judge] model {model}" + (f" (frames every {FSTEP} s + transcript, no sound)" if frames_mode else ""), flush=True)
+    print(f"[judge] model {model}" + (f" (frames every {FSTEP} s + " + ("loudness and words per frame)" if sound else "transcript, no sound)") if frames_mode else ""), flush=True)
     cands = json.loads(Path(a.cands).read_text())
     words = json.loads(Path(a.words).read_text())["words"] if a.words and Path(a.words).exists() else []
     seen = json.loads(Path(a.eyes).read_text())["moments"] if a.eyes and Path(a.eyes).exists() else []
+    pct = loudness_pct(a.audio) if sound else None
     out = []
     watch = a.video and a.audio and Path(a.video).exists() and Path(a.audio).exists()
     step = 1 if watch else 8
@@ -214,6 +252,8 @@ def judge(a):
             # t-60..t+30 until the wider span is measured there too.
             lo, hi = (t - WIN, t + WIN) if (watch and frames_mode) else (t - 60, t + 30)
             said = " ".join(w["w"] for w in words if lo <= w["start"] <= hi)[:1600 if (watch and frames_mode) else 900]
+            if sound and watch:   # 13 Dec: the words go beside each frame instead (the 1600-char blob cut off the payoff end)
+                said = "(given per frame below, with the loudness)"
             saw = "; ".join(f"{m['t']:.0f}s {m['what']}" for m in seen if lo <= m["t"] <= hi)[:600 if (watch and frames_mode) else 500]
             blocks.append(f"MOMENT t={t}\nSAID (t{lo - t:+.0f}..t{hi - t:+.0f}): {said or '-'}\nSEEN: {saw or '-'}")
         who = f"The streamer is {a.streamer}: name him in titles (fans' name), never 'the streamer'.\n" if getattr(a, "streamer", None) else ""
@@ -230,12 +270,15 @@ def judge(a):
                 frames = sorted(tmp.glob("f*.jpg"))
                 if frames:
                     parts[0]["text"] += (f"\n\nBelow are {len(frames)} low-quality frames, one every {FSTEP} s, from {a0} s to {a0 + 2 * WIN} s "
-                                         f"of the stream (t={t} is {t - a0} s in); there is no sound, the words above are what was said. "
+                                         f"of the stream (t={t} is {t - a0} s in); " + (f"there is no audio, but each frame label gives that {FSTEP} s slot's loudness as a "
+                                         "percentile of the WHOLE stream (p95+ = among its loudest 5%: screams, laughter, a crowd erupting) and "
+                                         "the words said in it. " if sound else "there is no sound, the words above are what was said. ") + (
                                          "The best moment may be anywhere in this span, not only at t. Judge the STRONGEST moment you SEE "
                                          "and READ; never name a person who is not clearly named in the words. Return a JSON list with one "
-                                         f"entry, including \"peak\": the stream time in seconds (between {a0} and {a0 + 2 * WIN}) of its payoff.")
+                                         f"entry, including \"peak\": the stream time in seconds (between {a0} and {a0 + 2 * WIN}) of its payoff."))
                     for k, f in enumerate(frames):
-                        parts += [{"text": f"t={a0 + k * FSTEP}"}, {"inline_data": {"mime_type": "image/jpeg", "data": base64.b64encode(f.read_bytes()).decode()}}]
+                        lab = sound_label(pct, words, a0 + k * FSTEP, FSTEP) if sound else f"t={a0 + k * FSTEP}"
+                        parts += [{"text": lab}, {"inline_data": {"mime_type": "image/jpeg", "data": base64.b64encode(f.read_bytes()).decode()}}]
             clip = Path(tempfile.mkdtemp()) / "m.mp4"
             if not frames_mode:
                 subprocess.run(["ffmpeg", "-v", "error", "-y", "-ss", str(a0), "-t", str(2 * WIN), "-i", a.video, "-ss", str(a0), "-t", str(2 * WIN),

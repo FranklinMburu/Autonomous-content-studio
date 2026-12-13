@@ -232,6 +232,18 @@ def test_pool_is_an_even_grid():
     check(r.even_grid(0, 1000) == [], "an empty grid stays empty")
 
 
+def test_judge_sound_label():
+    """13 Dec: the Gemma judge gets each frame's loudness (whole-stream percentile) and the words said in that slot."""
+    sys.path.insert(0, str(ROOT / "lab" / "clips"))
+    import ai_pass
+    pct = [10] * 10 + [97, 50, 50]
+    words = [{"w": "no", "start": 10.2}, {"w": "way", "start": 11.9}, {"w": "later", "start": 13.0}]
+    lab = ai_pass.sound_label(pct, words, 10, 3)
+    check(lab == "t=10 | sound p97 VERY LOUD | said: no way", f"sound label for a loud slot ({lab})")
+    check(ai_pass.sound_label(pct, [], 0, 3) == "t=0 | sound p10 quiet", "quiet slot, nothing said")
+    check(ai_pass.sound_label([], [], 99, 3) == "t=99", "no loudness data: plain time label")
+
+
 if __name__ == "__main__":
     for name, fn in list(globals().items()):
         if name.startswith("test_") and callable(fn):

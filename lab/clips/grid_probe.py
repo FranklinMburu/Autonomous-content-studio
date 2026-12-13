@@ -93,8 +93,31 @@ def score(a):
     pairs = [(f, c) for f in fs for c in cs]
     auc = sum(1.0 if f > c else 0.5 if f == c else 0.0 for f, c in pairs) / len(pairs) if pairs else None
     above = sum(f > cut for f in fs)
+    # 13 Dec (mentor): confound check. If a raw feature alone separates fan from control points as well as the judge,
+    # the judge adds nothing. Features over the span the judge watches (t +- WATCH), all probe points, zero AI calls.
+    raw = {}
+    if getattr(a, "loud", None) and Path(a.loud).exists():
+        pct = json.loads(Path(a.loud).read_text())
+        raw["loudness (max percentile in t+-75 s)"] = lambda t: max(pct[max(0, t - WATCH):t + WATCH] or [0])
+    if getattr(a, "chat", None) and Path(a.chat).exists():
+        ts = sorted(float(c["content_offset_seconds"]) for c in json.loads(Path(a.chat).read_text())["comments"])
+        import bisect
+        def busiest(t):
+            return max((bisect.bisect_left(ts, s + 10) - bisect.bisect_left(ts, s) for s in range(t - WATCH, t + WATCH, 2)), default=0)
+        raw["chat (busiest 10 s in t+-75 s)"] = busiest
+    best_raw = 0.0
+    for name, f in raw.items():
+        fv = [f(p["t"]) for p in P if p["set"] == "fan"]
+        cv = [f(p["t"]) for p in P if p["set"] == "control"]
+        pr = [(x, y) for x in fv for y in cv]
+        r = sum(1.0 if x > y else 0.5 if x == y else 0.0 for x, y in pr) / len(pr) if pr else 0.5
+        best_raw = max(best_raw, r)
+        print(f"raw feature AUC, {name}: {r:.3f}  (fan {fv} | control {cv})")
     print(f"old party top-20 cutoff (20th-highest watched Gemma score): {cut}")
     print(f"AUC fan vs control: {auc if auc is None else round(auc, 3)} over {len(pairs)} pairs; fan points above the cutoff: {above}")
+    if raw and auc is not None and auc >= 0.70 and above >= 2 and auc <= best_raw:
+        print(f"VERDICT: NO GAIN OVER A RAW FEATURE (judge {auc:.3f} <= best raw {best_raw:.3f})")
+        return
     verdict = ("no answers" if auc is None else "KEEP: judge sees the grid's moments" if auc >= 0.70 and above >= 2
                else "HOLD: judge can't convert the grid's reach" if auc <= 0.50 else "INCONCLUSIVE")
     print("VERDICT:", verdict)
@@ -108,6 +131,8 @@ def main():
     s.add_argument("--out", required=True); s.add_argument("--n", type=int, default=6); s.add_argument("--seed", type=int, default=20261212)
     c = sub.add_parser("score")
     c.add_argument("--probe", required=True); c.add_argument("--answers", required=True); c.add_argument("--judged", required=True)
+    c.add_argument("--loud", help="per-second whole-stream loudness percentiles (ai_pass.py writes <audio>.loud.json)")
+    c.add_argument("--chat", help="chat.json: raw chat feature for the confound check")
     a = ap.parse_args()
     {"select": select, "score": score}[a.cmd](a)
 
