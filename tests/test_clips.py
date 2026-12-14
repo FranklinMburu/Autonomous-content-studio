@@ -232,6 +232,20 @@ def test_pool_is_an_even_grid():
     check(r.even_grid(0, 1000) == [], "an empty grid stays empty")
 
 
+def test_chat_rank_orders_the_pool_by_burst():
+    # 14 Dec 2026 (Clipping Lab): the grid pool ranked by its busiest 10 s of chat; picks are deduplicated
+    import importlib.util
+    spec = importlib.util.spec_from_file_location("recall", Path(__file__).resolve().parents[1] / "lab/clips/recall.py")
+    r = importlib.util.module_from_spec(spec); spec.loader.exec_module(r)
+    ts = sorted([float(500 + i * 0.1) for i in range(50)] + [float(800 + i) for i in range(5)])
+    ranked = r.chat_rank([100, 450, 520, 800, 1200], ts)
+    check(ranked[0][1] == 50 and abs(ranked[0][0] - (502.5 - r.CHAT_LAG)) <= 1, "the biggest burst ranks first, pick = burst median - lag")
+    check(len([x for x in ranked if abs(x[0] - ranked[0][0]) < 30]) == 1, "two grid points sharing one burst give one pick")
+    check(ranked[-1][1] == 0, "a point with no chat ranks last")
+    o = r.chat_rank([100, 450, 800], ts, order=[800, 100, 450])
+    check([x[2] for x in o] == [800, 100, 450], "a given order (the random control) is kept")
+
+
 if __name__ == "__main__":
     for name, fn in list(globals().items()):
         if name.startswith("test_") and callable(fn):

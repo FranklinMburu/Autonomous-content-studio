@@ -59,6 +59,50 @@ def fill_gaps(first, size, n):
     return pts
 
 
+CHAT_LAG = 5     # 14 Dec: fixed before the test (every saved run's estimate_lag gave 5 s); not fitted on the fan clips
+
+
+def busiest(ts, t, watch=75, width=10, step=2):
+    """13 Dec 2026: the busiest `width` s of chat inside [t - watch, t + watch): (message count, its start second).
+    `ts` = sorted chat message times. On the party probe this separated fan from random grid points at AUC 0.85."""
+    import bisect
+    best = (0, t)
+    for s in range(int(t) - watch, int(t) + watch, step):
+        c = bisect.bisect_left(ts, s + width) - bisect.bisect_left(ts, s)
+        if c > best[0]:
+            best = (c, s)
+    return best
+
+
+def chat_rank(pool, ts, lag=CHAT_LAG, seed=0, gap=30, width=10, order=None):
+    """14 Dec 2026 (Clipping Lab): rank the judge's pool by its chat burst, zero AI. Each pool point gets the busiest
+    10 s of chat in its +-75 s window; the pick second is the burst's median message minus the chat lag. Ties are broken
+    by a seeded shuffle; picks closer than `gap` s to a better-ranked pick are dropped (neighbouring grid points often
+    share one burst). `order` = a given ranking of the pool instead of the chat one (the random control).
+    Returns [(pick second, chat count, pool point)] best first."""
+    rng = np.random.default_rng(seed)
+    rows = []
+    for t in pool:
+        c, s = busiest(ts, t, width=width)
+        if c:
+            import bisect
+            inside = ts[bisect.bisect_left(ts, s):bisect.bisect_left(ts, s + width)]
+            pk = int(round(inside[len(inside) // 2] - lag))      # the burst's median message, minus the chat lag
+        else:
+            pk = int(t)
+        rows.append((pk, c, int(t), rng.random()))
+    if order is None:
+        rows.sort(key=lambda r: (-r[1], r[3]))
+    else:
+        pos = {t: i for i, t in enumerate(order)}
+        rows.sort(key=lambda r: pos[r[2]])
+    out = []
+    for pk, c, t, _ in rows:
+        if all(abs(pk - q[0]) >= gap for q in out):
+            out.append((pk, c, t))
+    return out
+
+
 def zz(x):
     return S.z(np.asarray(x, float))
 
@@ -88,6 +132,8 @@ def main():
     ap.add_argument("--cands-out", help="write the candidates for the AI judge here (ALL top 40 + strong eyes moments)")
     ap.add_argument("--pool-arms", action="store_true", help="6 Dec: the judge's candidate pool side by side (signals only, "
                     "signals + gap fill at 30/50/70%%, an even grid of the same size, and chance)")
+    ap.add_argument("--chat-rank", action="store_true", help="14 Dec: rank the even-grid pool by chat burst (zero AI) "
+                    "against today's ranking and a random ranking of the same pool; strict = pick inside the fan clip +-10 s")
     ap.add_argument("--cands", help="23 Nov: the candidates the judge was given; the ones it did not answer keep a place "
                                     "(scored at a percentile of the answered scores) instead of vanishing")
     a = ap.parse_args()
@@ -284,6 +330,64 @@ def main():
         for lab, mm in (("watch", 75), ("close", 30)):
             ch = sum(min(1.0, ((k.get("duration") or 30) + 2 * mm) / sp) for k in key)
             print(f"  CHANCE {lab}: {ch:.1f}/{len(key)} expected from random points at this pool size (spacing {sp:.0f} s)")
+    if a.chat_rank:
+        print("\n================ CHAT-BURST RANKING OF THE GRID POOL (14 Dec; zero AI calls) ================")
+        grid = even_grid(len(signal_order()), n)
+
+        def strict(pk, k, sh=0):
+            return any(k["offset"] - 10 <= p - sh <= k["offset"] + (k.get("duration") or 30) + 10 for p in pk)
+
+        def count(pk, kk, fn=strict, sh=0):
+            hits = [k for k in key if (fn(pk[:kk], k, sh) if fn is strict else fn(pk[:kk], k))]
+            return len(hits), sum(k["views"] for k in hits) / max(1, total_views)
+        raw = []
+        if a.chat and Path(a.chat).exists():
+            raw = chat
+        all_ts = sorted(t for t, _, _ in raw)
+        react_ts = sorted(t for t, _, m in raw if not m.strip().startswith("!") and (
+            any(w in S.EMOTES for w in S._norm(m).split()) or (m.isupper() and len(m) > 1)))
+        prod = next((f for f in ("ALL + AI JUDGE + UNANSWERED p25", "ALL + AI JUDGE", "ALL TOGETHER") if f in fams), None)
+        print(f"grid pool {len(grid)} points (one every {n / max(1, len(grid)):.0f} s); chat {len(all_ts):,} messages, "
+              f"reaction-only {len(react_ts):,}; lag {CHAT_LAG} s fixed; today's ranking = {prod}")
+        rows = {}
+        if prod:
+            ppk = peaks(fams[prod], 20)
+            # peaks() returns sorted seconds; rank them by score for a top-10 cut
+            ppk = sorted(ppk, key=lambda i: -fams[prod][i])
+            rows["today's ranking (" + prod + ")"] = ppk
+        ranked = chat_rank(grid, all_ts)
+        rows["A chat burst (all messages) [decides]"] = [r[0] for r in ranked]
+        rows["B chat burst, reactions only [diagnostic]"] = [r[0] for r in chat_rank(grid, react_ts)]
+        print(f"{'ranking':52s} {'strict 10':>12s} {'strict 20':>12s} {'lenient 10':>11s} {'lenient 20':>11s}")
+        out = {}
+        for nm, pk in rows.items():
+            s10, s20, l10, l20 = count(pk, 10), count(pk, 20), count(pk, 10, found), count(pk, 20, found)
+            out[nm] = [s10[0], s20[0], l10[0], l20[0]]
+            print(f"  {nm:50s} {s10[0]:>2}/{len(key)} {s10[1]:>4.0%}   {s20[0]:>2}/{len(key)} {s20[1]:>4.0%}   "
+                  f"{l10[0]:>2}/{len(key)} {l10[1]:>4.0%}  {l20[0]:>2}/{len(key)} {l20[1]:>4.0%}")
+        rnd = {"chat pick second": [], "grid second": []}
+        for sd in range(20):
+            o = list(np.random.default_rng(1000 + sd).permutation(grid))
+            r1 = [r[0] for r in chat_rank(grid, all_ts, order=o)]
+            rnd["chat pick second"].append((count(r1, 10)[0], count(r1, 20)[0]))
+            rnd["grid second"].append((count(o, 10)[0], count(o, 20)[0]))
+        for nm, v in rnd.items():
+            v = np.array(v, float)
+            print(f"  random ranking of the grid, {nm:22s} (20 seeds): strict 10 mean {v[:, 0].mean():.1f} "
+                  f"(range {v[:, 0].min():.0f}-{v[:, 0].max():.0f}); strict 20 mean {v[:, 1].mean():.1f}")
+        A = rows["A chat burst (all messages) [decides]"]
+        print("  diagnostic, A with the pick moved earlier: " + "; ".join(
+            f"-{sh} s strict 10 {count(A, 10, strict, sh)[0]}, strict 20 {count(A, 20, strict, sh)[0]}" for sh in (5, 10)))
+        cs = [r[1] for r in ranked]
+        print(f"  ties: {len(cs) - len(set(cs))} of {len(cs)} kept picks share a chat count with another; zero-chat picks "
+              f"{sum(1 for c in cs if c == 0)}")
+        q = [0, 0, 0, 0]
+        for p in A[:10]:
+            q[min(3, int(4 * p / max(1, n)))] += 1
+        print(f"  where A's top 10 fall in the stream (quarters): {q}")
+        print("  A's top 10: " + ", ".join(f"{p // 3600}:{p % 3600 // 60:02d}:{p % 60:02d} ({c})" for p, c, _ in ranked[:10]))
+        print("CHATRANK " + json.dumps({"rows": out, "random_strict10": float(np.mean([x[0] for x in rnd['chat pick second']])),
+                                         "random_strict20": float(np.mean([x[1] for x in rnd['chat pick second']]))}))
     print(f"\nPer fan clip (found by {best}?):")
     for k in sorted(key, key=lambda k: -k["views"]):
         print(f"  {'YES' if found(allpk, k) else 'no '}  {k['views']:>7,} views  @{k['offset']//60:>3d}:{k['offset']%60:02d}  {k['title'][:60]}")
