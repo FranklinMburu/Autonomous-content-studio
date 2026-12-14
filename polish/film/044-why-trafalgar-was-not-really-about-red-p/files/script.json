@@ -1,0 +1,127 @@
+{
+ "title": "Why Trafalgar Was Not Really About Red Paint",
+ "channel": "Hidden Reasons",
+ "topic": "Why the French navy painted its warships bright red during the Battle of Trafalgar (Atlantic, 1805)",
+ "voice": "af_heart",
+ "speed": 1.15,
+ "pace": {
+  "gap_line": 0.22,
+  "gap_beat": 0.42,
+  "lead_in": 0.08,
+  "tail": 0.7,
+  "trim_tail": 0.06
+ },
+ "beats": [
+  {
+   "lines": [
+    "A French sailor smeared bright red paint across his warship's hull.",
+    "The French fleet's commander Villeneuve watched his ships prepare for Trafalgar."
+   ],
+   "feel": "curiosity"
+  },
+  {
+   "lines": [
+    "The French and Spanish crews were poorly trained.",
+    "Those crews also suffered from low morale.",
+    "The French fleet at Cádiz suffered a serious supply shortage."
+   ],
+   "feel": "worry"
+  },
+  {
+   "lines": [
+    "Villeneuve saw Nelson's plan coming. He failed to prepare for it.",
+    "Nelson sailed two columns of ships straight into the French and Spanish line.",
+    "The line split. The French rear was left isolated."
+   ],
+   "feel": "dread"
+  },
+  {
+   "lines": [
+    "You see, a bright shirt cannot replace practice before the big game.",
+    "The red paint was not the reason France lost at Trafalgar."
+   ],
+   "feel": "recognition"
+  },
+  {
+   "lines": [
+    "Some of the best French officers had been executed or had left.",
+    "British officers were experienced and well trained.",
+    "British ships spent months at sea. The French fleet stayed at anchor."
+   ],
+   "feel": "awe"
+  },
+  {
+   "lines": [
+    "Nelson was shot by a French marksman and died before the battle ended.",
+    "18 French and Spanish ships were captured or destroyed.",
+    "The British lost none."
+   ],
+   "feel": "surprise"
+  },
+  {
+   "lines": [
+    "Villeneuve was captured with his flagship.",
+    "He later stood at Nelson's funeral as a prisoner on parole."
+   ],
+   "feel": "irony"
+  }
+ ],
+ "claims": [
+  {
+   "claim": "Villeneuve commanded the French and Spanish fleet that sailed from Cádiz and fought at Trafalgar.",
+   "url": "https://en.wikipedia.org/wiki/Battle_of_Trafalgar"
+  },
+  {
+   "claim": "Villeneuve foresaw Nelson's tactic but failed to prepare for it.",
+   "url": "https://en.wikipedia.org/wiki/Battle_of_Trafalgar"
+  },
+  {
+   "claim": "The French and Spanish crews were poorly trained and suffered from low morale.",
+   "url": "https://en.wikipedia.org/wiki/Battle_of_Trafalgar"
+  },
+  {
+   "claim": "The French fleet at Cádiz suffered a serious supply shortage and its ships were ill-equipped.",
+   "url": "https://en.wikipedia.org/wiki/Battle_of_Trafalgar"
+  },
+  {
+   "claim": "Nelson sailed two columns at the French and Spanish line, splitting it into three groups and isolating the rear.",
+   "url": "https://en.wikipedia.org/wiki/Battle_of_Trafalgar"
+  },
+  {
+   "claim": "Some of the best officers in the French navy had been executed or had left service during the French Revolution.",
+   "url": "https://en.wikipedia.org/wiki/Battle_of_Trafalgar"
+  },
+  {
+   "claim": "The French Navy was decimated by the French Revolution when large numbers of veteran officers were dismissed or executed.",
+   "url": "https://en.wikipedia.org/wiki/French_Navy"
+  },
+  {
+   "claim": "The British fleet had spent months at sea on blockade while the French fleet had generally been at anchor in port.",
+   "url": "https://en.wikipedia.org/wiki/Battle_of_Trafalgar"
+  },
+  {
+   "claim": "Nelson was shot by a French marksman during the battle and died shortly before it ended.",
+   "url": "https://en.wikipedia.org/wiki/Battle_of_Trafalgar"
+  },
+  {
+   "claim": "18 French and Spanish ships were captured or destroyed while the British lost none.",
+   "url": "https://en.wikipedia.org/wiki/Battle_of_Trafalgar"
+  },
+  {
+   "claim": "Villeneuve was captured with his flagship and later attended Nelson's state funeral while a captive on parole in Britain.",
+   "url": "https://en.wikipedia.org/wiki/Battle_of_Trafalgar"
+  }
+ ],
+ "key_words": [
+  "Villeneuve",
+  "Nelson",
+  "paint",
+  "Trafalgar",
+  "crews",
+  "morale",
+  "Revolution",
+  "columns",
+  "flagship",
+  "funeral"
+ ]
+}
