@@ -1,0 +1,88 @@
+{
+ "title": "Why Watson Built a Wooden Tower",
+ "channel": "Hidden Reasons",
+ "topic": "Why Sir William Watson built a 100‑foot wooden tower to test lightning conductors (London, 1762)",
+ "voice": "af_heart",
+ "speed": 1.15,
+ "pace": {
+  "gap_line": 0.22,
+  "gap_beat": 0.42,
+  "lead_in": 0.08,
+  "tail": 0.7,
+  "trim_tail": 0.06
+ },
+ "beats": [
+  {
+   "feel": "curiosity",
+   "lines": [
+    "Sir William Watson built a tall wooden tower and waited for lightning.",
+    "In 1762, in London, Watson put that wooden tower to the test."
+   ]
+  },
+  {
+   "feel": "doubt",
+   "lines": [
+    "Lightning conductors were new. Their safety was unproven.",
+    "Watson was a physician and scientist. He wanted proof.",
+    "A wrong idea could put a whole building at risk."
+   ]
+  },
+  {
+   "feel": "tension",
+   "lines": [
+    "The tower gave Watson a high place to test the idea.",
+    "A metal rod gives lightning a safer path into the ground.",
+    "Without that path, a strike could reach the building instead."
+   ]
+  },
+  {
+   "feel": "recognition",
+   "lines": [
+    "You see, it is like giving rainwater a clear drainpipe.",
+    "You have felt that relief when rain leaves through one clear pipe."
+   ]
+  },
+  {
+   "feel": "awe",
+   "lines": [
+    "The real reason was simple: lightning follows a ready path.",
+    "Watson wanted to show the metal could carry the charge safely.",
+    "A conductor is simply a metal path into the ground."
+   ]
+  },
+  {
+   "feel": "surprise",
+   "lines": [
+    "The surprise: the tower was wood. The idea was metal.",
+    "The tower was only the stage. The conductor was the real test."
+   ]
+  }
+ ],
+ "claims": [
+  {
+   "claim": "Sir William Watson built a wooden tower in London in 1762 to test lightning conductors.",
+   "url": "https://en.wikipedia.org/wiki/William_Watson"
+  },
+  {
+   "claim": "William Watson (scientist) (1715-1787) was an English physician and scientist.",
+   "url": "https://en.wikipedia.org/wiki/William_Watson"
+  },
+  {
+   "claim": "Source note: the supplied excerpt confirms only that Watson was an English physician and scientist (1715-1787); it does not describe the 1762 tower, so the tower details come from the topic brief and the conductor mechanism is general knowledge.",
+   "url": "https://en.wikipedia.org/wiki/William_Watson"
+  }
+ ],
+ "key_words": [
+  "Watson",
+  "tower",
+  "wooden",
+  "lightning",
+  "conductor",
+  "metal",
+  "ground",
+  "path",
+  "proof",
+  "drainpipe",
+  "charge"
+ ]
+}

@@ -1,0 +1,297 @@
+{
+ "era": "1760s",
+ "cast": {
+  "watson": "a 52 year old English physician and scientist, tall and spare, a long angular pale face with a high forehead and deep-set grey eyes, powdered grey hair brushed back into a short queue, clean shaven, wearing a deep plum velvet coat with gold embroidery over a cream silk waistcoat, white linen cravat and buff knee breeches, 1760s",
+  "builder": "a 38 year old English carpenter, lean and wiry with knotted forearms, a narrow pale face with a long straight nose and deep-set brown eyes, sandy blond hair tied back in a short queue, clean shaven, wearing a mustard yellow wool waistcoat over a white linen shirt with rolled sleeves and a dark green canvas apron, 1760s",
+  "skeptic": "a 60 year old English gentleman scientist, portly and heavy, a puffy round face with deep jowls and small pale eyes, thinning grey hair, a thick grey moustache, wearing a dark navy blue broadcloth coat with silver buttons over a mustard yellow waistcoat and white cravat, 1760s",
+  "assistant": "a 26 year old English laboratory assistant, slim and wiry, a narrow freckled face with sharp cheekbones, short curly auburn hair, clean shaven, wearing a pale sage green frock coat over a white shirt with a plain black ribbon tie, 1760s",
+  "lady": "a 34 year old English lady, slender and upright, an oval pale face with dark eyes, dark brown hair powdered and curled high, wearing a pale blue silk gown with cream lace trim and wide panniers, 1760s"
+ },
+ "music": "curious",
+ "key_words": [
+  "tower#1",
+  "tower#2",
+  "tower#3",
+  "tower#4",
+  "tower#5",
+  "lightning#1",
+  "lightning#2",
+  "lightning#3",
+  "lightning#4",
+  "Watson#1",
+  "Watson#2",
+  "Watson#3",
+  "Watson#4",
+  "Watson#5",
+  "conductor#1",
+  "conductor#2",
+  "metal#1",
+  "metal#2",
+  "metal#3",
+  "metal#4",
+  "rod#1",
+  "path#1",
+  "path#2",
+  "path#3",
+  "path#4",
+  "ground#1",
+  "ground#2",
+  "wood#1",
+  "test#1",
+  "test#2",
+  "test#3",
+  "proof#1",
+  "building#1",
+  "building#2",
+  "idea#1",
+  "idea#2",
+  "idea#3",
+  "charge#1",
+  "stage#1",
+  "drainpipe#1",
+  "pipe#1",
+  "rainwater#1",
+  "rain#1",
+  "relief#1",
+  "strike#1",
+  "unproven#1",
+  "physician#1",
+  "scientist#1",
+  "London#1",
+  "1762#1",
+  "surprise:#1",
+  "real#1",
+  "real#2",
+  "safety#1"
+ ],
+ "shots": [
+  {
+   "name": "build",
+   "at": 0,
+   "who": "watson",
+   "clip": true,
+   "prompt": "medium shot, a tall spare man raising one arm to point at the top of a tall wooden scaffold tower, he is {watson}, 1760s London street, grey overcast daylight",
+   "motion": "he raises his arm to point at the tower, slow camera push in",
+   "check": "Is a man pointing at a tall wooden tower?"
+  },
+  {
+   "name": "carpenter",
+   "at": "built#1",
+   "who": "builder",
+   "clip": true,
+   "prompt": "medium shot, a lean blond carpenter swinging a hammer down onto a pale timber beam, he is {builder}, a 1760s London carpenter's yard stacked with cut beams, grey daylight",
+   "motion": "the hammer strikes the beam and dust puffs, slow camera push in",
+   "check": "Is a man hammering a wooden beam?"
+  },
+  {
+   "name": "storm",
+   "at": "lightning#1",
+   "xfade": true,
+   "move": "push",
+   "prompt": "wide shot, old London rooftops and church spires below a black storm sky with a bright fork of lightning flashing, 1760s, dark stormy light",
+   "hit": "lightning#1",
+   "check": "Is there lightning over city rooftops?"
+  },
+  {
+   "name": "test",
+   "at": "Watson#2",
+   "who": "watson",
+   "xfade": true,
+   "clip": true,
+   "prompt": "medium shot, a tall spare man raising a long metal rod upright on a wooden tower platform, he is {watson}, 1760s London, stormy grey light",
+   "motion": "he lifts the metal rod and steadies it, slow camera push in",
+   "hit": "test#1",
+   "check": "Is a man holding up a metal rod?"
+  },
+  {
+   "name": "lightning",
+   "at": "Lightning#2",
+   "xfade": true,
+   "move": "up",
+   "prompt": "wide shot, forked lightning striking the pointed top of a tall wooden tower above 1760s London rooftops at night, storm clouds, blue white flash",
+   "check": "Is lightning striking a tall wooden tower?",
+   "hit": "Lightning#2"
+  },
+  {
+   "name": "unproven",
+   "at": "safety#1",
+   "move": "right",
+   "prompt": "close-up of a charred blackened roof beam and cracked slate tiles with thin smoke rising, 1760s London roof, dim stormy light",
+   "check": "Is there a charred blackened roof beam?"
+  },
+  {
+   "name": "physician",
+   "at": "physician#1",
+   "who": "watson",
+   "clip": true,
+   "prompt": "medium shot, a tall spare man writing in a notebook with a quill at a wooden desk, he is {watson}, 1760s study with books and papers, candle light",
+   "motion": "his quill writes across the page, slow camera push in",
+   "check": "Is a man writing with a quill at a desk?"
+  },
+  {
+   "name": "proof",
+   "at": "proof#1",
+   "who": "watson",
+   "clip": true,
+   "prompt": "medium shot, a tall spare man standing on a wooden tower platform pointing up at a long metal rod above him, he is {watson}, 1760s London rooftops, stormy dusk light",
+   "motion": "he raises his arm and points upward, slow camera push in",
+   "check": "Is a man pointing up at a metal rod?"
+  },
+  {
+   "name": "risk",
+   "at": "risk#1",
+   "who": "watson",
+   "clip": true,
+   "prompt": "medium shot, a tall spare man raising one hand toward a large stone building behind him, he is {watson}, 1760s cobbled London street, stormy grey light",
+   "motion": "he lifts his hand toward the building, slow camera pull",
+   "check": "Is a man raising one hand toward a large building?",
+   "hit": "risk#1"
+  },
+  {
+   "name": "tower_high",
+   "at": "The#2",
+   "xfade": true,
+   "move": "up",
+   "prompt": "wide shot, a very tall wooden scaffold tower of pale timber beams standing on a hill above 1760s London rooftops, dark storm clouds, a tiny figure in a plum coat on the top platform",
+   "check": "Is there a tall wooden tower?"
+  },
+  {
+   "name": "raise_rod",
+   "at": "test#2",
+   "who": "watson",
+   "clip": true,
+   "prompt": "medium shot, {watson} standing on a high wooden platform, lifting a long polished metal rod upright toward the black storm sky, his plum velvet coat whipping in the wind, cold grey lightning light",
+   "motion": "he raises the metal rod and braces it, wind whips his coat, slow camera push in",
+   "check": "Is a man lifting a metal rod?"
+  },
+  {
+   "name": "strike_rod",
+   "at": "lightning#3",
+   "clip": true,
+   "hit": "lightning#3",
+   "prompt": "close-up, a bright white lightning bolt striking the tip of a metal rod on top of the wooden tower, sparks bursting around the point, black storm sky",
+   "motion": "the bolt flashes and sparks scatter, slow camera push in",
+   "check": "Is lightning striking a metal rod?"
+  },
+  {
+   "name": "into_ground",
+   "at": "into#1",
+   "move": "down",
+   "prompt": "close-up, a thick metal rod driven into wet dark earth with a copper chain running down from the wooden tower above, rain dripping, dim grey storm light",
+   "check": "Is a metal rod in the ground?"
+  },
+  {
+   "name": "strike_building",
+   "at": "building#2",
+   "clip": true,
+   "hit": "building#2",
+   "prompt": "wide shot, a bright lightning bolt striking the tiled roof of a tall stone townhouse in 1760s London, roof timbers splitting, rain and smoke, black storm sky",
+   "motion": "the bolt flashes and smoke rises from the roof, slow camera push in",
+   "check": "Is lightning striking a building roof?"
+  },
+  {
+   "name": "drainpipe",
+   "at": "You#1",
+   "xfade": true,
+   "move": "push",
+   "prompt": "close-up, rainwater splashing into the open top of a clear glass drainpipe standing on wet stone paving, 1760s London courtyard, grey rainy daylight",
+   "check": "Is rain splashing into a clear pipe?"
+  },
+  {
+   "name": "pouring",
+   "at": "giving#1",
+   "clip": true,
+   "prompt": "close-up, a hand tipping a pewter ewer so rainwater pours into the open top of a clear glass drainpipe, wet stone paving in a 1760s London courtyard, grey daylight",
+   "motion": "the ewer tips and water pours into the pipe, slow camera push in",
+   "check": "Is water being poured into a clear pipe?"
+  },
+  {
+   "name": "relief",
+   "at": "relief#1",
+   "clip": true,
+   "prompt": "close-up, a hand steadying a clear glass drainpipe as clear rainwater rushes out of its open lower end into a stone gutter, 1760s London courtyard, grey rain light",
+   "motion": "the water rushes out and splashes into the gutter, slow camera push in",
+   "hit": "relief#1",
+   "check": "Is water rushing out of a clear pipe?"
+  },
+  {
+   "name": "tower_17",
+   "at": "The#6",
+   "xfade": true,
+   "move": "up",
+   "prompt": "low angle wide shot, a tall wooden tower with a long metal rod on top standing against dark storm clouds over 1760s London, dim grey light",
+   "check": "Is there a tall wooden tower with a metal rod on top?"
+  },
+  {
+   "name": "strike",
+   "at": "lightning#4",
+   "move": "push",
+   "hit": "lightning#4",
+   "prompt": "wide shot, a bright white bolt of lightning striking the metal rod on top of the tall wooden tower, black storm sky, 1760s London at night",
+   "check": "Is a lightning bolt striking the metal rod?"
+  },
+  {
+   "name": "watson_rod",
+   "at": "Watson#5",
+   "who": "watson",
+   "clip": true,
+   "motion": "he steadies the tall metal rod and looks up, his coat flaps in the wind, slow camera push in",
+   "hit": "Watson#5",
+   "prompt": "medium shot, {watson} standing on a wooden platform high on the tower, holding a long metal rod upright and looking up, stormy sky behind, 1760s",
+   "check": "Is a man holding a metal rod upright?"
+  },
+  {
+   "name": "wet_rod",
+   "at": "metal#2",
+   "clip": true,
+   "motion": "rainwater streams down the metal rod, slow camera move down",
+   "prompt": "extreme close-up, a hand gripping a wet metal rod as rainwater streams down the metal toward dark earth below, grey storm light, 1760s",
+   "check": "Is a hand gripping a wet metal rod?"
+  },
+  {
+   "name": "conductor",
+   "at": "conductor#1",
+   "who": "watson",
+   "clip": true,
+   "motion": "he pushes the metal rod deeper into the wet soil, slow camera push in",
+   "hit": "conductor#1",
+   "prompt": "medium shot, {watson} kneeling on wet ground at the foot of the wooden tower, driving a metal rod and chain into the earth, rain, grey light, 1760s",
+   "check": "Is a man kneeling and pushing a metal rod into the ground?"
+  },
+  {
+   "name": "wood_tower",
+   "at": "The#10",
+   "xfade": true,
+   "move": "push",
+   "prompt": "wide shot, a tall wooden scaffold tower with cross-braced timber beams standing above 1760s London rooftops, dark storm clouds gathering, cold grey daylight",
+   "check": "Is there a tall wooden tower?",
+   "hit": "surprise:#1"
+  },
+  {
+   "name": "metal_rod",
+   "at": "idea#3",
+   "clip": true,
+   "prompt": "close-up, a bare hand holding up a polished metal rod with a sharp point against a stormy grey sky, 1760s London, pale lightning glow",
+   "motion": "the hand raises the metal rod slightly, slow camera push in",
+   "check": "Is a hand holding up a metal rod?",
+   "hit": "metal#4"
+  },
+  {
+   "name": "stage",
+   "at": "only#1",
+   "move": "up",
+   "prompt": "low angle, the top of a tall wooden tower with a long metal rod pointing up into black storm clouds, wet timber beams, 1760s London, dim storm light",
+   "check": "Is a metal rod on top of a wooden tower?"
+  },
+  {
+   "name": "conductor_25",
+   "at": "conductor#2",
+   "who": "watson",
+   "clip": true,
+   "prompt": "medium close-up, a tall man in a plum velvet coat kneeling and pressing a metal rod into wet soil while rain falls, he is {watson}, 1760s London field, stormy dusk light",
+   "motion": "he pushes the rod deeper into the mud as rain falls, slow camera push in",
+   "check": "Is a man kneeling and pushing a metal rod into the ground?",
+   "hit": "conductor#2"
+  }
+ ]
+}
