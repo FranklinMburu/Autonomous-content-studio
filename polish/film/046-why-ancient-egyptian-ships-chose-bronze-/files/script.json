@@ -1,0 +1,113 @@
+{
+ "title": "Why Ancient Egyptian Ships Chose Bronze Over Copper",
+ "channel": "Hidden Reasons",
+ "topic": "Why the ancient Egyptians used copper‑tin alloy (bronze) for ship fastenings to prevent corrosion (Nile Delta, 1500 BCE)",
+ "voice": "af_heart",
+ "speed": 1.15,
+ "pace": {
+  "gap_line": 0.22,
+  "gap_beat": 0.42,
+  "lead_in": 0.08,
+  "tail": 0.7,
+  "trim_tail": 0.06
+ },
+ "beats": [
+  {
+   "lines": [
+    "A Nile Delta shipwright melted copper and tin to cast his hull's nails."
+   ],
+   "feel": "curiosity"
+  },
+  {
+   "lines": [
+    "In 1500 BCE, his hull's nails had to survive salt water.",
+    "Bronze was especially suitable for ship fittings because it resists salt water."
+   ],
+   "feel": "tension"
+  },
+  {
+   "lines": [
+    "Tin is much rarer than copper, and their ores rarely occur together.",
+    "Bronze also made siege crossbow springs for Egyptian warships.",
+    "In the New Kingdom, tin bronze was the practical metal Egyptian craftsmen used."
+   ],
+   "feel": "dread"
+  },
+  {
+   "lines": [
+    "You see, bronze is like a rain jacket over copper.",
+    "The outside gets wet, but the metal underneath stays dry."
+   ],
+   "feel": "recognition"
+  },
+  {
+   "lines": [
+    "Bronze is copper mixed with about twelve percent tin.",
+    "That mix is stronger and easier to cast than copper alone.",
+    "Unlike arsenic, tin and its refining fumes are not toxic.",
+    "The surface reacts with air and forms a thin oxide skin.",
+    "That skin blocks further corrosion, so the metal underneath stays safe."
+   ],
+   "feel": "awe"
+  },
+  {
+   "lines": [
+    "Even bronze has a weakness: bronze disease can destroy the metal completely.",
+    "It starts when copper chlorides, salty compounds, form on the metal."
+   ],
+   "feel": "suspense"
+  },
+  {
+   "lines": [
+    "The shipwright's answer still guards ships today, in bronze propellers and underwater bearings."
+   ],
+   "feel": "surprise"
+  }
+ ],
+ "claims": [
+  {
+   "claim": "Bronze is an alloy of copper and tin, typically about twelve percent tin, and tin bronze is stronger and easier to cast than pure copper or arsenic copper.",
+   "url": "https://en.wikipedia.org/wiki/Bronze"
+  },
+  {
+   "claim": "Bronze was especially suitable for boat and ship fittings because of its toughness and resistance to salt water corrosion, and it is still commonly used in ship propellers and submerged bearings.",
+   "url": "https://en.wikipedia.org/wiki/Bronze"
+  },
+  {
+   "claim": "Bronze typically oxidizes only superficially; once a copper oxide layer forms, the underlying metal is protected from further corrosion.",
+   "url": "https://en.wikipedia.org/wiki/Bronze"
+  },
+  {
+   "claim": "If copper chlorides are formed, a corrosion mode called bronze disease will eventually destroy the bronze completely.",
+   "url": "https://en.wikipedia.org/wiki/Bronze"
+  },
+  {
+   "claim": "Tin is much rarer than copper, and ores of copper and tin are not often found together.",
+   "url": "https://en.wikipedia.org/wiki/Bronze"
+  },
+  {
+   "claim": "Unlike arsenic, metallic tin and the fumes from tin refining are not toxic.",
+   "url": "https://en.wikipedia.org/wiki/Bronze"
+  },
+  {
+   "claim": "In the New Kingdom the predominant practical alloy in ancient Egypt was tin bronze; Egyptians assembled wooden ship hulls from planks, and warships carried catapults based on bronze springs for siege crossbows.",
+   "url": "https://en.wikipedia.org/wiki/Ancient_Egyptian_technology"
+  },
+  {
+   "claim": "Tests of Cu-Sn-Pb bronze coin fragments found patina with protective coating gave the highest protection, while fragments affected by bronze disease were the most corrosive.",
+   "url": "https://doi.org/10.1038/s41598-025-85290-x"
+  }
+ ],
+ "key_words": [
+  "bronze",
+  "shipwright",
+  "copper",
+  "tin",
+  "salt",
+  "corrosion",
+  "oxide",
+  "disease",
+  "propellers",
+  "warships"
+ ]
+}

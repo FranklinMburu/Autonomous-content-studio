@@ -1,0 +1,313 @@
+{
+ "era": "1500 BCE",
+ "cast": {
+  "shipwright": "a 42 year old Ancient Egyptian shipwright, stocky build, broad sun-bronzed face, shaved head, clean-shaven, wearing a white linen wrap kilt with a turquoise sash, 1500 BCE",
+  "craftsman": "a 26 year old Ancient Egyptian bronze founder, wiry build, narrow face with almond eyes, short cropped black hair, clean-shaven, wearing a brown leather waist apron over dark red linen shorts, 1500 BCE",
+  "captain": "a 36 year old Ancient Egyptian naval warrior, tall and broad-shouldered, square jaw, braided black hair to shoulders, clean-shaven, wearing a pleated yellow linen tunic with a bronze collar ornament, 1500 BCE",
+  "sailor": "a 29 year old modern marine engineer, slim build, tan oval face, short dark brown hair, clean-shaven, wearing a dark navy polo shirt and safety goggles around his neck, today"
+ },
+ "music": "curious",
+ "key_words": [
+  "shipwright",
+  "copper",
+  "tin",
+  "nails",
+  "survive",
+  "salt",
+  "water",
+  "Bronze",
+  "fittings",
+  "rare",
+  "ores",
+  "springs",
+  "warships",
+  "jacket",
+  "dry",
+  "stronger",
+  "cast",
+  "fumes",
+  "toxic",
+  "skin",
+  "corrosion",
+  "disease",
+  "destroy",
+  "chlorides",
+  "propellers"
+ ],
+ "shots": [
+  {
+   "name": "shipwright_furnace",
+   "at": 0,
+   "who": "shipwright",
+   "clip": true,
+   "prompt": "medium shot, stirring glowing molten metal inside a clay furnace with a long stone rod, he is {shipwright}, open-air shipyard near palm trees, harsh daylight",
+   "motion": "he stirs the molten metal slowly, sparks rise from the fire, slow camera push in",
+   "check": "Is a man stirring glowing metal in a furnace?"
+  },
+  {
+   "name": "casting_nails",
+   "at": "cast#1",
+   "clip": true,
+   "prompt": "close-up of glowing liquid bronze pouring from a clay crucible into a carved stone mould for long nails, smoke rising, workshop floor",
+   "motion": "the glowing liquid bronze fills the stone mould, smoke drifts, slow camera push in",
+   "check": "Is liquid bronze pouring into a mould?"
+  },
+  {
+   "name": "era_shipyard",
+   "at": "In#1",
+   "move": "pull",
+   "prompt": "wide shot, an ancient Egyptian shipyard along the Nile river, wooden vessel frames standing on sandy shores, bright desert sunlight",
+   "check": "Is this a shipyard with boat frames?",
+   "xfade": true
+  },
+  {
+   "name": "nailing",
+   "at": "hull's#2",
+   "who": "shipwright",
+   "clip": true,
+   "prompt": "close-up, a man driving a golden metal nail into a thick cedar wood hull plank with a wooden mallet, he is {shipwright}, sunny shipyard background",
+   "motion": "he strikes the metal nail firmly with the mallet, slow camera push in",
+   "check": "Is a man hammering a nail into wood?"
+  },
+  {
+   "name": "salt_water",
+   "at": "survive#1",
+   "clip": true,
+   "hit": "survive#1",
+   "prompt": "close-up of foamy saltwater splashing against a dark wooden ship hull submerged in blue sea water, bright sunlight",
+   "motion": "salty sea water crashes against the wooden planking, slow camera push in",
+   "check": "Is water splashing against a wooden ship hull?"
+  },
+  {
+   "name": "bronze_fittings",
+   "at": "Bronze#1",
+   "move": "push",
+   "prompt": "close-up of shiny golden bronze bolts and metal rings lying on a rough wooden beam in a sunlit workshop",
+   "check": "Are there metal bolts on a wooden beam?"
+  },
+  {
+   "name": "sea_duty",
+   "at": "fittings#1",
+   "who": "captain",
+   "clip": true,
+   "prompt": "medium shot, a warrior standing on the deck of a wooden warship holding a bronze railing fitting firmly as spray splashes around, he is {captain}, sunny sea horizon",
+   "motion": "he holds the bronze fitting tightly as sea spray mist drifts past, slow camera push in",
+   "check": "Is a man holding a metal fitting on a ship deck?"
+  },
+  {
+   "name": "tin_rarity",
+   "at": "Tin#2",
+   "who": "craftsman",
+   "clip": true,
+   "prompt": "medium close-up, a man holding up a small silvery tin ingot above a balance scale, he is {craftsman}, sunny workshop in ancient Egypt",
+   "motion": "he adjusts the balance scale gently, slow camera push in",
+   "check": "Is a man holding a scale?"
+  },
+  {
+   "name": "separate_ores",
+   "at": "ores#1",
+   "move": "push",
+   "prompt": "close-up of two distinct raw ore rocks sitting on a rough sandstone table, green copper ore on the left and dark brown tin ore on the right, bright sunlight",
+   "check": "Are there two ore rocks on a stone table?"
+  },
+  {
+   "name": "crossbow_spring",
+   "at": "siege#1",
+   "who": "captain",
+   "clip": true,
+   "hit": "siege#1",
+   "prompt": "medium close-up, a naval warrior pulling back a heavy curved bronze spring on a wooden bow weapon, he is {captain}, bright daylight",
+   "motion": "he pulls the tension lever back firmly, slow camera push in",
+   "check": "Is a man pulling a weapon lever?"
+  },
+  {
+   "name": "warships",
+   "at": "warships#1",
+   "move": "right",
+   "prompt": "wide shot of a majestic ancient Egyptian warship with a large striped sail moving along blue Nile water, golden sunlight",
+   "check": "Is there a ship on the water?"
+  },
+  {
+   "name": "bronze_casting",
+   "at": "tin#3",
+   "clip": true,
+   "prompt": "close-up of glowing liquid bronze pouring from a clay crucible into a stone sand mold, warm orange glow, dark workshop",
+   "motion": "the glowing liquid metal pours into the mold, slow camera push in",
+   "check": "Is liquid metal pouring into a mold?"
+  },
+  {
+   "name": "craftsmen_work",
+   "at": "craftsmen#1",
+   "who": "shipwright",
+   "clip": true,
+   "hit": "craftsmen#1",
+   "prompt": "medium shot, a shipwright hammering a shiny bronze bolt into a timber beam, he is {shipwright}, sunny ancient Egyptian shipyard",
+   "motion": "he strikes the bolt with a wooden mallet, slow camera push in",
+   "check": "Is a man hammering a bolt?"
+  },
+  {
+   "name": "rain_shield",
+   "at": "You#1",
+   "who": "craftsman",
+   "xfade": true,
+   "clip": true,
+   "prompt": "medium close-up, holding up a polished bronze plate in pouring rain to block water, he is {craftsman}, stormy grey sky background, wet stone terrace",
+   "motion": "water splashes off the shiny bronze plate, slow camera push in",
+   "check": "Is a man holding a bronze plate?"
+  },
+  {
+   "name": "wet_surface",
+   "at": "The#3",
+   "move": "push",
+   "prompt": "close-up of heavy rain streaming down a curved bronze shield, glistening water droplets on dark metallic surface, moody dark backdrop",
+   "check": "Is water streaming down a metal surface?"
+  },
+  {
+   "name": "dry_core",
+   "at": "but#1",
+   "clip": true,
+   "prompt": "close-up of a hand wiping water droplets off a bright golden bronze bar with a dry cloth, wooden workbench, warm side light",
+   "motion": "the cloth wipes across the bar to reveal dry metal, slow camera push in",
+   "check": "Is a hand wiping a bronze bar?"
+  },
+  {
+   "name": "bronze_mix",
+   "at": "Bronze#5",
+   "clip": true,
+   "prompt": "close-up of a clay crucible pouring bright glowing orange molten metal into a stone mould, warm fire light, workshop floor",
+   "motion": "the orange liquid metal pours into the mould, fire light flickers, slow camera push in",
+   "check": "Is molten metal being poured?"
+  },
+  {
+   "name": "tin_added",
+   "at": "mixed#1",
+   "clip": true,
+   "prompt": "close-up of hands dropping grey metallic tin nuggets into a pot of molten copper, bright coals glowing, workshop light",
+   "motion": "the hands drop tin nuggets into the glowing pot, sparks rise, slow camera push in",
+   "check": "Are hands dropping nuggets into liquid?"
+  },
+  {
+   "name": "stronger_mix",
+   "at": "That#1",
+   "who": "craftsman",
+   "clip": true,
+   "prompt": "medium shot, a bronze founder hammering a bronze chisel firmly into a thick wooden timber, he is {craftsman}, sunlit outdoor yard",
+   "motion": "he strikes the bronze chisel with a wooden mallet, dust flies, slow camera push in",
+   "check": "Is a man hammering a chisel?"
+  },
+  {
+   "name": "copper_compare",
+   "at": "cast#2",
+   "move": "push",
+   "prompt": "close-up of a straight bronze boat nail resting beside a bent copper nail on a dark wooden bench, warm sunlight",
+   "check": "Are there metal nails on a wooden bench?"
+  },
+  {
+   "name": "safe_craftsman",
+   "at": "Unlike#1",
+   "who": "craftsman",
+   "clip": true,
+   "prompt": "medium shot, a young craftsman smiling calmly while tending a stone furnace with a leather bellows, he is {craftsman}, dusty workshop",
+   "motion": "he pumps the leather bellows smoothly, flames glow brighter, slow camera push in",
+   "check": "Is a man working near a furnace?"
+  },
+  {
+   "name": "refining_fumes",
+   "at": "fumes#1",
+   "clip": true,
+   "prompt": "close-up of faint white steam and fumes drifting upward from a hot crucible of liquid bronze, dark furnace background",
+   "motion": "white steam drifts slowly upward, glowing coals flicker, slow camera push in",
+   "check": "Is smoke or steam rising from a crucible?"
+  },
+  {
+   "name": "air_reaction",
+   "at": "reacts#1",
+   "move": "right",
+   "prompt": "close-up of a polished bronze plate lying on an outdoor wooden table as wind blows across its surface, bright afternoon light",
+   "check": "Is there a bronze plate on a table?"
+  },
+  {
+   "name": "oxide_layer",
+   "at": "oxide#1",
+   "move": "push",
+   "prompt": "extreme close-up of a smooth metallic bronze surface developing a thin dull greenish patina coating, side lighting",
+   "check": "Is this a close-up of a metal surface?"
+  },
+  {
+   "name": "protected_metal",
+   "at": "corrosion#1",
+   "who": "shipwright",
+   "clip": true,
+   "prompt": "medium shot, an Egyptian shipwright wiping seawater drops off a bronze bolt on a wooden ship hull, he is {shipwright}, sunny deck",
+   "motion": "he wipes the bronze bolt with a linen cloth, sunlight reflects on water, slow camera push in",
+   "check": "Is a man wiping a metal bolt?"
+  },
+  {
+   "name": "weakness",
+   "at": "Even#1",
+   "who": "craftsman",
+   "clip": true,
+   "prompt": "medium close-up, holding a dull bronze nail with faint green crusty spots and looking worried, he is {craftsman}, an ancient Egyptian workshop, warm sunlight",
+   "motion": "he turns the bronze nail slowly in his hand, slow camera push in",
+   "check": "Is a man holding a bronze nail?"
+  },
+  {
+   "name": "destroy",
+   "at": "bronze#7",
+   "hit": "destroy#1",
+   "clip": true,
+   "prompt": "extreme close-up of bright green powdery crust crumbling off a dark bronze blade onto a wooden workbench, bright sunlight",
+   "motion": "the green powder crumbles off the dark metal blade, slow camera push in",
+   "check": "Is there green powder on a metal blade?"
+  },
+  {
+   "name": "splash",
+   "at": "It#2",
+   "clip": true,
+   "prompt": "close-up of ocean water splashing against a heavy bronze bolt driven into a wooden ship hull, sunny day",
+   "motion": "salty water splashes across the bronze bolt, slow camera push in",
+   "check": "Is water splashing on a bronze bolt?"
+  },
+  {
+   "name": "salt",
+   "at": "salty#1",
+   "move": "push",
+   "prompt": "close-up of white salt crystals encrusting the edges of a dark bronze bolt on wet timber, bright sunlight",
+   "check": "Are there salt crystals around a metal bolt?"
+  },
+  {
+   "name": "scrape",
+   "at": "form#1",
+   "who": "shipwright",
+   "clip": true,
+   "prompt": "medium shot, scraping pale green crust off a bronze ship fitting with a small tool, he is {shipwright}, an ancient Egyptian shipyard, sunny day",
+   "motion": "he scrapes the green crust off the metal fitting, slow camera push in",
+   "check": "Is a man scraping a metal fitting?"
+  },
+  {
+   "name": "ancient_hammering",
+   "at": "The#9",
+   "who": "shipwright",
+   "clip": true,
+   "prompt": "medium shot, hammering a bronze nail into a wooden boat, he is {shipwright}, sunny dry dock",
+   "motion": "he taps the nail gently into the wood, slow camera push in",
+   "check": "Is a man hammering a nail?"
+  },
+  {
+   "name": "modern_propeller",
+   "at": "today#1",
+   "who": "sailor",
+   "clip": true,
+   "prompt": "medium shot, touching a giant shiny bronze ship propeller in drydock, he is {sailor}, sunny day",
+   "motion": "he rests his hand on the metal blade, slow camera push in",
+   "check": "Is a man touching a propeller?"
+  },
+  {
+   "name": "underwater_bearing",
+   "at": "underwater#1",
+   "move": "push",
+   "prompt": "close-up of a bronze shaft bearing submerged in clear blue ocean water with sun rays filtering down",
+   "check": "Is there a metal part underwater?"
+  }
+ ]
+}
