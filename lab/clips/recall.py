@@ -103,6 +103,22 @@ def chat_rank(pool, ts, lag=CHAT_LAG, seed=0, gap=30, width=10, order=None):
     return out
 
 
+SAT_MEDIAN, SAT_P95 = 0.6, 0.9   # 16 Dec: fixed with the mentor before any holdout was downloaded
+
+
+def chat_saturation(ts, n, watch=75):
+    """16 Dec 2026 (Clipping Lab): is this stream's chat replay saturated? Tiles the stream with t +- 75 s windows (one
+    every 150 s, independent of the pool), takes each window's busiest 10 s of chat, and calls the chat saturated when
+    median/max >= 0.6 or p95/max >= 0.9 (a flat ceiling: Kai's replay holds 126-138 messages almost everywhere, 14 Dec).
+    Returns (saturated, median/max, p95/max, max count, windows)."""
+    cs = [busiest(ts, t, watch=watch)[0] for t in range(watch, max(watch + 1, n - watch), 2 * watch)]
+    mx = max(cs) if cs else 0
+    if not mx:
+        return True, 0.0, 0.0, 0, len(cs)
+    med, p95 = float(np.median(cs)) / mx, float(np.percentile(cs, 95)) / mx
+    return (med >= SAT_MEDIAN or p95 >= SAT_P95), med, p95, mx, len(cs)
+
+
 def zz(x):
     return S.z(np.asarray(x, float))
 
@@ -358,6 +374,13 @@ def main():
         ranked = chat_rank(grid, all_ts)
         rows["A chat burst (all messages) [decides]"] = [r[0] for r in ranked]
         rows["B chat burst, reactions only [diagnostic]"] = [r[0] for r in chat_rank(grid, react_ts)]
+        sat, med, p95, mx, nw = chat_saturation(all_ts, n)
+        print(f"GATE chat {'SATURATED' if sat else 'not saturated'}: median/max {med:.2f} (>= {SAT_MEDIAN}), p95/max {p95:.2f} "
+              f"(>= {SAT_P95}), max {mx} messages in 10 s, {nw} windows -> "
+              f"{'keep today' + chr(39) + 's ranking' if sat else 'rank by chat burst'}")
+        if prod or not sat:
+            rows["G gated (chat burst unless saturated) [16 Dec decides]"] = (
+                rows["A chat burst (all messages) [decides]"] if not sat else rows["today's ranking (" + prod + ")"])
         print(f"{'ranking':52s} {'strict 10':>12s} {'strict 20':>12s} {'lenient 10':>11s} {'lenient 20':>11s}")
         out = {}
         for nm, pk in rows.items():
@@ -386,7 +409,8 @@ def main():
             q[min(3, int(4 * p / max(1, n)))] += 1
         print(f"  where A's top 10 fall in the stream (quarters): {q}")
         print("  A's top 10: " + ", ".join(f"{p // 3600}:{p % 3600 // 60:02d}:{p % 60:02d} ({c})" for p, c, _ in ranked[:10]))
-        print("CHATRANK " + json.dumps({"rows": out, "random_strict10": float(np.mean([x[0] for x in rnd['chat pick second']])),
+        print("CHATRANK " + json.dumps({"rows": out, "gate": {"saturated": sat, "median_max": round(med, 3),
+                                                                "p95_max": round(p95, 3), "max": mx}, "random_strict10": float(np.mean([x[0] for x in rnd['chat pick second']])),
                                          "random_strict20": float(np.mean([x[1] for x in rnd['chat pick second']]))}))
     print(f"\nPer fan clip (found by {best}?):")
     for k in sorted(key, key=lambda k: -k["views"]):

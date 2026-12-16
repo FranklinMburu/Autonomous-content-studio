@@ -246,6 +246,17 @@ def test_chat_rank_orders_the_pool_by_burst():
     check([x[2] for x in o] == [800, 100, 450], "a given order (the random control) is kept")
 
 
+def test_chat_saturation_gate():
+    from lab.clips import recall as r
+    n = 3000
+    flat = sorted(float(s + i / 13) for s in range(0, n, 1) for i in range(13))     # 13 msg/s everywhere (Kai's ceiling)
+    check(r.chat_saturation(flat, n)[0], "a flat ceiling of chat is saturated")
+    quiet = sorted([float(t) for t in range(0, n, 5)] + [float(1500 + i * 0.2) for i in range(50)])   # quiet + one spike
+    sat, med, p95, mx, nw = r.chat_saturation(quiet, n)
+    check(not sat and mx >= 50 and med < 0.6, "quiet chat with one spike is not saturated")
+    check(r.chat_saturation([], n)[0], "no chat counts as saturated (fall back to today's ranking)")
+
+
 if __name__ == "__main__":
     for name, fn in list(globals().items()):
         if name.startswith("test_") and callable(fn):
