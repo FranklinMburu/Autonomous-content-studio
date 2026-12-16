@@ -11,22 +11,24 @@ permissions:
   actions: read
 
 env:
-  REUSE_RUN: "48769625912"   # 14 Dec chat-rank test (tim)
-  REJUDGE: ""                # reuse run 6 judge scores (13 Nov: measuring the agreement bonus, no new Gemini calls)
-  EYES_REDO: ""             # "1" = run the AI eyes again even when an earlier run's eyes could be reused
-  EYES_MODEL: ""            # 11 Dec: no AI eyes in any arm (NO_AI=1); same inputs for every arm
-  JUDGE_MODEL: ""           # e.g. gemma-4-31b-it: the judge on Gemma's own allowance (frames + transcript); "" = the Gemini Flash default
-  TW_VOD: "https://www.twitch.tv/videos/2945350788"   # 14 Dec chat-rank test (tim)
-  TW_CHANNEL: "timthetatman"   # 14 Dec chat-rank test (tim)
-  TW_CHANNELS: ""
-  TW_DATE: ""                # 1 Dec: any date (30 Nov: 20261115 had only 2 fan clips)
-  TW_LAST: "10"              # newest VODs per channel to consider
-  SKIP_JUDGE: "1"   # 14 Dec chat-rank test (tim)
-  MIN_MATCHED: "8"           # valid key needs this many fan clips matched by sound, else stop before the AI eyes
-  STREAMER: "TimTheTatman"   # 14 Dec chat-rank test (tim)
-  KEY_RUN: "48769625912"   # 14 Dec chat-rank test (tim)
-  SKIP_WORDS: "1"   # 14 Dec chat-rank test (tim)
-  NO_AI: "1"                 # "1" = zero AI calls: stop instead of running the eyes or the judge when saved answers are missing
+  REUSE_RUN: ""              # 16 Dec gated chat-rank holdout: fresh stream, nothing reused
+  REJUDGE: ""
+  EYES_REDO: ""
+  EYES_MODEL: ""            # 16 Dec: no AI eyes (NO_AI=1)
+  JUDGE_MODEL: ""
+  TW_VOD: ""                 # 16 Dec: picked from TW_CHANNELS in fixed order (HOLDOUT_N)
+  TW_CHANNEL: ""
+  TW_CHANNELS: "summit1g,shroud,nickmercs,lirik,cohhcarnage,drlupo,clix"   # 16 Dec: order fixed with the mentor before the run
+  HOLDOUT_N: "1"             # 16 Dec: take the Nth qualifying channel
+  MIN_KEY: "8"               # 16 Dec: a channel qualifies with this many fan clips on one recent VOD
+  TW_DATE: ""
+  TW_LAST: "6"
+  SKIP_JUDGE: "1"
+  MIN_MATCHED: "8"           # valid key needs this many fan clips matched by sound, else stop before anything else
+  STREAMER: ""
+  KEY_RUN: ""
+  SKIP_WORDS: "1"
+  NO_AI: "1"                 # zero AI calls
 
 jobs:
   recon:
@@ -99,6 +101,7 @@ jobs:
           if fixed:
               vt, key = vod_clips(fixed, os.environ.get("TW_CHANNEL", "kaicenat")); best = (fixed, vt, key)
           else:
+              qualified, ch_best = [], None
               for ch in os.environ.get("TW_CHANNELS", "kaicenat").split(","):
                   vids = subprocess.run(["yt-dlp", "--flat-playlist", "--playlist-end", "40" if os.environ.get("TW_DATE") else (os.environ.get("TW_LAST") or "6"), "--print", "%(url)s %(duration)s", f"https://www.twitch.tv/{ch}/videos?filter=archives&sort=time"], capture_output=True, text=True).stdout.split("\n")
                   for line in vids:
@@ -118,8 +121,23 @@ jobs:
                               continue
                       vt, key = vod_clips(parts[0], ch)
                       print("CANDIDATE", ch, parts[0], round(dur / 3600, 1), "h,", len(key), "fan clips,", sum(k["views"] or 0 for k in key), "views")
-                      if best is None or len(key) > len(best[2]):
+                      if os.environ.get("HOLDOUT_N"):
+                          if ch_best is None or len(key) > len(ch_best[2]):
+                              ch_best = (parts[0], vt, key)
+                      elif best is None or len(key) > len(best[2]):
                           best = (parts[0], vt, key)
+                  if os.environ.get("HOLDOUT_N"):
+                      # 16 Dec: channels in a fixed order; the Nth channel whose best recent VOD has MIN_KEY+ fan clips
+                      nk = len(ch_best[2]) if ch_best else 0
+                      if nk >= int(os.environ.get("MIN_KEY") or 8):
+                          qualified.append(ch_best); print("QUALIFIES", ch, ch_best[0], nk, "fan clips (#%d)" % len(qualified))
+                      else:
+                          print("SKIP", ch, (ch_best or ["no VOD"])[0], nk, "fan clips")
+                      ch_best = None
+                      if len(qualified) >= int(os.environ["HOLDOUT_N"]):
+                          best = qualified[int(os.environ["HOLDOUT_N"]) - 1]; break
+              if os.environ.get("HOLDOUT_N") and best is None:
+                  print("VOID: fewer than", os.environ["HOLDOUT_N"], "channels qualify"); raise SystemExit(1)
           vurl, vt, key = best
           print("TEST STREAM", vurl, vt.get("title"), "fan clips", len(key))
           for k in key: print("KEY_TW", k["views"], k["offset"], k["duration"], (k["title"] or "")[:70])
