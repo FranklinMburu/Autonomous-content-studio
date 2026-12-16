@@ -1,0 +1,50 @@
+name: Clips chat gate check (16 Dec, zero AI)
+
+# 16 Dec 2026 (Clipping Lab): freeze the chat-saturation gate on the four known streams before any holdout is
+# downloaded. Reads the saved chat of the 14 Dec chat-rank runs; no media, no AI calls.
+on:
+  push:
+    branches: ["clips-gatecheck/**"]
+
+permissions:
+  contents: read
+  actions: read
+
+jobs:
+  gate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    strategy:
+      matrix:
+        include:
+          - {stream: party, run: "49270119440"}
+          - {stream: japan, run: "49270119438"}
+          - {stream: tim, run: "49270118852"}
+          - {stream: sypherpk, run: "49270118346"}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - uses: actions/download-artifact@v4
+        with:
+          name: recall-key
+          path: prev
+          run-id: ${{ matrix.run }}
+          github-token: ${{ secrets.GITHUB_TOKEN }}
+      - name: Gate
+        run: |
+          pip install -q "numpy>=1.26"
+          ls prev
+          python - <<'PY'
+          import json, glob, sys
+          sys.path.insert(0, ".")
+          from lab.clips import recall as r
+          c = glob.glob("prev/**/chat.json", recursive=True)[0]
+          k = [p for p in glob.glob("prev/**/*.json", recursive=True) if p.endswith(("twitch.json", "kick.json"))][0]
+          n = int(json.load(open(k))["vod"]["duration"] or 0)
+          if n > 100000: n //= 1000
+          ts = sorted(t for t, _, _ in r.load_chat(c))
+          sat, med, p95, mx, nw = r.chat_saturation(ts, n)
+          print(f"GATECHECK ${{ matrix.stream }}: {'SATURATED' if sat else 'not saturated'} median/max {med:.2f} p95/max {p95:.2f} max {mx} windows {nw} messages {len(ts)} duration {n} s")
+          PY
