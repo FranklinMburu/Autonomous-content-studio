@@ -18,11 +18,12 @@ env:
   JUDGE_MODEL: ""
   TW_VOD: ""                 # 16 Dec: picked from TW_CHANNELS in fixed order (HOLDOUT_N)
   TW_CHANNEL: ""
-  TW_CHANNELS: "summit1g,shroud,nickmercs,lirik,cohhcarnage,drlupo,clix"   # 16 Dec: order fixed with the mentor before the run
-  HOLDOUT_N: "2"             # 16 Dec: take the Nth qualifying channel
+  TW_CHANNELS: "timthetatman"   # 16 Dec: only drlupo qualified of the 7 fixed channels (run 49780021547); pre-agreed fallback = another Tim VOD
+  EXCLUDE_VODS: "2945350788"  # the Tim VOD the 14 Dec chat ranking was found on
+  HOLDOUT_N: "1"             # 16 Dec: take the Nth qualifying channel
   MIN_KEY: "8"               # 16 Dec: a channel qualifies with this many fan clips on one recent VOD
   TW_DATE: ""
-  TW_LAST: "6"
+  TW_LAST: "10"
   SKIP_JUDGE: "1"
   MIN_MATCHED: "8"           # valid key needs this many fan clips matched by sound, else stop before anything else
   STREAMER: ""
@@ -106,7 +107,7 @@ jobs:
                   vids = subprocess.run(["yt-dlp", "--flat-playlist", "--playlist-end", "40" if os.environ.get("TW_DATE") else (os.environ.get("TW_LAST") or "6"), "--print", "%(url)s %(duration)s", f"https://www.twitch.tv/{ch}/videos?filter=archives&sort=time"], capture_output=True, text=True).stdout.split("\n")
                   for line in vids:
                       parts = line.split()
-                      if len(parts) < 2 or "2910392998" in parts[0]:
+                      if len(parts) < 2 or "2910392998" in parts[0] or any(x and x in parts[0] for x in os.environ.get("EXCLUDE_VODS", "").split(",")):
                           continue
                       try:
                           dur = float(parts[1])
