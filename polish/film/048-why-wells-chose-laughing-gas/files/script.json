@@ -1,0 +1,87 @@
+{
+ "title": "Why Wells Chose Laughing Gas",
+ "channel": "Hidden Reasons",
+ "topic": "Why the American dentist Horace Wells used nitrous oxide at a dental extraction (Hartford, 1844) – to avoid the pain of traditional forceps",
+ "voice": "af_heart",
+ "speed": 1.15,
+ "pace": {
+  "gap_line": 0.22,
+  "gap_beat": 0.42,
+  "lead_in": 0.08,
+  "tail": 0.7,
+  "trim_tail": 0.06
+ },
+ "beats": [
+  {
+   "feel": "curiosity",
+   "lines": [
+    "Horace Wells lifted a trembling tooth, inhaling gas as forceps glinted."
+   ]
+  },
+  {
+   "feel": "doubt",
+   "lines": [
+    "Colleagues scoffed, insisting iron forceps would do the job."
+   ]
+  },
+  {
+   "feel": "escalation",
+   "lines": [
+    "Wells fills a rubber bag with laughing gas.",
+    "He tells the patient to breathe deep.",
+    "He pulls the tooth; the patient sighs, not screams.",
+    "The socket stays clean, no blood drips.",
+    "The patient opens his mouth, pain vanished.",
+    "Wells smiles, knowing forceps are idle."
+   ]
+  },
+  {
+   "feel": "recognition",
+   "lines": [
+    "You see, it’s like biting a candy that numbs your tongue."
+   ]
+  },
+  {
+   "feel": "real reason",
+   "lines": [
+    "Nitrous oxide dulls the brain’s pain pathways.",
+    "It reduces pain sensitivity while the patient stays conscious.",
+    "The gas lets oxygen reach the brain, so thinking remains clear.",
+    "The gas acts on GABA receptors, calming anxiety.",
+    "Patients feel light, not terrified ever."
+   ]
+  },
+  {
+   "feel": "twist",
+   "lines": [
+    "Ironically, his Boston flop pushed others to perfect the trick, saving countless smiles.",
+    "By 1863, Gardner Colton uses the gas on thousands, making it routine.",
+    "Today dentists call it ‘laughing gas’ for a reason."
+   ]
+  }
+ ],
+ "claims": [
+  {
+   "claim": "Horace Wells first used nitrous oxide for a dental extraction on 11 December 1844 in Hartford, Connecticut.",
+   "url": "https://en.wikipedia.org/wiki/Nitrous_oxide"
+  },
+  {
+   "claim": "Wells’ Boston demonstration in January 1845 was only partially successful, leaving colleagues doubtful.",
+   "url": "https://doi.org/10.1097/aln.0b013e3182a771ea"
+  },
+  {
+   "claim": "Nitrous oxide reduces pain sensitivity by dulling the brain’s pain pathways while keeping the patient conscious.",
+   "url": "https://en.wikipedia.org/wiki/Nitrous_oxide"
+  }
+ ],
+ "key_words": [
+  "Horace Wells",
+  "laughing gas",
+  "dental extraction",
+  "forceps",
+  "pain",
+  "Boston",
+  "GABA",
+  "conscious"
+ ]
+}
