@@ -1,0 +1,516 @@
+{
+ "script": {
+  "title": "Why Drew Took the Cells Out of Blood",
+  "beats": [
+   {
+    "feel": "curiosity",
+    "lines": [
+     "Charles Drew spun tubes of blood until the cells fell to the bottom."
+    ]
+   },
+   {
+    "feel": "dread",
+    "lines": [
+     "After a bad wound, the blood in a body could drop fast.",
+     "The patient went into shock.",
+     "A transfusion could save him.",
+     "But there was no way to store blood in bulk or move it far."
+    ]
+   },
+   {
+    "feel": "determination",
+    "lines": [
+     "In 1938, Drew began research at Columbia University.",
+     "His thesis was called Banked Blood.",
+     "He found that plasma, the liquid part, kept two months longer once separated from the cells."
+    ]
+   },
+   {
+    "feel": "recognition",
+    "lines": [
+     "You see, it's like cereal and milk.",
+     "Keep them apart, and the cereal stays crisp."
+    ]
+   },
+   {
+    "feel": "urgency",
+    "lines": [
+     "In 1940, Drew ran the Blood for Britain project in New York City.",
+     "Almost 15,000 people gave blood.",
+     "Drew tested all the plasma before it was shipped."
+    ]
+   },
+   {
+    "feel": "relief",
+    "lines": [
+     "A dried plasma package was made for the armed forces.",
+     "One bottle held dried plasma. Another held distilled water.",
+     "In about three minutes, the plasma was ready to use."
+    ]
+   },
+   {
+    "feel": "anger",
+    "lines": [
+     "In 1941, Drew ran the first American Red Cross Blood Bank.",
+     "But the Army and Navy took blood from African Americans only if it was stored separately.",
+     "Drew insisted there was no racial difference in human blood."
+    ]
+   },
+   {
+    "feel": "surprise",
+    "lines": [
+     "He had split blood to save lives. The military split it by race.",
+     "In 1942, Drew quit in protest."
+    ]
+   }
+  ],
+  "key_words": [
+   "blood",
+   "cells",
+   "shock",
+   "transfusion",
+   "plasma",
+   "Banked Blood",
+   "cereal",
+   "Britain",
+   "15,000",
+   "dried",
+   "three minutes",
+   "Red Cross",
+   "racial",
+   "protest"
+  ],
+  "claims": [
+   {
+    "claim": "Drew understood that plasma extraction from blood required both centrifugation and liquid extraction.",
+    "url": "https://en.wikipedia.org/wiki/Charles_R._Drew"
+   },
+   {
+    "claim": "Blood plasma is separated from whole blood by spinning a tube of blood in a centrifuge until the blood cells fall to the bottom.",
+    "url": "https://en.wikipedia.org/wiki/Blood_plasma"
+   },
+   {
+    "claim": "Shock occurs as the amount of blood in the body rapidly declines, which can be due to a wound; transfusions were the solution to treating victims of shock.",
+    "url": "https://en.wikipedia.org/wiki/Charles_R._Drew"
+   },
+   {
+    "claim": "At the time there was no successful method of transportation or mass storage of blood.",
+    "url": "https://en.wikipedia.org/wiki/Charles_R._Drew"
+   },
+   {
+    "claim": "In 1938 Drew began graduate work at Columbia University and wrote a doctoral thesis, Banked Blood: A Study on Blood Preservation.",
+    "url": "https://en.wikipedia.org/wiki/Charles_R._Drew"
+   },
+   {
+    "claim": "Drew realized blood plasma could be preserved two months longer through the separation of liquid blood from the cells.",
+    "url": "https://en.wikipedia.org/wiki/Charles_R._Drew"
+   },
+   {
+    "claim": "In late 1940 Drew was medical director of the Blood for Britain project in New York City.",
+    "url": "https://en.wikipedia.org/wiki/Charles_R._Drew"
+   },
+   {
+    "claim": "Almost 15,000 people donated blood to Blood for Britain; Drew made sure all blood plasma was tested before it was shipped out.",
+    "url": "https://en.wikipedia.org/wiki/Charles_R._Drew"
+   },
+   {
+    "claim": "A dried plasma package was developed for the armed forces; one bottle contained distilled water to reconstitute the dried plasma in the other, ready in about three minutes.",
+    "url": "https://en.wikipedia.org/wiki/Blood_plasma"
+   },
+   {
+    "claim": "Drew was appointed director of the first American Red Cross Blood Bank in February 1941.",
+    "url": "https://en.wikipedia.org/wiki/Charles_R._Drew"
+   },
+   {
+    "claim": "The Army and Navy initially rejected the blood of African-Americans and later accepted it only if stored separately.",
+    "url": "https://en.wikipedia.org/wiki/Charles_R._Drew"
+   },
+   {
+    "claim": "Drew insisted that there was no racial difference in human blood.",
+    "url": "https://en.wikipedia.org/wiki/Blood_plasma"
+   },
+   {
+    "claim": "In 1942 Drew resigned in protest.",
+    "url": "https://en.wikipedia.org/wiki/Charles_R._Drew"
+   }
+  ]
+ },
+ "film": {
+  "era": "1940s",
+  "cast": {
+   "drew": "a 36 year old African American surgeon, tall and athletic with broad shoulders, medium brown skin, an oval face with calm dark eyes, short black hair neatly parted on the side, a thin pencil moustache, wearing a crisp white surgical coat over a light grey vest and a navy blue tie, 1940s",
+   "soldier": "a 21 year old American soldier, slim, a pale freckled face with a narrow chin, short ginger hair, clean shaven, wearing an olive drab wool field jacket over a khaki shirt, 1940s",
+   "nurse": "a 47 year old American nurse, stout and short, a round pink face with blue eyes and small gold-rimmed glasses, grey hair pinned under a stiff white cap, wearing a white starched uniform with a navy cape, 1940s",
+   "donor": "a 28 year old New York woman, slender, a heart-shaped face with green eyes and bright red lipstick, auburn hair rolled up at the sides, wearing an emerald green knitted cardigan over a cream blouse, 1940s",
+   "officer": "a 56 year old American army officer, heavy and square, a hard ruddy face with a grey crew cut and thick grey eyebrows, clean shaven, wearing a khaki uniform with a brown leather belt across the chest, 1940s"
+  },
+  "music": "tense",
+  "key_words": [
+   "blood#1",
+   "cells#1",
+   "shock#1",
+   "transfusion#1",
+   "banked#1",
+   "plasma#1",
+   "cereal#1",
+   "britain#1",
+   "15,000#1",
+   "tested#1",
+   "dried#1",
+   "three#1",
+   "racial#1",
+   "race#1",
+   "protest#1"
+  ],
+  "shots": [
+   {
+    "name": "hook",
+    "at": 0,
+    "prompt": "close-up, a surgeon lifting a glass tube of dark red blood out of a round metal centrifuge, he is {drew}, 1930s hospital laboratory, bright lamp light",
+    "check": "Is a man holding a glass tube of blood?",
+    "who": "drew",
+    "clip": true,
+    "motion": "he lifts the tube and looks at it closely, slow camera push in"
+   },
+   {
+    "name": "layers",
+    "at": "until#1",
+    "prompt": "extreme close-up of a glass test tube held upright, dark red blood cells settled at the bottom and pale yellow liquid on top, laboratory lamp light",
+    "check": "Is there a glass test tube with red and yellow layers?",
+    "move": "push"
+   },
+   {
+    "name": "wounded",
+    "at": "after#1",
+    "prompt": "medium shot, a wounded young man lying on a canvas stretcher gripping his bandaged arm, he is {soldier}, 1940s army field tent, dim lantern light",
+    "check": "Is a man lying on a stretcher?",
+    "who": "soldier",
+    "clip": true,
+    "motion": "he grimaces and grips his arm, slow camera push in"
+   },
+   {
+    "name": "bandage",
+    "at": "blood#2",
+    "prompt": "close-up of a white bandage soaked dark red wrapped around a forearm on a grey army blanket, dim lantern light",
+    "check": "Is there a bandage soaked red?",
+    "move": "down"
+   },
+   {
+    "name": "pulse",
+    "at": "drop#1",
+    "prompt": "close-up, a nurse pressing two fingers on a pale wrist and frowning, she is {nurse}, 1940s field hospital tent, lantern light",
+    "check": "Is a nurse pressing fingers on a wrist?",
+    "who": "nurse",
+    "clip": true,
+    "motion": "she presses the wrist and frowns, slow camera push in"
+   },
+   {
+    "name": "shock",
+    "at": "shock#1",
+    "prompt": "close-up, a pale young man shivering under a grey wool blanket with his eyes half closed, he is {soldier}, army cot, cold dim light",
+    "check": "Is a pale man shivering under a blanket?",
+    "who": "soldier",
+    "clip": true,
+    "motion": "he shivers and his eyes flutter, slow camera push in",
+    "hit": "shock#1"
+   },
+   {
+    "name": "transfuse",
+    "at": "transfusion#1",
+    "prompt": "close-up of a glass bottle of dark red blood hanging upside down from a metal stand with a thin rubber tube, hospital bed below, soft light",
+    "check": "Is a bottle of blood hanging upside down?",
+    "move": "down"
+   },
+   {
+    "name": "icebox",
+    "at": "no#1",
+    "prompt": "medium shot, a nurse opening the door of an empty white hospital icebox and staring in, she is {nurse}, 1930s hospital storeroom, cold light",
+    "check": "Is a nurse opening an empty icebox?",
+    "who": "nurse",
+    "clip": true,
+    "motion": "she pulls the icebox door open and stares, slow camera push in"
+   },
+   {
+    "name": "road",
+    "at": "move#1",
+    "prompt": "wide shot of an empty dirt road stretching across flat farmland to the far horizon, grey cloudy sky, 1930s",
+    "check": "Is there a long empty road?",
+    "move": "right"
+   },
+   {
+    "name": "coat",
+    "at": "1938#1",
+    "prompt": "medium shot, a surgeon pulling on a white coat beside a laboratory bench of glass bottles, he is {drew}, 1930s university laboratory, morning window light",
+    "check": "Is a man putting on a white coat?",
+    "who": "drew",
+    "clip": true,
+    "motion": "he pulls the coat onto his shoulders, slow camera push in",
+    "xfade": true
+   },
+   {
+    "name": "columbia",
+    "at": "columbia#1",
+    "prompt": "wide shot of a grand grey stone university library with tall columns and a wide dome above broad steps, New York, 1930s, clear daylight",
+    "check": "Is there a stone building with columns and a dome?",
+    "move": "up"
+   },
+   {
+    "name": "typing",
+    "at": "thesis#1",
+    "prompt": "close-up, a man typing fast on a black typewriter at a desk piled with papers at night, he is {drew}, small study, warm desk lamp",
+    "check": "Is a man typing on a typewriter?",
+    "who": "drew",
+    "clip": true,
+    "motion": "his fingers tap the keys, slow camera push in"
+   },
+   {
+    "name": "bank",
+    "at": "banked#1",
+    "prompt": "close-up of rows of glass bottles of dark red blood on cold metal shelves inside a refrigerator, frosty light",
+    "check": "Are there rows of bottles of blood on shelves?",
+    "move": "push"
+   },
+   {
+    "name": "pour",
+    "at": "plasma#1",
+    "prompt": "extreme close-up, pale yellow liquid pouring from a glass tube into a clean glass bottle, laboratory bench, bright lamp light",
+    "check": "Is pale yellow liquid being poured?",
+    "clip": true,
+    "motion": "the yellow liquid pours in a thin stream, slow camera push in"
+   },
+   {
+    "name": "shelf",
+    "at": "two#1",
+    "prompt": "close-up, a hand placing a glass bottle of pale yellow liquid on a cold metal shelf beside other yellow bottles, frosty refrigerator light",
+    "check": "Is a hand placing a bottle of yellow liquid on a shelf?",
+    "clip": true,
+    "motion": "the hand sets the bottle down, slow camera push in"
+   },
+   {
+    "name": "flasks",
+    "at": "separated#1",
+    "prompt": "close-up of two glass flasks side by side on a lab bench, one dark red, one pale yellow, laboratory lamp light",
+    "check": "Are there two glass flasks, one red and one yellow?",
+    "move": "left"
+   },
+   {
+    "name": "cereal",
+    "at": "you#1",
+    "prompt": "close-up, a small boy pouring golden cereal flakes into an empty white bowl on a kitchen table, 1940s kitchen, bright morning light",
+    "check": "Is a boy pouring cereal into a bowl?",
+    "clip": true,
+    "motion": "the flakes tumble into the bowl, slow camera push in",
+    "xfade": true
+   },
+   {
+    "name": "milk",
+    "at": "milk#1",
+    "prompt": "close-up of a glass jug of white milk standing beside a bowl of dry cereal flakes on a wooden table, morning light",
+    "check": "Is there a jug of milk?",
+    "move": "right"
+   },
+   {
+    "name": "crunch",
+    "at": "cereal#2",
+    "prompt": "extreme close-up, a spoon lifting crisp dry golden cereal flakes from a bowl, kitchen table, morning light",
+    "check": "Is a spoon lifting cereal flakes?",
+    "clip": true,
+    "motion": "the spoon lifts the flakes, slow camera push in"
+   },
+   {
+    "name": "director",
+    "at": "1940#1",
+    "prompt": "medium shot, a surgeon pointing along a long hospital table lined with glass bottles of blood, he is {drew}, 1940s New York hospital hall, bright light",
+    "check": "Is a man pointing at bottles on a table?",
+    "who": "drew",
+    "clip": true,
+    "motion": "he points along the table, slow camera push in",
+    "xfade": true
+   },
+   {
+    "name": "ship",
+    "at": "britain#1",
+    "prompt": "wide shot of a grey cargo ship at a busy New York pier being loaded with wooden crates by a crane, cloudy morning, 1940s",
+    "check": "Is a ship being loaded at a pier?",
+    "move": "left"
+   },
+   {
+    "name": "queue",
+    "at": "almost#1",
+    "prompt": "wide shot, a long line of men and women in 1940s winter coats waiting along a hospital corridor, warm light",
+    "check": "Is there a long line of people?",
+    "move": "right"
+   },
+   {
+    "name": "donor",
+    "at": "gave#1",
+    "prompt": "close-up, a young woman lying on a donor cot squeezing a rubber ball, a thin tube taped to her arm, she is {donor}, 1940s hospital ward, soft light",
+    "check": "Is a woman lying on a cot squeezing a ball?",
+    "who": "donor",
+    "clip": true,
+    "motion": "she squeezes the ball slowly, slow camera push in"
+   },
+   {
+    "name": "test",
+    "at": "tested#1",
+    "prompt": "medium close-up, a surgeon holding a glass bottle of pale yellow liquid up to a lamp and squinting at it, he is {drew}, 1940s laboratory, lamp light",
+    "check": "Is a man holding a bottle up to a lamp?",
+    "who": "drew",
+    "clip": true,
+    "motion": "he turns the bottle in the light, slow camera push in"
+   },
+   {
+    "name": "crates",
+    "at": "shipped#1",
+    "prompt": "wide shot of wooden crates stacked high on the deck of a grey cargo ship at sea, grey waves, cloudy sky, 1940s",
+    "check": "Are there wooden crates on a ship deck?",
+    "move": "up"
+   },
+   {
+    "name": "powder",
+    "at": "dried#1",
+    "prompt": "extreme close-up of fine pale yellow powder at the bottom of a small glass bottle on a wooden crate, soft light",
+    "check": "Is there yellow powder in a glass bottle?",
+    "move": "push",
+    "xfade": true
+   },
+   {
+    "name": "cans",
+    "at": "armed#1",
+    "prompt": "medium shot, a young soldier carrying two round tin cans across a muddy army camp, he is {soldier}, 1940s, grey daylight",
+    "check": "Is a soldier carrying two tin cans?",
+    "who": "soldier",
+    "clip": true,
+    "motion": "he shifts the cans in his arms, slow camera push in"
+   },
+   {
+    "name": "bottle",
+    "at": "bottle#1",
+    "prompt": "close-up, a hand lifting a small glass bottle out of an open round tin can on a wooden crate, field tent, lantern light",
+    "check": "Is a hand lifting a bottle out of a tin can?",
+    "clip": true,
+    "motion": "the hand lifts the bottle up, slow camera push in"
+   },
+   {
+    "name": "water",
+    "at": "distilled#1",
+    "prompt": "close-up of a glass bottle of clear water tilting in a hand, light shining through the water, field tent, lantern light",
+    "check": "Is a hand tilting a bottle of clear water?",
+    "clip": true,
+    "motion": "the water sloshes as the bottle tilts, slow camera push in"
+   },
+   {
+    "name": "mix",
+    "at": "three#1",
+    "prompt": "close-up, a medic pouring clear water from one glass bottle into another bottle of yellow powder, field tent, lantern light",
+    "check": "Is a man pouring water from one bottle into another?",
+    "clip": true,
+    "motion": "the water pours into the bottle, slow camera push in"
+   },
+   {
+    "name": "ready",
+    "at": "ready#1",
+    "prompt": "close-up, a nurse hanging a glass bottle of pale yellow liquid on a metal pole above a cot, she is {nurse}, field tent, lantern light",
+    "check": "Is a nurse hanging a bottle of yellow liquid?",
+    "who": "nurse",
+    "clip": true,
+    "motion": "she hooks the bottle onto the pole, slow camera push in"
+   },
+   {
+    "name": "bloodbank",
+    "at": "1941#1",
+    "prompt": "medium shot, a surgeon walking slowly between rows of donor cots in a big bright hall, he is {drew}, 1940s Red Cross blood bank, white light",
+    "check": "Is a man walking between rows of cots?",
+    "who": "drew",
+    "clip": true,
+    "motion": "he walks forward a step and looks around, slow camera push in",
+    "xfade": true
+   },
+   {
+    "name": "fridge",
+    "at": "blood#7",
+    "prompt": "close-up, a refrigerator door swinging open onto rows of glass bottles of dark red blood, 1940s blood bank, cold white light",
+    "check": "Are there bottles of blood in a refrigerator?",
+    "move": "push"
+   },
+   {
+    "name": "officer",
+    "at": "army#1",
+    "prompt": "medium shot, a heavy army officer stamping a paper hard at a wooden desk, he is {officer}, 1940s army office, grey window light",
+    "check": "Is an officer stamping a paper?",
+    "who": "officer",
+    "clip": true,
+    "motion": "he brings the stamp down on the paper, slow camera push in"
+   },
+   {
+    "name": "blackdonor",
+    "at": "african#1",
+    "prompt": "close-up, a Black man in a blue work shirt rolling up his sleeve on a donor cot, 1940s hospital ward, soft light",
+    "check": "Is a man rolling up his sleeve?",
+    "clip": true,
+    "motion": "he rolls his sleeve up his arm, slow camera push in"
+   },
+   {
+    "name": "apart",
+    "at": "separately#1",
+    "prompt": "close-up of two separate metal shelves of glass blood bottles in a refrigerator, a wide empty gap between them, frosty light",
+    "check": "Are there two shelves of blood bottles?",
+    "move": "left"
+   },
+   {
+    "name": "insist",
+    "at": "insisted#1",
+    "prompt": "close-up, a surgeon slapping his palm flat on a wooden desk with a firm face, he is {drew}, 1940s office, lamp light",
+    "check": "Is a man slapping his hand on a desk?",
+    "who": "drew",
+    "clip": true,
+    "motion": "his hand comes down on the desk, slow camera push in",
+    "hit": "racial#1"
+   },
+   {
+    "name": "same",
+    "at": "human#1",
+    "prompt": "extreme close-up of two identical glass tubes of dark red blood side by side in a wooden rack, laboratory light",
+    "check": "Are there two tubes of red blood side by side?",
+    "move": "push"
+   },
+   {
+    "name": "split",
+    "at": "split#1",
+    "prompt": "close-up, a hand holding up a glass tube of blood split into a red layer and a yellow layer, laboratory lamp light",
+    "check": "Is a hand holding a tube with red and yellow layers?",
+    "clip": true,
+    "motion": "the hand turns the tube in the light, slow camera push in"
+   },
+   {
+    "name": "military",
+    "at": "military#1",
+    "prompt": "medium shot, an army officer pointing at two separate refrigerators in a storeroom, he is {officer}, 1940s army depot, cold light",
+    "check": "Is an officer pointing at refrigerators?",
+    "who": "officer",
+    "clip": true,
+    "motion": "he jabs his finger toward the refrigerators, slow camera pull"
+   },
+   {
+    "name": "letter",
+    "at": "in#9",
+    "who": "drew",
+    "prompt": "medium shot, a surgeon setting a folded letter down on a desk and turning away, he is {drew}, 1940s office, grey window light",
+    "check": "Is a man putting a letter on a desk?",
+    "clip": true,
+    "motion": "he lays the letter down and turns, slow camera push in",
+    "xfade": true
+   },
+   {
+    "name": "coat_off",
+    "at": "quit#1",
+    "prompt": "close-up, a surgeon taking off his white coat and hanging it on a wooden hook, he is {drew}, 1940s office doorway, dim light",
+    "check": "Is a man hanging a white coat on a hook?",
+    "who": "drew",
+    "clip": true,
+    "motion": "he hangs the coat on the hook, slow camera pull",
+    "hit": "quit#1"
+   }
+  ]
+ }
+}
