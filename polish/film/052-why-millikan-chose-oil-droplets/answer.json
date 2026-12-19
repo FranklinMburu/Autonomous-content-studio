@@ -1,0 +1,434 @@
+{
+ "script": {
+  "title": "Why Millikan Chose Oil Droplets",
+  "beats": [
+   {
+    "feel": "curiosity",
+    "lines": [
+     "Robert Millikan held a tiny drop of oil hovering between two metal plates."
+    ]
+   },
+   {
+    "feel": "doubt",
+    "lines": [
+     "It was 1909, at the University of Chicago.",
+     "Back then, not everyone believed in particles smaller than atoms.",
+     "Most of electricity could be explained if charge was continuous, with no smallest piece."
+    ]
+   },
+   {
+    "feel": "determination",
+    "lines": [
+     "So Millikan and Harvey Fletcher sprayed a fine mist of oil into a chamber.",
+     "Friction with the nozzle gave some drops an electric charge.",
+     "Through a microscope, they picked one drop and let it fall.",
+     "Its falling speed told them its size and weight."
+    ]
+   },
+   {
+    "feel": "intrigue",
+    "lines": [
+     "But why oil?",
+     "They chose an oil made for vacuum machines, because it barely evaporates.",
+     "Ordinary oils would evaporate under the heat of the bright light.",
+     "The drop's mass would change during the test."
+    ]
+   },
+   {
+    "feel": "tension",
+    "lines": [
+     "Next, they switched on the voltage.",
+     "The charged drop started to rise."
+    ]
+   },
+   {
+    "feel": "recognition",
+    "lines": [
+     "You see, it's like a charged rubber rod picking up bits of paper."
+    ]
+   },
+   {
+    "feel": "awe",
+    "lines": [
+     "They adjusted the voltage until the drop hung still.",
+     "From that, they worked out the drop's charge.",
+     "Drop after drop, every charge was a whole-number multiple of one base value.",
+     "That value was the charge of a single electron."
+    ]
+   },
+   {
+    "feel": "surprise",
+    "lines": [
+     "Thomas Edison had thought of charge as continuous.",
+     "After working with their machine, even he was convinced."
+    ]
+   }
+  ],
+  "key_words": [
+   "Millikan",
+   "oil",
+   "plates",
+   "1909",
+   "continuous",
+   "Fletcher",
+   "mist",
+   "nozzle",
+   "microscope",
+   "vacuum",
+   "evaporate",
+   "voltage",
+   "rubber rod",
+   "electron",
+   "Edison",
+   "convinced"
+  ],
+  "claims": [
+   {
+    "claim": "The oil drop experiment was performed by Robert A. Millikan and Harvey Fletcher in 1909 at the University of Chicago, observing charged oil droplets between two parallel metal plates.",
+    "url": "https://en.wikipedia.org/wiki/Oil_drop_experiment"
+   },
+   {
+    "claim": "At the time, the existence of subatomic particles was not universally accepted; most of what was known about electricity could be explained on the basis that charge is a continuous variable.",
+    "url": "https://en.wikipedia.org/wiki/Oil_drop_experiment"
+   },
+   {
+    "claim": "A fine mist of oil droplets was sprayed into a chamber; some drops became electrically charged through friction with the nozzle, and the drops were viewed through a microscope.",
+    "url": "https://en.wikipedia.org/wiki/Oil_drop_experiment"
+   },
+   {
+    "claim": "With the field off, the falling drop's terminal velocity gave its radius, and so its mass and gravitational force.",
+    "url": "https://en.wikipedia.org/wiki/Oil_drop_experiment"
+   },
+   {
+    "claim": "The oil was a type used in vacuum apparatus, chosen for its extremely low vapour pressure; ordinary oils would evaporate under the heat of the light source, changing the drop's mass.",
+    "url": "https://en.wikipedia.org/wiki/Oil_drop_experiment"
+   },
+   {
+    "claim": "With the field on, charged drops rise, in the same way bits of paper can be picked up by a charged rubber rod.",
+    "url": "https://en.wikipedia.org/wiki/Oil_drop_experiment"
+   },
+   {
+    "claim": "The voltage was adjusted until drops were suspended; using the known field, the charge was found, and repeating for many drops showed all charges were small integer multiples of a base value, proposed as the charge of a single electron.",
+    "url": "https://en.wikipedia.org/wiki/Oil_drop_experiment"
+   },
+   {
+    "claim": "Thomas Edison, who had previously thought of charge as a continuous variable, became convinced after working with Millikan and Fletcher's apparatus.",
+    "url": "https://en.wikipedia.org/wiki/Oil_drop_experiment"
+   }
+  ]
+ },
+ "film": {
+  "era": "1900s",
+  "cast": {
+   "millikan": "a 41 year old American physicist, broad-shouldered and sturdy, a square clean-shaven face with a strong chin and lively dark eyes, dark brown hair parted on the side, wearing a charcoal grey three-piece wool suit with a high white wing collar and a dark red tie, 1900s",
+   "fletcher": "a 25 year old American graduate student, tall and very thin, a long narrow youthful face with big ears, wavy reddish-brown hair, clean shaven, no glasses, wearing rolled-up white shirtsleeves, a brown knitted vest and a green bow tie, 1900s",
+   "edison": "a 62 year old American inventor, stocky with a round belly, a broad clean-shaven face with bushy white eyebrows, thick untidy white hair falling over his forehead, wearing a rumpled black suit, a loose black string tie and a stained white cotton work coat, 1900s"
+  },
+  "key_words": [
+   "Millikan#1",
+   "oil#1",
+   "1909#1",
+   "Fletcher#1",
+   "mist#1",
+   "microscope#1",
+   "vacuum#1",
+   "voltage#1",
+   "rise#1",
+   "paper#1",
+   "still#1",
+   "electron#1",
+   "Edison#1",
+   "convinced#1"
+  ],
+  "music": "curious",
+  "shots": [
+   {
+    "name": "hook",
+    "at": 0,
+    "prompt": "close-up, a physicist peering into a brass microscope aimed at two round metal plates on a bench, he is {millikan}, 1900s university laboratory, bright lamp light",
+    "check": "Is a man peering into a brass microscope?",
+    "clip": true,
+    "motion": "he leans closer to the eyepiece, slow camera push in",
+    "who": "millikan"
+   },
+   {
+    "name": "drop",
+    "at": "drop#1",
+    "prompt": "extreme close-up of one tiny shining oil drop floating in the dark gap between two horizontal metal plates, bright side light",
+    "check": "Is there a tiny shining drop floating?",
+    "move": "push"
+   },
+   {
+    "name": "plates",
+    "at": "metal#1",
+    "prompt": "close-up of two round polished metal plates held one above the other by a ring, on a wooden lab bench, warm lamp light",
+    "check": "Are there two round metal plates?",
+    "move": "up"
+   },
+   {
+    "name": "campus",
+    "at": "1909#1",
+    "prompt": "wide shot of a grey stone university building with gothic towers and tall arched windows, 1900s Chicago street with horse carriages, autumn daylight",
+    "check": "Is this a grey stone building with towers?",
+    "move": "push",
+    "xfade": true
+   },
+   {
+    "name": "doubters",
+    "at": "Back#1",
+    "prompt": "medium shot, two elderly professors in black frock coats shaking their heads at each other in a wood-panelled lecture room, soft window light",
+    "check": "Are two old men shaking their heads?",
+    "clip": true,
+    "motion": "they shake their heads slowly, slow camera pull back"
+   },
+   {
+    "name": "powder",
+    "at": "particles#1",
+    "prompt": "close-up, an elderly professor squinting at a pinch of fine grey powder between his fingertips, wood-panelled study, window light",
+    "check": "Is a man squinting at powder on his fingers?",
+    "clip": true,
+    "motion": "he rubs the powder between his fingers, slow camera push in"
+   },
+   {
+    "name": "spark",
+    "at": "electricity#1",
+    "prompt": "close-up of a bright blue electric spark jumping between two brass balls on a wooden stand, dark 1900s workshop",
+    "check": "Is there a blue spark between two brass balls?",
+    "move": "push"
+   },
+   {
+    "name": "honey",
+    "at": "continuous#1",
+    "prompt": "extreme close-up of golden honey pouring in one smooth unbroken stream from a wooden spoon into a jar, warm kitchen light",
+    "check": "Is honey pouring in a smooth stream?",
+    "move": "down"
+   },
+   {
+    "name": "team",
+    "at": "So#1",
+    "prompt": "medium shot, two men leaning over a brass and glass apparatus on a workbench by a tall window, one broad in a grey suit, one thin in a bow tie, 1900s",
+    "check": "Are two men leaning over an apparatus?",
+    "clip": true,
+    "motion": "they lean in closer, slow camera push in",
+    "xfade": true
+   },
+   {
+    "name": "sprayer",
+    "at": "sprayed#1",
+    "prompt": "close-up, a thin young man squeezing a rubber bulb sprayer attached to a glass chamber, he is {fletcher}, cluttered 1900s basement laboratory, lamp light",
+    "check": "Is a young man squeezing a rubber bulb?",
+    "clip": true,
+    "motion": "he squeezes the bulb once, slow camera push in",
+    "who": "fletcher"
+   },
+   {
+    "name": "mist",
+    "at": "mist#1",
+    "prompt": "extreme close-up of a fine mist of tiny oil drops puffing out of a small brass nozzle, bright beam of light, dark background",
+    "check": "Is a fine mist coming out of a nozzle?",
+    "clip": true,
+    "motion": "the mist drifts and sparkles, slow camera push in"
+   },
+   {
+    "name": "chamber",
+    "at": "chamber#1",
+    "prompt": "close-up of a round glass chamber filled with softly glowing drifting mist on a dark wooden bench, bright side light",
+    "check": "Is there a glass chamber full of mist?",
+    "move": "push"
+   },
+   {
+    "name": "nozzle",
+    "at": "nozzle#1",
+    "prompt": "extreme close-up of tiny sparkling drops streaming from the tip of a brass nozzle, dark background, bright light",
+    "check": "Are tiny drops streaming from a nozzle?",
+    "clip": true,
+    "motion": "the drops stream out and drift, slow camera pull back"
+   },
+   {
+    "name": "eyepiece",
+    "at": "Through#1",
+    "prompt": "close-up, a physicist pressing his eye to a brass microscope eyepiece, one hand on a dial, he is {millikan}, dim laboratory, bright lamp beside him",
+    "check": "Is a man looking into a microscope?",
+    "clip": true,
+    "motion": "he narrows his eye in focus, slow camera push in",
+    "who": "millikan"
+   },
+   {
+    "name": "falling",
+    "at": "drop#2",
+    "prompt": "extreme close-up of one bright oil drop drifting down through darkness, a faint glow around it",
+    "check": "Is there one bright drop in darkness?",
+    "move": "down"
+   },
+   {
+    "name": "stopwatch",
+    "at": "falling#1",
+    "prompt": "close-up, a thin young man clicking a brass stopwatch and staring at it, he is {fletcher}, dim basement laboratory, lamp light",
+    "check": "Is a young man holding a stopwatch?",
+    "clip": true,
+    "motion": "his thumb clicks the stopwatch, slow camera push in",
+    "who": "fletcher"
+   },
+   {
+    "name": "notebook",
+    "at": "size#1",
+    "prompt": "close-up of a hand scratching quickly with a pencil in an open notebook on a cluttered desk, warm lamp light",
+    "check": "Is a hand using a pencil in a notebook?",
+    "clip": true,
+    "motion": "the pencil moves across the page, slow camera push in"
+   },
+   {
+    "name": "bottle",
+    "at": "why#1",
+    "prompt": "close-up, a physicist holding up a small glass bottle of clear oil to a bright window, studying it, he is {millikan}, 1900s laboratory",
+    "check": "Is a man holding up a small glass bottle?",
+    "clip": true,
+    "motion": "he tilts the bottle and the oil moves, slow camera push in",
+    "who": "millikan",
+    "xfade": true,
+    "hit": "why#1"
+   },
+   {
+    "name": "belljar",
+    "at": "vacuum#1",
+    "prompt": "close-up of a tall glass bell jar sealed on a brass plate with a hand pump beside it on a workbench, 1900s laboratory, cool daylight",
+    "check": "Is there a glass bell jar on a brass plate?",
+    "move": "push"
+   },
+   {
+    "name": "evaporating",
+    "at": "Ordinary#1",
+    "prompt": "close-up of a shallow dish of yellow cooking oil under a hot glowing lamp, thin wisps of vapour rising, dark room",
+    "check": "Is there a dish of oil under a lamp?",
+    "move": "up"
+   },
+   {
+    "name": "lamp",
+    "at": "heat#1",
+    "prompt": "close-up of a bright arc lamp glowing hot white beside a glass chamber, beams of light in a dark laboratory",
+    "check": "Is there a bright glowing lamp?",
+    "move": "push"
+   },
+   {
+    "name": "frown",
+    "at": "drop's#1",
+    "prompt": "close-up, a frowning thin young man shaking his head at a microscope eyepiece, he is {fletcher}, dim laboratory, lamp light",
+    "check": "Is a young man frowning?",
+    "clip": true,
+    "motion": "he shakes his head slowly, slow camera push in",
+    "who": "fletcher"
+   },
+   {
+    "name": "switch",
+    "at": "Next#1",
+    "prompt": "close-up of a hand pushing down a brass knife switch on a dark wooden panel, a small blue spark, dim laboratory",
+    "check": "Is a hand pushing a brass switch?",
+    "clip": true,
+    "motion": "the hand presses the switch down, slow camera push in",
+    "xfade": true
+   },
+   {
+    "name": "rise",
+    "at": "charged#1",
+    "prompt": "extreme close-up of one glowing oil drop drifting upward between two horizontal metal plates, dark background, bright side light",
+    "check": "Is a glowing drop between metal plates?",
+    "clip": true,
+    "motion": "the drop drifts slowly upward, slow camera tilt up",
+    "hit": "rise#1"
+   },
+   {
+    "name": "rod",
+    "at": "You#1",
+    "prompt": "close-up, a hand holding a dark rubber rod just above small scraps of paper on a wooden table that leap up to it, window light",
+    "check": "Is a rod above scraps of paper?",
+    "clip": true,
+    "motion": "the paper scraps jump up to the rod, slow camera push in",
+    "xfade": true
+   },
+   {
+    "name": "clinging",
+    "at": "rod#1",
+    "prompt": "extreme close-up of small white paper scraps clinging to the end of a dark rubber rod, soft daylight",
+    "check": "Are paper scraps clinging to a rod?",
+    "move": "push"
+   },
+   {
+    "name": "dial",
+    "at": "adjusted#1",
+    "prompt": "close-up, a physicist slowly turning a brass dial while looking into a microscope, he is {millikan}, dim laboratory, lamp light",
+    "check": "Is a man turning a brass dial?",
+    "clip": true,
+    "motion": "his fingers turn the dial a little, slow camera push in",
+    "who": "millikan"
+   },
+   {
+    "name": "still",
+    "at": "hung#1",
+    "prompt": "extreme close-up of one bright oil drop hanging perfectly still in the dark gap between two metal plates, bright side light",
+    "check": "Is one bright drop hanging between plates?",
+    "move": "push",
+    "hit": "still#1"
+   },
+   {
+    "name": "papers",
+    "at": "they#5",
+    "prompt": "medium shot, two men bent over a desk covered in papers by lamp light, one broad in a grey suit, one thin in a bow tie, comparing pages, 1900s study",
+    "check": "Are two men bent over a desk of papers?",
+    "clip": true,
+    "motion": "they turn a page together, slow camera push in"
+   },
+   {
+    "name": "many",
+    "at": "Drop#5",
+    "prompt": "close-up of many tiny bright oil drops drifting in a dark glass chamber, beams of light",
+    "check": "Are there many bright drops?",
+    "move": "left"
+   },
+   {
+    "name": "marbles",
+    "at": "whole-number#1",
+    "prompt": "close-up of a hand placing one more identical glass marble into a neat row of marbles in a wooden tray, warm light",
+    "check": "Is a hand placing a marble in a row?",
+    "clip": true,
+    "motion": "the hand sets the marble down, slow camera push in"
+   },
+   {
+    "name": "smile",
+    "at": "value#2",
+    "prompt": "close-up, a physicist leaning back from a microscope with a wide proud smile, he is {millikan}, laboratory by a tall window, golden light",
+    "check": "Is a man smiling beside a microscope?",
+    "clip": true,
+    "motion": "he leans back and smiles, slow camera push in",
+    "who": "millikan"
+   },
+   {
+    "name": "edison",
+    "at": "Thomas#1",
+    "prompt": "medium shot, an old inventor bending to peer into a brass microscope on a workbench, he is {edison}, 1900s laboratory, bright lamp light",
+    "check": "Is an old man peering into a microscope?",
+    "clip": true,
+    "motion": "he bends closer to the eyepiece, slow camera push in",
+    "who": "edison",
+    "xfade": true
+   },
+   {
+    "name": "edison_dial",
+    "at": "After#2",
+    "prompt": "close-up of an old wrinkled hand turning a brass dial on a wooden apparatus, bright lamp light",
+    "check": "Is an old hand turning a brass dial?",
+    "clip": true,
+    "motion": "the hand turns the dial slowly, slow camera push in"
+   },
+   {
+    "name": "convinced",
+    "at": "even#1",
+    "prompt": "close-up, an old inventor nodding slowly with a surprised smile, he is {edison}, laboratory, warm lamp light",
+    "check": "Is an old man nodding and smiling?",
+    "clip": true,
+    "motion": "he nods slowly, slow camera push in",
+    "who": "edison",
+    "hit": "convinced#1"
+   }
+  ]
+ }
+}
