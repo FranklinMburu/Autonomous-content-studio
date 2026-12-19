@@ -131,8 +131,7 @@ def chat_check(key_path, chat_path, size, seeds=20):
     Reports the gate, the fixed tie-break, the old seeded tie-shuffle over `seeds` seeds, and a random ranking."""
     K = json.loads(Path(key_path).read_text())
     key = [k for k in K["key"] if k.get("views")]
-    n = int(K["vod"]["duration"] or 0)
-    n = n // 1000 if n > 100000 else n
+    n = int(np.ceil(K["vod"]["duration"] or 0))      # same as main(), so the grid matches the harness
     ts = sorted(t for t, _, _ in load_chat(chat_path))
     grid = even_grid(size, n)
 

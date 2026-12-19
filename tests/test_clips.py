@@ -254,7 +254,8 @@ def test_chat_rank_ties_are_deterministic():
     ts = sorted(blip + long)
     a = r.chat_rank([300, 900], ts)
     check(a[0][2] == 900 and a == r.chat_rank([300, 900], ts), "a tie goes to the sustained reaction, the same every time")
-    check(len({tuple(x[0] for x in r.chat_rank([300, 900], ts, seed=s)) for s in range(10)}) >= 1, "seeded shuffle still runs (diagnostic)")
+    check({tuple(x[2] for x in r.chat_rank([300, 900], ts, seed=s)) for s in range(20)} == {(300, 900), (900, 300)},
+          "the old seeded shuffle (diagnostic) still flips ties")
 
 
 def test_chat_saturation_gate():
