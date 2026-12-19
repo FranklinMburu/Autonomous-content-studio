@@ -74,23 +74,29 @@ def busiest(ts, t, watch=75, width=10, step=2):
     return best
 
 
-def chat_rank(pool, ts, lag=CHAT_LAG, seed=0, gap=30, width=10, order=None):
+TIE_WIDE = 30    # 19 Dec: ties broken by the busiest 30 s around the burst (deterministic), fixed before measuring
+
+
+def chat_rank(pool, ts, lag=CHAT_LAG, seed=None, gap=30, width=10, order=None):
     """14 Dec 2026 (Clipping Lab): rank the judge's pool by its chat burst, zero AI. Each pool point gets the busiest
-    10 s of chat in its +-75 s window; the pick second is the burst's median message minus the chat lag. Ties are broken
-    by a seeded shuffle; picks closer than `gap` s to a better-ranked pick are dropped (neighbouring grid points often
-    share one burst). `order` = a given ranking of the pool instead of the chat one (the random control).
-    Returns [(pick second, chat count, pool point)] best first."""
-    rng = np.random.default_rng(seed)
+    10 s of chat in its +-75 s window; the pick second is the burst's median message minus the chat lag. 19 Dec: ties
+    are broken by the chat count of the 30 s centred on that burst (a sustained reaction beats a blip), then by stream
+    time; no coin flip. `seed` = the old seeded shuffle of ties (diagnostic only). Picks closer than `gap` s to a
+    better-ranked pick are dropped (neighbouring grid points often share one burst). `order` = a given ranking of the
+    pool instead of the chat one (the random control). Returns [(pick second, chat count, pool point)] best first."""
+    import bisect
+    rng = np.random.default_rng(seed) if seed is not None else None
     rows = []
     for t in pool:
         c, s = busiest(ts, t, width=width)
         if c:
-            import bisect
             inside = ts[bisect.bisect_left(ts, s):bisect.bisect_left(ts, s + width)]
             pk = int(round(inside[len(inside) // 2] - lag))      # the burst's median message, minus the chat lag
+            lo = s + width / 2 - TIE_WIDE / 2
+            wide = bisect.bisect_left(ts, lo + TIE_WIDE) - bisect.bisect_left(ts, lo)
         else:
-            pk = int(t)
-        rows.append((pk, c, int(t), rng.random()))
+            pk, wide = int(t), 0
+        rows.append((pk, c, int(t), rng.random() if rng is not None else (-wide, int(t))))
     if order is None:
         rows.sort(key=lambda r: (-r[1], r[3]))
     else:
@@ -117,6 +123,34 @@ def chat_saturation(ts, n, watch=75):
         return True, 0.0, 0.0, 0, len(cs)
     med, p95 = float(np.median(cs)) / mx, float(np.percentile(cs, 95)) / mx
     return (med >= SAT_MEDIAN or p95 >= SAT_P95), med, p95, mx, len(cs)
+
+
+def chat_check(key_path, chat_path, size, seeds=20):
+    """19 Dec 2026 (Clipping Lab): the gated chat ranking measured from a saved key and chat alone (zero AI, no media).
+    Grid = `size` evenly spaced points (the size the saved run's pool had). Strict = a pick inside the fan clip +-10 s.
+    Reports the gate, the fixed tie-break, the old seeded tie-shuffle over `seeds` seeds, and a random ranking."""
+    K = json.loads(Path(key_path).read_text())
+    key = [k for k in K["key"] if k.get("views")]
+    n = int(K["vod"]["duration"] or 0)
+    n = n // 1000 if n > 100000 else n
+    ts = sorted(t for t, _, _ in load_chat(chat_path))
+    grid = even_grid(size, n)
+
+    def strict(pk, kk):
+        return sum(1 for k in key if any(k["offset"] - 10 <= p <= k["offset"] + (k.get("duration") or 30) + 10
+                                         for p in pk[:kk]))
+    sat, med, p95, mx, nw = chat_saturation(ts, n)
+    fixed = [r[0] for r in chat_rank(grid, ts)]
+    shuf = [[r[0] for r in chat_rank(grid, ts, seed=sd)] for sd in range(seeds)]
+    rnd = [[r[0] for r in chat_rank(grid, ts, order=list(np.random.default_rng(1000 + sd).permutation(grid)))]
+           for sd in range(seeds)]
+    sh10 = [strict(x, 10) for x in shuf]
+    return {"key": len(key), "n": n, "grid": len(grid), "chat": len(ts), "saturated": bool(sat),
+            "median_max": round(med, 3), "p95_max": round(p95, 3), "max": int(mx),
+            "fixed": [strict(fixed, 10), strict(fixed, 20)],
+            "seeded_tie_strict10": {"seed0": sh10[0] if sh10 else None, "median": float(np.median(sh10)) if sh10 else None,
+                                    "min": min(sh10) if sh10 else None, "max": max(sh10) if sh10 else None},
+            "random_strict10": round(float(np.mean([strict(x, 10) for x in rnd])), 2) if rnd else None}
 
 
 def zz(x):
@@ -379,7 +413,7 @@ def main():
               f"(>= {SAT_P95}), max {mx} messages in 10 s, {nw} windows -> "
               f"{'keep today' + chr(39) + 's ranking' if sat else 'rank by chat burst'}")
         if prod or not sat:
-            rows["G gated (chat burst unless saturated) [16 Dec decides]"] = (
+            rows["G gated (chat burst unless saturated) [default since 19 Dec]"] = (
                 rows["A chat burst (all messages) [decides]"] if not sat else rows["today's ranking (" + prod + ")"])
         print(f"{'ranking':52s} {'strict 10':>12s} {'strict 20':>12s} {'lenient 10':>11s} {'lenient 20':>11s}")
         out = {}

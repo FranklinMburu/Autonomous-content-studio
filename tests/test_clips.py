@@ -246,6 +246,17 @@ def test_chat_rank_orders_the_pool_by_burst():
     check([x[2] for x in o] == [800, 100, 450], "a given order (the random control) is kept")
 
 
+def test_chat_rank_ties_are_deterministic():
+    # 19 Dec 2026 (Clipping Lab): equal 10 s bursts are ordered by the busier 30 s around them, never by a coin flip
+    from lab.clips import recall as r
+    blip = [float(300 + i * 0.5) for i in range(20)]                         # 20 msgs in 10 s, nothing around
+    long = [float(900 + i * 0.5) for i in range(20)] + [float(888 + i) for i in range(10)]   # same 20, plus a build-up
+    ts = sorted(blip + long)
+    a = r.chat_rank([300, 900], ts)
+    check(a[0][2] == 900 and a == r.chat_rank([300, 900], ts), "a tie goes to the sustained reaction, the same every time")
+    check(len({tuple(x[0] for x in r.chat_rank([300, 900], ts, seed=s)) for s in range(10)}) >= 1, "seeded shuffle still runs (diagnostic)")
+
+
 def test_chat_saturation_gate():
     from lab.clips import recall as r
     n = 3000
