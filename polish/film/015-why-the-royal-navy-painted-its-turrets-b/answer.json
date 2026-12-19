@@ -1,0 +1,441 @@
+{
+ "script": {
+  "title": "Why Russia Sank Its Own Warships",
+  "beats": [
+   {
+    "feel": "shock",
+    "lines": [
+     "Russian sailors hauled the guns off their own warships, then sank them."
+    ]
+   },
+   {
+    "feel": "pride",
+    "lines": [
+     "In 1853, six Russian ships of the line attacked the harbour at Sinop.",
+     "They destroyed 11 Ottoman warships anchored in port.",
+     "By 28 March 1854, Britain and France had both declared war."
+    ]
+   },
+   {
+    "feel": "dread",
+    "lines": [
+     "In September 1854, 360 ships sailed for Crimea in seven columns.",
+     "Each steamer towed two sailing ships.",
+     "The allies wanted to capture Sevastopol, Russia's main naval base in the Black Sea."
+    ]
+   },
+   {
+    "feel": "tension",
+    "lines": [
+     "But Russia's navy was weak and technologically backward.",
+     "The Russian fleet declined to fight the allies at sea.",
+     "Then the allied armies put Sevastopol under siege."
+    ]
+   },
+   {
+    "feel": "recognition",
+    "lines": [
+     "You see, it's like pushing your heaviest sofa against the front door.",
+     "You lose the sofa, but nobody gets in."
+    ]
+   },
+   {
+    "feel": "resolve",
+    "lines": [
+     "So the Russians stripped their warships of guns and men.",
+     "The guns and men went to reinforce the gun batteries on shore.",
+     "Then the Russians scuttled the empty ships, sinking them on purpose as blockships.",
+     "Russia lost four three-decker ships of the line and twelve 84-gun two-deckers."
+    ]
+   },
+   {
+    "feel": "irony",
+    "lines": [
+     "Sevastopol still fell, in September 1855.",
+     "Then came the peace treaty of 1856.",
+     "It forbade Russia from basing warships in the Black Sea."
+    ]
+   }
+  ],
+  "key_words": [
+   "sank",
+   "Sinop",
+   "1854",
+   "360",
+   "Sevastopol",
+   "siege",
+   "sofa",
+   "stripped",
+   "scuttled",
+   "blockships",
+   "1856",
+   "forbade"
+  ],
+  "claims": [
+   {
+    "claim": "A squadron of six Russian ships of the line assaulted the harbour at Sinop on 30 November 1853 and destroyed 11 Ottoman warships while they were anchored in port.",
+    "url": "https://en.wikipedia.org/wiki/Crimean_War"
+   },
+   {
+    "claim": "By 28 March 1854, the United Kingdom and France had both declared war.",
+    "url": "https://en.wikipedia.org/wiki/Crimean_War"
+   },
+   {
+    "claim": "The Crimean campaign opened in September 1854: in seven columns, 360 ships sailed, each steamer towing two sailing ships.",
+    "url": "https://en.wikipedia.org/wiki/Crimean_War"
+   },
+   {
+    "claim": "Allied forces landed in Crimea in an attempt to capture Russia's main naval base in the Black Sea, Sevastopol.",
+    "url": "https://en.wikipedia.org/wiki/Crimean_War"
+   },
+   {
+    "claim": "Russia's navy was weak and technologically backward.",
+    "url": "https://en.wikipedia.org/wiki/Crimean_War"
+   },
+   {
+    "claim": "The Russian fleet declined to engage the allies, a strategy that failed when Sevastopol came under siege.",
+    "url": "https://en.wikipedia.org/wiki/Crimean_War"
+   },
+   {
+    "claim": "The Russians scuttled their warships as blockships after stripping them of their guns and men to reinforce batteries on shore.",
+    "url": "https://en.wikipedia.org/wiki/Crimean_War"
+   },
+   {
+    "claim": "During the siege, the Russians lost four 110- or 120-gun three-decker ships of the line and twelve 84-gun two-deckers.",
+    "url": "https://en.wikipedia.org/wiki/Crimean_War"
+   },
+   {
+    "claim": "Sevastopol fell in September 1855.",
+    "url": "https://en.wikipedia.org/wiki/Crimean_War"
+   },
+   {
+    "claim": "The Treaty of Paris, signed on 30 March 1856, forbade Russia from basing warships in the Black Sea.",
+    "url": "https://en.wikipedia.org/wiki/Crimean_War"
+   }
+  ]
+ },
+ "film": {
+  "era": "1850s",
+  "cast": {
+   "sailor": "a 26 year old Russian navy sailor, stocky build, a broad flat face, short straw-blond hair, a short pale blond beard, a white canvas sailor shirt over a blue and white striped undershirt, a flat black sailor cap with two black ribbons, 1850s",
+   "captain": "a 45 year old Russian naval captain, tall and gaunt, clean-shaven hollow cheeks, slicked-back jet black hair, dark deep-set eyes, a dark green double-breasted naval coat with silver buttons and a white peaked cap, 1850s",
+   "admiral": "a 60 year old British admiral, short and round, a pink clean-shaven double chin, a bald head with a fringe of red-grey hair, small round eyes, a navy blue tailcoat with heavy gold epaulettes and a cocked hat under his arm, 1850s",
+   "diplomat": "a 55 year old French diplomat, slim and upright, glossy black hair with a centre parting, a waxed black moustache and a pointed black goatee, a black tailcoat with a wide red silk sash across the chest, 1850s"
+  },
+  "music": "tense",
+  "key_words": [
+   "sank",
+   "Sinop",
+   "360",
+   "Sevastopol",
+   "siege",
+   "sofa",
+   "scuttled",
+   "blockships",
+   "forbade"
+  ],
+  "shots": [
+   {
+    "name": "hook",
+    "at": 0,
+    "who": "sailor",
+    "clip": true,
+    "prompt": "medium shot, a sailor hauling a heavy black iron cannon on a thick rope across the wooden deck of a warship, he is {sailor}, grey harbour behind, cold morning light",
+    "motion": "he leans back and pulls the rope hard, slow camera push in",
+    "check": "Is a man pulling a cannon on a rope?"
+   },
+   {
+    "name": "slide",
+    "at": "own#1",
+    "clip": true,
+    "prompt": "close-up of a black iron cannon on wooden wheels sliding across wet deck planks, pulled by a taut rope, grey daylight",
+    "motion": "the cannon rolls forward a little, slow camera push in",
+    "check": "Is there an iron cannon on a deck?"
+   },
+   {
+    "name": "sank",
+    "at": "sank#1",
+    "clip": true,
+    "hit": "sank#1",
+    "prompt": "wide shot of a big three-masted wooden warship sinking low in a grey harbour, water over its lower deck, masts tilting, overcast sky",
+    "motion": "the ship settles lower into the water, slow camera pull back",
+    "check": "Is a wooden ship sinking?"
+   },
+   {
+    "name": "squadron",
+    "at": "1853#1",
+    "xfade": true,
+    "move": "right",
+    "prompt": "wide shot of a line of huge wooden sailing warships with three gun decks under full white sails on a rough grey sea, 1850s, stormy light",
+    "check": "Are there big sailing warships at sea?"
+   },
+   {
+    "name": "attack",
+    "at": "attacked#1",
+    "clip": true,
+    "hit": "attacked#1",
+    "prompt": "medium shot, a row of cannons firing from the side of a wooden warship with bright flashes and thick white smoke, choppy sea, late afternoon",
+    "motion": "smoke bursts from the cannon ports and drifts, slow camera push in",
+    "check": "Are cannons firing from a ship?"
+   },
+   {
+    "name": "destroyed",
+    "at": "destroyed#1",
+    "clip": true,
+    "prompt": "close-up of a burning wooden ship hull with smashed planks and orange flames, black smoke rising, harbour water below",
+    "motion": "flames flicker along the broken planks, slow camera push in",
+    "check": "Is a wooden ship hull burning?"
+   },
+   {
+    "name": "anchored",
+    "at": "anchored#1",
+    "move": "left",
+    "prompt": "wide shot of several wooden frigates burning at anchor in a small harbour below green hills, a stone town on the shore, smoky orange sky",
+    "check": "Are ships burning in a harbour?"
+   },
+   {
+    "name": "british",
+    "at": "by#1",
+    "xfade": true,
+    "clip": true,
+    "prompt": "medium shot, British soldiers in red coats and white cross-belts marching up a wooden gangplank onto a ship, busy stone dock, bright morning",
+    "motion": "the soldiers march forward up the gangplank, slow camera move right",
+    "check": "Are soldiers in red coats marching?"
+   },
+   {
+    "name": "french",
+    "at": "britain#1",
+    "clip": true,
+    "prompt": "medium shot, French soldiers in dark blue coats and red trousers carrying wooden crates onto a ship at a stone quay, sunny harbour",
+    "motion": "a soldier lifts a crate onto his shoulder, slow camera push in",
+    "check": "Are soldiers carrying crates?"
+   },
+   {
+    "name": "fleet",
+    "at": "in#3",
+    "xfade": true,
+    "move": "push",
+    "prompt": "wide shot of a huge fleet of steamships and sailing ships crossing a calm blue sea in long parallel lines, smoke from funnels, golden light",
+    "check": "Is there a huge fleet of ships at sea?"
+   },
+   {
+    "name": "crimea",
+    "at": "crimea#1",
+    "move": "right",
+    "prompt": "wide shot of a sandy bay with low brown cliffs and dry grassy hills under a pale autumn sky, small waves on the beach",
+    "check": "Is there a sandy bay with cliffs?"
+   },
+   {
+    "name": "tow",
+    "at": "each#1",
+    "clip": true,
+    "prompt": "medium shot, a black paddle steamer with a tall smoking funnel pulling a wooden sailing ship behind it on a thick rope, calm sea",
+    "motion": "the paddle wheel churns white foam, slow camera move left",
+    "check": "Is a steamship pulling a sailing ship?"
+   },
+   {
+    "name": "plan",
+    "at": "allies#1",
+    "who": "admiral",
+    "clip": true,
+    "prompt": "medium shot, an admiral jabbing his finger at a large paper sea chart spread on a table in a ship's cabin, he is {admiral}, lamp light through a porthole",
+    "motion": "he taps the chart twice with his finger, slow camera push in",
+    "check": "Is a man pointing at a chart?"
+   },
+   {
+    "name": "sevastopol",
+    "at": "sevastopol#1",
+    "move": "push",
+    "prompt": "wide shot of a white stone harbour city with round forts on both sides of a deep bay, tall warships at anchor, clear morning",
+    "check": "Is there a harbour city with stone forts?"
+   },
+   {
+    "name": "base",
+    "at": "naval#1",
+    "clip": true,
+    "prompt": "medium shot, Russian sailors in white shirts coiling ropes on the deck of a big moored wooden warship, stone docks behind, soft daylight",
+    "motion": "a sailor coils a rope in loops, slow camera move right",
+    "check": "Are sailors coiling ropes on a ship?"
+   },
+   {
+    "name": "weak",
+    "at": "but#1",
+    "who": "captain",
+    "clip": true,
+    "prompt": "medium shot, a naval captain frowning and running his hand over a cracked old wooden ship rail, he is {captain}, grey harbour behind him",
+    "motion": "he slides his hand along the cracked rail and frowns, slow camera push in",
+    "check": "Is a man touching a wooden rail?"
+   },
+   {
+    "name": "old_sails",
+    "at": "technologically#1",
+    "move": "up",
+    "prompt": "low angle of tall wooden masts with old patched canvas sails and tangled rigging on a sailing warship, cloudy sky",
+    "check": "Are there wooden masts with sails?"
+   },
+   {
+    "name": "stay_in",
+    "at": "fleet#1",
+    "move": "left",
+    "prompt": "wide shot of many wooden warships anchored close together deep inside a harbour, sails furled, stone forts on the shore, grey dusk",
+    "check": "Are many ships anchored in a harbour?"
+   },
+   {
+    "name": "waiting",
+    "at": "allies#2",
+    "move": "push",
+    "prompt": "wide shot of a line of black steam warships with smoking funnels waiting far out on a dark sea, low clouds",
+    "check": "Are there steamships on the sea?"
+   },
+   {
+    "name": "trenches",
+    "at": "then#2",
+    "clip": true,
+    "prompt": "wide shot of soldiers digging long trenches with shovels on a bare brown hillside above a distant white city, cold grey light",
+    "motion": "the soldiers swing shovels of earth, slow camera move right",
+    "check": "Are soldiers digging trenches?"
+   },
+   {
+    "name": "siege",
+    "at": "sevastopol#2",
+    "clip": true,
+    "hit": "siege#1",
+    "prompt": "medium shot, a big siege cannon firing from behind earth walls with a burst of flame and white smoke, gunners covering their ears, hillside",
+    "motion": "smoke bursts from the cannon mouth, slow camera push in",
+    "check": "Is a cannon firing?"
+   },
+   {
+    "name": "knock",
+    "at": "you#1",
+    "xfade": true,
+    "clip": true,
+    "prompt": "medium shot, a young man in a nightshirt turning in alarm toward a wooden front door in a candle-lit cottage hallway",
+    "motion": "he turns his head sharply toward the door, slow camera push in",
+    "check": "Is a man looking at a door?"
+   },
+   {
+    "name": "push_sofa",
+    "at": "pushing#1",
+    "clip": true,
+    "prompt": "medium shot, a young man in a nightshirt shoving a heavy green velvet sofa across a wooden floor toward a front door, candle light",
+    "motion": "he leans in and pushes the sofa forward, slow camera move left",
+    "check": "Is a man pushing a sofa?"
+   },
+   {
+    "name": "blocked",
+    "at": "door#1",
+    "move": "push",
+    "prompt": "close-up of a heavy green velvet sofa jammed hard against a closed wooden front door, candle light on the floorboards",
+    "check": "Is a sofa against a door?"
+   },
+   {
+    "name": "holds",
+    "at": "nobody#1",
+    "clip": true,
+    "prompt": "close-up of a brass door handle turning and rattling on a closed wooden door that does not open, warm candle light",
+    "motion": "the handle jerks down and up, slow camera push in",
+    "check": "Is there a door handle?"
+   },
+   {
+    "name": "order",
+    "at": "so#1",
+    "who": "captain",
+    "clip": true,
+    "prompt": "medium shot, a naval captain pointing sharply at a row of cannons on a ship deck, he is {captain}, sailors waiting behind him, cold daylight",
+    "motion": "he points down the row of cannons, slow camera push in",
+    "check": "Is a man pointing at cannons?"
+   },
+   {
+    "name": "lower_gun",
+    "at": "guns#2",
+    "clip": true,
+    "prompt": "medium shot, a heavy black cannon hanging from ropes being swung over the side of a wooden warship into a rowboat, sailors steadying it",
+    "motion": "the cannon sways gently on the ropes, slow camera move down",
+    "check": "Is a cannon hanging from ropes?"
+   },
+   {
+    "name": "haul_up",
+    "at": "guns#3",
+    "who": "sailor",
+    "clip": true,
+    "prompt": "medium shot, a sailor pushing a cannon on wooden wheels up a dirt slope toward a stone fort, he is {sailor}, windy grey day",
+    "motion": "he leans his shoulder into the wheel and pushes, slow camera push in",
+    "check": "Is a man pushing a cannon?"
+   },
+   {
+    "name": "battery",
+    "at": "batteries#1",
+    "move": "up",
+    "prompt": "low angle of a long stone fort wall on a sea shore with many black cannons pointing out to sea, grey clouds",
+    "check": "Is there a stone wall with cannons?"
+   },
+   {
+    "name": "leave",
+    "at": "then#3",
+    "who": "sailor",
+    "clip": true,
+    "prompt": "medium shot, a sailor climbing down a rope ladder from the side of an empty wooden warship into a rowboat, he is {sailor}, grey water",
+    "motion": "he steps down one rung of the ladder, slow camera move down",
+    "check": "Is a man on a rope ladder?"
+   },
+   {
+    "name": "sinking",
+    "at": "sinking#1",
+    "clip": true,
+    "hit": "sinking#1",
+    "prompt": "wide shot of a big wooden warship sinking at the mouth of a harbour, only the top decks and masts above the water, cold dusk",
+    "motion": "the hull slips lower into the water, slow camera pull back",
+    "check": "Is a ship sinking?"
+   },
+   {
+    "name": "masts",
+    "at": "russia#1",
+    "move": "right",
+    "prompt": "wide shot of a row of bare ship masts sticking straight up out of calm grey water across a harbour entrance, stone forts on both shores",
+    "check": "Are masts sticking out of the water?"
+   },
+   {
+    "name": "wreck",
+    "at": "line#2",
+    "clip": true,
+    "prompt": "close-up of the top of a broken wooden mast with torn ropes rising out of grey water, small waves lapping, overcast",
+    "motion": "small waves lap around the mast, slow camera push in",
+    "check": "Is a mast sticking out of water?"
+   },
+   {
+    "name": "fell",
+    "at": "sevastopol#3",
+    "xfade": true,
+    "clip": true,
+    "hit": "fell#1",
+    "prompt": "wide shot of a ruined stone fort on a hill above a harbour with smoke rising from broken walls, soldiers climbing over rubble, autumn light",
+    "motion": "smoke drifts up from the broken walls, slow camera pull back",
+    "check": "Is there a ruined stone fort?"
+   },
+   {
+    "name": "treaty",
+    "at": "then#4",
+    "who": "diplomat",
+    "clip": true,
+    "prompt": "close-up, a diplomat signing a long parchment with a feather quill at a gilded table, he is {diplomat}, chandelier light in a grand hall",
+    "motion": "his quill moves across the parchment, slow camera push in",
+    "check": "Is a man signing with a quill?"
+   },
+   {
+    "name": "seal",
+    "at": "it#1",
+    "clip": true,
+    "prompt": "close-up of a hand pressing a brass seal into red wax on a parchment on a gilded table, warm chandelier light",
+    "motion": "the seal presses down into the wax, slow camera push in",
+    "check": "Is a hand pressing a seal into wax?"
+   },
+   {
+    "name": "empty_sea",
+    "at": "black#2",
+    "move": "pull",
+    "prompt": "wide shot of a calm empty dark sea at dusk with no ships at all, a pale low sun over the horizon",
+    "check": "Is there an empty sea?"
+   }
+  ]
+ }
+}
