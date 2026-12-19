@@ -1,0 +1,438 @@
+{
+ "script": {
+  "title": "Why Mogi Turned Volcano Swelling Into Math",
+  "beats": [
+   {
+    "feel": "curiosity",
+    "lines": [
+     "A young scientist used one math solution to model a whole volcano."
+    ]
+   },
+   {
+    "feel": "wonder",
+    "lines": [
+     "Kiyoo Mogi was born in Japan in 1929.",
+     "In 1955, Yamakawa developed a mathematical solution.",
+     "In 1958, Mogi studied data from several sources."
+    ]
+   },
+   {
+    "feel": "tension",
+    "lines": [
+     "Mogi concluded that Yamakawa's solution could model a volcano changing shape.",
+     "The cause was pressure changes in the magma chamber below it."
+    ]
+   },
+   {
+    "feel": "recognition",
+    "lines": [
+     "You see, it's like blowing up a balloon.",
+     "More air inside, and the whole skin bulges outward."
+    ]
+   },
+   {
+    "feel": "awe",
+    "lines": [
+     "That idea became the Mogi model.",
+     "It was the first math method that volcano scientists commonly used.",
+     "And it is still widely used today."
+    ]
+   },
+   {
+    "feel": "dread",
+    "lines": [
+     "In 1969, Mogi predicted a possible shallow magnitude 8.0 earthquake in Japan's Tokai region."
+    ]
+   },
+   {
+    "feel": "frustration",
+    "lines": [
+     "In 1978, Mogi was appointed to a new committee.",
+     "Its job was to warn the government if the Tokai quake was imminent.",
+     "Then, in 1996, Mogi resigned.",
+     "He had failed to persuade the government to take uncertainty into account in its warnings."
+    ]
+   },
+   {
+    "feel": "alarm",
+    "lines": [
+     "In 2007, an earthquake damaged a nuclear power plant.",
+     "Mogi called for the immediate closure of another plant, Hamaoka.",
+     "Hamaoka was built close to the centre of the quake he predicted in 1969."
+    ]
+   }
+  ],
+  "key_words": [
+   "volcano",
+   "Yamakawa",
+   "magma",
+   "balloon",
+   "Mogi model",
+   "1969",
+   "Tokai",
+   "resigned",
+   "Hamaoka"
+  ],
+  "claims": [
+   {
+    "claim": "Kiyoo Mogi was born in 1929 in Yamagata Prefecture, Japan, and was a prominent seismologist.",
+    "url": "https://en.wikipedia.org/wiki/Kiyoo_Mogi"
+   },
+   {
+    "claim": "In 1958, after studying data from several sources, Mogi concluded that a mathematical solution developed by Yamakawa in 1955 could be used to model the deformation of a volcano caused by pressure changes in its magma chamber.",
+    "url": "https://en.wikipedia.org/wiki/Kiyoo_Mogi"
+   },
+   {
+    "claim": "The Mogi model became the first commonly used quantitative method in volcanology and is still widely used today.",
+    "url": "https://en.wikipedia.org/wiki/Kiyoo_Mogi"
+   },
+   {
+    "claim": "In 1969, Mogi predicted the possibility of a shallow magnitude 8.0 earthquake in the Tokai region of Japan.",
+    "url": "https://en.wikipedia.org/wiki/Kiyoo_Mogi"
+   },
+   {
+    "claim": "In 1978 Mogi was appointed to the newly created Earthquake Assessment Committee, charged with warning the government if the Tokai earthquake was imminent.",
+    "url": "https://en.wikipedia.org/wiki/Kiyoo_Mogi"
+   },
+   {
+    "claim": "Mogi resigned in 1996 after failing to persuade the government of the need to take uncertainty into account when issuing warnings.",
+    "url": "https://en.wikipedia.org/wiki/Kiyoo_Mogi"
+   },
+   {
+    "claim": "After damage at the Kashiwazaki-Kariwa Nuclear Power Plant in the 2007 Chuetsu offshore earthquake, Mogi called for the immediate closure of the Hamaoka Nuclear Power Plant, built close to the centre of the expected Tokai earthquake despite his 1969 prediction.",
+    "url": "https://en.wikipedia.org/wiki/Kiyoo_Mogi"
+   }
+  ]
+ },
+ "film": {
+  "era": "1950s",
+  "cast": {
+   "mogi": "a 29 year old Japanese seismologist, slim, a youthful oval face with a high forehead, thick black hair cut short and brushed straight back, round tortoiseshell glasses, clean shaven, wearing a white lab coat over a light grey shirt and a thin black tie, 1950s",
+   "yamakawa": "a 45 year old Japanese mathematician, heavyset, a broad round face, a shaved head, a short black moustache, wearing a dark brown wool jacket over a cream knit sweater, 1950s",
+   "oldmogi": "a 70 year old Japanese seismologist, small and wiry, a deeply lined long face, thick white hair combed to one side, bushy grey eyebrows, square black-framed glasses, wearing a dark green wool cardigan over a pale yellow shirt, 1990s",
+   "official": "a 60 year old Japanese government minister, stout, a broad flat face, grey hair cut very short, rimless glasses, wearing a navy blue double-breasted suit with a maroon tie, 1990s"
+  },
+  "key_words": [
+   "volcano#1",
+   "Yamakawa#1",
+   "1958#1",
+   "magma#1",
+   "balloon#1",
+   "model#3",
+   "1969#1",
+   "resigned#1",
+   "nuclear#1",
+   "Hamaoka#1"
+  ],
+  "music": "mysterious",
+  "shots": [
+   {
+    "name": "hook",
+    "at": 0,
+    "who": "mogi",
+    "prompt": "medium close-up, a young scientist tracing a smooth curved pencil line over a drawing of a volcano on a big paper sheet, he is {mogi}, 1950s office, warm desk lamp light",
+    "check": "Is a man drawing on paper?",
+    "clip": true,
+    "motion": "he draws the curve slowly with the pencil, slow camera push in"
+   },
+   {
+    "name": "volcano",
+    "at": "to#1",
+    "prompt": "wide shot of a tall snow-capped Japanese volcano with a thin plume of white steam rising from its top, clear morning sky",
+    "check": "Is there a volcano?",
+    "move": "push"
+   },
+   {
+    "name": "born",
+    "at": "kiyoo#1",
+    "prompt": "close-up, a young mother in a plain blue cotton kimono rocking a newborn baby in her arms, a wooden Japanese farmhouse room, soft window light",
+    "check": "Is a woman holding a baby?",
+    "clip": true,
+    "motion": "she rocks the baby gently, slow camera push in",
+    "xfade": true
+   },
+   {
+    "name": "village",
+    "at": "japan#1",
+    "prompt": "wide shot of a 1920s Japanese village of wooden houses with grey tiled roofs below green mountains, misty morning",
+    "check": "Is there a village?",
+    "move": "right"
+   },
+   {
+    "name": "yamakawa",
+    "at": "in#3",
+    "who": "yamakawa",
+    "prompt": "medium shot, a heavyset man drawing long curved chalk lines on a large blackboard, he is {yamakawa}, a 1950s university classroom, grey daylight",
+    "check": "Is a man drawing on a blackboard?",
+    "clip": true,
+    "motion": "his chalk hand sweeps along the board, slow camera push in"
+   },
+   {
+    "name": "chalk",
+    "at": "mathematical#1",
+    "prompt": "extreme close-up of a hand holding white chalk drawing a smooth arch on a dark blackboard, chalk dust falling, 1950s classroom",
+    "check": "Is a hand holding chalk?",
+    "clip": true,
+    "motion": "the chalk moves along the curve, slow camera push in"
+   },
+   {
+    "name": "charts",
+    "at": "in#4",
+    "who": "mogi",
+    "prompt": "medium shot, a young scientist spreading big paper charts of mountain slopes across a long wooden table, he is {mogi}, a cluttered 1950s laboratory, warm lamp light",
+    "check": "Is a man spreading paper charts?",
+    "clip": true,
+    "motion": "he smooths a chart flat with both hands, slow camera pull back"
+   },
+   {
+    "name": "data",
+    "at": "data#1",
+    "prompt": "close-up of a hand flipping through a thick stack of paper graphs with dotted curves on a wooden desk, 1950s laboratory, warm lamp light",
+    "check": "Is there a stack of paper?",
+    "clip": true,
+    "motion": "the hand flips the pages, slow camera push in"
+   },
+   {
+    "name": "concluded",
+    "at": "mogi#3",
+    "who": "mogi",
+    "prompt": "close-up, a young scientist lifting his glasses and nodding slowly at a chart, he is {mogi}, a 1950s laboratory at night, desk lamp light",
+    "check": "Is a man wearing glasses?",
+    "clip": true,
+    "motion": "he nods slowly, slow camera push in",
+    "hit": "concluded#1"
+   },
+   {
+    "name": "bulge",
+    "at": "volcano#2",
+    "prompt": "wide shot of a volcano at dusk with its upper slope swollen into a low rounded bulge, steam drifting from cracks",
+    "check": "Is there a volcano?",
+    "move": "push"
+   },
+   {
+    "name": "magma",
+    "at": "cause#1",
+    "prompt": "cutaway view of a big pocket of glowing orange magma deep underground inside dark rock beneath a mountain",
+    "check": "Is there glowing orange magma?",
+    "move": "up",
+    "xfade": true
+   },
+   {
+    "name": "pressure",
+    "at": "magma#1",
+    "prompt": "extreme close-up of thick glowing orange magma bubbling and swelling inside dark cracked rock, red glow",
+    "check": "Is there glowing orange magma?",
+    "clip": true,
+    "motion": "the magma bubbles and swells, slow camera push in",
+    "hit": "pressure#1"
+   },
+   {
+    "name": "balloon",
+    "at": "you#1",
+    "prompt": "close-up, a small boy with puffed cheeks blowing up a red balloon, a 1950s Japanese living room, warm afternoon light",
+    "check": "Is a boy blowing up a balloon?",
+    "clip": true,
+    "motion": "he blows and the balloon grows, slow camera push in",
+    "xfade": true
+   },
+   {
+    "name": "swell",
+    "at": "balloon#1",
+    "prompt": "extreme close-up of a red balloon swelling bigger, its shiny skin stretching tight, soft window light",
+    "check": "Is there a red balloon?",
+    "clip": true,
+    "motion": "the balloon slowly swells larger, slow camera push in"
+   },
+   {
+    "name": "bulges",
+    "at": "skin#1",
+    "prompt": "extreme close-up of a red balloon's shiny skin bulging outward between two fingers, soft window light",
+    "check": "Is there a red balloon?",
+    "clip": true,
+    "motion": "the skin bulges outward, slow camera push in"
+   },
+   {
+    "name": "model",
+    "at": "that#2",
+    "who": "mogi",
+    "prompt": "medium shot, a young scientist pinning a large paper drawing of a volcano cross-section onto a wooden wall, he is {mogi}, 1950s laboratory, warm lamp light",
+    "check": "Is a man pinning paper to a wall?",
+    "clip": true,
+    "motion": "he presses the pin into the wall, slow camera push in"
+   },
+   {
+    "name": "group",
+    "at": "it#2",
+    "prompt": "medium shot, five scientists in white coats leaning over a table and pointing at a paper volcano drawing, a 1960s laboratory, bright window light",
+    "check": "Are scientists leaning over a table?",
+    "clip": true,
+    "motion": "they point and lean closer, slow camera push in"
+   },
+   {
+    "name": "level",
+    "at": "volcano#3",
+    "prompt": "close-up, a scientist in a khaki field jacket peering through a brass surveying level on a tripod on a rocky volcano slope, 1960s, bright daylight",
+    "check": "Is a man looking through an instrument?",
+    "clip": true,
+    "motion": "he turns the focus knob, slow camera push in"
+   },
+   {
+    "name": "today",
+    "at": "and#2",
+    "prompt": "wide shot, scientists in orange jackets setting up a tripod instrument on the rocky slope of a steaming volcano, clear daylight",
+    "check": "Is there a tripod on a volcano?",
+    "clip": true,
+    "motion": "a scientist adjusts the tripod, slow camera pull back"
+   },
+   {
+    "name": "map",
+    "at": "in#6",
+    "prompt": "close-up of a hand drawing a big circle with a red pencil on a paper map of a coastline, 1960s office desk, lamp light",
+    "check": "Is a hand drawing on a map?",
+    "clip": true,
+    "motion": "the red pencil circles the map, slow camera push in",
+    "xfade": true,
+    "hit": "predicted#1"
+   },
+   {
+    "name": "tokai",
+    "at": "magnitude#1",
+    "prompt": "wide shot of a Japanese coastal plain with tiled-roof towns and green fields beside a wide bay under dark heavy clouds",
+    "check": "Is there a coastal town?",
+    "move": "push"
+   },
+   {
+    "name": "ground",
+    "at": "tokai#1",
+    "prompt": "wide shot of a long sandy coast with wooden fishing boats pulled up on the beach, grey sky",
+    "check": "Is there a beach with boats?",
+    "move": "left"
+   },
+   {
+    "name": "seal",
+    "at": "in#8",
+    "prompt": "close-up of a hand pressing a red ink seal stamp onto a paper document on a wooden desk, a 1970s office, warm light",
+    "check": "Is a hand pressing a stamp?",
+    "clip": true,
+    "motion": "the hand presses the stamp down, slow camera push in",
+    "xfade": true
+   },
+   {
+    "name": "committee",
+    "at": "appointed#1",
+    "prompt": "medium shot, men in dark suits taking their seats around a long wooden meeting table, a 1970s government room, cold overhead light",
+    "check": "Are men sitting at a long table?",
+    "clip": true,
+    "motion": "they pull out chairs and sit, slow camera push in"
+   },
+   {
+    "name": "phone",
+    "at": "its#1",
+    "prompt": "close-up, a man in a grey suit lifting a heavy black telephone to his ear, a 1970s office, cold light",
+    "check": "Is a man holding a telephone?",
+    "clip": true,
+    "motion": "he lifts the receiver to his ear, slow camera push in"
+   },
+   {
+    "name": "ministry",
+    "at": "government#1",
+    "prompt": "wide shot of a grand grey stone government building in Tokyo with wide steps, overcast sky, 1970s",
+    "check": "Is there a stone building?",
+    "move": "push"
+   },
+   {
+    "name": "needle",
+    "at": "tokai#2",
+    "prompt": "extreme close-up of a seismograph pen scratching a jagged ink line on a turning paper drum, dim room",
+    "check": "Is there a pen on a paper drum?",
+    "clip": true,
+    "motion": "the pen shakes and draws a jagged line, slow camera push in"
+   },
+   {
+    "name": "resign",
+    "at": "then#1",
+    "who": "oldmogi",
+    "prompt": "medium shot, an old scientist laying a folded letter on a desk and standing up to leave, he is {oldmogi}, a 1990s government office, grey daylight",
+    "check": "Is a man putting a letter on a desk?",
+    "clip": true,
+    "motion": "he sets the letter down and stands, slow camera push in",
+    "hit": "resigned#1"
+   },
+   {
+    "name": "refuse",
+    "at": "failed#1",
+    "who": "official",
+    "prompt": "medium close-up, a stout official in a navy suit shaking his head firmly behind a big desk, he is {official}, a 1990s ministry office, cold light",
+    "check": "Is a man shaking his head?",
+    "clip": true,
+    "motion": "he shakes his head slowly, slow camera push in"
+   },
+   {
+    "name": "tired",
+    "at": "uncertainty#1",
+    "who": "oldmogi",
+    "prompt": "close-up, an old scientist rubbing his forehead with one hand, eyes closed, he is {oldmogi}, a dim 1990s study with bookshelves, lamp light",
+    "check": "Is a man rubbing his forehead?",
+    "clip": true,
+    "motion": "he rubs his forehead slowly, slow camera push in"
+   },
+   {
+    "name": "shake",
+    "at": "in#11",
+    "prompt": "medium shot, books tumbling from tall wooden shelves and a hanging lamp swinging hard in an empty office during an earthquake, dim light",
+    "check": "Are books falling from shelves?",
+    "clip": true,
+    "motion": "the lamp swings and books fall, slow camera push in",
+    "xfade": true,
+    "hit": "earthquake#2"
+   },
+   {
+    "name": "plant",
+    "at": "damaged#1",
+    "prompt": "wide shot of a coastal power plant with grey concrete buildings and a cracked buckled road in front, smoke rising",
+    "check": "Is there a power plant?",
+    "move": "push"
+   },
+   {
+    "name": "call",
+    "at": "mogi#8",
+    "who": "oldmogi",
+    "prompt": "medium shot, an old scientist pointing firmly forward while speaking at a crowded meeting, he is {oldmogi}, a 2000s conference hall, bright light",
+    "check": "Is a man pointing?",
+    "clip": true,
+    "motion": "he jabs his finger forward as he speaks, slow camera push in"
+   },
+   {
+    "name": "hamaoka",
+    "at": "another#1",
+    "prompt": "wide shot of a large nuclear power plant with grey domed reactor buildings on a sandy shore beside the sea, cloudy day",
+    "check": "Is there a power plant by the sea?",
+    "move": "right"
+   },
+   {
+    "name": "coast",
+    "at": "built#1",
+    "prompt": "high angle aerial view of a long sandy coastline with a power plant on the shore and green hills behind, hazy light",
+    "check": "Is there a coastline?",
+    "move": "down"
+   },
+   {
+    "name": "waves",
+    "at": "centre#1",
+    "prompt": "close-up of grey sea waves crashing against a concrete sea wall below a power plant, stormy light",
+    "check": "Are waves hitting a wall?",
+    "clip": true,
+    "motion": "the waves crash and spray, slow camera pull back"
+   },
+   {
+    "name": "window",
+    "at": "predicted#2",
+    "who": "oldmogi",
+    "prompt": "close-up, an old scientist staring silently out of a rain-streaked window at the grey sea, he is {oldmogi}, a 2000s room, dim grey light",
+    "check": "Is a man looking out of a window?",
+    "clip": true,
+    "motion": "he blinks slowly, slow camera push in"
+   }
+  ]
+ }
+}
