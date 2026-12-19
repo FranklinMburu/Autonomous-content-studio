@@ -9,4 +9,4 @@ Problems left by the free models (the copy-paste polish fixes them):
 - script: not supported by the sources, fix or remove: The herbs block nerve signals.
 - script: not supported by the sources, fix or remove: They freeze muscles, letting Hanaoka cut without pain.
 - script: numbers not in the sources: ['hundred']; remove them or use the sources' numbers
-- the free models could not write the shots for part 1
+- the free models could not write the cast
