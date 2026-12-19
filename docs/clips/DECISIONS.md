@@ -72,6 +72,22 @@ A clipping engine inside the existing Creator Studio pipeline, isolated like Tec
   (grid 5-7/10 vs 8/10), and this key is weak (51-448 views per clip, 7 of 11 in the first 72 min). Still unshown: how
   the judge ranks grid candidates.
 
+## 19 Dec 2026 (Clipping Lab): rank the grid by chat burst when chat isn't saturated
+
+- Ranking of the even-grid pool: if the stream's chat replay is not saturated (`chat_saturation`, thresholds frozen
+  on 16 Dec: median/max >= 0.6 or p95/max >= 0.9 = saturated), rank by the busiest 10 s of chat in t +- 75 s (pick =
+  the burst's median message - 5 s); else keep today's ranking (the judge). Ties: the busiest 30 s around the burst,
+  then stream time (`TIE_WIDE`), no coin flip.
+- Evidence, strict top 10 (pick inside the fan clip +- 10 s), zero AI: party 1/12 and Japan 4/10 unchanged (both
+  saturated, judge kept); Tim 0 -> 3/12, SypherPK 0 -> 3/12, fresh holdout drlupo 0 -> 8/12 (random ranking of the
+  same grid 1.85, max 7 of 20 seeds). Sum 5 -> 19. Runs 49779663965 (gate), 49780014371 (holdout), 50478378879 (fixed
+  tie-break = the old seeded result on every stream). Holdout #2 was void (no VOD with 8+ fan clips).
+- Forward bar: keep while gated >= random + 2 strict top 10 on each of the next 2 gaming streams that come in on their
+  own; drop if it scores below today's ranking on either.
+- Found: Kai's Twitch chat replays are capped at exactly 15 messages per second (party 1,177 s and Japan 1,096 s sit
+  at 15) with whole-second timestamps. That cap, not Kai's chat, is what "saturated" detects. Not yet known whether
+  the downloader or Twitch's stored replay drops the rest.
+
 ## Open items
 
 - Does Gemini's free daily allowance cover a whole stream? If not: Kaggle's open vision model, or fewer frames.
