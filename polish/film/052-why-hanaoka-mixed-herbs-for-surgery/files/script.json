@@ -1,0 +1,130 @@
+{
+ "title": "Why Hanaoka Mixed Herbs for Surgery",
+ "channel": "Hidden Reasons",
+ "topic": "Why the Japanese physician Hanaoka Seishū used a herbal anesthetic mixture for surgery (Edo, 1804)",
+ "voice": "af_heart",
+ "speed": 1.15,
+ "pace": {
+  "gap_line": 0.22,
+  "gap_beat": 0.42,
+  "lead_in": 0.08,
+  "tail": 0.7,
+  "trim_tail": 0.06
+ },
+ "beats": [
+  {
+   "feel": "curiosity",
+   "lines": [
+    "A surgeon tosses boiling herbs into a copper pot, sweat dripping."
+   ]
+  },
+  {
+   "feel": "skepticism",
+   "lines": [
+    "His students laugh, saying no potion can silence a scream."
+   ]
+  },
+  {
+   "feel": "determination",
+   "lines": [
+    "Undeterred, Hanaoka grinds dried roots.",
+    "He mixes scopolamine, hyoscyamine, atropine, aconitine, angelicotoxin."
+   ]
+  },
+  {
+   "feel": "inspiration",
+   "lines": [
+    "He studied Hua Tuo’s lost mafeisan recipe.",
+    "The Chinese formula used wine and herbs."
+   ]
+  },
+  {
+   "feel": "sacrifice",
+   "lines": [
+    "His wife volunteered as the first test subject.",
+    "The drink blinded her permanently."
+   ]
+  },
+  {
+   "feel": "frustration",
+   "lines": [
+    "Sakoku kept foreign medicine out of Japan.",
+    "Hanaoka rebuilt the mixture from memory."
+   ]
+  },
+  {
+   "feel": "tension",
+   "lines": [
+    "He boils the paste.",
+    "Then he gives the bitter drink to a trembling woman."
+   ]
+  },
+  {
+   "feel": "relief",
+   "lines": [
+    "Within minutes her eyes close.",
+    "Her body drifts into deep sleep."
+   ]
+  },
+  {
+   "feel": "recognition",
+   "lines": [
+    "You see it like sipping strong tea.",
+    "It knocks you out before a test."
+   ]
+  },
+  {
+   "feel": "awe",
+   "lines": [
+    "The herbs block nerve signals.",
+    "They freeze muscles, letting Hanaoka cut without pain."
+   ]
+  },
+  {
+   "feel": "historical",
+   "lines": [
+    "On October thirteenth, 1804, he operated on Kan Aiya.",
+    "He removed her breast cancer.",
+    "She stayed unconscious the whole time."
+   ]
+  },
+  {
+   "feel": "legacy",
+   "lines": [
+    "He completed more than one hundred cancer removals.",
+    "His students spread the technique across Japan,",
+    "but the West never saw it."
+   ]
+  },
+  {
+   "feel": "surprise",
+   "lines": [
+    "Because Japan stayed closed, the world learned of his brew decades later."
+   ]
+  }
+ ],
+ "claims": [
+  {
+   "claim": "The herbal mixture tsūsensan contained scopolamine, hyoscyamine, atropine, aconitine and angelicotoxin, producing general anesthesia and muscle paralysis.",
+   "url": "https://en.wikipedia.org/wiki/Hanaoka_Seish%C5%AB"
+  },
+  {
+   "claim": "On 13 October 1804 Hanaoka performed a breast cancer operation using tsūsensan as a general anesthetic.",
+   "url": "https://en.wikipedia.org/wiki/Hanaoka_Seish%C5%AB"
+  },
+  {
+   "claim": "Japan’s isolation policy (Sakoku) prevented Hanaoka’s achievement from being known internationally until after 1854.",
+   "url": "https://en.wikipedia.org/wiki/Hanaoka_Seish%C5%AB"
+  }
+ ],
+ "key_words": [
+  "herbs",
+  "boiling",
+  "Hua Tuo",
+  "tsūsensan",
+  "scopolamine",
+  "muscle paralysis",
+  "Sakoku",
+  "1804"
+ ]
+}
