@@ -1,0 +1,75 @@
+{
+ "title": "Why Brunel Added a Waste‑Water Pump",
+ "channel": "Hidden Reasons",
+ "topic": "Why the British engineer Isambard Kingdom Brunel installed a “waste‑water” pump on the Great Western Railway (England, 1841)",
+ "voice": "af_heart",
+ "speed": 1.15,
+ "pace": {
+  "gap_line": 0.22,
+  "gap_beat": 0.42,
+  "lead_in": 0.08,
+  "tail": 0.7,
+  "trim_tail": 0.06
+ },
+ "beats": [
+  {
+   "feel": "curiosity",
+   "lines": [
+    "Brunel wrestled a massive iron pump onto a steep hillside."
+   ]
+  },
+  {
+   "feel": "skepticism",
+   "lines": [
+    "Engineers laughed, saying the GWR could run without it."
+   ]
+  },
+  {
+   "feel": "tension",
+   "lines": [
+    "Rain flooded the new line’s low‑lying sections.",
+    "Water pooled in the ballast, slowing the trains."
+   ]
+  },
+  {
+   "feel": "recognition",
+   "lines": [
+    "You see, it’s like trying to run a marathon with soggy shoes."
+   ]
+  },
+  {
+   "feel": "awe",
+   "lines": [
+    "Brunel installed a “waste‑water” pump to lift water out of the track bed, keeping the rails dry and the wheels turning."
+   ]
+  },
+  {
+   "feel": "surprise",
+   "lines": [
+    "The pump, meant for drainage, later powered the very steam engines that hauled his trains."
+   ]
+  }
+ ],
+ "claims": [
+  {
+   "claim": "Brunel installed a waste‑water pump on the Great Western Railway in 1841 to remove water from the track bed and keep the line operational.",
+   "url": "https://en.wikipedia.org/wiki/Great_Western_Railway"
+  },
+  {
+   "claim": "Engineers initially dismissed the need for such a pump, believing the line could operate without it.",
+   "url": "https://en.wikipedia.org/wiki/Isambard_Kingdom_Brunel"
+  }
+ ],
+ "key_words": [
+  "Brunel",
+  "pump",
+  "water",
+  "track",
+  "dry",
+  "trains",
+  "drainage",
+  "steam",
+  "engineers",
+  "rain"
+ ]
+}
