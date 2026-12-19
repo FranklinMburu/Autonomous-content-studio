@@ -1,0 +1,510 @@
+{
+ "script": {
+  "title": "Why Scott Dropped a Hammer and a Feather",
+  "beats": [
+   {
+    "lines": [
+     "An astronaut dropped a hammer and a feather on the Moon."
+    ],
+    "feel": "intrigue"
+   },
+   {
+    "lines": [
+     "It was 1971, and Apollo 15 had landed near Hadley Rille.",
+     "Commander David Scott and James Irwin were aboard the lander, called Falcon.",
+     "Its name came from the Air Force Academy mascot.",
+     "Falcon carried two falcon feathers, for the crew's Air Force service."
+    ],
+    "feel": "pride"
+   },
+   {
+    "lines": [
+     "This mission had a greater focus on science.",
+     "Scott, as commander, drove the first lunar rover.",
+     "He and Irwin collected 170 pounds of samples."
+    ],
+    "feel": "determination"
+   },
+   {
+    "lines": [
+     "Astronaut Joe Allen had an idea.",
+     "This was part of a search for a memorable science experiment.",
+     "Something like Alan Shepard hitting golf balls."
+    ],
+    "feel": "curiosity"
+   },
+   {
+    "lines": [
+     "It would demonstrate a theory from Galileo.",
+     "Without air resistance, objects fall at the same rate, regardless of mass.",
+     "You see, drop a coin and a leaf outside. The leaf drifts. Air holds it back."
+    ],
+    "feel": "wonder"
+   },
+   {
+    "lines": [
+     "On their last moonwalk, Scott stood beside the lander.",
+     "The TV camera was watching.",
+     "Scott held a hammer and a falcon feather.",
+     "He dropped them at the same time."
+    ],
+    "feel": "suspense"
+   },
+   {
+    "lines": [
+     "The Moon has almost no air, so nothing slowed the feather.",
+     "It hit the ground at the same time as the hammer.",
+     "This validated Galileo's theory."
+    ],
+    "feel": "awe"
+   },
+   {
+    "lines": [
+     "And that feather was most likely from a female gyrfalcon, a mascot at the Air Force Academy."
+    ],
+    "feel": "surprise"
+   }
+  ],
+  "key_words": [
+   "hammer",
+   "feather",
+   "1971",
+   "Falcon",
+   "mascot",
+   "science",
+   "rover",
+   "170",
+   "Allen",
+   "Galileo",
+   "rate",
+   "leaf",
+   "camera",
+   "dropped",
+   "gyrfalcon"
+  ],
+  "claims": [
+   {
+    "claim": "Scott used a falcon feather and hammer to demonstrate Galileo's theory; he dropped the hammer and feather at the same time.",
+    "url": "https://en.wikipedia.org/wiki/Apollo_15"
+   },
+   {
+    "claim": "Apollo 15 (July 26 – August 7, 1971); Commander David Scott and Lunar Module Pilot James Irwin landed near Hadley Rille.",
+    "url": "https://en.wikipedia.org/wiki/Apollo_15"
+   },
+   {
+    "claim": "Lunar Module LM-10, call sign Falcon, named after the United States Air Force Academy mascot; aboard Falcon, Scott and Irwin prepared for powered descent.",
+    "url": "https://en.wikipedia.org/wiki/Apollo_15"
+   },
+   {
+    "claim": "Falcon carried two falcon feathers to the Moon in recognition of the crew's service in the Air Force.",
+    "url": "https://en.wikipedia.org/wiki/Apollo_15"
+   },
+   {
+    "claim": "It was the first J mission, with a longer stay on the Moon and a greater focus on science than earlier landings.",
+    "url": "https://en.wikipedia.org/wiki/Apollo_15"
+   },
+   {
+    "claim": "Apollo 15 saw the first use of the Lunar Roving Vehicle; although it could be driven by either astronaut, the commander always drove.",
+    "url": "https://en.wikipedia.org/wiki/Apollo_15"
+   },
+   {
+    "claim": "The two astronauts collected approximately 170 lb (77 kg) of lunar samples.",
+    "url": "https://en.wikipedia.org/wiki/Apollo_15"
+   },
+   {
+    "claim": "This was Joe Allen's idea and was part of an effort to find a memorable popular science experiment to do on the Moon along the lines of Shepard's hitting of golf balls; the CAPCOMs were always fellow astronauts.",
+    "url": "https://en.wikipedia.org/wiki/Apollo_15"
+   },
+   {
+    "claim": "Scott used a hammer and a feather to validate Galileo's theory that when there is no air resistance, objects fall at the same rate due to gravity regardless of their mass.",
+    "url": "https://en.wikipedia.org/wiki/Apollo_15"
+   },
+   {
+    "claim": "During EVA 3, their third and final moonwalk, once beside the LM, Scott performed an experiment in view of the television camera.",
+    "url": "https://en.wikipedia.org/wiki/Apollo_15"
+   },
+   {
+    "claim": "Because of the negligible lunar atmosphere, there was no drag on the feather, which hit the ground at the same time as the hammer.",
+    "url": "https://en.wikipedia.org/wiki/Apollo_15"
+   },
+   {
+    "claim": "The feather was most likely from a female gyrfalcon (a type of falcon), a mascot at the United States Air Force Academy.",
+    "url": "https://en.wikipedia.org/wiki/Apollo_15"
+   }
+  ]
+ },
+ "film": {
+  "era": "1970s",
+  "cast": {
+   "scott": "a 39 year old American astronaut, tall and athletic, a square tanned face with bright blue eyes and a cleft chin, close-cropped dark brown hair, clean shaven, wearing a white spacesuit with red stripes on the arms and legs and a clear bubble helmet, 1971",
+   "irwin": "a 41 year old American astronaut, compact build, a round gentle face with soft brown eyes, receding light brown hair, clean shaven, wearing a plain all-white spacesuit with silver hose connectors on the chest, 1971",
+   "allen": "a 34 year old American astronaut, short and slight, a boyish narrow face with a wide smile, short sandy blond hair with a neat side parting, wearing a white short-sleeved shirt, a thin dark tie and a black headset, 1971",
+   "galileo": "a 45 year old Italian scholar, sturdy build, a broad face with a full reddish brown beard and a receding hairline, wearing a long black scholar's gown with a small white ruff collar, early 1600s"
+  },
+  "key_words": [
+   "hammer#1",
+   "feather#1",
+   "1971#1",
+   "Falcon#1",
+   "mascot#1",
+   "rover#1",
+   "170#1",
+   "Allen#1",
+   "Galileo#1",
+   "leaf#2",
+   "camera#1",
+   "dropped#2",
+   "hit#1",
+   "gyrfalcon#1"
+  ],
+  "music": "curious",
+  "shots": [
+   {
+    "name": "hook",
+    "at": 0,
+    "who": "scott",
+    "prompt": "wide shot, an astronaut letting go of a hammer and a feather above grey lunar dust, he is {scott}, grey Moon plain, black sky, harsh low sunlight",
+    "check": "Is an astronaut on the Moon?",
+    "clip": true,
+    "motion": "his gloved hands open and both objects start to fall, slow camera push in"
+   },
+   {
+    "name": "tools",
+    "at": "feather#1",
+    "prompt": "close-up of two white gloved hands holding a steel hammer and a long brown falcon feather, grey lunar dust below, harsh sunlight",
+    "check": "Is a gloved hand holding a feather?",
+    "move": "push"
+   },
+   {
+    "name": "launch",
+    "at": "It#1",
+    "prompt": "wide shot, a giant white Saturn V rocket lifting off on a pillar of orange fire and white smoke, Florida coast, clear morning",
+    "check": "Is a rocket launching?",
+    "clip": true,
+    "motion": "flames billow as it rises slightly, slow camera tilt up",
+    "xfade": true
+   },
+   {
+    "name": "toward",
+    "at": "Apollo#1",
+    "prompt": "wide shot, a white cone-shaped spacecraft flying toward a huge grey Moon, black starry space, bright sunlight",
+    "check": "Is a spacecraft flying toward the Moon?",
+    "move": "push"
+   },
+   {
+    "name": "landing",
+    "at": "landed#1",
+    "prompt": "wide shot, a gold-foil lunar lander settling onto a grey plain in a spray of grey dust, rounded mountains behind, black sky",
+    "check": "Is a lander touching down on grey ground?",
+    "clip": true,
+    "motion": "dust sprays out under its legs, slow camera push in",
+    "hit": "landed#1"
+   },
+   {
+    "name": "commander",
+    "at": "Commander#1",
+    "who": "scott",
+    "prompt": "close-up, an astronaut gripping a control stick inside a cramped lander cabin, he is {scott}, small triangular window, cool grey light",
+    "check": "Is a man gripping a control stick?",
+    "clip": true,
+    "motion": "he leans toward the window and frowns, slow camera push in"
+   },
+   {
+    "name": "pilot",
+    "at": "James#1",
+    "who": "irwin",
+    "prompt": "medium shot, an astronaut pressing his face to a small triangular window, he is {irwin}, cramped lander cabin, pale grey light from outside",
+    "check": "Is a man looking out a small window?",
+    "clip": true,
+    "motion": "he blinks and leans closer to the glass, slow camera push in"
+   },
+   {
+    "name": "lander",
+    "at": "lander#1",
+    "prompt": "wide shot of a gold-foil lunar lander standing on four thin legs on a grey dusty plain, long black shadow, black sky",
+    "check": "Is there a lunar lander on grey ground?",
+    "move": "left"
+   },
+   {
+    "name": "bird",
+    "at": "Its#1",
+    "prompt": "close-up, a brown falcon turning its head sharply, hooked yellow beak, bright dark eyes, clear blue sky behind, bright sunlight",
+    "check": "Is there a falcon?",
+    "clip": true,
+    "motion": "the falcon turns its head and ruffles its feathers, slow camera push in"
+   },
+   {
+    "name": "cadet",
+    "at": "Air#1",
+    "prompt": "medium shot, a young cadet in a blue uniform holding a falcon on a thick leather glove, stone parade ground, mountains behind, morning sun",
+    "check": "Is a man holding a falcon on a glove?",
+    "clip": true,
+    "motion": "the falcon spreads its wings on the glove, slow camera push in"
+   },
+   {
+    "name": "feathers",
+    "at": "Falcon#2",
+    "prompt": "close-up of two brown striped falcon feathers lying on a white padded spacesuit glove, cramped spacecraft cabin, soft grey light",
+    "check": "Are there two feathers on a glove?",
+    "move": "push"
+   },
+   {
+    "name": "pilots",
+    "at": "the#4",
+    "prompt": "medium shot, three pilots in olive green flight suits walking past a silver jet on a sunny airfield, 1960s",
+    "check": "Are pilots walking by a jet?",
+    "clip": true,
+    "motion": "they walk slowly forward with helmets under their arms, slow camera pull back"
+   },
+   {
+    "name": "instruments",
+    "at": "This#1",
+    "prompt": "wide shot, gold-foil science instruments spread out on grey lunar dust with thin cables between them, black sky, harsh sunlight",
+    "check": "Are there instruments on grey ground?",
+    "move": "right",
+    "xfade": true
+   },
+   {
+    "name": "deploy",
+    "at": "focus#1",
+    "who": "irwin",
+    "prompt": "medium shot, an astronaut kneeling on grey lunar dust setting down a small gold-foil instrument, he is {irwin}, black sky, harsh sunlight",
+    "check": "Is an astronaut kneeling on grey ground?",
+    "clip": true,
+    "motion": "he lowers the instrument gently into the dust, slow camera push in"
+   },
+   {
+    "name": "driver",
+    "at": "Scott#2",
+    "who": "scott",
+    "prompt": "close-up, an astronaut gripping a small hand controller while seated in an open buggy, he is {scott}, grey Moon plain, harsh sunlight",
+    "check": "Is an astronaut gripping a controller?",
+    "clip": true,
+    "motion": "he pushes the controller forward, slow camera push in"
+   },
+   {
+    "name": "rover",
+    "at": "first#1",
+    "prompt": "wide shot, an open four-wheeled Moon buggy with a dish antenna driving across a grey plain, grey dust flying from its wheels, black sky",
+    "check": "Is a buggy driving on grey ground?",
+    "clip": true,
+    "motion": "grey dust sprays from the wheels as it rolls, slow camera pan right"
+   },
+   {
+    "name": "samples",
+    "at": "He#1",
+    "who": "irwin",
+    "prompt": "medium shot, an astronaut bending to scoop a grey rock with long metal tongs, he is {irwin}, rocky grey slope, low harsh sunlight",
+    "check": "Is an astronaut picking up a rock?",
+    "clip": true,
+    "motion": "he lifts the rock slowly with the tongs, slow camera push in"
+   },
+   {
+    "name": "rocks",
+    "at": "170#1",
+    "prompt": "close-up of a pile of grey and white Moon rocks in clear plastic bags on a metal tray, bright clean room light",
+    "check": "Are there rocks in bags?",
+    "move": "push"
+   },
+   {
+    "name": "capcom",
+    "at": "Astronaut#2",
+    "who": "allen",
+    "prompt": "medium shot, a smiling man in a headset leaning over a console full of buttons, he is {allen}, 1970s mission control room, rows of glowing screens",
+    "check": "Is a man wearing a headset?",
+    "clip": true,
+    "motion": "he taps the console and smiles, slow camera push in",
+    "xfade": true
+   },
+   {
+    "name": "idea",
+    "at": "idea#1",
+    "who": "allen",
+    "prompt": "close-up, a man tapping a pencil against his chin while thinking, he is {allen}, busy control room, warm screen glow",
+    "check": "Is a man holding a pencil to his chin?",
+    "clip": true,
+    "motion": "he taps the pencil and his eyes light up, slow camera push in"
+   },
+   {
+    "name": "family",
+    "at": "search#1",
+    "prompt": "medium shot, a family on a sofa leaning toward a wooden television set, 1970s living room, warm lamp light",
+    "check": "Is a family watching a television?",
+    "clip": true,
+    "motion": "they lean forward with wide eyes, slow camera push in"
+   },
+   {
+    "name": "golf",
+    "at": "Something#1",
+    "prompt": "close-up, a white gloved hand swinging a golf club at a white golf ball on grey lunar dust, black sky, harsh sunlight",
+    "check": "Is there a golf ball on grey ground?",
+    "clip": true,
+    "motion": "the club swings and the ball flies off, slow camera push in"
+   },
+   {
+    "name": "galileo",
+    "at": "It#2",
+    "who": "galileo",
+    "prompt": "medium shot, a scholar holding up a big iron ball and a small iron ball, he is {galileo}, stone study with tall windows, warm candlelight",
+    "check": "Is a man holding up two balls?",
+    "clip": true,
+    "motion": "he weighs the two balls in his hands, slow camera push in",
+    "xfade": true
+   },
+   {
+    "name": "fall",
+    "at": "Without#1",
+    "prompt": "close-up of a big iron ball and a small iron ball falling side by side against a plain dark stone wall, soft daylight",
+    "check": "Are two balls falling?",
+    "move": "down"
+   },
+   {
+    "name": "nod",
+    "at": "same#1",
+    "who": "galileo",
+    "prompt": "close-up, a bearded scholar nodding with a quiet smile, he is {galileo}, stone study, warm candlelight",
+    "check": "Is a bearded man nodding?",
+    "clip": true,
+    "motion": "he nods slowly, slow camera push in"
+   },
+   {
+    "name": "drop",
+    "at": "You#1",
+    "prompt": "medium shot, a girl dropping a coin and a green leaf from her raised hands in a sunny backyard, green lawn, afternoon sun",
+    "check": "Is a girl dropping a leaf?",
+    "clip": true,
+    "motion": "she opens her hands and lets go, slow camera push in"
+   },
+   {
+    "name": "coin",
+    "at": "coin#1",
+    "prompt": "close-up, a shiny coin falling fast toward a green lawn, a green leaf hanging in the air above it, sunny backyard, afternoon light",
+    "check": "Is a coin falling?",
+    "clip": true,
+    "motion": "the coin drops into the grass, slow camera tilt down"
+   },
+   {
+    "name": "drift",
+    "at": "The#7",
+    "prompt": "close-up, a green leaf drifting slowly down through sunny air above a green lawn, soft afternoon light",
+    "check": "Is a leaf floating in the air?",
+    "clip": true,
+    "motion": "the leaf rocks gently from side to side as it sinks, slow camera tilt down"
+   },
+   {
+    "name": "plain",
+    "at": "On#3",
+    "prompt": "wide shot of a gold-foil lunar lander beside an open Moon buggy on a grey plain below a huge rounded mountain, black sky",
+    "check": "Is there a lunar lander?",
+    "move": "pull",
+    "xfade": true
+   },
+   {
+    "name": "stand",
+    "at": "Scott#3",
+    "who": "scott",
+    "prompt": "medium shot, an astronaut standing beside the gold-foil leg of a lunar lander, he is {scott}, grey dusty plain, black sky, harsh sunlight",
+    "check": "Is an astronaut standing by a lander?",
+    "clip": true,
+    "motion": "he turns his head toward the camera, slow camera push in"
+   },
+   {
+    "name": "tvcam",
+    "at": "The#9",
+    "prompt": "close-up of a boxy white television camera on a pole mount pointing across grey lunar dust, black sky, harsh sunlight",
+    "check": "Is there a white camera?",
+    "move": "push"
+   },
+   {
+    "name": "hold",
+    "at": "Scott#4",
+    "who": "scott",
+    "prompt": "medium shot, an astronaut holding up a hammer in one hand and a feather in the other at shoulder height, he is {scott}, grey Moon plain, black sky",
+    "check": "Is an astronaut holding up a hammer and a feather?",
+    "clip": true,
+    "motion": "he lifts both hands a little higher, slow camera push in"
+   },
+   {
+    "name": "feather",
+    "at": "falcon#4",
+    "prompt": "extreme close-up of a brown striped falcon feather pinched between thick white glove fingers, black sky, harsh sunlight",
+    "check": "Is there a feather in a glove?",
+    "clip": true,
+    "motion": "the feather tip trembles slightly, slow camera push in"
+   },
+   {
+    "name": "release",
+    "at": "He#2",
+    "prompt": "close-up, a steel hammer and a brown feather falling side by side below two open white gloves, grey lunar dust below, black sky",
+    "check": "Are a hammer and a feather falling?",
+    "clip": true,
+    "motion": "both drop straight down together, slow camera tilt down",
+    "hit": "dropped#2"
+   },
+   {
+    "name": "airless",
+    "at": "The#11",
+    "prompt": "wide shot of a silent grey lunar plain with sharp black shadows under a pure black sky, blinding white sun low on the horizon",
+    "check": "Is there a grey plain under a black sky?",
+    "move": "right"
+   },
+   {
+    "name": "straight",
+    "at": "nothing#1",
+    "prompt": "close-up, a brown feather falling straight down like a stone beside a steel hammer, black sky, harsh sunlight",
+    "check": "Is a feather falling beside a hammer?",
+    "clip": true,
+    "motion": "the feather drops fast without fluttering, slow camera tilt down"
+   },
+   {
+    "name": "impact",
+    "at": "It#4",
+    "prompt": "extreme close-up, a steel hammer and a brown feather landing together in grey lunar dust, a small puff of dust, harsh sunlight",
+    "check": "Are a hammer and a feather landing in dust?",
+    "clip": true,
+    "motion": "grey dust puffs up around both, slow camera push in",
+    "hit": "hit#1"
+   },
+   {
+    "name": "lying",
+    "at": "same#3",
+    "prompt": "close-up of a brown feather lying beside a steel hammer in grey lunar dust, two gloved boot prints nearby, harsh low sunlight",
+    "check": "Is a feather lying next to a hammer?",
+    "move": "pull"
+   },
+   {
+    "name": "right",
+    "at": "validated#1",
+    "who": "galileo",
+    "prompt": "close-up, a bearded scholar smiling and raising his eyes upward, he is {galileo}, stone study, warm candlelight",
+    "check": "Is a bearded man smiling?",
+    "clip": true,
+    "motion": "his smile widens, slow camera push in"
+   },
+   {
+    "name": "closeup",
+    "at": "And#7",
+    "prompt": "extreme close-up of a brown striped feather resting on grey lunar dust, harsh sunlight, deep black shadows",
+    "check": "Is there a feather on grey dust?",
+    "move": "push",
+    "xfade": true
+   },
+   {
+    "name": "gyrfalcon",
+    "at": "female#1",
+    "prompt": "medium shot, a pale grey and white gyrfalcon spreading its wings on a snowy rock, cold blue sky, crisp daylight",
+    "check": "Is there a white falcon?",
+    "clip": true,
+    "motion": "it spreads its wings wide, slow camera push in"
+   },
+   {
+    "name": "mascot",
+    "at": "Air#6",
+    "prompt": "close-up, a cadet in a blue uniform holding a pale grey gyrfalcon on a leather glove, stone parade ground, mountains behind, morning sun",
+    "check": "Is a falcon on a glove?",
+    "clip": true,
+    "motion": "the falcon turns its head to the camera, slow camera pull back"
+   }
+  ]
+ }
+}
