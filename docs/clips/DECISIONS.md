@@ -53,6 +53,25 @@ A clipping engine inside the existing Creator Studio pipeline, isolated like Tec
    - each signal alone, then all together;
    - measure how many real hits are found in the top candidates, and inspect the new finds.
 
+## 6 Dec 2026 (Clipping Lab): the judge's pool = half signals, half gap fill
+
+- The judge's candidate pool keeps the first 50% of the signal picks (fused, then each family, then eyes) and fills the
+  rest one at a time at the middle of the largest gap left, same total size (`POOL_FILL` in `lab/clips/recall.py`).
+- Why: on 5 Dec an even grid of the same size reached more fan clips than the signal pool on gaming and party. Pool reach
+  (zero AI calls; watch = within 75 s): gaming 5/12 -> 10/12 (grid 8/12, chance 9.1), Japan 10/10 -> 10/10, party
+  10/12 -> 12/12. Close (within 30 s): gaming 1 -> 5/12, Japan 9 -> 8/10, party 7 -> 8/12. Runs 47640294405 /
+  47640297551 / 47640300978. f = 0.5 was fixed before looking; 0.3 did better on party and gaming close (10/12, 7/12).
+- Not yet shown: the judge's ranking with the new candidates (gap points have no saved answers). Prove it on the next
+  fresh judge run.
+
+- 11 Dec 2026 (Clipping Lab): the judge's pool is now an evenly spaced grid (`POOL_FILL = 0`); the signals only set
+  its size. Holdout for the 6 Dec gap fill on a fresh gaming stream (TimTheTatman, Twitch 2945350788, 6.6 h, 11 fan
+  clips all matched by sound; no AI eyes, no transcript, zero AI calls; run 48769625912): signals only 4/11, gap fill
+  50% 4/11 (close 1/11), even grid 9/11 (close 2/11), chance 5.7. Bar set before the run: grid beats the gap fill by 2+
+  -> use the plain grid. All four streams (watch): grid 39/45, gap fill 36/45. Costs: Japan timing within 30 s falls
+  (grid 5-7/10 vs 8/10), and this key is weak (51-448 views per clip, 7 of 11 in the first 72 min). Still unshown: how
+  the judge ranks grid candidates.
+
 ## Open items
 
 - Does Gemini's free daily allowance cover a whole stream? If not: Kaggle's open vision model, or fewer frames.
