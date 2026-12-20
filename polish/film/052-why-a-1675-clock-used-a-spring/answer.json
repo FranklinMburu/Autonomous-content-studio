@@ -1,0 +1,471 @@
+{
+ "script": {
+  "title": "Why a 1675 Clock Used a Spring",
+  "beats": [
+   {
+    "feel": "curiosity",
+    "lines": [
+     "A scientist coiled a tiny spiral spring inside a pocket watch."
+    ]
+   },
+   {
+    "feel": "pride",
+    "lines": [
+     "In 1657, Christiaan Huygens invented the pendulum clock.",
+     "It stayed the most accurate timekeeper for almost 300 years."
+    ]
+   },
+   {
+    "feel": "hope",
+    "lines": [
+     "But Huygens wanted a clock for ships.",
+     "With exact time, sailors could find their position at sea.",
+     "A navigator needed a clock that lost or gained less than about 10 seconds per day."
+    ]
+   },
+   {
+    "feel": "frustration",
+    "lines": [
+     "At sea, the pendulum clock failed.",
+     "The rocking motion of the ship disturbed the swinging pendulum.",
+     "In 1664, Captain Robert Holmes sent good news.",
+     "But Samuel Pepys doubted it."
+    ]
+   },
+   {
+    "feel": "recognition",
+    "lines": [
+     "You see, it's like a child on a swing.",
+     "Shake the frame, and the rhythm breaks."
+    ]
+   },
+   {
+    "feel": "wonder",
+    "lines": [
+     "So in 1675, Huygens turned to geometry.",
+     "He turned his swinging pendulum into a vibrating spring.",
+     "He designed a spiral balance spring and patented a pocket watch.",
+     "The spring controls how fast the balance wheel swings back and forth."
+    ]
+   },
+   {
+    "feel": "disappointment",
+    "lines": [
+     "But watches then used a very ineffective verge escapement.",
+     "It interfered with the spring's steady rhythm."
+    ]
+   },
+   {
+    "feel": "surprise",
+    "lines": [
+     "Robert Hooke made his own balance spring around the same time.",
+     "The fight over who came first lasted for centuries.",
+     "In 2006, Hooke's lost notes turned up in a cupboard in Hampshire.",
+     "They may have tipped the evidence in Hooke's favour."
+    ]
+   }
+  ],
+  "key_words": [
+   "Huygens",
+   "pendulum",
+   "ships",
+   "sea",
+   "rocking",
+   "swing",
+   "1675",
+   "spiral",
+   "balance",
+   "verge",
+   "Hooke",
+   "cupboard"
+  ],
+  "claims": [
+   {
+    "claim": "Huygens invented the pendulum clock in 1657, the most accurate timekeeper for almost 300 years.",
+    "url": "https://en.wikipedia.org/wiki/Christiaan_Huygens"
+   },
+   {
+    "claim": "Part of the incentive for the pendulum clock was an accurate marine chronometer to find longitude during sea voyages, but the rocking motion of the ship disturbed the motion of the pendulum.",
+    "url": "https://en.wikipedia.org/wiki/Christiaan_Huygens"
+   },
+   {
+    "claim": "A ship's position at sea could be found if a navigator had a clock that lost or gained less than about 10 seconds per day.",
+    "url": "https://en.wikipedia.org/wiki/Clock"
+   },
+   {
+    "claim": "The best news from the trials came from Royal Navy captain Robert Holmes in 1664; Samuel Pepys expressed his doubts at the time.",
+    "url": "https://en.wikipedia.org/wiki/Christiaan_Huygens"
+   },
+   {
+    "claim": "In 1675 Huygens transformed a cycloidal pendulum into a vibrating spring through geometry, designed a spiral balance spring and patented a pocket watch.",
+    "url": "https://en.wikipedia.org/wiki/Christiaan_Huygens"
+   },
+   {
+    "claim": "The spiral balance spring controls the oscillating speed of the balance wheel.",
+    "url": "https://en.wikipedia.org/wiki/Clock"
+   },
+   {
+    "claim": "Watches of Huygens's time used the very ineffective verge escapement, which interfered with the isochronal properties of any balance spring.",
+    "url": "https://en.wikipedia.org/wiki/Christiaan_Huygens"
+   },
+   {
+    "claim": "Huygens's design came around the same time as, though independently of, Robert Hooke's; the priority controversy persisted for centuries.",
+    "url": "https://en.wikipedia.org/wiki/Christiaan_Huygens"
+   },
+   {
+    "claim": "In February 2006 a long-lost copy of Hooke's handwritten notes was discovered in a cupboard in Hampshire, presumably tipping the evidence in Hooke's favour.",
+    "url": "https://en.wikipedia.org/wiki/Christiaan_Huygens"
+   }
+  ]
+ },
+ "film": {
+  "era": "1670s",
+  "cast": {
+   "huygens": "a 46 year old Dutch scientist, slim, a long oval face with a large nose and heavy-lidded dark eyes, a long curly dark brown periwig past his shoulders, a thin dark moustache, wearing a sage green velvet coat with a white lace cravat, 1670s",
+   "navigator": "a 30 year old ship navigator, wiry, a sunburnt narrow face, short black hair, a black stubble beard, wearing a faded sky blue linen shirt and a brown leather waistcoat, 1660s",
+   "holmes": "a 42 year old English naval captain, stocky, a ruddy square face with a scar on his chin, a short fair periwig, clean shaven, wearing a scarlet coat with gold braid and a wide black hat with a white feather, 1660s",
+   "pepys": "a 31 year old English navy official, plump, a round pink face with full lips and dark eyes, a long dark brown curled wig, wearing a burnt orange silk coat with a plain white neckcloth, 1660s",
+   "hooke": "a 40 year old English scientist, thin and slightly stooped, a pale gaunt face with grey eyes, his own long lank brown hair, clean shaven, wearing a plain charcoal grey wool coat with a loose white neckcloth, 1670s"
+  },
+  "key_words": [
+   "Huygens#1",
+   "pendulum#1",
+   "ships#1",
+   "sea#2",
+   "rocking#1",
+   "disturbed#1",
+   "swing#1",
+   "1675#1",
+   "spiral#2",
+   "balance#2",
+   "verge#1",
+   "Hooke#1",
+   "cupboard#1"
+  ],
+  "music": "curious",
+  "shots": [
+   {
+    "name": "hook",
+    "at": 0,
+    "prompt": "close-up, a man coiling a tiny spiral spring into an open pocket watch with tweezers, he is {huygens}, 1670s study, warm candle light",
+    "check": "Is a man holding an open pocket watch?",
+    "clip": true,
+    "motion": "his fingers press the spring into place, slow camera push in",
+    "who": "huygens"
+   },
+   {
+    "name": "spring",
+    "at": "spiral#1",
+    "prompt": "extreme close-up of a thin coiled metal spiral spring resting on a fingertip, dark wooden desk, candle light",
+    "check": "Is there a coiled spiral spring?",
+    "move": "push"
+   },
+   {
+    "name": "watch",
+    "at": "pocket#1",
+    "prompt": "close-up of an open gold pocket watch lying in an open palm, 1670s, warm candle light",
+    "check": "Is there an open gold pocket watch?",
+    "clip": true,
+    "motion": "the hand tilts the watch slightly toward the light, slow camera push in"
+   },
+   {
+    "name": "study",
+    "at": "In#1",
+    "prompt": "wide shot of a 1650s Dutch study with tall leaded windows over a canal, a wooden workbench full of brass gears, soft daylight",
+    "check": "Is this a study with tall windows?",
+    "move": "right",
+    "xfade": true
+   },
+   {
+    "name": "invent",
+    "at": "invented#1",
+    "prompt": "medium shot, a man hanging a brass pendulum inside a tall wooden wall clock, he is {huygens}, 1650s Dutch study, soft daylight",
+    "check": "Is a man hanging a pendulum in a wooden clock?",
+    "clip": true,
+    "motion": "he lets the pendulum go and it starts to swing, slow camera pull back",
+    "who": "huygens"
+   },
+   {
+    "name": "pendulum",
+    "at": "stayed#1",
+    "prompt": "close-up of a brass pendulum swinging inside a polished wooden clock case, warm lamp light",
+    "check": "Is there a brass pendulum?",
+    "clip": true,
+    "motion": "the pendulum swings smoothly left and right, slow camera push in"
+   },
+   {
+    "name": "shop",
+    "at": "almost#1",
+    "prompt": "wide shot of a row of tall wooden pendulum clocks standing along the wall of an old clockmaker's shop, golden light",
+    "check": "Is there a row of tall wooden clocks?",
+    "move": "left"
+   },
+   {
+    "name": "window",
+    "at": "But#1",
+    "prompt": "medium shot, a man at a tall window gazing out at sailing ships in a harbour, he is {huygens}, 1660s Dutch house, grey morning light",
+    "check": "Is a man looking out of a window?",
+    "clip": true,
+    "motion": "he leans closer to the glass, slow camera push in",
+    "who": "huygens",
+    "xfade": true
+   },
+   {
+    "name": "harbour",
+    "at": "ships#1",
+    "prompt": "wide shot of a busy 1660s Dutch harbour full of tall wooden sailing ships with furled sails, grey sky",
+    "check": "Are there tall sailing ships in a harbour?",
+    "move": "push"
+   },
+   {
+    "name": "quadrant",
+    "at": "sailors#1",
+    "prompt": "medium shot, a sailor raising a brass quadrant to his eye on the deck of a wooden ship, he is {navigator}, open sea, bright sun",
+    "check": "Is a man holding a brass instrument to his eye?",
+    "clip": true,
+    "motion": "he tilts the quadrant slowly, slow camera push in",
+    "who": "navigator"
+   },
+   {
+    "name": "chart",
+    "at": "navigator#1",
+    "prompt": "close-up, a man pressing brass dividers onto a large sea chart on a ship's table, he is {navigator}, cramped wooden cabin, lantern light",
+    "check": "Is a man using dividers on a chart?",
+    "clip": true,
+    "motion": "he walks the dividers across the chart, slow camera push in",
+    "who": "navigator"
+   },
+   {
+    "name": "hourglass",
+    "at": "lost#1",
+    "prompt": "close-up of sand running through an hourglass on a ship's wooden table, lantern light",
+    "check": "Is there an hourglass?",
+    "move": "push"
+   },
+   {
+    "name": "count",
+    "at": "10#1",
+    "prompt": "close-up, a sailor frowning and counting on his fingers, he is {navigator}, ship cabin, lantern light",
+    "check": "Is a man counting on his fingers?",
+    "clip": true,
+    "motion": "he taps one finger after another, slow camera push in",
+    "who": "navigator"
+   },
+   {
+    "name": "waves",
+    "at": "At#2",
+    "prompt": "wide shot of a wooden sailing ship rolling on big grey waves under a stormy sky, 1660s",
+    "check": "Is a sailing ship on big waves?",
+    "clip": true,
+    "motion": "the ship rocks gently on the swell, slow camera pull back",
+    "xfade": true
+   },
+   {
+    "name": "cabinclock",
+    "at": "pendulum#2",
+    "prompt": "medium shot of a wooden pendulum clock fixed to the wall of a tilted ship's cabin, its pendulum swinging crooked, lantern light",
+    "check": "Is there a pendulum clock on a cabin wall?",
+    "clip": true,
+    "motion": "the pendulum lurches sideways, slow camera push in"
+   },
+   {
+    "name": "lantern",
+    "at": "rocking#1",
+    "prompt": "close-up of an iron lantern swinging hard from a beam in a ship's cabin, dark shadows",
+    "check": "Is a lantern hanging from a beam?",
+    "clip": true,
+    "motion": "the lantern swings back and forth, slow camera push in"
+   },
+   {
+    "name": "bob",
+    "at": "disturbed#1",
+    "prompt": "extreme close-up of a brass pendulum bob knocking against the side of a wooden clock case, lantern light",
+    "check": "Is there a brass pendulum bob?",
+    "clip": true,
+    "motion": "the bob jerks and hits the case, slow camera push in",
+    "hit": "disturbed#1"
+   },
+   {
+    "name": "warship",
+    "at": "1664#1",
+    "prompt": "wide shot of a large 1660s English warship with many cannons and billowing white sails on a blue sea",
+    "check": "Is there a large warship with white sails?",
+    "move": "left"
+   },
+   {
+    "name": "holmes",
+    "at": "Holmes#1",
+    "prompt": "medium shot, a captain holding up a folded letter and smiling on the deck of a warship, he is {holmes}, bright sea light",
+    "check": "Is a man holding up a letter?",
+    "clip": true,
+    "motion": "he raises the letter higher, slow camera push in",
+    "who": "holmes"
+   },
+   {
+    "name": "pepys",
+    "at": "But#2",
+    "prompt": "medium shot, a man shaking his head while reading a letter at a wooden desk, he is {pepys}, 1660s London office, window light",
+    "check": "Is a man reading a letter at a desk?",
+    "clip": true,
+    "motion": "he shakes his head slowly, slow camera push in",
+    "who": "pepys",
+    "hit": "doubted#1"
+   },
+   {
+    "name": "child",
+    "at": "You#1",
+    "prompt": "medium shot, a little girl swinging on a rope swing under an oak tree, bright summer day",
+    "check": "Is a girl on a rope swing?",
+    "clip": true,
+    "motion": "she swings gently forward and back, slow camera pull back",
+    "xfade": true
+   },
+   {
+    "name": "shake",
+    "at": "swing#1",
+    "prompt": "close-up, two adult hands shaking the wooden frame of a rope swing, grassy garden, bright summer day",
+    "check": "Are hands shaking a wooden swing frame?",
+    "clip": true,
+    "motion": "the hands jolt the frame, slow camera push in"
+   },
+   {
+    "name": "geometry",
+    "at": "So#1",
+    "prompt": "close-up, a man drawing curved lines with a brass compass on paper, he is {huygens}, 1670s study, candle light",
+    "check": "Is a man drawing with a compass?",
+    "clip": true,
+    "motion": "the compass sweeps a slow curve, slow camera push in",
+    "who": "huygens",
+    "xfade": true
+   },
+   {
+    "name": "still",
+    "at": "He#1",
+    "prompt": "close-up of a small brass pendulum lying beside a coiled metal spring on a dark wooden desk, candle light",
+    "check": "Is there a coiled spring beside a pendulum?",
+    "move": "push"
+   },
+   {
+    "name": "vibrate",
+    "at": "vibrating#1",
+    "prompt": "extreme close-up of a spiral spring quivering on a small brass wheel, dark background, candle light",
+    "check": "Is there a spiral spring on a wheel?",
+    "clip": true,
+    "motion": "the spring quivers in and out, slow camera push in"
+   },
+   {
+    "name": "fit",
+    "at": "spiral#2",
+    "prompt": "close-up, two hands fitting a spiral spring into an open watch with tweezers, velvet cloth, candle light",
+    "check": "Are hands fitting a spring into a watch?",
+    "clip": true,
+    "motion": "the tweezers settle the spring, slow camera push in"
+   },
+   {
+    "name": "seal",
+    "at": "patented#1",
+    "prompt": "medium shot, a man pressing a red wax seal onto a folded document, he is {huygens}, 1670s Paris office, window light",
+    "check": "Is a man pressing a wax seal?",
+    "clip": true,
+    "motion": "he presses the seal down firmly, slow camera push in",
+    "who": "huygens"
+   },
+   {
+    "name": "movement",
+    "at": "The#9",
+    "prompt": "close-up of the open brass works of a pocket watch lying on dark blue velvet, warm light",
+    "check": "Are there brass watch works?",
+    "move": "push"
+   },
+   {
+    "name": "wheel",
+    "at": "balance#2",
+    "prompt": "extreme close-up of a small brass balance wheel swinging back and forth under a spiral spring, warm light",
+    "check": "Is there a small brass wheel with a spring?",
+    "clip": true,
+    "motion": "the wheel swings back and forth, slow camera push in"
+   },
+   {
+    "name": "maker",
+    "at": "But#3",
+    "prompt": "medium shot, an old watchmaker squinting at a pocket watch through a magnifying lens, cluttered 1670s workshop, window light",
+    "check": "Is a man looking at a watch through a lens?",
+    "clip": true,
+    "motion": "he turns the watch slowly, slow camera push in",
+    "hit": "ineffective#1"
+   },
+   {
+    "name": "crown",
+    "at": "verge#1",
+    "prompt": "extreme close-up of a toothed brass crown wheel jerking inside an old watch, warm light",
+    "check": "Is there a toothed brass wheel?",
+    "clip": true,
+    "motion": "the toothed wheel jerks forward, slow camera push in"
+   },
+   {
+    "name": "listen",
+    "at": "interfered#1",
+    "prompt": "close-up, a man frowning and holding a pocket watch to his ear, he is {huygens}, 1670s study, candle light",
+    "check": "Is a man holding a watch to his ear?",
+    "clip": true,
+    "motion": "he frowns and tilts his head, slow camera push in",
+    "who": "huygens"
+   },
+   {
+    "name": "hooke",
+    "at": "Robert#2",
+    "prompt": "medium shot, a man bending a thin metal spring with pliers at a cluttered workbench, he is {hooke}, 1670s London workshop, grey window light",
+    "check": "Is a man bending a spring with pliers?",
+    "clip": true,
+    "motion": "he bends the spring slowly, slow camera push in",
+    "who": "hooke",
+    "xfade": true
+   },
+   {
+    "name": "hookespring",
+    "at": "balance#3",
+    "prompt": "close-up of a small coiled spring lying on a cluttered wooden workbench among brass tools, grey window light",
+    "check": "Is there a coiled spring on a workbench?",
+    "move": "push"
+   },
+   {
+    "name": "argue",
+    "at": "fight#1",
+    "prompt": "medium shot, two old men in long wigs arguing across a wooden table covered in papers, candle-lit hall",
+    "check": "Are two men arguing at a table?",
+    "clip": true,
+    "motion": "one man jabs a finger at the papers, slow camera push in"
+   },
+   {
+    "name": "cupboard",
+    "at": "In#4",
+    "prompt": "close-up, two hands opening a dusty wooden cupboard door in an old house, soft daylight",
+    "check": "Are hands opening a cupboard door?",
+    "clip": true,
+    "motion": "the door swings slowly open, slow camera push in"
+   },
+   {
+    "name": "papers",
+    "at": "notes#1",
+    "prompt": "close-up of a thick bundle of yellowed old papers tied with string inside a dusty cupboard, soft daylight",
+    "check": "Is there a bundle of old papers?",
+    "move": "push"
+   },
+   {
+    "name": "house",
+    "at": "Hampshire#1",
+    "prompt": "wide shot of an old red brick English country house among green hills, soft daylight",
+    "check": "Is there an old brick house?",
+    "move": "pull"
+   },
+   {
+    "name": "end",
+    "at": "evidence#1",
+    "prompt": "close-up of an old pocket watch lying open on a pile of yellowed papers, soft daylight",
+    "check": "Is there an open pocket watch on papers?",
+    "move": "pull",
+    "hit": "Hooke's#2"
+   }
+  ]
+ }
+}

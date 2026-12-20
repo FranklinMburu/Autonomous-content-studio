@@ -1,0 +1,465 @@
+{
+ "script": {
+  "title": "Why Brunel Pumped Air to Move Trains",
+  "beats": [
+   {
+    "feel": "curiosity",
+    "lines": [
+     "Brunel hitched a train with no engine to a long pipe."
+    ]
+   },
+   {
+    "feel": "tension",
+    "lines": [
+     "In the 1840s, engineers were desperate to find alternatives to steam engines."
+    ]
+   },
+   {
+    "feel": "intrigue",
+    "lines": [
+     "In September 1844, Brunel and Gooch visited an atmospheric railway in Dún Laoghaire.",
+     "Each train had no engine and was connected to a pipe.",
+     "Huge pumps at each end of the line pushed air through the pipe."
+    ]
+   },
+   {
+    "feel": "recognition",
+    "lines": [
+     "You see, it's like blowing a pea through a straw."
+    ]
+   },
+   {
+    "feel": "hope",
+    "lines": [
+     "Brunel saw his chance on the South Devon Railway.",
+     "Air could take trains up steeper hills, on a more direct route.",
+     "He dreamed of a green railway.",
+     "Passengers would not be bombarded with steam and ash."
+    ]
+   },
+   {
+    "feel": "doubt",
+    "lines": [
+     "George and Robert Stephenson thought it too impractical.",
+     "So did Gooch."
+    ]
+   },
+   {
+    "feel": "pride",
+    "lines": [
+     "The piping was so expensive that Brunel cut it to a single track.",
+     "It opened to Teignmouth on 13 September 1847.",
+     "Pumping stations with square chimneys stood every 2 miles.",
+     "By January 1848, trains ran at about 68 miles per hour."
+    ]
+   },
+   {
+    "feel": "dread",
+    "lines": [
+     "But the valve joining train to pipe leaked constantly.",
+     "In winter, the pipe froze solid.",
+     "Rats ate it."
+    ]
+   },
+   {
+    "feel": "surprise",
+    "lines": [
+     "The last straw was the valve itself.",
+     "Tannin reacted with iron oxide, and it tore from its rivets.",
+     "Replacing it would cost £25,000."
+    ]
+   }
+  ],
+  "key_words": [
+   "engine",
+   "pipe",
+   "atmospheric",
+   "pumps",
+   "straw",
+   "green",
+   "Stephenson",
+   "Teignmouth",
+   "chimneys",
+   "68",
+   "valve",
+   "rats",
+   "tannin",
+   "£25,000"
+  ],
+  "claims": [
+   {
+    "claim": "In September 1844, Brunel travelled with Gooch to Dún Laoghaire to visit their so-called atmospheric railway, where each train had no engine and was connected to a pipe; air was pushed through the pipe by huge pumps at each end of the line.",
+    "url": "https://en.wikipedia.org/wiki/Isambard_Kingdom_Brunel"
+   },
+   {
+    "claim": "Brunel could use the atmospheric system on the South Devon Railway because it allowed a more direct route with steeper inclines, and he envisaged a green railway in which passengers would not be bombarded with steam and ash.",
+    "url": "https://en.wikipedia.org/wiki/Isambard_Kingdom_Brunel"
+   },
+   {
+    "claim": "George and Robert Stephenson thought it too impractical, as did Gooch.",
+    "url": "https://en.wikipedia.org/wiki/Isambard_Kingdom_Brunel"
+   },
+   {
+    "claim": "The piping was so expensive that Brunel reduced the line to a single track; it opened to Teignmouth on 13 September 1847, with pumping stations at 2-mile intervals with square chimneys.",
+    "url": "https://en.wikipedia.org/wiki/Isambard_Kingdom_Brunel"
+   },
+   {
+    "claim": "By 10 January 1848 trains could run at approximately 68 miles per hour.",
+    "url": "https://en.wikipedia.org/wiki/Isambard_Kingdom_Brunel"
+   },
+   {
+    "claim": "The valve leaked constantly, the pipe froze solid in winter and was eaten by rats, and the valve tore from its rivets due to the reaction of tannin with iron oxide, with an estimated replacement cost of £25,000.",
+    "url": "https://en.wikipedia.org/wiki/Isambard_Kingdom_Brunel"
+   }
+  ]
+ },
+ "film": {
+  "era": "1840s",
+  "cast": {
+   "brunel": "a 41 year old English engineer, short and slight, a pale clean-shaven face with bright dark eyes, thick dark brown hair with long bushy sideburns, a tall black stovepipe hat, a black frock coat over a plum red waistcoat, 1840s",
+   "gooch": "a 28 year old English railway engineer, tall and broad, a ruddy round face, wavy copper red hair and a short copper red beard, a light grey tweed coat with a dark green cravat, 1840s",
+   "stephenson": "a 41 year old English engineer, heavyset, a broad square face with a strong jaw, receding grey-streaked brown hair, clean shaven, a dark olive green frock coat over a cream waistcoat, 1840s",
+   "driver": "a 50 year old railway driver, stocky, a weathered face with a bushy white beard, a flat blue cloth cap and a sooty brown canvas jacket, 1840s"
+  },
+  "key_words": [
+   "pipe",
+   "pumps",
+   "straw",
+   "Stephenson",
+   "chimneys",
+   "68",
+   "valve",
+   "rats"
+  ],
+  "music": "curious",
+  "shots": [
+   {
+    "name": "hook",
+    "at": 0,
+    "prompt": "medium shot, an engineer kneeling and resting his hand on a long iron pipe laid between railway rails, he is {brunel}, an old wooden carriage behind him, green countryside, grey morning light",
+    "check": "Is a man kneeling beside a pipe on railway tracks?",
+    "clip": true,
+    "motion": "he presses his palm on the pipe and looks along it, slow camera push in",
+    "who": "brunel"
+   },
+   {
+    "name": "noengine",
+    "at": "engine#1",
+    "prompt": "close-up of an old wooden railway carriage standing alone on rails with nothing in front of it, green fields, grey morning light",
+    "check": "Is there a wooden railway carriage on rails?",
+    "move": "push"
+   },
+   {
+    "name": "steam",
+    "at": "1840s#1",
+    "prompt": "wide shot of an old steam locomotive puffing thick black smoke beside a crowded brick station platform, 1840s, hazy daylight",
+    "check": "Is a steam locomotive puffing smoke?",
+    "clip": true,
+    "motion": "black smoke billows from its chimney, slow camera pan right",
+    "xfade": true
+   },
+   {
+    "name": "plans",
+    "at": "alternatives#1",
+    "prompt": "close-up, three engineers in frock coats leaning over large drawings of machines on a wooden table, one pointing, lamp light, 1840s office",
+    "check": "Are men leaning over drawings on a table?",
+    "clip": true,
+    "motion": "one man taps the drawing with his finger, slow camera push in"
+   },
+   {
+    "name": "harbour",
+    "at": "september#1",
+    "prompt": "wide shot of a small seaside harbour town with grey stone piers and sailing boats on a calm grey sea, 1840s Ireland, soft morning light",
+    "check": "Is there a harbour town by the sea?",
+    "move": "right",
+    "xfade": true
+   },
+   {
+    "name": "gooch",
+    "at": "gooch#1",
+    "prompt": "medium shot, a tall young engineer tipping his hat on a windy seaside railway platform, he is {gooch}, grey sky",
+    "check": "Is a man tipping his hat?",
+    "clip": true,
+    "motion": "he lifts his hat and smiles, slow camera push in",
+    "who": "gooch"
+   },
+   {
+    "name": "line",
+    "at": "atmospheric#1",
+    "prompt": "wide shot of a long pipe running between railway rails far into the distance along the coast, a small wooden carriage on the rails, overcast light",
+    "check": "Is a pipe running between railway rails?",
+    "move": "push"
+   },
+   {
+    "name": "driver",
+    "at": "each#1",
+    "prompt": "medium shot, a railway driver turning a brake wheel on the front of a wooden carriage with no engine, he is {driver}, seaside railway, grey light",
+    "check": "Is a man turning a brake wheel?",
+    "clip": true,
+    "motion": "he turns the brake wheel slowly, slow camera push in",
+    "who": "driver"
+   },
+   {
+    "name": "pipe",
+    "at": "connected#1",
+    "prompt": "close-up of a thick iron pipe with a long slot along its top lying between wooden railway sleepers, grey light",
+    "check": "Is there a thick iron pipe between railway sleepers?",
+    "move": "left"
+   },
+   {
+    "name": "pump",
+    "at": "huge#1",
+    "prompt": "close-up of a huge iron steam pump with a big turning flywheel inside a brick engine house, glowing furnace light",
+    "check": "Is there a big iron flywheel?",
+    "clip": true,
+    "motion": "the flywheel turns and pistons move, slow camera push in"
+   },
+   {
+    "name": "glide",
+    "at": "pushed#1",
+    "prompt": "medium shot, an old wooden railway carriage gliding along rails with no engine and no smoke, green fields, bright morning light",
+    "check": "Is a wooden railway carriage on rails?",
+    "clip": true,
+    "motion": "the carriage rolls slowly forward, slow camera pan left"
+   },
+   {
+    "name": "straw",
+    "at": "you#1",
+    "prompt": "close-up, a small boy in a brown wool cap blowing hard through a long reed straw, cheeks puffed, sunny cottage garden, 1840s",
+    "check": "Is a boy blowing through a straw?",
+    "clip": true,
+    "motion": "he puffs his cheeks and blows, slow camera push in",
+    "xfade": true
+   },
+   {
+    "name": "pea",
+    "at": "pea#1",
+    "prompt": "extreme close-up of a small green pea flying out of the end of a reed straw, sunny garden, soft focus background",
+    "check": "Is there a green pea?",
+    "move": "push"
+   },
+   {
+    "name": "map",
+    "at": "brunel#3",
+    "prompt": "close-up, an engineer pointing at a large map spread on a wooden table, he is {brunel}, candle light, 1840s office",
+    "check": "Is a man pointing at a map?",
+    "clip": true,
+    "motion": "he slides his finger along the map, slow camera push in",
+    "who": "brunel",
+    "xfade": true
+   },
+   {
+    "name": "devon",
+    "at": "south#1",
+    "prompt": "wide shot of red sandstone cliffs above a sandy Devon beach and a calm blue sea, bright clouds",
+    "check": "Are there red cliffs above a beach?",
+    "move": "right"
+   },
+   {
+    "name": "hill",
+    "at": "air#2",
+    "prompt": "low angle of a steep railway track climbing a green hillside above the sea, Devon coast, bright clouds",
+    "check": "Is a railway track climbing a steep hill?",
+    "move": "up"
+   },
+   {
+    "name": "climb",
+    "at": "hills#1",
+    "prompt": "medium shot, a wooden railway carriage with no engine climbing a steep track up a green hill, bright clouds",
+    "check": "Is a wooden railway carriage on a steep track?",
+    "clip": true,
+    "motion": "the carriage creeps slowly uphill, slow camera pan up"
+   },
+   {
+    "name": "route",
+    "at": "direct#1",
+    "prompt": "high angle of a straight railway line cutting directly through rolling green hills, bright sunshine",
+    "check": "Is a straight railway line cutting through hills?",
+    "move": "pull"
+   },
+   {
+    "name": "window",
+    "at": "dreamed#1",
+    "prompt": "close-up, an engineer smiling and gazing out of a window at green hills, he is {brunel}, warm afternoon light",
+    "check": "Is a man smiling at a window?",
+    "clip": true,
+    "motion": "he smiles slowly, slow camera push in",
+    "who": "brunel"
+   },
+   {
+    "name": "ash",
+    "at": "passengers#1",
+    "prompt": "medium shot, passengers in bonnets and top hats coughing as black smoke and ash blow over an open railway carriage, 1840s, hazy light",
+    "check": "Are passengers coughing in smoke?",
+    "clip": true,
+    "motion": "they wave the smoke from their faces, slow camera pan right"
+   },
+   {
+    "name": "soot",
+    "at": "steam#2",
+    "prompt": "close-up, a woman in a bonnet brushing black ash off her sleeve in an open railway carriage, hazy light",
+    "check": "Is a woman brushing ash off her sleeve?",
+    "clip": true,
+    "motion": "she brushes her sleeve, slow camera push in"
+   },
+   {
+    "name": "stephenson",
+    "at": "george#1",
+    "prompt": "medium shot, a heavyset engineer shaking his head with his arms folded, he is {stephenson}, wood-panelled meeting room, grey window light",
+    "check": "Is a man shaking his head with arms folded?",
+    "clip": true,
+    "motion": "he shakes his head slowly, slow camera push in",
+    "who": "stephenson"
+   },
+   {
+    "name": "dismiss",
+    "at": "impractical#1",
+    "prompt": "close-up, a heavyset engineer waving his hand dismissively, he is {stephenson}, wood-panelled meeting room, grey window light",
+    "check": "Is a man waving his hand?",
+    "clip": true,
+    "motion": "he waves his hand away, slow camera push in",
+    "who": "stephenson",
+    "hit": "impractical#1"
+   },
+   {
+    "name": "goochno",
+    "at": "gooch#2",
+    "prompt": "close-up, a red-bearded young engineer frowning and shaking his head, he is {gooch}, wood-panelled room, grey window light",
+    "check": "Is a man frowning?",
+    "clip": true,
+    "motion": "he frowns and shakes his head, slow camera push in",
+    "who": "gooch"
+   },
+   {
+    "name": "pipes",
+    "at": "piping#1",
+    "prompt": "wide shot of long rows of heavy iron pipes stacked beside a railway cutting, workmen in caps nearby, grey daylight",
+    "check": "Are there stacked iron pipes?",
+    "move": "left",
+    "xfade": true
+   },
+   {
+    "name": "cut",
+    "at": "cut#1",
+    "prompt": "close-up, a frowning engineer drawing a line across a big map with a pencil, he is {brunel}, lamp light, 1840s office",
+    "check": "Is a man drawing on a map with a pencil?",
+    "clip": true,
+    "motion": "he draws the pencil across the map, slow camera push in",
+    "who": "brunel"
+   },
+   {
+    "name": "single",
+    "at": "single#1",
+    "prompt": "high angle of one lonely railway track curving along a red cliff above the sea, bright sunshine",
+    "check": "Is there a railway track along a cliff?",
+    "move": "pull"
+   },
+   {
+    "name": "crowd",
+    "at": "opened#1",
+    "prompt": "wide shot of a cheering crowd in 1840s clothes waving hats beside a railway in a seaside town, bright sunshine",
+    "check": "Is a crowd waving hats?",
+    "clip": true,
+    "motion": "people wave their hats in the air, slow camera pan right"
+   },
+   {
+    "name": "station",
+    "at": "pumping#1",
+    "prompt": "wide shot of a stone engine house with a tall square chimney beside a seaside railway, smoke rising, blue sky",
+    "check": "Is there a stone building with a square chimney?",
+    "clip": true,
+    "motion": "smoke drifts from the chimney, slow camera push in"
+   },
+   {
+    "name": "coast",
+    "at": "every#1",
+    "prompt": "high angle of a long railway along the coast with distant stone engine houses and square chimneys, sunny day",
+    "check": "Is there a railway along the coast?",
+    "move": "pull"
+   },
+   {
+    "name": "speed",
+    "at": "january#1",
+    "prompt": "medium shot, a wooden railway carriage racing along a seaside track with no engine, sea spray, bright cold light",
+    "check": "Is a wooden railway carriage on a track by the sea?",
+    "clip": true,
+    "motion": "the carriage speeds forward, slow camera pan left"
+   },
+   {
+    "name": "wind",
+    "at": "68#1",
+    "prompt": "close-up, a laughing woman holding her bonnet on in a strong wind, riding an open railway carriage, bright cold light",
+    "check": "Is a woman holding her bonnet?",
+    "clip": true,
+    "motion": "her bonnet ribbons flutter in the wind, slow camera push in",
+    "hit": "68#1"
+   },
+   {
+    "name": "valve",
+    "at": "valve#1",
+    "prompt": "extreme close-up of a cracked leather flap along the top of an iron pipe, wet and leaking, grey light",
+    "check": "Is there a cracked leather flap on a pipe?",
+    "move": "push",
+    "xfade": true
+   },
+   {
+    "name": "brake",
+    "at": "leaked#1",
+    "prompt": "close-up, a railway driver frowning and pulling hard on a brake lever, he is {driver}, grey rainy light",
+    "check": "Is a man pulling a lever?",
+    "clip": true,
+    "motion": "he pulls the lever with both hands, slow camera push in",
+    "who": "driver"
+   },
+   {
+    "name": "frost",
+    "at": "winter#1",
+    "prompt": "close-up of an iron pipe between railway rails covered in thick white frost and icicles, snow on the ground, cold blue light",
+    "check": "Is a pipe covered in frost?",
+    "move": "push"
+   },
+   {
+    "name": "rats",
+    "at": "rats#1",
+    "prompt": "close-up, brown rats gnawing a leather strip along an iron pipe at night, moonlight",
+    "check": "Are rats chewing on a pipe?",
+    "clip": true,
+    "motion": "the rats gnaw and twitch their noses, slow camera push in",
+    "hit": "rats#1"
+   },
+   {
+    "name": "lift",
+    "at": "last#1",
+    "prompt": "close-up, an engineer kneeling and lifting a torn leather flap from a rusty pipe, frowning, he is {brunel}, grey morning light",
+    "check": "Is a man lifting a torn flap from a pipe?",
+    "clip": true,
+    "motion": "he lifts the flap and stares at it, slow camera push in",
+    "who": "brunel"
+   },
+   {
+    "name": "rust",
+    "at": "tannin#1",
+    "prompt": "extreme close-up of orange rust spreading over iron rivets beside a dark leather strip, grey light",
+    "check": "Is there orange rust on iron rivets?",
+    "move": "push"
+   },
+   {
+    "name": "tear",
+    "at": "tore#1",
+    "prompt": "close-up of a long leather strip torn loose from its rivets, flapping on an iron pipe in the wind, grey light",
+    "check": "Is a leather strip torn loose?",
+    "clip": true,
+    "motion": "the loose strip flaps in the wind, slow camera pull back"
+   },
+   {
+    "name": "coins",
+    "at": "replacing#1",
+    "prompt": "medium shot, an engineer counting a small pile of gold coins at a desk with a grim face, he is {brunel}, lamp light, 1840s office",
+    "check": "Is a man counting coins?",
+    "clip": true,
+    "motion": "he slides a coin across the desk, slow camera push in",
+    "who": "brunel"
+   }
+  ]
+ }
+}
