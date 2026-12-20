@@ -149,7 +149,8 @@ def chat_check(key_path, chat_path, size, seeds=20):
             "fixed": [strict(fixed, 10), strict(fixed, 20)],
             "seeded_tie_strict10": {"seed0": sh10[0] if sh10 else None, "median": float(np.median(sh10)) if sh10 else None,
                                     "min": min(sh10) if sh10 else None, "max": max(sh10) if sh10 else None},
-            "random_strict10": round(float(np.mean([strict(x, 10) for x in rnd])), 2) if rnd else None}
+            "random_strict10": round(float(np.mean([strict(x, 10) for x in rnd])), 2) if rnd else None,
+            "random_strict10_p95": float(np.percentile([strict(x, 10) for x in rnd], 95)) if rnd else None}
 
 
 def zz(x):
