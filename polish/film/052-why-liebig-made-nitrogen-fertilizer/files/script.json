@@ -1,0 +1,96 @@
+{
+ "title": "Why Liebig Made Nitrogen Fertilizer",
+ "channel": "Hidden Reasons",
+ "topic": "Why the German chemist Justus von Liebig invented the “nitrogen fertilizer” process using ammonium sulphate (Munich, 1840)",
+ "voice": "af_heart",
+ "speed": 1.15,
+ "pace": {
+  "gap_line": 0.22,
+  "gap_beat": 0.42,
+  "lead_in": 0.08,
+  "tail": 0.7,
+  "trim_tail": 0.06
+ },
+ "beats": [
+  {
+   "feel": "curiosity",
+   "lines": [
+    "A chemist stared at a barren field, notebook trembling."
+   ]
+  },
+  {
+   "feel": "skepticism",
+   "lines": [
+    "Local farmers scoffed, insisting their soil fed everything already."
+   ]
+  },
+  {
+   "feel": "determination",
+   "lines": [
+    "In 1840 Liebig published that plants starve for nitrogen.",
+    "He argued that ammonia could supply the missing nitrogen.",
+    "He promoted ammonium sulfate, a salt that releases nitrogen.",
+    "Its ammonium ions gently acidify alkaline soils."
+   ]
+  },
+  {
+   "feel": "recognition",
+   "lines": [
+    "You see, it’s like sprinkling a pinch of salt into bland soup – everything awakens."
+   ]
+  },
+  {
+   "feel": "awe",
+   "lines": [
+    "Ammonium sulfate contains nitrogen and sulfur, feeding plants directly.",
+    "Liebig’s law of the minimum says the scarcest nutrient limits growth."
+   ]
+  },
+  {
+   "feel": "surprise",
+   "lines": [
+    "Ironically, the same salt now helps bind modern herbicides.",
+    "It silently assists weed control while feeding crops."
+   ]
+  },
+  {
+   "feel": "determination",
+   "lines": [
+    "In Munich he built a modest plant to mass‑produce the salt.",
+    "Workers packed the powder into bags for distant farms.",
+    "Soon fields brightened, and harvests grew larger than before."
+   ]
+  },
+  {
+   "feel": "awe",
+   "lines": [
+    "Scientists worldwide copied his method, launching the fertilizer industry.",
+    "Modern agriculture still relies on that simple nitrogen salt."
+   ]
+  }
+ ],
+ "claims": [
+  {
+   "claim": "Justus von Liebig is called the father of the fertilizer industry and emphasized nitrogen as essential for plant growth.",
+   "url": "https://en.wikipedia.org/wiki/Justus_von_Liebig"
+  },
+  {
+   "claim": "Ammonium sulfate contains about 21% nitrogen and 24% sulfur, and releases ammonium ions that acidify alkaline soils.",
+   "url": "https://en.wikipedia.org/wiki/Ammonium_sulfate"
+  },
+  {
+   "claim": "Liebig’s law of the minimum states that plant growth is limited by the scarcest nutrient.",
+   "url": "https://en.wikipedia.org/wiki/Justus_von_Liebig"
+  }
+ ],
+ "key_words": [
+  "chemist",
+  "ammonium sulfate",
+  "nitrogen",
+  "soil",
+  "Liebig",
+  "fertilizer",
+  "acidify",
+  "growth"
+ ]
+}
