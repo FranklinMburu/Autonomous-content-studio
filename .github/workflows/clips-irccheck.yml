@@ -1,0 +1,66 @@
+name: Clips uncapped-chat check (20 Dec, zero AI)
+
+# 20 Dec 2026 (Clipping Lab): Kai's Twitch chat replay is capped at 15 messages a second (Twitch's stored replay; the
+# downloader filters nothing). Does a public IRC log (justlog) hold the full chat, and does the chat-burst ranking that
+# ranks gaming streams work on Kai's streams with it? Reads the saved key and replay of the five tested streams, fetches
+# the public log for the VOD's days (read only), checks alignment against the replay, then measures strict top 10.
+# Bar fixed before the run (Clipping Improvement Log, 20 Dec): party + Japan >= 7 (judge today 1 + 4), Japan >= 4, and
+# the sum above random's 95th percentile. No log for Kai's streams = void.
+on:
+  push:
+    branches: ["clips-irccheck/**"]
+
+permissions:
+  contents: read
+  actions: read
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    strategy:
+      fail-fast: false
+      max-parallel: 1
+      matrix:
+        include:
+          - {stream: party, channel: kaicenat, run: "49270119440", size: 73}
+          - {stream: japan, channel: kaicenat, run: "49270119438", size: 83}
+          - {stream: drlupo, channel: drlupo, run: "49780014371", size: 53}
+          - {stream: tim, channel: timthetatman, run: "49270118852", size: 68}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - uses: actions/download-artifact@v4
+        with:
+          name: recall-key
+          path: prev
+          run-id: ${{ matrix.run }}
+          github-token: ${{ secrets.GITHUB_TOKEN }}
+      - name: Fetch the public IRC log and measure
+        run: |
+          pip install -q "numpy>=1.26"
+          c=$(find prev -name chat.json | head -1)
+          python lab/clips/irc_chat.py --channel ${{ matrix.channel }} --replay "$c" --out irc.json
+          python - "$c" <<'PY'
+          import json, glob, sys, collections
+          from pathlib import Path
+          import numpy as np
+          sys.path.insert(0, ".")
+          from lab.clips import recall as r
+          rep = sys.argv[1]
+          k = [p for p in glob.glob("prev/**/*.json", recursive=True) if p.endswith(("twitch.json", "kick.json"))][0]
+          print("REPLAY ${{ matrix.stream }} " + json.dumps(r.chat_check(k, rep, ${{ matrix.size }})))
+          if not Path("irc.json").exists():
+              print("IRC ${{ matrix.stream }} VOID"); sys.exit(0)
+          a = collections.Counter(int(t) for t, _, _ in r.load_chat(rep))
+          b = collections.Counter(int(t) for t, _, _ in r.load_chat("irc.json"))
+          n = max(max(a, default=0), max(b, default=0)) + 1
+          A = np.array([a.get(i, 0) for i in range(n)], float); B = np.array([b.get(i, 0) for i in range(n)], float)
+          lag = max(range(-20, 21), key=lambda L: np.corrcoef(A[40:-40], np.roll(B, L)[40:-40])[0, 1])
+          print(f"ALIGN ${{ matrix.stream }} replay {int(A.sum()):,} msgs (max {int(A.max())}/s), IRC {int(B.sum()):,} msgs "
+                f"(max {int(B.max())}/s, p99 {np.percentile(B, 99):.0f}); best lag {lag} s, "
+                f"corr at 0 s {np.corrcoef(A, B)[0, 1]:.2f}; seconds the replay sits at its max: {int((A == A.max()).sum())}")
+          print("IRC ${{ matrix.stream }} " + json.dumps(r.chat_check(k, "irc.json", ${{ matrix.size }})))
+          PY
