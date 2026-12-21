@@ -10,4 +10,4 @@ Problems left by the free models (the copy-paste polish fixes them):
 - script: not supported by the sources, fix or remove: Without live study, surgeons relied on guesswork, leading to many deaths.
 - script: not supported by the sources, fix or remove: Ironically, his gruesome lessons helped stop the executions that fed his lab.
 - script: claims must cite only URLs from the SOURCE MATERIAL
-- the free models could not write the cast
+- the free models could not write the shots for part 1
