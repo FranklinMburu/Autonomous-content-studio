@@ -1,0 +1,81 @@
+{
+ "title": "Why Hunter dissected criminals",
+ "channel": "Hidden Reasons",
+ "topic": "Why the 18th‑century British physician John Hunter performed vivisections on condemned criminals (London, 1780s) to study human anatomy for surgical advances",
+ "voice": "af_heart",
+ "speed": 1.15,
+ "pace": {
+  "gap_line": 0.22,
+  "gap_beat": 0.42,
+  "lead_in": 0.08,
+  "tail": 0.7,
+  "trim_tail": 0.06
+ },
+ "beats": [
+  {
+   "lines": [
+    "A surgeon ripped open a condemned man’s chest on a London stage."
+   ],
+   "feel": "shock"
+  },
+  {
+   "lines": [
+    "Crowds shouted, calling it cruel theater, not science.",
+    "Physicians whispered, fearing the law would shut his school."
+   ],
+   "feel": "conflict"
+  },
+  {
+   "lines": [
+    "Hunter steadies the blade, blood gushes, eyes fixed on the muscle.",
+    "He watches the heart beat, lungs rise, nerves twitch.",
+    "Each movement teaches him how wounds really heal.",
+    "He notes how blood clots form within minutes."
+   ],
+   "feel": "curiosity"
+  },
+  {
+   "lines": [
+    "You see, it’s like feeling an engine roar while you grip wheel.",
+    "Just as you feel the car’s pulse, you learn its limits."
+   ],
+   "feel": "recognition"
+  },
+  {
+   "lines": [
+    "Hunter needed living human tissue to see how organs react to injury.",
+    "That knowledge let him develop operations that truly repaired wounds.",
+    "His collections later taught generations of surgeons how to stop bleeding.",
+    "Without live study, surgeons relied on guesswork, leading to many deaths."
+   ],
+   "feel": "understanding"
+  },
+  {
+   "lines": [
+    "Ironically, his gruesome lessons helped stop the executions that fed his lab.",
+    "His work sparked debates that eventually shaped modern medical ethics."
+   ],
+   "feel": "surprise"
+  }
+ ],
+ "claims": [
+  {
+   "claim": "John Hunter built a massive collection of anatomical specimens and sought surgical improvements through direct observation of human bodies.",
+   "url": "https://en.wikipedia.org/wiki/John_Hunter_(surgeon)"
+  },
+  {
+   "claim": "Vivisection is the practice of cutting living organisms to study internal structures.",
+   "url": "https://en.wikipedia.org/wiki/Vivisection"
+  }
+ ],
+ "key_words": [
+  "surgeon",
+  "condemned",
+  "blade",
+  "blood",
+  "engine",
+  "organs",
+  "surgeries",
+  "ethics"
+ ]
+}
