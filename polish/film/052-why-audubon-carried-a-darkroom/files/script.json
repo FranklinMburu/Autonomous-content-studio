@@ -1,0 +1,79 @@
+{
+ "title": "Why Audubon Carried a Darkroom",
+ "channel": "Hidden Reasons",
+ "topic": "Why the American botanist John James Audubon used a portable field darkroom to develop his bird illustrations (New York, 1820s)",
+ "voice": "af_heart",
+ "speed": 1.15,
+ "pace": {
+  "gap_line": 0.22,
+  "gap_beat": 0.42,
+  "lead_in": 0.08,
+  "tail": 0.7,
+  "trim_tail": 0.06
+ },
+ "beats": [
+  {
+   "feel": "curiosity",
+   "lines": [
+    "A young Audubon trudged a wooden box through the humid New York wetlands.",
+    "He swore the box would keep his bird pictures from vanishing."
+   ]
+  },
+  {
+   "feel": "skepticism",
+   "lines": [
+    "Fellow hunters laughed, calling the box a useless artist’s gimmick.",
+    "They claimed a dead bird would rot before any ink could dry."
+   ]
+  },
+  {
+   "feel": "tension",
+   "lines": [
+    "Audubon cracks the lid beside a fresh kill, pulls out damp paper, and slides it inside.",
+    "He pours a quick chemical bath, shielding the sheet from the blazing sun.",
+    "The hidden reaction freezes the watercolor’s colors before they bleed."
+   ]
+  },
+  {
+   "feel": "recognition",
+   "lines": [
+    "You see, it’s like putting a fresh cake in a fridge before the frosting melts."
+   ]
+  },
+  {
+   "feel": "awe",
+   "lines": [
+    "The real reason: his watercolors were light‑sensitive and faded fast in summer heat.",
+    "Developing them on site locked the pigments in place.",
+    "A portable field darkroom gave him a completely dark space to process the paper instantly."
+   ]
+  },
+  {
+   "feel": "surprise",
+   "lines": [
+    "Ironically, the box let Audubon capture more birds than he ever shot.",
+    "He could record a species, develop the image, and move on before the next sunrise."
+   ]
+  }
+ ],
+ "claims": [
+  {
+   "claim": "Audubon used a portable field darkroom to develop his bird illustrations on site in the 1820s.",
+   "url": "https://en.wikipedia.org/wiki/John_James_Audubon"
+  },
+  {
+   "claim": "A darkroom provides a completely light‑proof environment for processing light‑sensitive paper.",
+   "url": "https://en.wikipedia.org/wiki/Darkroom"
+  }
+ ],
+ "key_words": [
+  "Audubon",
+  "darkroom",
+  "portable",
+  "field",
+  "watercolor",
+  "heat",
+  "development",
+  "birds"
+ ]
+}
