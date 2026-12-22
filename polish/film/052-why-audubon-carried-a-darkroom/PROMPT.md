@@ -244,14 +244,14 @@ WORD LIST OF THE DRAFT NARRATION (start time, WORD#N)
 38.06s in#3
 38.16s place#1
 38.83s A#9
-38.92s portable#1
+38.93s portable#1
 39.40s field#1
-39.67s darkroom#1
+39.68s darkroom#1
 40.35s gave#1
 40.55s him#1
-40.67s a#10
+40.68s a#10
 40.75s completely#1
-41.37s dark#1
+41.38s dark#1
 41.65s space#1
 42.35s to#1
 42.45s process#1
@@ -277,12 +277,12 @@ WORD LIST OF THE DRAFT NARRATION (start time, WORD#N)
 48.99s species#1
 49.84s develop#1
 50.24s the#14
-50.36s image#1
+50.37s image#1
 50.99s and#3
-51.11s move#1
+51.12s move#1
 51.31s on#2
 51.49s before#4
-51.71s the#15
+51.72s the#15
 51.81s next#1
 52.09s sunrise#1
 
