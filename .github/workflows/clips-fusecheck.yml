@@ -1,0 +1,43 @@
+name: Clips judge + full-chat fusion check (23 Dec, zero AI)
+
+# 23 Dec 2026 (Clipping Lab): keep the judge's picks on Kai's two streams and reorder them by reciprocal rank fusion
+# (k=60) of the judge's rank and the full-chat burst rank (busiest 10 s within +-75 s). Full chat = the public IRC log
+# (lab/clips/irc_chat.py, same source as 20 Dec). Reads the saved key, replay chat and judge answers; no media, no AI.
+# Bar fixed before the run (Clipping Improvement Log, 23 Dec): party + Japan strict top 10 >= 7, Japan >= 4, party >= 2.
+on:
+  push:
+    branches: ["clips-fusecheck/**"]
+
+permissions:
+  contents: read
+  actions: read
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - uses: actions/download-artifact@v4
+        with:
+          name: recall-key
+          path: prev_party
+          run-id: "49270119440"
+          github-token: ${{ secrets.GITHUB_TOKEN }}
+      - uses: actions/download-artifact@v4
+        with:
+          name: recall-key
+          path: prev_japan
+          run-id: "49270119438"
+          github-token: ${{ secrets.GITHUB_TOKEN }}
+      - name: Fetch the full chat and measure
+        run: |
+          pip install -q "numpy>=1.26"
+          for s in party japan; do
+            c=$(find prev_$s -name chat.json | head -1)
+            python lab/clips/irc_chat.py --channel kaicenat --replay "$c" --out ${s}_irc.json
+          done
+          python lab/clips/fuse_check.py party=prev_party:party_irc.json:73 japan=prev_japan:japan_irc.json:83

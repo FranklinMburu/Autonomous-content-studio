@@ -269,6 +269,22 @@ def test_chat_saturation_gate():
     check(r.chat_saturation([], n)[0], "no chat counts as saturated (fall back to today's ranking)")
 
 
+
+def test_fuse_rank_lifts_a_judge_pick_with_a_chat_burst():
+    from lab.clips import recall as r
+    order = [1000, 2000, 3000, 4000, 5000]                     # the judge's ranking, best first
+    ts = sorted([float(t) for t in range(0, 6000, 20) if abs(t - 1000) > 90]      # no chat at all around 1000
+                + [2000 + i * 0.1 for i in range(80)])                              # a burst at 2000
+    f = r.fuse_rank(order, ts)
+    check(sorted(f) == sorted(order), "fusion only reorders the judge's picks")
+    check(f[:3] == [2000, 3000, 1000], "judge #2 with the top burst beats judge #1 with no chat (k=60 averages ranks)")
+    flat = [float(t) for t in range(0, 6000, 2)]
+    check(r.fuse_rank(order, flat) == order, "flat chat leaves the judge's order unchanged")
+    judged = [{"t": 100, "score": 9, "peak": 130}, {"t": 600, "score": 7}, {"t": 1200, "score": 8}]
+    cands = [{"t": 100}, {"t": 600}, {"t": 1200}, {"t": 1800}]
+    jo = r.judge_order(judged, cands, 2400)
+    check(jo == [130, 1200, 1800, 600], "judge order: named peak, score order, unanswered at the p25 (7.5) of answers")
+
 if __name__ == "__main__":
     for name, fn in list(globals().items()):
         if name.startswith("test_") and callable(fn):

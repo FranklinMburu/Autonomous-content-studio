@@ -153,6 +153,62 @@ def chat_check(key_path, chat_path, size, seeds=20):
             "random_strict10_p95": float(np.percentile([strict(x, 10) for x in rnd], 95)) if rnd else None}
 
 
+RRF_K = 60       # 23 Dec: reciprocal rank fusion constant, fixed before the run (the usual default; not tuned)
+
+
+def judge_order(judged, cands, n, gap=45):
+    """23 Dec 2026 (Clipping Lab): today's judge ranking rebuilt from saved answers alone (no media): the judge's named
+    peak second when within 120 s of its candidate, score x 10, unanswered candidates at the p25 of the answered scores
+    (PR #192), picks at least `gap` s apart, best first. Ties go to the earlier second (production breaks them with the
+    fused signals, which need the media; the global rank makes ties rare in the top 30)."""
+    sc = np.full(n, -1e9)
+    answered = set()
+    for m in judged:
+        try:
+            t, s = float(m["t"]), float(m["score"])
+        except (TypeError, ValueError, KeyError):
+            continue
+        answered.add(int(t))
+        pk = m.get("peak")
+        try:
+            if pk is not None and abs(float(pk) - t) <= 120:
+                t = float(pk)
+        except (TypeError, ValueError):
+            pass
+        if 0 <= int(t) < n:
+            sc[int(t)] = max(sc[int(t)], s * 10)
+    scores = [float(m["score"]) for m in judged if isinstance(m.get("score"), (int, float))]
+    if scores:
+        fill = float(np.percentile(scores, 25)) * 10
+        for c in cands:
+            t = int(float(c["t"]))
+            if all(abs(t - u) > 1 for u in answered) and 0 <= t < n and sc[t] < -1e8:
+                sc[t] = fill
+    out, s = [], sc.copy()
+    while True:
+        i = int(np.argmax(s))
+        if s[i] <= -1e8:
+            return out
+        out.append(i)
+        s[max(0, i - gap):i + gap] = -1e9
+
+
+def fuse_rank(order, ts, k=RRF_K):
+    """23 Dec 2026 (Clipping Lab): keep the judge's picks and their seconds, reorder them by reciprocal rank fusion of
+    the judge's rank and the chat-burst rank (busiest 10 s of chat in each pick's +-75 s; ties by the 30 s around the
+    burst, as in chat_rank). Chat finds the neighbourhood on Kai's streams, the judge names the second. Ties in the
+    fused score keep the judge's order. Returns the picks, best first."""
+    import bisect
+    rows = []
+    for jr, t in enumerate(order):
+        c, s = busiest(ts, t)
+        lo = s + 5 - TIE_WIDE / 2
+        wide = bisect.bisect_left(ts, lo + TIE_WIDE) - bisect.bisect_left(ts, lo)
+        rows.append((t, jr, c, wide))
+    cr = {r[0]: i for i, r in enumerate(sorted(rows, key=lambda r: (-r[2], -r[3], r[1])))}
+    return [r[0] for r in sorted(rows, key=lambda r: (-(1 / (k + r[1] + 1) + 1 / (k + cr[r[0]] + 1)), r[1]))]
+
+
 def zz(x):
     return S.z(np.asarray(x, float))
 
