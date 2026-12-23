@@ -5,6 +5,6 @@ Topic: Why the German chemist Justus von Liebig added nitrogen‑rich manure to 
 - Script: repair (judge picked from [])
 - Models that failed the script step: []
 - Logic check issues found: 3
-- Words: 162, length 60.3s, 161 words/min, 11 words in first 3 s
+- Words: 162, length 60.2s, 161 words/min, 11 words in first 3 s
 - Fact check: {'unsupported': 8, 'supported': 2, 'partial': 3}
 - Film shot list: none yet: made in the polish step
