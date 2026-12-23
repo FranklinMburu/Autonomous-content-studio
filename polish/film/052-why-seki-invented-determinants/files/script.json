@@ -1,0 +1,87 @@
+{
+ "title": "Why Seki Invented Determinants",
+ "channel": "Hidden Reasons",
+ "topic": "Why the Japanese mathematician Seki Takakazu introduced the concept of “determinant” to solve complex land‑survey problems (Japan, 1683)",
+ "voice": "af_heart",
+ "speed": 1.15,
+ "pace": {
+  "gap_line": 0.22,
+  "gap_beat": 0.42,
+  "lead_in": 0.08,
+  "tail": 0.7,
+  "trim_tail": 0.06
+ },
+ "beats": [
+  {
+   "feel": "curiosity",
+   "lines": [
+    "A samurai paced a field, planting wooden stakes in perfect rows."
+   ]
+  },
+  {
+   "feel": "skepticism",
+   "lines": [
+    "His fellow officers laughed, saying stakes could never map the land correctly."
+   ]
+  },
+  {
+   "feel": "tension",
+   "lines": [
+    "Seki receives a massive land‑survey from his lord.",
+    "He writes dozens of equations from the stake data.",
+    "The numbers clash, and no single equation solves the whole plot.",
+    "Time runs out and the map remains blurry."
+   ]
+  },
+  {
+   "feel": "recognition",
+   "lines": [
+    "You see, it’s like balancing a seesaw with three kids each side.",
+    "One weight never fixes the tilt."
+   ]
+  },
+  {
+   "feel": "awe",
+   "lines": [
+    "Seki invents a rule called the determinant.",
+    "It combines every stake value into one number.",
+    "If that number is not zero, the whole system can be solved.",
+    "If it is zero, the measurements contradict each other."
+   ]
+  },
+  {
+   "feel": "surprise",
+   "lines": [
+    "Ironically, his map tool appears decades before Europeans publish the same idea.",
+    "Today we use determinants to compute areas, volumes, and even computer graphics."
+   ]
+  },
+  {
+   "feel": "pride",
+   "lines": [
+    "Seki’s work spreads through his students, shaping Japanese math for centuries.",
+    "It becomes known as wasan, Japan’s unique mathematical tradition."
+   ]
+  }
+ ],
+ "claims": [
+  {
+   "claim": "Seki Takakazu introduced the notion of determinant in 1683 while working on elimination theory for a surveying project.",
+   "url": "https://en.wikipedia.org/wiki/Seki_Takakazu"
+  },
+  {
+   "claim": "The determinant gave him a single number to decide whether the system of equations from land measurements could be solved.",
+   "url": "https://en.wikipedia.org/wiki/Seki_Takakazu"
+  }
+ ],
+ "key_words": [
+  "samurai",
+  "stakes",
+  "land‑survey",
+  "determinant",
+  "system",
+  "solve",
+  "map",
+  "wasan"
+ ]
+}
