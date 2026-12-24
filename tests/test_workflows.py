@@ -4,7 +4,7 @@ Added 6 Nov 2026 after every "Story schedule" run failed for 4 days: its "Pick t
 requirements.txt (pycairo) without the cairo library. Nothing ran that step before the merge, so no test saw it.
 Run: python tests/test_workflows.py
 """
-import json, re, shutil, subprocess, sys, tempfile
+import json, os, re, shutil, subprocess, sys, tempfile
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -86,8 +86,11 @@ def test_shell_scripts():
 
 def test_polish_return_triggers():
     s = (WF / "polish-return.yml").read_text(encoding="utf-8")
-    for t in ["issue_comment:", "push:", "pull_request_target:"]:
+    for t in ["issue_comment:", "push:", "pull_request:"]:
         check(t in s, f"polish-return: listens to {t[:-1]}")
+    for wf in sorted(WF.glob("*.yml")):   # 2 Dec 2026: GitHub blocks this trigger in public repos, the run never starts
+        check(not re.search(r"^\s+pull_request_target:", wf.read_text(encoding="utf-8"), re.M),
+              f"{wf.name}: doesn't use the blocked pull_request_target trigger")
     check("ref: main" in s, "polish-return: runs trusted code from main (never PR code)")
     check("head.repo.full_name == github.repository" in s, "polish-return: ignores pull requests from forks")
     check("repository_owner" in s, "polish-return: comments are read only from the owner")
@@ -137,6 +140,63 @@ def test_ticket_and_offline_check():
         tm = F.estimate_timing(script)
         check(len(tm["words"]) == sum(len(l.split()) for b in script["beats"] for l in b["lines"]),
               "estimate_timing: one entry per spoken word")
+
+
+def test_issue_body_fits_github():
+    """12-18 Dec 2026: four drafts were lost because the issue text was over GitHub's 65,536 characters."""
+    from studio.story import filmkit as F
+    real = F.polish_prompt
+    try:
+        with tempfile.TemporaryDirectory() as d:
+            ep = Path(d) / "046-long"; ep.mkdir()
+            (ep / "script.json").write_text('{"title": "Long"}', encoding="utf-8")
+            for retry in (False, True):
+                F.polish_prompt = lambda *a, **k: "x" * 90000
+                b = F.issue_body(ep, "draft-046-long-run1", problems=["p"] if retry else None, retry=retry)
+                check(len(b) < 65536 and "polish/film/046-long/PROMPT.md" in b and b.startswith("<!-- polish: episode="),
+                      f"issue_body: a too-long prompt becomes a link to the ticket (retry={retry})")
+                F.polish_prompt = lambda *a, **k: "short prompt"
+                b = F.issue_body(ep, "draft-046-long-run1", problems=["p"] if retry else None, retry=retry)
+                check("short prompt" in b and "PROMPT.md" not in b, f"issue_body: a normal prompt stays in the box (retry={retry})")
+    finally:
+        F.polish_prompt = real
+
+
+def test_fixing_a_polish_pr_causes_no_conflict():
+    """25 Dec 2026: an answer that needs fixes must not land on main, or the PR's corrected answer conflicts with it
+    and GitHub never re-checks the pull request. An accepted answer must land on main (the PR is closed, not merged)."""
+    sh = (ROOT / "tools" / "polish_continue.sh").read_text(encoding="utf-8")
+    fn = sh[sh.index("save_ticket() {"):sh.index("\n}\n", sh.index("save_ticket() {")) + 3]
+    ident = {"GIT_AUTHOR_NAME": "t", "GIT_AUTHOR_EMAIL": "t@t", "GIT_COMMITTER_NAME": "t", "GIT_COMMITTER_EMAIL": "t@t"}
+    for who, status, on_main in [("pull request #7 by x", "needs-fix", False), ("pull request #7 by x", "accepted", True),
+                                 ("the owner's pasted answer", "needs-fix", True)]:
+        with tempfile.TemporaryDirectory() as d:
+            env = {**os.environ, **ident, "GH_TOKEN": "t", "GITHUB_REPOSITORY": "o/r", "GIT_CONFIG_COUNT": "1",
+                   "GIT_CONFIG_KEY_0": f"url.{d}/bare.insteadOf",
+                   "GIT_CONFIG_VALUE_0": "https://x-access-token:t@github.com/o/r.git",
+                   "WHO": who, "TICKET": "polish/film/001-a", "NAME": "001-a", "REPLY": f"{d}/v1.json", "STATUS": status}
+            script = f"""set -e
+            git init -q -b main {d}/w; cd {d}/w; mkdir -p polish/film/001-a; echo '{{}}' > polish/film/001-a/ticket.json
+            git add -A; git commit -qm base; git clone -q --bare {d}/w {d}/bare; git remote add origin {d}/bare
+            echo v1 > {d}/v1.json; echo r > {d}/result.md
+            git checkout -q -b pr; echo v2 > polish/film/001-a/answer.json; git add -A; git commit -qm v2
+            """ + "\n" + fn + f"""
+            save_ticket "$STATUS" {d}/result.md
+            git fetch -q {d}/bare main:main-now
+            git cat-file -e main-now:polish/film/001-a/answer.json 2>/dev/null && echo ONMAIN=yes || echo ONMAIN=no
+            git merge -q main-now >/dev/null 2>&1 && echo MERGE=clean || echo MERGE=conflict"""
+            out = subprocess.run(["bash", "-c", script], env=env, capture_output=True, text=True)
+            check(("ONMAIN=yes" in out.stdout) == on_main and "ONMAIN=" in out.stdout
+                  and (status != "needs-fix" or on_main or "MERGE=clean" in out.stdout),
+                  f"polish_continue: {status} by {who!r}: answer on main = {on_main} {out.stderr[-200:]}")
+
+
+def test_no_retired_models():
+    """Models whose free endpoint is gone must not come back into the lists the films depend on."""
+    cfg = json.loads((ROOT / "pipeline" / "config.json").read_text(encoding="utf-8"))
+    for k in ("draft_models", "story_script_models", "story_storyboard_models"):
+        check(len(set(cfg[k])) >= 3 and not [m for m in cfg[k] if "deepseek-v4.1-flash" in m or "minimax-m3.1" in m],
+              f"config {k}: at least 3 models, none of them retired or silent")
 
 
 def test_open_tickets_are_well_formed():

@@ -7,7 +7,7 @@
  "draft_models": [
   "groq:openai/gpt-oss-120b",
   "google:gemini-3.6-flash",
-  "nvidia:minimaxai/minimax-m3.1-flash"
+  "google:gemma-4-31b-it"
  ],
  "lane": null,
  "owner_logins": [
@@ -15,14 +15,14 @@
  ],
  "story_storyboard_models": [
   "google:gemini-3.6-flash",
-  "nvidia:deepseek-ai/deepseek-v4.1-flash",
-  "nvidia:minimaxai/minimax-m3.1-flash"
+  "google:gemini-3.5-flash-lite",
+  "google:gemma-4-31b-it"
  ],
- "_note_story_storyboard_models": "Story storyboards need ~8-12k output tokens, so only models that can return that much (Groq's free tier caps answers at 2,500 tokens: its storyboards always came back cut off). 1 Nov 2026: DeepSeek V4.1 Flash made a storyboard passing every check in 261 s; MiniMax could not finish one in 10 min; GLM 5.3 was retired by NVIDIA on 28 Oct.",
+ "_note_story_storyboard_models": "Story storyboards need ~8-12k output tokens, so only models that can return that much (Groq's free tier caps answers at 2,500 tokens: its storyboards always came back cut off). 1 Nov 2026: DeepSeek V4.1 Flash made a storyboard passing every check in 261 s; MiniMax could not finish one in 10 min; GLM 5.3 was retired by NVIDIA on 28 Oct. 25 Dec 2026: NVIDIA retired DeepSeek V4.1 Flash's free endpoint on 16 Nov (HTTP 410) and MiniMax sends no answer (HTTP 0, 58 failures in a row), so Gemini Flash was the only model left; replaced by Flash-Lite and Gemma 4 31B, which have their own free allowances.",
  "story_script_models": [
   "google:gemini-3.6-flash",
-  "nvidia:deepseek-ai/deepseek-v4.1-flash",
-  "nvidia:minimaxai/minimax-m3.1-flash",
+  "google:gemma-4-31b-it",
+  "google:gemini-3.5-flash-lite",
   "groq:openai/gpt-oss-120b"
  ],
  "_note_story_script_models": "Story scripts (studio/story/writer.py). Separate from draft_models so the explainer pipeline is unchanged; 4 models so one exhausted free quota (e.g. Groq's daily tokens, seen 1 Nov) never stops a video."
