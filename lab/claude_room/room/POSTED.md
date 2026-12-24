@@ -124,3 +124,5 @@ Studio redirects to Google sign-in (signed out; was 403 until 14 Dec). Public Sh
 Studio redirects to Google sign-in. Public Shorts tab blank. Laptop helper silent 23 days. Nothing built, no critic pass.
 ## 20 Dec 07:15 UTC run (19 Dec 20:23 UTC slot): nothing uploaded (browser signed out of Google; no footage)
 Studio redirects to Google sign-in. Laptop helper silent 25 days. Nothing built, no critic pass.
+## 24 Dec 21:20 UTC run (21 Dec 20:23 UTC slot): nothing uploaded (desktop not connected; no footage)
+Built-in browser unreachable (device offline). Laptop helper silent 29 days. Nothing built, no critic pass.
