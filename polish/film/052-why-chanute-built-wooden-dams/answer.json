@@ -1,0 +1,462 @@
+{
+ "script": {
+  "title": "Why Chanute Built Wings Like a Bridge",
+  "beats": [
+   {
+    "feel": "curiosity",
+    "lines": [
+     "An old bridge builder sent young men gliding off sand dunes."
+    ]
+   },
+   {
+    "feel": "intrigue",
+    "lines": [
+     "Octave Chanute was a railroad engineer.",
+     "He designed railroad bridges, even across the Missouri River.",
+     "In 1856, Chanute became interested in flying after watching a balloon go up in Peoria."
+    ]
+   },
+   {
+    "feel": "determination",
+    "lines": [
+     "When he retired in 1883, Chanute studied flight in his free time.",
+     "He collected flight data from experimenters around the world.",
+     "In 1894, it became a book, Progress in Flying Machines."
+    ]
+   },
+   {
+    "feel": "frustration",
+    "lines": [
+     "But at 64 years old, Chanute was too old to fly.",
+     "So he partnered with younger men, Augustus Herring and William Avery."
+    ]
+   },
+   {
+    "feel": "tension",
+    "lines": [
+     "In 1896, they tested hang gliders in the dunes along Lake Michigan.",
+     "The tests convinced Chanute to stack several wings, for extra lift without much extra weight."
+    ]
+   },
+   {
+    "feel": "recognition",
+    "lines": [
+     "You see, it's like a bookshelf.",
+     "Stack the shelves, brace them with posts, and it holds far more."
+    ]
+   },
+   {
+    "feel": "awe",
+    "lines": [
+     "Chanute held the wings apart with posts and crossed wires.",
+     "He based it on the Pratt truss, a frame he knew from building bridges."
+    ]
+   },
+   {
+    "feel": "pride",
+    "lines": [
+     "The Wright brothers based their gliders on his double-decker.",
+     "Chanute visited their camp near Kitty Hawk in 1901, 1902, and 1903."
+    ]
+   },
+   {
+    "feel": "surprise",
+    "lines": [
+     "But the Wrights refused to share their ideas, and sued other experimenters.",
+     "Still, when Chanute died, Wilbur Wright came to his memorial service."
+    ]
+   }
+  ],
+  "key_words": [
+   "bridge builder",
+   "sand dunes",
+   "Chanute",
+   "balloon",
+   "Progress in Flying Machines",
+   "64",
+   "gliders",
+   "Lake Michigan",
+   "stack wings",
+   "Pratt truss",
+   "double-decker",
+   "Wilbur Wright"
+  ],
+  "claims": [
+   {
+    "claim": "Chanute, Herring and Avery tested hang gliders in the dunes along the shore of Lake Michigan in 1896.",
+    "url": "https://en.wikipedia.org/wiki/Octave_Chanute"
+   },
+   {
+    "claim": "Chanute designed and built the Hannibal Bridge, the first bridge to cross the Missouri River at Kansas City, and many other railroad bridges.",
+    "url": "https://en.wikipedia.org/wiki/Octave_Chanute"
+   },
+   {
+    "claim": "Chanute became interested in aviation after watching a balloon ascend in Peoria, Illinois, in 1856.",
+    "url": "https://en.wikipedia.org/wiki/Octave_Chanute"
+   },
+   {
+    "claim": "When he retired in 1883 he devoted leisure time to aviation, collected all available data from flight experimenters around the world, and published Progress in Flying Machines in 1894.",
+    "url": "https://en.wikipedia.org/wiki/Octave_Chanute"
+   },
+   {
+    "claim": "Being 64 years old, Chanute was too old to fly, so he partnered with younger experimenters, including Augustus M. Herring and William Avery.",
+    "url": "https://en.wikipedia.org/wiki/Octave_Chanute"
+   },
+   {
+    "claim": "The experiments convinced Chanute that the best way to achieve extra lift without a prohibitive increase in weight was to stack several wings.",
+    "url": "https://en.wikipedia.org/wiki/Octave_Chanute"
+   },
+   {
+    "claim": "Chanute introduced the strut-wire braced wing and based his interplane strut concept on the Pratt truss, familiar from his bridge-building work.",
+    "url": "https://en.wikipedia.org/wiki/Octave_Chanute"
+   },
+   {
+    "claim": "The Wright brothers based their glider designs on the Chanute double-decker; Chanute visited their camp near Kitty Hawk in 1901, 1902, and 1903.",
+    "url": "https://en.wikipedia.org/wiki/Octave_Chanute"
+   },
+   {
+    "claim": "The Wright brothers refused to share their ideas and sued other experimenters; Wilbur Wright attended Chanute's memorial service.",
+    "url": "https://en.wikipedia.org/wiki/Octave_Chanute"
+   }
+  ]
+ },
+ "film": {
+  "era": "1890s",
+  "cast": {
+   "chanute": "a 64 year old French American engineer, short and stout, a round rosy face with bright blue eyes, a bald crown with a fringe of white hair, a full short white beard and moustache, wearing a light grey three-piece tweed suit with a gold watch chain and a black bowler hat, 1890s",
+   "herring": "a 29 year old American glider pilot, lean and athletic, a narrow tanned face with a sharp jaw, short slicked black hair parted in the middle, a thin black moustache, wearing a white rolled-sleeve shirt with brown braces and tan canvas trousers, 1890s",
+   "avery": "a 38 year old American carpenter, burly and broad, a square sunburnt face with a red handlebar moustache, short ginger hair under a flat tweed cap, wearing a faded blue denim work shirt and a leather tool apron, 1890s",
+   "wilbur": "a 34 year old American bicycle maker, very thin and tall, a long gaunt clean shaven face with grey blue eyes, a nearly bald head, wearing a stiff white high collar with a dark tie under a black wool suit, 1900s"
+  },
+  "key_words": [
+   "bridge builder",
+   "sand dunes",
+   "glider",
+   "stacked wings",
+   "truss",
+   "Wilbur Wright"
+  ],
+  "music": "curious",
+  "shots": [
+   {
+    "name": "hook",
+    "at": 0,
+    "prompt": "medium shot, an old bearded man in a bowler hat pointing up toward the crest of a sand dune, he is {chanute}, Lake Michigan shore, bright summer light",
+    "check": "Is an old man pointing up a sand dune?",
+    "clip": true,
+    "motion": "he points and calls out, slow camera push in",
+    "who": "chanute"
+   },
+   {
+    "name": "soar",
+    "at": "young#1",
+    "prompt": "wide shot, a young man hanging beneath a large white glider drifting low over golden sand dunes, bright summer sky",
+    "check": "Is a man hanging under a white glider?",
+    "clip": true,
+    "motion": "the glider drifts gently forward, slow camera pan"
+   },
+   {
+    "name": "office",
+    "at": "octave#1",
+    "prompt": "medium shot, a dark bearded engineer unrolling a large plan on a drafting table in a railroad office, 1860s, window light",
+    "check": "Is a man unrolling a large plan?",
+    "clip": true,
+    "motion": "he smooths the plan flat, slow camera push in"
+   },
+   {
+    "name": "ruler",
+    "at": "designed#1",
+    "prompt": "close-up, a hand drawing straight lines with a pen along a wooden ruler on a big sheet of paper, drafting table, window light",
+    "check": "Is a hand drawing with a ruler?",
+    "clip": true,
+    "motion": "the pen slides along the ruler, slow camera push in"
+   },
+   {
+    "name": "bridge",
+    "at": "missouri#1",
+    "prompt": "wide shot, a long iron railroad bridge crossing a wide brown river, 1860s American prairie, clear morning",
+    "check": "Is there a long iron bridge over a river?",
+    "move": "right"
+   },
+   {
+    "name": "crowd",
+    "at": "1856#1",
+    "prompt": "wide shot, a crowd in a small town square all looking up at the sky, 1850s Illinois town, sunny afternoon",
+    "check": "Is a crowd looking up at the sky?",
+    "move": "up"
+   },
+   {
+    "name": "balloon",
+    "at": "watching#1",
+    "prompt": "low angle shot, a striped hot air balloon rising into a blue sky above brick rooftops, 1850s, sunny afternoon",
+    "check": "Is a striped balloon rising?",
+    "clip": true,
+    "motion": "the balloon rises slowly, slow camera tilt up"
+   },
+   {
+    "name": "pack",
+    "at": "when#1",
+    "prompt": "medium shot, an old man packing papers into a leather case at an office desk, he is {chanute}, railroad office, late afternoon light",
+    "check": "Is an old man packing papers into a case?",
+    "clip": true,
+    "motion": "he slides the papers in, slow camera push in",
+    "who": "chanute"
+   },
+   {
+    "name": "gull",
+    "at": "studied#1",
+    "prompt": "medium shot, an old man studying a stuffed seagull with outspread wings on his desk, he is {chanute}, home study, lamp light",
+    "check": "Is a man looking at a seagull with spread wings?",
+    "clip": true,
+    "motion": "he leans closer to the wing, slow camera push in",
+    "who": "chanute"
+   },
+   {
+    "name": "letters",
+    "at": "collected#1",
+    "prompt": "close-up, hands sorting a heap of opened envelopes on a wooden desk, home study, lamp light",
+    "check": "Are hands sorting envelopes?",
+    "clip": true,
+    "motion": "the hands shuffle the envelopes, slow camera push in"
+   },
+   {
+    "name": "globe",
+    "at": "world#1",
+    "prompt": "close-up, a hand slowly turning an old globe on a wooden desk, home study, lamp light",
+    "check": "Is a hand turning a globe?",
+    "clip": true,
+    "motion": "the globe turns under the hand, slow camera push in"
+   },
+   {
+    "name": "book",
+    "at": "progress#1",
+    "prompt": "close-up of a thick new book with a plain green cloth cover lying on a wooden desk, lamp light",
+    "check": "Is there a thick green book?",
+    "move": "push"
+   },
+   {
+    "name": "cane",
+    "at": "but#1",
+    "prompt": "medium shot, an old man leaning on a walking cane at the foot of a tall sand dune, he is {chanute}, windy beach, bright light",
+    "check": "Is an old man leaning on a cane?",
+    "clip": true,
+    "motion": "he shifts his weight onto the cane, slow camera push in",
+    "who": "chanute",
+    "xfade": true
+   },
+   {
+    "name": "hands",
+    "at": "too#1",
+    "prompt": "close-up, wrinkled old hands resting on the silver top of a walking cane, windy beach, bright light",
+    "check": "Are old hands resting on a cane?",
+    "clip": true,
+    "motion": "the fingers tighten on the cane, slow camera push in"
+   },
+   {
+    "name": "shake",
+    "at": "so#1",
+    "prompt": "medium shot, an old man in a grey tweed suit shaking hands with a lean young man in a white shirt on a sandy beach, bright light",
+    "check": "Are two men shaking hands?",
+    "clip": true,
+    "motion": "they shake hands firmly, slow camera push in"
+   },
+   {
+    "name": "herring",
+    "at": "herring#1",
+    "prompt": "medium shot, a young pilot lifting a light wooden glider frame over his head, he is {herring}, sand dunes, bright light",
+    "check": "Is a young man lifting a glider frame?",
+    "clip": true,
+    "motion": "he raises the frame higher, slow camera push in",
+    "who": "herring"
+   },
+   {
+    "name": "avery",
+    "at": "1896#1",
+    "prompt": "medium shot, a burly carpenter hammering a wooden glider frame on the sand, he is {avery}, beach camp, bright light",
+    "check": "Is a man hammering a wooden frame?",
+    "clip": true,
+    "motion": "he swings the hammer down, slow camera push in",
+    "who": "avery"
+   },
+   {
+    "name": "crest",
+    "at": "gliders#1",
+    "prompt": "wide shot, a young man standing on a dune crest holding a white glider over his shoulders into the wind, bright summer sky",
+    "check": "Is a man holding a glider on a dune?",
+    "clip": true,
+    "motion": "the wind tugs the glider wings, slow camera push in"
+   },
+   {
+    "name": "lake",
+    "at": "lake#1",
+    "prompt": "wide shot, blue lake water lapping at the foot of tall grassy sand dunes, bright summer day",
+    "check": "Is there a lake beside sand dunes?",
+    "move": "left"
+   },
+   {
+    "name": "shudder",
+    "at": "tests#1",
+    "prompt": "close-up, the white cloth tip of a glider wing shaking in strong wind, sand dunes, bright light",
+    "check": "Is a glider wing shaking in the wind?",
+    "clip": true,
+    "motion": "the wing tip shudders, slow camera push in"
+   },
+   {
+    "name": "stacked",
+    "at": "stack#1",
+    "prompt": "medium shot, a glider with several stacked white wings standing on a sand dune, bright summer light",
+    "check": "Is there a glider with stacked wings?",
+    "move": "up",
+    "hit": "wings#1"
+   },
+   {
+    "name": "lift",
+    "at": "lift#1",
+    "prompt": "wide shot, a glider with stacked white wings lifting a young man a little above the sand, sand dunes, bright light",
+    "check": "Is a stacked wing glider lifting a man?",
+    "clip": true,
+    "motion": "the glider rises a little, slow camera tilt up"
+   },
+   {
+    "name": "shelf",
+    "at": "you#1",
+    "prompt": "close-up of a tall wooden bookshelf crammed with heavy leather books, warm lamp light",
+    "check": "Is there a tall bookshelf full of books?",
+    "move": "up",
+    "xfade": true
+   },
+   {
+    "name": "pegs",
+    "at": "stack#2",
+    "prompt": "close-up, hands sliding a wooden shelf onto pegs between two upright posts, workshop, warm light",
+    "check": "Are hands sliding a shelf onto pegs?",
+    "clip": true,
+    "motion": "the shelf slides into place, slow camera push in"
+   },
+   {
+    "name": "heavy",
+    "at": "posts#1",
+    "prompt": "close-up of heavy books piled high on a sturdy wooden shelf, warm lamp light",
+    "check": "Are heavy books piled on a shelf?",
+    "move": "push"
+   },
+   {
+    "name": "posts",
+    "at": "chanute#6",
+    "prompt": "medium shot, an old man pointing at upright wooden posts between two glider wings, he is {chanute}, beach camp, bright light",
+    "check": "Is an old man pointing at a glider?",
+    "clip": true,
+    "motion": "he taps one post, slow camera push in",
+    "who": "chanute",
+    "xfade": true
+   },
+   {
+    "name": "wires",
+    "at": "posts#2",
+    "prompt": "close-up of thin steel wires crossed in an X between two wooden posts of a glider wing, bright light",
+    "check": "Are there thin crossed wires?",
+    "move": "push"
+   },
+   {
+    "name": "truss",
+    "at": "he#5",
+    "prompt": "wide shot, an iron railroad bridge with crossed diagonal frames over a river, 1890s, clear afternoon",
+    "check": "Is there an iron bridge with crossed frames?",
+    "move": "right",
+    "hit": "truss#1"
+   },
+   {
+    "name": "model",
+    "at": "frame#1",
+    "prompt": "medium shot, an old engineer turning a small wooden bridge model in his hands, he is {chanute}, workshop, window light",
+    "check": "Is an old man holding a small bridge model?",
+    "clip": true,
+    "motion": "he turns the model slowly, slow camera push in",
+    "who": "chanute"
+   },
+   {
+    "name": "wilbur",
+    "at": "the#8",
+    "prompt": "medium shot, a very thin bald man lifting the wing of a double winged glider, he is {wilbur}, windy sandy beach, grey light",
+    "check": "Is a thin man lifting a glider wing?",
+    "clip": true,
+    "motion": "he lifts the wing a little, slow camera push in",
+    "who": "wilbur"
+   },
+   {
+    "name": "glider",
+    "at": "gliders#2",
+    "prompt": "wide shot, a double winged glider resting on a wide sandy beach under grey clouds",
+    "check": "Is there a double winged glider on a beach?",
+    "move": "pull"
+   },
+   {
+    "name": "visit",
+    "at": "chanute#7",
+    "prompt": "medium shot, an old man in a bowler hat holding his hat against the wind on a beach, he is {chanute}, grey sky",
+    "check": "Is an old man holding his hat in the wind?",
+    "clip": true,
+    "motion": "he grips his hat as the wind blows, slow camera push in",
+    "who": "chanute"
+   },
+   {
+    "name": "camp",
+    "at": "kitty#1",
+    "prompt": "wide shot, a small wooden shed camp on bare sand dunes beside the sea, grey morning",
+    "check": "Is there a wooden shed on sand dunes?",
+    "move": "left"
+   },
+   {
+    "name": "refuse",
+    "at": "but#2",
+    "prompt": "medium shot, a thin bald man shaking his head with his arms crossed, he is {wilbur}, wooden workshop, dim light",
+    "check": "Is a man shaking his head with crossed arms?",
+    "clip": true,
+    "motion": "he shakes his head, slow camera push in",
+    "who": "wilbur",
+    "xfade": true
+   },
+   {
+    "name": "lock",
+    "at": "share#1",
+    "prompt": "close-up, a hand turning a small key in the lock of a wooden desk drawer, dim workshop light",
+    "check": "Is a hand turning a key in a drawer?",
+    "clip": true,
+    "motion": "the key turns, slow camera push in"
+   },
+   {
+    "name": "gavel",
+    "at": "sued#1",
+    "prompt": "close-up, a wooden gavel striking a wooden block on a courtroom bench, dim light",
+    "check": "Is a gavel striking a block?",
+    "clip": true,
+    "motion": "the gavel comes down, slow camera push in",
+    "hit": "sued#1"
+   },
+   {
+    "name": "chair",
+    "at": "still#1",
+    "prompt": "close-up of a black bowler hat resting on an empty armchair beside a rainy window, soft grey light",
+    "check": "Is there a bowler hat on an empty chair?",
+    "move": "push"
+   },
+   {
+    "name": "mourn",
+    "at": "wilbur#1",
+    "prompt": "medium shot, a thin bald man in a black suit holding his hat to his chest with his head bowed, he is {wilbur}, quiet parlour, candle light",
+    "check": "Is a man holding a hat to his chest?",
+    "clip": true,
+    "motion": "he bows his head lower, slow camera push in",
+    "who": "wilbur"
+   },
+   {
+    "name": "service",
+    "at": "memorial#1",
+    "prompt": "medium shot, mourners in black standing with bowed heads beside white lilies in a parlour, candle light",
+    "check": "Are mourners standing beside white lilies?",
+    "clip": true,
+    "motion": "the candle flames flicker, slow camera pull back"
+   }
+  ]
+ }
+}

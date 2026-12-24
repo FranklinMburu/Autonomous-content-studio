@@ -1,0 +1,449 @@
+{
+ "script": {
+  "title": "Why Audubon Wired Dead Birds",
+  "beats": [
+   {
+    "feel": "curiosity",
+    "lines": [
+     "A painter pushed wires into a dead bird to make it look alive."
+    ]
+   },
+   {
+    "feel": "wonder",
+    "lines": [
+     "John James Audubon loved birds from his earliest days.",
+     "His father pointed out their elegant movement and soft feathers.",
+     "Audubon wanted to find and paint all the birds of North America."
+    ]
+   },
+   {
+    "feel": "grief",
+    "lines": [
+     "In 1812, he came home to Kentucky.",
+     "Rats had eaten his entire collection of more than 200 drawings.",
+     "After weeks of depression, he went back into the fields.",
+     "He would redo every drawing to an even higher standard."
+    ]
+   },
+   {
+    "feel": "frustration",
+    "lines": [
+     "But many bird experts stuffed dead birds into a rigid pose.",
+     "Even Alexander Wilson painted stiff birds."
+    ]
+   },
+   {
+    "feel": "recognition",
+    "lines": [
+     "You see, it's like a puppet.",
+     "Lying in a box, it looks dead.",
+     "Lift its strings, and it dances."
+    ]
+   },
+   {
+    "feel": "determination",
+    "lines": [
+     "So Audubon killed each bird using fine shot.",
+     "Then he used wires to prop it into a natural position.",
+     "He painted birds as if caught in motion, feeding or hunting.",
+     "Every bird was drawn life size.",
+     "For an eagle, he spent up to four 15-hour days."
+    ]
+   },
+   {
+    "feel": "pride",
+    "lines": [
+     "In Edinburgh, Audubon showed his wire method to a natural history society."
+    ]
+   },
+   {
+    "feel": "surprise",
+    "lines": [
+     "A student named Charles Darwin was in the audience."
+    ]
+   }
+  ],
+  "key_words": [
+   "wires",
+   "dead bird",
+   "Audubon",
+   "rats",
+   "200 drawings",
+   "rigid pose",
+   "puppet",
+   "fine shot",
+   "life size",
+   "eagle",
+   "Edinburgh",
+   "Darwin"
+  ],
+  "claims": [
+   {
+    "claim": "Audubon killed birds using fine shot, then used wires to prop them into a natural position, unlike ornithologists who stuffed specimens into a rigid pose.",
+    "url": "https://en.wikipedia.org/wiki/John_James_Audubon"
+   },
+   {
+    "claim": "His father pointed out the elegant movement of the birds and the beauty and softness of their plumage.",
+    "url": "https://en.wikipedia.org/wiki/John_James_Audubon"
+   },
+   {
+    "claim": "He was committed to find and paint all the birds of North America.",
+    "url": "https://en.wikipedia.org/wiki/John_James_Audubon"
+   },
+   {
+    "claim": "After his return to Kentucky, rats had eaten his entire collection of more than 200 drawings; after weeks of depression he re-did them to an even higher standard.",
+    "url": "https://en.wikipedia.org/wiki/John_James_Audubon"
+   },
+   {
+    "claim": "He often portrayed birds as if caught in motion, feeding or hunting, in contrast to the stiff representations of Alexander Wilson.",
+    "url": "https://en.wikipedia.org/wiki/John_James_Audubon"
+   },
+   {
+    "claim": "All species were drawn life size; on an eagle he would spend up to four 15-hour days.",
+    "url": "https://en.wikipedia.org/wiki/John_James_Audubon"
+   },
+   {
+    "claim": "In Edinburgh Audubon demonstrated his method of supporting birds with wire at the Wernerian Natural History Association; student Charles Darwin was in the audience.",
+    "url": "https://en.wikipedia.org/wiki/John_James_Audubon"
+   }
+  ]
+ },
+ "film": {
+  "era": "1820s",
+  "cast": {
+   "audubon": "a 41 year old French American naturalist, lean and handsome, a long tanned face with a sharp hooked nose and bright hazel eyes, long wavy chestnut hair falling to his shoulders, clean shaven, wearing a fringed tan buckskin hunting jacket over an open white linen shirt, 1820s",
+   "father": "a 55 year old French naval officer, stout and barrel chested, a weathered ruddy face with a broad flat nose, powdered white hair tied back in a short queue, clean shaven, wearing a faded red naval coat with brass buttons over a white waistcoat, 1790s",
+   "wilson": "a 45 year old Scottish American ornithologist, thin and stooped, a narrow sallow face with sunken cheeks and a pointed chin, short black hair brushed forward, long dark sideburns, wearing a black tailcoat over a high white collar and a grey waistcoat, 1810s",
+   "darwin": "a 17 year old English medical student, slim, a smooth pale oval face with blue grey eyes and a heavy brow, wavy light brown hair, clean shaven, wearing a sky blue tailcoat over a cream striped waistcoat with a black silk stock, 1826"
+  },
+  "key_words": [
+   "wires",
+   "dead bird",
+   "rats",
+   "puppet",
+   "eagle",
+   "Darwin"
+  ],
+  "music": "curious",
+  "shots": [
+   {
+    "name": "hook",
+    "at": 0,
+    "prompt": "close-up, a naturalist pushing a thin wire into the wing of a dead blue jay on a wooden board, he is {audubon}, log cabin, warm candle light",
+    "check": "Is a man pushing a wire into a dead bird?",
+    "clip": true,
+    "motion": "he slides the wire in slowly, slow camera push in",
+    "who": "audubon"
+   },
+   {
+    "name": "limp",
+    "at": "dead#1",
+    "prompt": "close-up of a dead blue jay lying limp on its side on a rough wooden table, dim candle light",
+    "check": "Is a dead blue bird lying on a table?",
+    "move": "push"
+   },
+   {
+    "name": "alive",
+    "at": "look#1",
+    "prompt": "close-up, a blue jay propped on thin wires on a branch with its wings spread wide, log cabin, warm candle light",
+    "check": "Is a blue bird standing with spread wings?",
+    "move": "up",
+    "hit": "alive#1"
+   },
+   {
+    "name": "boy",
+    "at": "audubon#1",
+    "prompt": "medium shot, a small boy kneeling in tall grass watching a small brown bird on a fence rail, French countryside, soft morning light",
+    "check": "Is a boy kneeling in tall grass?",
+    "clip": true,
+    "motion": "the boy leans forward slowly, slow camera push in"
+   },
+   {
+    "name": "nest",
+    "at": "earliest#1",
+    "prompt": "close-up, a boy's small hands holding up a bird's nest with three pale blue eggs, green meadow, morning light",
+    "check": "Are hands holding a nest with eggs?",
+    "clip": true,
+    "motion": "the hands lift the nest a little, slow camera push in"
+   },
+   {
+    "name": "father",
+    "at": "father#1",
+    "prompt": "medium shot, a naval officer kneeling and pointing up at the sky, he is {father}, green French meadow, golden afternoon light",
+    "check": "Is a man kneeling and pointing up?",
+    "clip": true,
+    "motion": "he raises his arm higher, slow camera tilt up",
+    "who": "father"
+   },
+   {
+    "name": "flock",
+    "at": "elegant#1",
+    "prompt": "wide shot, a flock of swallows swooping low over a green French field with a stone farmhouse, golden afternoon light",
+    "check": "Are swallows flying over a field?",
+    "move": "right"
+   },
+   {
+    "name": "feathers",
+    "at": "soft#1",
+    "prompt": "extreme close-up, a finger gently stroking the soft brown feathers on a small bird's back, warm light",
+    "check": "Is a finger stroking feathers?",
+    "clip": true,
+    "motion": "the finger strokes along the feathers, slow camera push in"
+   },
+   {
+    "name": "reeds",
+    "at": "audubon#2",
+    "prompt": "medium shot, a young man parting tall reeds to watch a white heron in a swamp, he is {audubon}, misty dawn light",
+    "check": "Is a man parting tall reeds?",
+    "clip": true,
+    "motion": "he slowly parts the reeds, slow camera push in",
+    "who": "audubon"
+   },
+   {
+    "name": "paint",
+    "at": "paint#1",
+    "prompt": "close-up, a hand painting a bright red cardinal with a fine watercolor brush on a large sheet of paper, cabin table, window light",
+    "check": "Is a hand painting a red bird?",
+    "clip": true,
+    "motion": "the brush adds a stroke of red, slow camera push in"
+   },
+   {
+    "name": "forest",
+    "at": "north#1",
+    "prompt": "wide shot, a vast green forest valley with a wide brown river winding through it at sunrise, early American frontier",
+    "check": "Is there a wide river in a forest valley?",
+    "move": "left"
+   },
+   {
+    "name": "cabin",
+    "at": "home#1",
+    "prompt": "wide shot, a small log cabin beside a river in thick Kentucky woods, smoke rising from the chimney, dusk",
+    "check": "Is there a small log cabin?",
+    "move": "push",
+    "xfade": true
+   },
+   {
+    "name": "rats",
+    "at": "rats#1",
+    "prompt": "close-up, two brown rats chewing through a pile of paper sheets inside an open wooden trunk, dark cabin, dim light",
+    "check": "Are rats chewing paper in a trunk?",
+    "clip": true,
+    "motion": "the rats gnaw at the paper, slow camera push in",
+    "hit": "rats#1"
+   },
+   {
+    "name": "scraps",
+    "at": "collection#1",
+    "prompt": "close-up of shredded chewed paper scraps spilling over the edge of an old wooden trunk onto a plank floor, dim light",
+    "check": "Are chewed paper scraps spilling from a trunk?",
+    "move": "down"
+   },
+   {
+    "name": "kneel",
+    "at": "drawings#1",
+    "prompt": "medium close-up, a man kneeling over an open trunk holding chewed paper scraps in both hands, he is {audubon}, dim cabin light",
+    "check": "Is a man kneeling and holding paper scraps?",
+    "clip": true,
+    "motion": "his hands tremble as he lifts the scraps, slow camera push in",
+    "who": "audubon"
+   },
+   {
+    "name": "slump",
+    "at": "depression#1",
+    "prompt": "medium shot, a man slumped by a cold stone fireplace with his head in his hands, bare log cabin, grey light",
+    "check": "Is a man holding his head in his hands?",
+    "clip": true,
+    "motion": "he rubs his face slowly, slow camera pull back"
+   },
+   {
+    "name": "field",
+    "at": "fields#1",
+    "prompt": "wide shot, a man in a buckskin jacket with a long gun on his shoulder at the edge of a sunny meadow, Kentucky woods, morning light",
+    "check": "Is a man with a gun at the edge of a meadow?",
+    "clip": true,
+    "motion": "the grass sways and he lifts his head, slow camera push in"
+   },
+   {
+    "name": "redo",
+    "at": "redo#1",
+    "prompt": "close-up, a man painting a small yellow bird with a fine brush at a rough wooden table, he is {audubon}, candle light",
+    "check": "Is a man painting a bird with a brush?",
+    "clip": true,
+    "motion": "the brush makes a careful stroke, slow camera push in",
+    "who": "audubon"
+   },
+   {
+    "name": "turkey",
+    "at": "higher#1",
+    "prompt": "close-up of a bright watercolor of a wild turkey pinned to a log wall, warm candle light",
+    "check": "Is there a painting of a wild turkey?",
+    "move": "push"
+   },
+   {
+    "name": "stuffer",
+    "at": "experts#1",
+    "prompt": "medium shot, a grey haired collector pushing cotton stuffing into a dead bird skin at a cluttered desk, 1800s study, cold window light",
+    "check": "Is a man stuffing a bird skin?",
+    "clip": true,
+    "motion": "he pushes the stuffing in with a stick, slow camera push in"
+   },
+   {
+    "name": "stuffed",
+    "at": "rigid#1",
+    "prompt": "close-up, a stuffed bird standing stiff and upright on a wooden stand under a glass dome, dusty study shelf",
+    "check": "Is a stuffed bird standing on a stand?",
+    "move": "push"
+   },
+   {
+    "name": "wilson",
+    "at": "alexander#1",
+    "prompt": "medium shot, a thin man painting a stiff upright bird at an easel, he is {wilson}, plain study, grey daylight",
+    "check": "Is a man painting at an easel?",
+    "clip": true,
+    "motion": "he dabs the brush on the paper, slow camera push in",
+    "who": "wilson"
+   },
+   {
+    "name": "puppet",
+    "at": "you#1",
+    "prompt": "close-up, a painted wooden puppet in a red coat hanging from strings held by a hand, toy workshop, warm lamp light",
+    "check": "Is a wooden puppet hanging from strings?",
+    "move": "push",
+    "xfade": true
+   },
+   {
+    "name": "box",
+    "at": "lying#1",
+    "prompt": "close-up, a wooden puppet in a red coat lying limp in an open wooden box, toy workshop, warm lamp light",
+    "check": "Is a puppet lying in a box?",
+    "move": "down"
+   },
+   {
+    "name": "dance",
+    "at": "lift#1",
+    "prompt": "medium close-up, a wooden puppet in a red coat jumping up with its arms raised as strings lift it, toy workshop, warm lamp light",
+    "check": "Is a puppet lifting its arms?",
+    "clip": true,
+    "motion": "the puppet swings its arms up, slow camera push in",
+    "hit": "dances#1"
+   },
+   {
+    "name": "gun",
+    "at": "so#1",
+    "prompt": "medium shot, a man raising a long flintlock hunting gun toward the treetops, he is {audubon}, autumn forest, golden light",
+    "check": "Is a man raising a long gun?",
+    "clip": true,
+    "motion": "he raises the gun to his shoulder, slow camera push in",
+    "who": "audubon",
+    "xfade": true
+   },
+   {
+    "name": "pellets",
+    "at": "fine#1",
+    "prompt": "close-up, a hand pouring tiny grey lead pellets from a leather pouch into an open palm, forest, golden light",
+    "check": "Is a hand pouring tiny pellets?",
+    "clip": true,
+    "motion": "the pellets trickle into the palm, slow camera push in"
+   },
+   {
+    "name": "heron",
+    "at": "wires#2",
+    "prompt": "close-up, a grey heron held upright on a wooden board by thin wires pinned into the wood, log cabin, window light",
+    "check": "Is a heron held up by thin wires?",
+    "move": "up"
+   },
+   {
+    "name": "step",
+    "at": "natural#1",
+    "prompt": "medium shot, a man studying a heron propped on wires in a flying pose, he is {audubon}, log cabin, window light",
+    "check": "Is a man looking at a heron?",
+    "clip": true,
+    "motion": "he tilts his head and steps closer, slow camera push in",
+    "who": "audubon"
+   },
+   {
+    "name": "hawk",
+    "at": "caught#1",
+    "prompt": "close-up, a brush painting a hawk diving onto a small bird on a large sheet of paper, cabin table, window light",
+    "check": "Is a brush painting a diving hawk?",
+    "clip": true,
+    "motion": "the brush sweeps along the wing, slow camera push in"
+   },
+   {
+    "name": "sheet",
+    "at": "every#2",
+    "prompt": "wide shot, a man unrolling a huge sheet of paper across a long wooden table, cabin, bright window light",
+    "check": "Is a man unrolling a huge sheet of paper?",
+    "clip": true,
+    "motion": "he smooths the sheet flat, slow camera pull back"
+   },
+   {
+    "name": "flamingo",
+    "at": "life#1",
+    "prompt": "close-up of a large watercolor of a pink flamingo bending its long neck down to the ground, cabin table, window light",
+    "check": "Is there a painting of a pink flamingo?",
+    "move": "pull"
+   },
+   {
+    "name": "eagle",
+    "at": "eagle#1",
+    "prompt": "medium shot, a man painting a huge golden eagle propped on wires, he is {audubon}, cabin at night, candle light",
+    "check": "Is a man painting a large eagle?",
+    "clip": true,
+    "motion": "he leans in with the brush, slow camera push in",
+    "who": "audubon",
+    "hit": "eagle#1"
+   },
+   {
+    "name": "tired",
+    "at": "four#1",
+    "prompt": "close-up, a tired man rubbing his eyes beside a candle burned down to a stub, cabin table at night",
+    "check": "Is a man rubbing his eyes?",
+    "clip": true,
+    "motion": "he rubs his eyes slowly, slow camera push in"
+   },
+   {
+    "name": "edinburgh",
+    "at": "edinburgh#1",
+    "prompt": "wide shot, old grey stone buildings climbing to a castle on a rocky hill, 1820s Edinburgh, cloudy sky",
+    "check": "Is there a castle on a rocky hill?",
+    "move": "right",
+    "xfade": true
+   },
+   {
+    "name": "demo",
+    "at": "wire#1",
+    "prompt": "medium shot, a man holding up a bird fixed on thin wires before a lecture room, he is {audubon}, candle light",
+    "check": "Is a man holding up a bird?",
+    "clip": true,
+    "motion": "he turns the bird slowly to show it, slow camera push in",
+    "who": "audubon"
+   },
+   {
+    "name": "hall",
+    "at": "natural#2",
+    "prompt": "wide shot, rows of gentlemen in dark coats watching from wooden benches in a candlelit lecture hall",
+    "check": "Are rows of men sitting on benches?",
+    "move": "left"
+   },
+   {
+    "name": "student",
+    "at": "student#1",
+    "prompt": "close-up, a young student leaning forward on a wooden bench with wide eyes, he is {darwin}, candlelit lecture hall",
+    "check": "Is a young man leaning forward?",
+    "clip": true,
+    "motion": "he leans in and his eyes widen, slow camera push in",
+    "who": "darwin",
+    "hit": "darwin#1"
+   },
+   {
+    "name": "audience",
+    "at": "in#5",
+    "prompt": "medium shot, a slim young man in a sky blue coat clapping among older men on wooden benches, candlelit lecture hall",
+    "check": "Is a young man clapping?",
+    "clip": true,
+    "motion": "he claps slowly, slow camera pull back"
+   }
+  ]
+ }
+}
