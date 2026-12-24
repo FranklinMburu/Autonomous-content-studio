@@ -7,4 +7,4 @@ Problems left by the free models (the copy-paste polish fixes them):
 - script: not supported by the sources, fix or remove: Ironically, those same wooden barriers later inspired his later work on wing‑bracing trusses.
 - script: narration has 76 words; it must be 150-210
 - script: list the claims with their URLs
-- the free models could not write the cast
+- the free models could not write the shots for part 3
