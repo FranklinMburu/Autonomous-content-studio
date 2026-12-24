@@ -1,0 +1,93 @@
+{
+ "title": "Why James Lind Tested Citrus",
+ "channel": "Hidden Reasons",
+ "topic": "Why the Scottish physician James Lind conducted the first controlled clinical trial on citrus fruits to cure scurvy among sailors (HMS Salisbury, 1747)",
+ "voice": "af_heart",
+ "speed": 1.15,
+ "pace": {
+  "gap_line": 0.22,
+  "gap_beat": 0.42,
+  "lead_in": 0.08,
+  "tail": 0.7,
+  "trim_tail": 0.06
+ },
+ "beats": [
+  {
+   "feel": "curiosity",
+   "lines": [
+    "A ship surgeon handed twelve sick sailors different foods."
+   ]
+  },
+  {
+   "feel": "skepticism",
+   "lines": [
+    "His superiors dismissed fruit as useless for scurvy."
+   ]
+  },
+  {
+   "feel": "tension",
+   "lines": [
+    "Scurvy had already killed hundreds on Anson’s voyage.",
+    "Lind split the men into six pairs.",
+    "Each pair received the same basic diet.",
+    "One pair got a quart of cider.",
+    "Another got drops of vitriol (sulfuric acid).",
+    "A third took vinegar.",
+    "A fourth drank seawater.",
+    "A fifth ate a spicy paste with barley water.",
+    "The last pair ate two oranges and one lemon."
+   ]
+  },
+  {
+   "feel": "recognition",
+   "lines": [
+    "You see, it’s like changing one ingredient while the recipe stays the same."
+   ]
+  },
+  {
+   "feel": "awe",
+   "lines": [
+    "The orange‑lemon pair began to improve within six days.",
+    "One sailor returned to duty; the other was almost recovered.",
+    "The other groups showed little or no change."
+   ]
+  },
+  {
+   "feel": "surprise",
+   "lines": [
+    "Lind published his findings in 1753, but the medical world barely noticed.",
+    "The navy did not issue lemon juice until decades later.",
+    "When they finally did, thousands of sailors were saved."
+   ]
+  }
+ ],
+ "claims": [
+  {
+   "claim": "James Lind was ship surgeon of HMS Salisbury in 1747 and conducted a trial with twelve scorbutic sailors using citrus among other treatments.",
+   "url": "https://en.wikipedia.org/wiki/James_Lind"
+  },
+  {
+   "claim": "Scurvy had killed many on George Anson’s circumnavigation, prompting Lind’s interest in the disease.",
+   "url": "https://doi.org/10.1177/014107680509801120"
+  },
+  {
+   "claim": "Lind divided the twelve sailors into six groups, giving one group two oranges and one lemon, which showed the best recovery.",
+   "url": "https://en.wikipedia.org/wiki/James_Lind"
+  },
+  {
+   "claim": "Lind’s 1753 treatise received little attention, and the Royal Navy only adopted lemon juice many years later.",
+   "url": "https://doi.org/10.1111/j.1753-4887.2009.00205.x"
+  }
+ ],
+ "key_words": [
+  "surgeon",
+  "citrus",
+  "scurvy",
+  "trial",
+  "oranges",
+  "recovery",
+  "navy",
+  "controlled",
+  "experiment"
+ ]
+}

@@ -1,0 +1,277 @@
+{
+ "era": "1750s",
+ "cast": {
+  "lind": "a 37 year old Scottish ship surgeon, lean build, a long pale oval face with thoughtful hazel eyes, short dark brown hair combed back, clean shaven, wearing a dark navy blue naval surgeon coat with gold buttons over a cream waistcoat and white cravat, 1750s",
+  "sailor": "a 28 year old British sailor, frail build, a pale sunken face with dark circles under his eyes, messy light brown hair, clean shaven, wearing a dirty cream linen sailor shirt with open collar and grey canvas trousers, 1750s",
+  "officer": "a 50 year old British naval captain, stout and broad shouldered, a round ruddy face with heavy jowls and thick grey sideburns, short white hair, wearing a royal blue navy officer jacket with silver braid over a red waistcoat, 1750s",
+  "physician": "a 58 year old English physician, tall and gaunt, a narrow lined pale face with small wire spectacles, thinning grey hair under a black tricorne hat, wearing a black wool frock coat over a dark grey waistcoat, 1750s"
+ },
+ "music": "curious",
+ "key_words": [
+  "surgeon",
+  "sailors",
+  "fruit",
+  "scurvy",
+  "voyage",
+  "cider",
+  "vitriol",
+  "vinegar",
+  "seawater",
+  "oranges",
+  "lemon",
+  "six",
+  "days",
+  "duty",
+  "1753",
+  "navy",
+  "saved"
+ ],
+ "shots": [
+  {
+   "name": "handing_food",
+   "at": 0,
+   "who": "lind",
+   "clip": true,
+   "prompt": "medium shot, handing a wooden bowl of lemons to a pale seated sailor, a surgeon stands in a dim wooden ship cabin, he is {lind}, swinging lantern light",
+   "motion": "he hands the wooden bowl forward gently, lantern light sways, slow camera push in",
+   "check": "Is a man handing a wooden bowl?"
+  },
+  {
+   "name": "sick_sailors",
+   "at": "sailors#1",
+   "clip": true,
+   "prompt": "medium shot, three pale sick men in dirty linen shirts lying in wooden bunks inside a gloomy ship cabin, warm lantern light",
+   "motion": "the sick men shiver and turn their heads weakly, lantern sways, slow camera push in",
+   "check": "Are pale men lying in bunks?"
+  },
+  {
+   "name": "superiors",
+   "at": "His#1",
+   "who": "physician",
+   "clip": true,
+   "prompt": "medium shot, waving a hand in dismissal with a stern frown, he is {physician}, standing in an 18th century wood panelled room, warm candle light",
+   "motion": "he waves his hand in dismissal and frowns, slow camera push in",
+   "check": "Is a man waving his hand?"
+  },
+  {
+   "name": "fruit",
+   "at": "fruit#1",
+   "move": "push",
+   "prompt": "close-up, a bright yellow lemon and an orange lying on a rough wooden table beside a pewter cup, warm candle light, dark background",
+   "check": "Is there a lemon on a table?"
+  },
+  {
+   "name": "voyage",
+   "at": "Scurvy#2",
+   "move": "push",
+   "prompt": "wide shot of a wooden 18th century British warship pitching violently in stormy grey ocean waves under dark rain clouds, sea spray, 1750s",
+   "check": "Is there a warship in a stormy sea?"
+  },
+  {
+   "name": "dead",
+   "at": "killed#1",
+   "who": "sailor",
+   "clip": true,
+   "prompt": "medium close-up, a pale weak sailor slumping back into a canvas hammock on a dark ship deck, eyes closing, he is {sailor}, dim lantern light, 1750s",
+   "motion": "he slumps back into the hammock, lantern light flickers, slow camera push in",
+   "hit": "killed#1",
+   "check": "Is a sailor slumping in a hammock?"
+  },
+  {
+   "name": "pairs",
+   "at": "Lind#1",
+   "who": "lind",
+   "clip": true,
+   "xfade": true,
+   "prompt": "medium shot, a ship surgeon pointing to two groups of sailors lined up inside a wooden ship cabin, he is {lind}, sunlight from port windows, 1750s",
+   "motion": "he points to the men and speaks calmly, slow camera push in",
+   "check": "Is a man pointing to sailors?"
+  },
+  {
+   "name": "diet",
+   "at": "Each#1",
+   "move": "push",
+   "prompt": "close-up of six identical wooden mess bowls filled with plain grey oatmeal porridge arranged on a wooden table, warm sunlight, 1750s",
+   "check": "Are there wooden bowls with porridge on a table?"
+  },
+  {
+   "name": "cider",
+   "at": "One#1",
+   "clip": true,
+   "prompt": "close-up of hands pouring golden apple cider from a brown stoneware jug into a wooden cup on a ship cabin table, 1750s",
+   "motion": "the cider pours from the jug into the wooden cup, slow camera push in",
+   "check": "Is liquid pouring into a wooden cup?"
+  },
+  {
+   "name": "vitriol",
+   "at": "Another#1",
+   "clip": true,
+   "prompt": "close-up of hands squeezing liquid from a glass dropper into a metal spoon, dark glass bottle beside it, ship cabin, 1750s",
+   "motion": "a drop falls from the glass dropper into the spoon, slow camera push in",
+   "check": "Is a glass dropper dripping into a spoon?"
+  },
+  {
+   "name": "vinegar",
+   "at": "A#3",
+   "who": "sailor",
+   "clip": true,
+   "prompt": "medium close-up, a pale sailor drinking from a small wooden cup with a grimace on his face, he is {sailor}, wooden cabin, 1750s",
+   "motion": "he drinks from the cup and grimaces, slow camera push in",
+   "check": "Is a man drinking from a wooden cup?"
+  },
+  {
+   "name": "seawater",
+   "at": "A#4",
+   "move": "push",
+   "prompt": "close-up of a wooden bucket filled with seawater sitting on a wet ship deck next to a coiled rope, sea spray, 1750s",
+   "check": "Is there a wooden bucket on a ship deck?"
+  },
+  {
+   "name": "paste",
+   "at": "A#5",
+   "clip": true,
+   "prompt": "close-up of a wooden spoon stirring a thick reddish brown paste in a small clay bowl next to a tin mug of barley water, 1750s",
+   "motion": "the spoon stirs the thick red paste in the bowl, slow camera push in",
+   "check": "Is a spoon stirring paste in a bowl?"
+  },
+  {
+   "name": "oranges",
+   "at": "The#3",
+   "move": "push",
+   "xfade": true,
+   "prompt": "close-up of two bright orange fruits and one yellow lemon sitting on a wooden table in a ship cabin, warm sunlight, 1750s",
+   "check": "Are there oranges and a lemon on a table?"
+  },
+  {
+   "name": "fruit_eating",
+   "at": "oranges#1",
+   "who": "sailor",
+   "clip": true,
+   "prompt": "medium close-up, a pale sailor biting into a fresh orange slice and smiling with relief, he is {sailor}, bright window light, 1750s",
+   "motion": "he bites into the orange slice and smiles, slow camera push in",
+   "check": "Is a man eating an orange slice?"
+  },
+  {
+   "name": "ingredient",
+   "at": "You#1",
+   "clip": true,
+   "xfade": true,
+   "prompt": "close-up of a hand holding a small ceramic bowl over a wooden kitchen table beside several identical bowls, warm window light",
+   "motion": "the hand sets the small ceramic bowl down onto the wooden table, slow camera push in",
+   "check": "Is a hand holding a bowl?"
+  },
+  {
+   "name": "swap",
+   "at": "recipe#1",
+   "clip": true,
+   "prompt": "close-up of a hand placing a bright yellow lemon next to matching ceramic bowls on a wooden table, warm window light",
+   "motion": "the hand places the bright yellow lemon down beside the bowls, slow camera push in",
+   "check": "Is a hand placing a lemon?"
+  },
+  {
+   "name": "improve",
+   "at": "The#6",
+   "who": "sailor",
+   "clip": true,
+   "prompt": "medium close-up, a sailor sitting up in his wooden hammock smiling and drinking citrus juice from a cup, he is {sailor}, bright sunlight through a port window, 1750s",
+   "motion": "he drinks from the cup and smiles, sunlight flickers, slow camera push in",
+   "check": "Is a man sitting up in a hammock?"
+  },
+  {
+   "name": "six_days",
+   "at": "within#1",
+   "move": "push",
+   "prompt": "close-up of six tally marks freshly carved into a wooden ship beam beside a sunny port window, 1750s",
+   "check": "Are there tally marks carved in wood?"
+  },
+  {
+   "name": "duty",
+   "at": "One#4",
+   "who": "sailor",
+   "clip": true,
+   "prompt": "medium shot, a sailor pulling a thick hemp rope on the wooden deck of a sailing ship, strong posture, he is {sailor}, sunny sky, rigged ropes, 1750s",
+   "motion": "he pulls the rope firmly, sails sway gently, slow camera push in",
+   "check": "Is a man pulling a rope?"
+  },
+  {
+   "name": "recovered",
+   "at": "the#7",
+   "who": "sailor",
+   "move": "push",
+   "prompt": "close-up, a healthy smiling sailor eating a fresh orange segment, juice on his lip, he is {sailor}, warm wooden cabin light, 1750s ship deck background",
+   "check": "Is a man eating an orange?"
+  },
+  {
+   "name": "unimproved",
+   "at": "The#8",
+   "move": "left",
+   "prompt": "medium shot, two pale weak sailors lying still in wooden bunks with dirty blankets, dim lower deck, shadows, 1750s naval ship",
+   "check": "Are there men lying in wooden bunks?"
+  },
+  {
+   "name": "nochange",
+   "at": "no#1",
+   "move": "push",
+   "prompt": "close-up of a pale feverish sailor's face on a thin pillow, sweat on his forehead, eyes half closed, dim lantern light, dark wooden ship interior",
+   "check": "Is there a pale man's face on a pillow?"
+  },
+  {
+   "name": "published",
+   "at": "Lind#2",
+   "who": "lind",
+   "clip": true,
+   "xfade": true,
+   "prompt": "medium close-up, a naval surgeon closing a heavy leather-bound book on a wooden desk piled with papers, he is {lind}, warm candle light, 1750s study",
+   "motion": "he closes the book slowly and sets it down, candle light flickers, slow camera push in",
+   "check": "Is a man closing a book?"
+  },
+  {
+   "name": "year_1753",
+   "at": "findings#1",
+   "move": "push",
+   "prompt": "close-up of a printed 1753 book page with elegant vintage typography on cream paper, candle light background",
+   "check": "Is there a printed book page?"
+  },
+  {
+   "name": "ignored",
+   "at": "medical#1",
+   "who": "physician",
+   "clip": true,
+   "prompt": "medium shot, a gaunt doctor with spectacles setting down a small book onto a messy pile of dusty manuscripts, he is {physician}, dark 1750s library",
+   "motion": "he sets the book down and turns his head away, slow camera push in",
+   "check": "Is a man placing a book on a pile of papers?"
+  },
+  {
+   "name": "juice",
+   "at": "issue#1",
+   "clip": true,
+   "prompt": "close-up of hands pouring bright yellow lemon juice from a glass bottle into a wooden cup, wooden table background, warm window light",
+   "motion": "the yellow liquid trickles into the wooden cup, slow camera push in",
+   "check": "Is liquid pouring into a wooden cup?"
+  },
+  {
+   "name": "decades",
+   "at": "decades#1",
+   "move": "push",
+   "prompt": "close-up of a dusty brass hourglass on a dark wooden table, fine sand running through the thin glass neck, soft warm light",
+   "check": "Is there an hourglass on a table?"
+  },
+  {
+   "name": "issue",
+   "at": "finally#1",
+   "who": "officer",
+   "clip": true,
+   "prompt": "medium shot, a stout naval captain handing a wooden mug of juice to a sailor on a ship deck, he is {officer}, bright sunny sky",
+   "motion": "he hands the mug forward with a nod, sunlit sails shift gently, slow camera push in",
+   "check": "Is an officer handing a mug to a sailor?"
+  },
+  {
+   "name": "saved",
+   "at": "sailors#2",
+   "move": "pull",
+   "hit": "saved#1",
+   "prompt": "wide shot of a grand wooden sailing ship gliding across clear blue ocean water, bright sunny daylight, tall white sails filled with wind",
+   "check": "Is there a sailing ship on blue water?"
+  }
+ ]
+}
