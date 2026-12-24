@@ -232,14 +232,15 @@ jobs:
           python3 - <<'PY'
           import json, glob
           import os
+          from studio.clips.fmt import score, scores_line   # an unreviewed Short (None scores) must still ship (17 Dec)
           posts = [json.load(open(p)) for p in sorted(glob.glob("shorts/*/post.json"))]
           for p in posts:
               p["run"] = int(os.environ["GITHUB_RUN_ID"]); p["streamer"] = json.load(open("f/shorts_job.json"))["streamer"]
           json.dump(posts, open("shorts/posts.json", "w"), indent=1, ensure_ascii=False)
           print("\n== SHORTS")
           for p in sorted(posts, key=lambda p: -(p["scores"]["overall"] or 0)):
-              print(f"{p['id']}  overall {p['scores']['overall'] or 0:.1f}  checks {p['checks_passed']}  {p['duration_s']} s  band {p['predicted_views']}\n   {p['title']}\n   scores: "
-                    + " ".join(f"{k} {v:g}" for k, v in p["scores"].items()) + f"\n   fix: {p['fix'][:160]}\n   source: {p['source']}")
+              print(f"{p['id']}  overall {score(p['scores']['overall'], '.1f')}  checks {p['checks_passed']}  {p['duration_s']} s  band {p['predicted_views']}\n   {p['title']}\n   scores: "
+                    + scores_line(p["scores"]) + f"\n   fix: {p['fix'][:160]}\n   source: {p['source']}")
           PY
           [ -s shorts/posts.json ] && [ "$(jq length shorts/posts.json)" -gt 0 ] || { echo "no Short was made"; exit 1; }
           tag="shorts-$(jq -r .lane f/shorts_job.json | tr A-Z a-z)-$(jq -r .tag f/shorts_job.json)-$(date +%Y%m%d-%H%M)"
@@ -253,12 +254,13 @@ jobs:
         run: |
           python - <<'PY'
           import json, os, subprocess
+          from studio.clips.fmt import score, scores_line
           posts = json.load(open("shorts/posts.json")); tag = os.environ["TAG"]; repo = os.environ["GITHUB_REPOSITORY"]
           cfg = json.load(open("f/shorts_job.json"))
           for p in posts:
               s = p["scores"]
               ok = p.get("reviewed", True) and s["overall"] is not None
-              why = (f"Reviewer: overall {s['overall']:g}/10, checks {p['checks_passed']}. Scores: " + ", ".join(f"{k} {v:g}" for k, v in s.items())
+              why = (f"Reviewer: overall {score(s['overall'])}/10, checks {p['checks_passed']}. Scores: " + scores_line(s, ", ")
                      + f". Fix next: {p['fix']}") if ok else "Not reviewed by the AI (its free quota ran out). Watch it and decide."
               subprocess.run(["python", "-m", "studio.clips.board", "add", "--lane", cfg["lane"], "--title", p["title"], "--stage", "Review" if (not ok or s["overall"] >= 6) else "Skipped",
                               "--video-id", p["id"], "--who", cfg["streamer"], "--why", why[:1900],
