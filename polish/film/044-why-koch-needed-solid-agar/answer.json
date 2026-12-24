@@ -1,0 +1,425 @@
+{
+ "script": {
+  "title": "Why Koch Needed Solid Agar",
+  "beats": [
+   {
+    "feel": "curiosity",
+    "lines": [
+     "Robert Koch poured liquid agar, a jam-making jelly, onto a glass plate."
+    ]
+   },
+   {
+    "feel": "intrigue",
+    "lines": [
+     "Koch, a German doctor, wanted to grow bacteria.",
+     "First, he grew them on potato slices.",
+     "He saw separate spots, each a colony of identical cells.",
+     "But potato slices did not suit every germ."
+    ]
+   },
+   {
+    "feel": "frustration",
+    "lines": [
+     "So Koch tried gelatin.",
+     "But gelatin did not stay solid at 37 degrees, the best warmth for most human germs.",
+     "And many bacteria could turn gelatin into a liquid."
+    ]
+   },
+   {
+    "feel": "hope",
+    "lines": [
+     "In 1881, Fanny Hesse had an idea.",
+     "She worked in Koch's lab with her husband, Walther.",
+     "Fanny suggested agar, a jelly used in jam making for some time."
+    ]
+   },
+   {
+    "feel": "recognition",
+    "lines": [
+     "You see, it's like a jelly dessert on a hot day.",
+     "One kind melts. Another holds its shape."
+    ]
+   },
+   {
+    "feel": "relief",
+    "lines": [
+     "Agar stayed solid at 37 degrees.",
+     "Most bacteria could not break it down.",
+     "And it was clear, so Koch could watch his germs grow."
+    ]
+   },
+   {
+    "feel": "triumph",
+    "lines": [
+     "Then Koch turned to tuberculosis.",
+     "Most people believed the disease was inherited.",
+     "Koch was sure a germ caused it.",
+     "On 24 March 1882, Koch showed the germ: very fine rods, stained a beautiful blue."
+    ]
+   },
+   {
+    "feel": "irony",
+    "lines": [
+     "Later, his assistant Julius Petri dropped the glass plate and used the round glass dish alone.",
+     "That dish took Petri's name, not Koch's."
+    ]
+   }
+  ],
+  "key_words": [
+   "Koch",
+   "agar",
+   "jam-making",
+   "potato",
+   "colony",
+   "gelatin",
+   "liquid",
+   "Fanny Hesse",
+   "jelly",
+   "solid",
+   "clear",
+   "tuberculosis",
+   "blue",
+   "Petri"
+  ],
+  "claims": [
+   {
+    "claim": "In 1881, Fanny Hesse, who was working as a technician for her husband Walther Hesse in the laboratory of Robert Koch, suggested agar as an effective setting agent, since it had been commonplace in jam making for some time.",
+    "url": "https://en.wikipedia.org/wiki/Agar_plate"
+   },
+   {
+    "claim": "In an attempt to grow bacteria, Koch began to use solid nutrients such as potato slices, and observed individual colonies of identical, pure cells.",
+    "url": "https://en.wikipedia.org/wiki/Robert_Koch"
+   },
+   {
+    "claim": "Koch found that potato slices were not suitable media for all organisms, and later began to use nutrient solutions with gelatin.",
+    "url": "https://en.wikipedia.org/wiki/Robert_Koch"
+   },
+   {
+    "claim": "Gelatin did not remain solid at 37 °C, the ideal temperature for growth of most human pathogens, and many bacteria can hydrolyze gelatin, making it a liquid.",
+    "url": "https://en.wikipedia.org/wiki/Robert_Koch"
+   },
+   {
+    "claim": "Agar remains solid at 37 °C, is not degraded by most bacteria, and results in a stable transparent medium.",
+    "url": "https://en.wikipedia.org/wiki/Robert_Koch"
+   },
+   {
+    "claim": "Koch's method involved pouring a liquid agar onto a glass slide; the glass plate and the transparent culture media made observation of the bacterial growth easy.",
+    "url": "https://en.wikipedia.org/wiki/Robert_Koch"
+   },
+   {
+    "claim": "At the time, it was widely believed that tuberculosis was an inherited disease, but Koch was convinced that the disease was caused by a bacterium.",
+    "url": "https://en.wikipedia.org/wiki/Robert_Koch"
+   },
+   {
+    "claim": "Koch presented his tuberculosis findings on 24 March 1882; very fine rod-like forms became apparent, and the tubercle bacilli remained a beautiful blue.",
+    "url": "https://en.wikipedia.org/wiki/Robert_Koch"
+   },
+   {
+    "claim": "Koch's assistant Julius Richard Petri discarded the glass plate and used the circular glass dish directly as the main culture container; the plate was named the Petri dish, though 'Koch dish' would also have been appropriate.",
+    "url": "https://en.wikipedia.org/wiki/Robert_Koch"
+   }
+  ]
+ },
+ "film": {
+  "era": "1880s",
+  "cast": {
+   "koch": "a 38 year old German country doctor, short and stocky, a round face with small round gold wire spectacles, thinning reddish brown hair, a full short reddish brown beard, wearing rolled white shirt sleeves, a black waistcoat and a long beige linen apron, 1880s",
+   "fanny": "a 31 year old woman, slim, a heart-shaped face with large grey eyes, wavy chestnut hair pinned up in a soft bun, wearing a plum purple dress with a high white lace collar and a pale blue work apron, 1880s",
+   "walther": "a 35 year old German doctor, very tall and thin, a long narrow clean-shaven face with long black side whiskers, short black hair parted in the middle, wearing a dark bottle green frock coat over a grey waistcoat, 1880s",
+   "petri": "a 34 year old German army doctor, slim, a boyish smooth face with a neat blond moustache, short wavy blond hair, wearing a dark Prussian blue army tunic with a red collar and brass buttons, 1880s"
+  },
+  "music": "curious",
+  "key_words": [
+   "koch#1",
+   "agar#1",
+   "potato#1",
+   "colony#1",
+   "gelatin#1",
+   "liquid#2",
+   "fanny#1",
+   "jam#1",
+   "melts#1",
+   "solid#2",
+   "clear#1",
+   "tuberculosis#1",
+   "inherited#1",
+   "blue#1",
+   "petri#1",
+   "petri's#1"
+  ],
+  "shots": [
+   {
+    "name": "hook",
+    "at": 0,
+    "prompt": "close-up, a doctor pouring hot clear liquid from a glass flask onto a flat glass plate, he is {koch}, 1880s Wollstein country doctor's lab, warm oil lamp light",
+    "check": "Is a man pouring liquid onto a glass plate?",
+    "clip": true,
+    "motion": "the clear liquid flows onto the plate, slow camera push in",
+    "who": "koch"
+   },
+   {
+    "name": "jam",
+    "at": "jam-making#1",
+    "prompt": "close-up of a copper pot of thick bubbling red jam on an old iron kitchen stove, 1880s farmhouse kitchen, warm firelight",
+    "check": "Is there a copper pot of red jam?",
+    "move": "push"
+   },
+   {
+    "name": "doctor",
+    "at": "koch#2",
+    "prompt": "medium shot, a stocky doctor leaning over a brass microscope at a cluttered wooden desk, he is {koch}, 1880s Wollstein country doctor's lab, warm oil lamp light",
+    "check": "Is a man looking into a microscope?",
+    "clip": true,
+    "motion": "he turns the focus knob slowly, slow camera push in",
+    "who": "koch",
+    "xfade": true
+   },
+   {
+    "name": "potato",
+    "at": "first#1",
+    "prompt": "close-up, two hands slicing a raw potato into thin slices with a knife on a wooden board, 1880s, warm oil lamp light",
+    "check": "Are hands slicing a potato?",
+    "clip": true,
+    "motion": "the knife cuts one slice, slow camera push in"
+   },
+   {
+    "name": "spots",
+    "at": "saw#1",
+    "prompt": "extreme close-up of a thin raw potato slice on a glass dish with small round cream spots on its surface, warm oil lamp light",
+    "check": "Is there a potato slice with small spots?",
+    "move": "push"
+   },
+   {
+    "name": "one",
+    "at": "each#1",
+    "prompt": "extreme close-up of a single round cream colored spot on a thin raw potato slice, warm oil lamp light",
+    "check": "Is there a round spot on a potato slice?",
+    "move": "push"
+   },
+   {
+    "name": "frown",
+    "at": "but#1",
+    "prompt": "close-up, a doctor frowning and pushing a glass dish of potato slices away across a desk, he is {koch}, 1880s Wollstein country doctor's lab, warm oil lamp light",
+    "check": "Is a man pushing a dish away?",
+    "clip": true,
+    "motion": "he slides the dish away and frowns, slow camera push in",
+    "who": "koch"
+   },
+   {
+    "name": "gelatin",
+    "at": "so#1",
+    "prompt": "close-up, a hand pouring pale golden liquid gelatin from a glass flask into a shallow glass dish, 1880s laboratory, warm oil lamp light",
+    "check": "Is a hand pouring liquid into a glass dish?",
+    "clip": true,
+    "motion": "the golden liquid fills the dish, slow camera push in"
+   },
+   {
+    "name": "runny",
+    "at": "stay#1",
+    "prompt": "close-up of a tilted glass dish with runny melted gelatin sliding to one side, 1880s laboratory bench, warm oil lamp light",
+    "check": "Is runny liquid sliding in a glass dish?",
+    "clip": true,
+    "motion": "the melted gelatin slides slowly, slow camera push in"
+   },
+   {
+    "name": "warmth",
+    "at": "best#1",
+    "prompt": "close-up, a hand holding a long glass thermometer beside a small copper warming box with a tiny flame under it, 1880s laboratory, dim light",
+    "check": "Is a hand holding a thermometer?",
+    "clip": true,
+    "motion": "the hand lifts the thermometer to read it, slow camera push in"
+   },
+   {
+    "name": "soup",
+    "at": "many#1",
+    "prompt": "extreme close-up of a glass dish full of cloudy grey liquid with a few lumps floating, 1880s laboratory bench, dim lamp light",
+    "check": "Is there a dish of cloudy liquid?",
+    "move": "push",
+    "hit": "liquid#2"
+   },
+   {
+    "name": "fanny",
+    "at": "in#1",
+    "prompt": "medium shot, a young woman looking up from a notebook with a sudden small smile, she is {fanny}, 1880s Berlin laboratory with long wooden benches, grey window light",
+    "check": "Is a woman looking up from a notebook?",
+    "clip": true,
+    "motion": "she lifts her head and smiles, slow camera push in",
+    "who": "fanny",
+    "xfade": true
+   },
+   {
+    "name": "lab",
+    "at": "she#1",
+    "prompt": "wide shot of a crowded 1880s laboratory, a man and a woman working at a long wooden bench covered in glass flasks, grey window light",
+    "check": "Is there a laboratory with glass flasks?",
+    "move": "right"
+   },
+   {
+    "name": "walther",
+    "at": "with#1",
+    "prompt": "medium shot, a very tall doctor holding a glass flask up to the window light, he is {walther}, 1880s Berlin laboratory with long wooden benches, grey window light",
+    "check": "Is a man holding up a glass flask?",
+    "clip": true,
+    "motion": "he turns the flask in the light, slow camera push in",
+    "who": "walther"
+   },
+   {
+    "name": "jar",
+    "at": "fanny#2",
+    "prompt": "close-up, a young woman holding up a small glass jar of red jam in her open hand, she is {fanny}, 1880s Berlin laboratory with long wooden benches, grey window light",
+    "check": "Is a woman holding up a jar of jam?",
+    "clip": true,
+    "motion": "she lifts the jar a little higher, slow camera push in",
+    "who": "fanny",
+    "hit": "agar#2"
+   },
+   {
+    "name": "spoon",
+    "at": "jam#1",
+    "prompt": "close-up, a wooden spoon lifting a thick wobbling lump of set red jelly out of a copper pot, 1880s kitchen, warm firelight",
+    "check": "Is a wooden spoon lifting red jelly?",
+    "clip": true,
+    "motion": "the spoon lifts and the jelly wobbles, slow camera push in"
+   },
+   {
+    "name": "dessert",
+    "at": "like#1",
+    "prompt": "close-up of a tall wobbly red jelly dessert on a white plate on a sunny windowsill, bright summer light",
+    "check": "Is there a red jelly dessert on a plate?",
+    "move": "push",
+    "xfade": true
+   },
+   {
+    "name": "melts",
+    "at": "hot#1",
+    "prompt": "close-up of a red jelly dessert melting into a puddle on a white plate in hot sunshine",
+    "check": "Is a jelly melting into a puddle?",
+    "clip": true,
+    "motion": "the jelly slumps slowly into the puddle, slow camera push in"
+   },
+   {
+    "name": "holds",
+    "at": "another#1",
+    "prompt": "close-up, a spoon tapping a firm clear jelly that holds its shape on a white plate in hot sunshine",
+    "check": "Is a spoon tapping a firm jelly?",
+    "clip": true,
+    "motion": "the spoon taps and the jelly barely wobbles, slow camera push in"
+   },
+   {
+    "name": "tilt",
+    "at": "agar#3",
+    "prompt": "close-up, a doctor tilting a glass plate of firm clear jelly sideways, he is {koch}, 1880s Wollstein country doctor's lab, warm oil lamp light",
+    "check": "Is a man tilting a glass plate?",
+    "clip": true,
+    "motion": "he tilts the plate and nothing slides, slow camera push in",
+    "who": "koch"
+   },
+   {
+    "name": "loop",
+    "at": "most#2",
+    "prompt": "extreme close-up, a thin wire loop drawing a line across a firm clear jelly surface in a glass dish, warm oil lamp light",
+    "check": "Is a wire loop touching clear jelly?",
+    "clip": true,
+    "motion": "the loop glides across the jelly, slow camera push in"
+   },
+   {
+    "name": "firm",
+    "at": "it#1",
+    "prompt": "close-up, a fingertip pressing down on firm clear jelly in a glass dish, the surface springing back, warm oil lamp light",
+    "check": "Is a finger pressing on clear jelly?",
+    "clip": true,
+    "motion": "the fingertip presses and lifts, slow camera push in"
+   },
+   {
+    "name": "clear",
+    "at": "clear#1",
+    "prompt": "close-up, a doctor holding a glass plate up to the lamp and peering through it, he is {koch}, 1880s Wollstein country doctor's lab, warm oil lamp light",
+    "check": "Is a man holding up a glass plate to a lamp?",
+    "clip": true,
+    "motion": "he raises the plate to the light, slow camera push in",
+    "who": "koch",
+    "hit": "clear#1"
+   },
+   {
+    "name": "dots",
+    "at": "watch#1",
+    "prompt": "extreme close-up of tiny round cream colored dots on a clear jelly in a glass dish, warm oil lamp light",
+    "check": "Are there tiny round dots on clear jelly?",
+    "move": "push"
+   },
+   {
+    "name": "ward",
+    "at": "then#1",
+    "prompt": "wide shot of a long 1880s hospital ward with pale coughing patients in iron beds, grey window light",
+    "check": "Is there a hospital ward with beds?",
+    "move": "left",
+    "xfade": true
+   },
+   {
+    "name": "family",
+    "at": "most#3",
+    "prompt": "medium shot, a pale coughing mother and her pale young daughter lying side by side in one bed, a 1880s poor bedroom, dim candle light",
+    "check": "Are a woman and a girl lying in a bed?",
+    "move": "push"
+   },
+   {
+    "name": "sure",
+    "at": "koch#6",
+    "prompt": "close-up, a doctor staring hard into a brass microscope with his jaw set, he is {koch}, 1880s Berlin laboratory, night lamp light",
+    "check": "Is a man looking into a microscope?",
+    "clip": true,
+    "motion": "he leans closer to the eyepiece, slow camera push in",
+    "who": "koch"
+   },
+   {
+    "name": "hall",
+    "at": "on#3",
+    "prompt": "wide shot of a packed 1880s lecture hall, rows of men in black coats listening to a speaker at a wooden lectern, gas lamp light",
+    "check": "Is there a packed lecture hall?",
+    "move": "push"
+   },
+   {
+    "name": "rods",
+    "at": "very#1",
+    "prompt": "extreme close-up of very fine thin blue rods scattered over a pale brown background, seen through a microscope, soft light",
+    "check": "Are there thin blue rods?",
+    "move": "push",
+    "hit": "blue#1"
+   },
+   {
+    "name": "petri",
+    "at": "later#1",
+    "prompt": "medium shot, a young army doctor lifting the lid off a round shallow glass dish, he is {petri}, 1880s Berlin laboratory with long wooden benches, grey window light",
+    "check": "Is a man lifting the lid off a round glass dish?",
+    "clip": true,
+    "motion": "he lifts the lid slowly, slow camera push in",
+    "who": "petri",
+    "xfade": true
+   },
+   {
+    "name": "plate",
+    "at": "dropped#1",
+    "prompt": "close-up, two hands setting a flat glass plate aside on a wooden bench, 1880s laboratory, grey window light",
+    "check": "Are hands setting down a glass plate?",
+    "clip": true,
+    "motion": "the hands lay the plate down, slow camera push in"
+   },
+   {
+    "name": "dish",
+    "at": "round#1",
+    "prompt": "close-up of a round shallow glass dish with its lid on a wooden bench, 1880s laboratory, grey window light",
+    "check": "Is there a round glass dish?",
+    "move": "push"
+   },
+   {
+    "name": "end",
+    "at": "that#1",
+    "prompt": "close-up, a doctor looking down at a round glass dish in his palm and raising one eyebrow, he is {koch}, 1880s Wollstein country doctor's lab, warm oil lamp light",
+    "check": "Is a man holding a round glass dish?",
+    "clip": true,
+    "motion": "he raises an eyebrow, slow camera push in",
+    "who": "koch"
+   }
+  ]
+ }
+}
