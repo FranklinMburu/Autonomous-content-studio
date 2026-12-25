@@ -1,0 +1,493 @@
+{
+ "script": {
+  "title": "Why Hanaoka Mixed Herbs for Surgery",
+  "beats": [
+   {
+    "feel": "curiosity",
+    "lines": [
+     "A Japanese surgeon boiled a paste of herbs into a sleeping drink."
+    ]
+   },
+   {
+    "feel": "intrigue",
+    "lines": [
+     "His name was Hanaoka Seishū.",
+     "Long before, a Chinese surgeon, Hua Tuo, operated under general anesthesia.",
+     "Hua Tuo mixed wine with herbs he called mafeisan.",
+     "But Hua Tuo burned his manuscripts, and the recipe was lost."
+    ]
+   },
+   {
+    "feel": "determination",
+    "lines": [
+     "Beginning in about 1785, Hanaoka set out to re-create it.",
+     "His wife volunteered for his experiments."
+    ]
+   },
+   {
+    "feel": "sorrow",
+    "lines": [
+     "She lost her sight to the side effects."
+    ]
+   },
+   {
+    "feel": "recognition",
+    "lines": [
+     "You see, it's like rebuilding a lost family recipe by taste."
+    ]
+   },
+   {
+    "feel": "wonder",
+    "lines": [
+     "After years of research, Hanaoka had his formula, tsūsensan.",
+     "It was 8 parts thorn apple, plus monkshood and other plants.",
+     "He ground them to a paste, boiled it in water, and gave it as a drink.",
+     "After 2 to 4 hours, the patient felt no pain, then fell unconscious."
+    ]
+   },
+   {
+    "feel": "tension",
+    "lines": [
+     "Kan Aiya was a 60-year-old woman.",
+     "Her family was beset by breast cancer. She was the last of her kin alive.",
+     "On 13 October 1804, Hanaoka cut out her breast cancer while she slept."
+    ]
+   },
+   {
+    "feel": "pride",
+    "lines": [
+     "Patients came from all parts of Japan.",
+     "He performed more than 150 operations for breast cancer."
+    ]
+   },
+   {
+    "feel": "irony",
+    "lines": [
+     "But Japan was closed to the world.",
+     "The world only heard of him after 1854.",
+     "Today, Japan's anesthesiologists put that thorn apple flower in their logo."
+    ]
+   }
+  ],
+  "key_words": [
+   "Hanaoka",
+   "Hua Tuo",
+   "mafeisan",
+   "1785",
+   "wife",
+   "sight",
+   "recipe",
+   "tsūsensan",
+   "thorn apple",
+   "unconscious",
+   "Kan Aiya",
+   "1804",
+   "150",
+   "1854",
+   "logo"
+  ],
+  "claims": [
+   {
+    "claim": "Hua Tuo performed surgery under general anesthesia using a formula he developed by mixing wine with herbal extracts he called mafeisan; its composition was lost when he burned his manuscripts before his death.",
+    "url": "https://en.wikipedia.org/wiki/Hanaoka_Seish%C5%AB"
+   },
+   {
+    "claim": "Beginning in about 1785, Hanaoka set out to re-create mafeisan; his wife, a volunteer in his experiments, lost her sight due to side effects.",
+    "url": "https://en.wikipedia.org/wiki/Hanaoka_Seish%C5%AB"
+   },
+   {
+    "claim": "Tsūsensan contained 8 parts yang jin hua (thorn apple) plus monkshood and other plants; it was ground to a paste, boiled in water and given as a drink; after 2 to 4 hours the patient became insensitive to pain and then unconscious.",
+    "url": "https://en.wikipedia.org/wiki/Hanaoka_Seish%C5%AB"
+   },
+   {
+    "claim": "On 13 October 1804 Hanaoka performed a partial mastectomy for breast cancer on Kan Aiya, a 60-year-old woman, using tsūsensan as a general anesthetic.",
+    "url": "https://en.wikipedia.org/wiki/Hanaoka_Seish%C5%AB"
+   },
+   {
+    "claim": "Patients came from all parts of Japan; before his death in 1835 Hanaoka performed more than 150 operations for breast cancer.",
+    "url": "https://en.wikipedia.org/wiki/Hanaoka_Seish%C5%AB"
+   },
+   {
+    "claim": "Japan's isolation policy kept Hanaoka's achievements from being publicized until after 1854; the Japan Society of Anesthesiologists put the Korean morning glory flower in its logo in his honor.",
+    "url": "https://en.wikipedia.org/wiki/Hanaoka_Seish%C5%AB"
+   }
+  ]
+ },
+ "film": {
+  "era": "1800s",
+  "cast": {
+   "hanaoka": "a 45 year old Japanese Edo period doctor, tall and lean, a long narrow face with thick black eyebrows, a fully shaved head, clean shaven, wearing a dark indigo kimono under a black haori jacket, 1800s",
+   "wife": "a 30 year old Japanese woman, slender, a soft oval pale face, glossy black hair in a high Edo bun with a red lacquer comb, wearing a pale lavender kimono with a dark plum obi, 1780s",
+   "huatuo": "a 60 year old Chinese physician of the Han dynasty, small and wiry, a deeply lined bronze face, a long thin white beard, white hair in a topknot under a small black cloth cap, wearing a loose sage green hemp robe with a brown sash, 200s AD",
+   "kan": "a 60 year old Japanese farm woman, short and stooped, a round weathered face with deep wrinkles, grey hair in a low plain bun, wearing a faded brown cotton kimono with a dark blue apron, 1800s"
+  },
+  "key_words": [
+   "herbs#1",
+   "Hanaoka#1",
+   "Hua#1",
+   "mafeisan#1",
+   "burned#1",
+   "wife#1",
+   "sight#1",
+   "recipe#2",
+   "tsūsensan#1",
+   "thorn#1",
+   "unconscious#1",
+   "Kan#1",
+   "cut#1",
+   "closed#1",
+   "logo#1"
+  ],
+  "music": "mysterious",
+  "shots": [
+   {
+    "name": "hook",
+    "at": 0,
+    "prompt": "medium shot, a doctor stirring a bubbling clay pot of green herb paste over a charcoal fire, he is {hanaoka}, dim wooden kitchen in a 1800s Japanese country house, warm firelight",
+    "check": "Is a man stirring a clay pot over a fire?",
+    "who": "hanaoka",
+    "clip": true,
+    "motion": "he stirs the paste slowly, steam rises, slow camera push in"
+   },
+   {
+    "name": "herbs",
+    "at": "herbs#1",
+    "prompt": "extreme close-up, a stone pestle grinding dried green herbs in a wide stone mortar, wooden table, warm lamp light",
+    "check": "Is a pestle grinding herbs in a mortar?",
+    "clip": true,
+    "motion": "the pestle turns and crushes the herbs, slow camera push in"
+   },
+   {
+    "name": "drink",
+    "at": "sleeping#1",
+    "prompt": "close-up of a small brown ceramic cup filled with a dark steaming herbal drink on a low wooden tray, soft lamp light",
+    "check": "Is there a small cup of dark drink?",
+    "move": "push"
+   },
+   {
+    "name": "hanaoka",
+    "at": "His#1",
+    "prompt": "medium shot, a doctor kneeling at a low wooden desk and sorting bundles of dried plants, he is {hanaoka}, quiet tatami room with paper sliding doors, morning light",
+    "check": "Is a man kneeling and sorting dried plants?",
+    "who": "hanaoka",
+    "clip": true,
+    "motion": "he lifts one bundle and studies it, slow camera pull back",
+    "xfade": true
+   },
+   {
+    "name": "china",
+    "at": "Long#1",
+    "prompt": "wide shot of an ancient Chinese walled town with curved tiled roofs and a dirt road among green hills, misty morning",
+    "check": "Is this an ancient walled town with tiled roofs?",
+    "move": "left",
+    "xfade": true
+   },
+   {
+    "name": "huatuo",
+    "at": "Hua#1",
+    "prompt": "close-up, an old physician leaning over a patient and gently feeling his wrist, he is {huatuo}, ancient Chinese room with wooden screens, soft daylight",
+    "check": "Is an old man feeling a patient's wrist?",
+    "who": "huatuo",
+    "clip": true,
+    "motion": "he presses two fingers to the wrist and nods slowly, slow camera push in"
+   },
+   {
+    "name": "asleep",
+    "at": "general#1",
+    "prompt": "medium shot, a young man lying asleep on a wooden table under a blanket, ancient Chinese room, an oil lamp glowing beside him",
+    "check": "Is a man lying asleep on a table?",
+    "clip": true,
+    "motion": "his chest rises and falls slowly, slow camera push in"
+   },
+   {
+    "name": "wine",
+    "at": "mixed#1",
+    "prompt": "close-up, a hand pouring red wine from a clay jug into a bowl of brown herb powder, ancient Chinese wooden table, lamp light",
+    "check": "Is a hand pouring wine into a bowl?",
+    "clip": true,
+    "motion": "the wine pours and swirls into the powder, slow camera push in"
+   },
+   {
+    "name": "stir",
+    "at": "mafeisan#1",
+    "prompt": "medium shot, an old physician stirring a bowl of dark liquid with a wooden spoon, he is {huatuo}, ancient Chinese herb room with hanging dried roots, warm light",
+    "check": "Is an old man stirring a bowl?",
+    "who": "huatuo",
+    "clip": true,
+    "motion": "he stirs in slow circles, slow camera push in"
+   },
+   {
+    "name": "burn",
+    "at": "burned#1",
+    "prompt": "medium shot, an old physician dropping a bundle of bamboo scrolls into a blazing fire, he is {huatuo}, dark ancient Chinese courtyard at night, orange firelight",
+    "check": "Is an old man dropping scrolls into a fire?",
+    "who": "huatuo",
+    "clip": true,
+    "motion": "he lets the scrolls fall into the flames, sparks rise, slow camera push in",
+    "hit": "burned#1"
+   },
+   {
+    "name": "ash",
+    "at": "recipe#1",
+    "prompt": "close-up of bamboo scrolls curling and turning black in orange flames, dark night",
+    "check": "Are scrolls burning in flames?",
+    "move": "push"
+   },
+   {
+    "name": "wakayama",
+    "at": "Beginning#1",
+    "prompt": "wide shot of a thatched Japanese farmhouse among green rice fields and wooded hills, 1780s countryside, soft morning sun",
+    "check": "Is there a thatched farmhouse among rice fields?",
+    "move": "right",
+    "xfade": true
+   },
+   {
+    "name": "search",
+    "at": "Hanaoka#2",
+    "prompt": "close-up, a doctor sniffing a dried root held up in his fingers, he is {hanaoka}, tatami room with shelves of herb jars, lamp light",
+    "check": "Is a man sniffing a dried root?",
+    "who": "hanaoka",
+    "clip": true,
+    "motion": "he turns the root and sniffs it, slow camera push in"
+   },
+   {
+    "name": "wife",
+    "at": "His#3",
+    "prompt": "medium shot, a young woman kneeling and raising a small cup to her lips with both hands, she is {wife}, tatami room with paper sliding doors, soft lamp light",
+    "check": "Is a woman kneeling and raising a cup?",
+    "who": "wife",
+    "clip": true,
+    "motion": "she lifts the cup slowly to drink, slow camera push in"
+   },
+   {
+    "name": "blind",
+    "at": "lost#2",
+    "prompt": "close-up, a young woman with blank unfocused eyes reaching out one hand in front of her, she is {wife}, dim tatami room, pale window light",
+    "check": "Is a woman reaching out one hand?",
+    "who": "wife",
+    "clip": true,
+    "motion": "her hand feels slowly through the air, slow camera push in",
+    "hit": "sight#1"
+   },
+   {
+    "name": "grief",
+    "at": "side#1",
+    "prompt": "close-up of a man's hands holding a woman's hand tightly on a kimono sleeve, dim lamp light",
+    "check": "Are hands holding a hand?",
+    "clip": true,
+    "motion": "his fingers squeeze her hand gently, slow camera push in"
+   },
+   {
+    "name": "kitchen",
+    "at": "You#1",
+    "prompt": "medium shot, an old grandmother tasting soup from a wooden ladle beside an iron pot, rustic Japanese farmhouse kitchen, warm firelight",
+    "check": "Is an old woman tasting from a ladle?",
+    "clip": true,
+    "motion": "she sips from the ladle and thinks, slow camera push in",
+    "xfade": true
+   },
+   {
+    "name": "pinch",
+    "at": "family#1",
+    "prompt": "close-up, fingers dropping a pinch of dried herbs into a simmering iron pot, warm firelight",
+    "check": "Are fingers dropping herbs into a pot?",
+    "clip": true,
+    "motion": "the herbs fall into the bubbling soup, slow camera push in"
+   },
+   {
+    "name": "years",
+    "at": "After#1",
+    "prompt": "medium shot, a tired doctor grinding herbs in a mortar late at night beside a low candle, he is {hanaoka}, tatami room full of herb jars",
+    "check": "Is a man grinding herbs by a candle?",
+    "who": "hanaoka",
+    "clip": true,
+    "motion": "he grinds steadily and wipes his brow, slow camera pull back"
+   },
+   {
+    "name": "packet",
+    "at": "formula#1",
+    "prompt": "close-up of a small heap of brown herbal powder on a folded paper on a wooden tray, lamp light",
+    "check": "Is there a heap of brown powder?",
+    "move": "push"
+   },
+   {
+    "name": "thorn",
+    "at": "thorn#1",
+    "prompt": "close-up of large white trumpet-shaped thorn apple flowers on a leafy green plant, garden at dawn",
+    "check": "Are there white trumpet-shaped flowers?",
+    "move": "up"
+   },
+   {
+    "name": "monk",
+    "at": "monkshood#1",
+    "prompt": "close-up, a hand picking a tall stem of deep purple monkshood flowers in a garden, soft morning light",
+    "check": "Is a hand picking purple flowers?",
+    "clip": true,
+    "motion": "the hand snaps the stem gently, slow camera push in"
+   },
+   {
+    "name": "grind",
+    "at": "ground#1",
+    "prompt": "close-up, two hands pressing green plant pieces into a thick paste in a stone mortar, wooden table, lamp light",
+    "check": "Is there green paste in a stone mortar?",
+    "clip": true,
+    "motion": "the hands press and twist the pestle, slow camera push in"
+   },
+   {
+    "name": "boil",
+    "at": "boiled#2",
+    "prompt": "close-up of a clay pot of water bubbling over glowing charcoal with green paste swirling inside, dark kitchen",
+    "check": "Is a clay pot bubbling over charcoal?",
+    "move": "push"
+   },
+   {
+    "name": "give",
+    "at": "gave#1",
+    "prompt": "medium shot, a doctor handing a small cup to a nervous patient sitting on a futon, he is {hanaoka}, quiet tatami room, lamp light",
+    "check": "Is a man handing a cup to a patient?",
+    "who": "hanaoka",
+    "clip": true,
+    "motion": "he holds out the cup and the patient takes it, slow camera push in"
+   },
+   {
+    "name": "incense",
+    "at": "After#2",
+    "prompt": "close-up of a thin incense stick burning down in a small bowl of ash, grey smoke curling, dim room",
+    "check": "Is an incense stick burning?",
+    "move": "up"
+   },
+   {
+    "name": "drowsy",
+    "at": "patient#1",
+    "prompt": "medium shot, a middle-aged man lying on a futon with heavy drooping eyes, tatami room, soft lamp light",
+    "check": "Is a man lying on a futon?",
+    "clip": true,
+    "motion": "his eyelids flutter and droop, slow camera push in"
+   },
+   {
+    "name": "sleep",
+    "at": "fell#1",
+    "prompt": "close-up, a man's head sinking deep into a pillow as he falls asleep, mouth slightly open, dim lamp light",
+    "check": "Is a man asleep on a pillow?",
+    "clip": true,
+    "motion": "his head rolls gently to one side, slow camera push in"
+   },
+   {
+    "name": "kan",
+    "at": "Kan#1",
+    "prompt": "medium shot, an old woman bowing low on her knees at a doorway, she is {kan}, entrance of a 1800s Japanese country house, grey daylight",
+    "check": "Is an old woman bowing on her knees?",
+    "who": "kan",
+    "clip": true,
+    "motion": "she bows slowly to the floor, slow camera push in",
+    "xfade": true
+   },
+   {
+    "name": "altar",
+    "at": "Her#2",
+    "prompt": "close-up, an old woman lighting an incense stick at a small wooden home altar, she is {kan}, dim room, candle light",
+    "check": "Is an old woman lighting incense at an altar?",
+    "who": "kan",
+    "clip": true,
+    "motion": "she lights the stick and bows her head, slow camera push in"
+   },
+   {
+    "name": "alone",
+    "at": "she#2",
+    "prompt": "wide shot of an old woman sitting alone on the veranda of an empty farmhouse, autumn leaves on the ground, grey light",
+    "check": "Is an old woman sitting alone on a veranda?",
+    "move": "left"
+   },
+   {
+    "name": "surgery",
+    "at": "On#1",
+    "prompt": "medium shot, a doctor in a white apron bending over a sleeping woman on a futon, he is {hanaoka}, bright tatami operating room, daylight through paper doors",
+    "check": "Is a man bending over a sleeping woman?",
+    "who": "hanaoka",
+    "clip": true,
+    "motion": "he leans closer and focuses, slow camera push in"
+   },
+   {
+    "name": "knife",
+    "at": "cut#1",
+    "prompt": "close-up of a small steel surgical knife lifted from a white cloth by steady hands, bright daylight",
+    "check": "Are hands lifting a small steel knife?",
+    "clip": true,
+    "motion": "the hands lift the knife carefully, slow camera push in",
+    "hit": "cut#1"
+   },
+   {
+    "name": "calm",
+    "at": "while#1",
+    "prompt": "close-up, an old woman sleeping peacefully with her eyes closed on a white pillow, she is {kan}, soft daylight",
+    "check": "Is an old woman sleeping on a pillow?",
+    "who": "kan",
+    "clip": true,
+    "motion": "she breathes slowly and calmly, slow camera push in"
+   },
+   {
+    "name": "crowd",
+    "at": "Patients#1",
+    "prompt": "wide shot, travellers in straw hats and cloaks walking up a country path toward a wooden gate, 1800s Japan, morning sun",
+    "check": "Are travellers walking toward a wooden gate?",
+    "clip": true,
+    "motion": "they walk slowly toward the gate, slow camera pan right",
+    "xfade": true
+   },
+   {
+    "name": "wash",
+    "at": "He#3",
+    "prompt": "medium shot, a doctor washing his hands in a wooden basin after work, he is {hanaoka}, courtyard of a 1800s Japanese country house, afternoon light",
+    "check": "Is a man washing his hands in a basin?",
+    "who": "hanaoka",
+    "clip": true,
+    "motion": "he rinses his hands and shakes off water, slow camera push in"
+   },
+   {
+    "name": "tools",
+    "at": "operations#1",
+    "prompt": "close-up of a row of small steel surgical knives and hooks laid on a white cloth, wooden table, afternoon light",
+    "check": "Are steel knives laid on a white cloth?",
+    "move": "right"
+   },
+   {
+    "name": "coast",
+    "at": "But#2",
+    "prompt": "wide shot of an empty Japanese harbour with small wooden boats pulled onto the beach and a guard tower on a hill, cloudy sky, 1800s",
+    "check": "Is there a harbour with wooden boats?",
+    "move": "pull",
+    "hit": "closed#1"
+   },
+   {
+    "name": "ship",
+    "at": "The#6",
+    "prompt": "wide shot of a tall wooden sailing ship far out on a grey ocean, stormy clouds",
+    "check": "Is there a sailing ship on the ocean?",
+    "move": "left"
+   },
+   {
+    "name": "scroll",
+    "at": "heard#1",
+    "prompt": "close-up, two hands unrolling a long paper scroll painted with a surgery scene on a wooden desk, warm lamp light",
+    "check": "Are hands unrolling a long scroll?",
+    "clip": true,
+    "motion": "the hands unroll the scroll slowly, slow camera push in"
+   },
+   {
+    "name": "house",
+    "at": "Today#1",
+    "prompt": "wide shot of an old wooden Japanese house with a tiled roof behind a quiet garden, morning light",
+    "check": "Is there an old wooden house with a garden?",
+    "move": "push"
+   },
+   {
+    "name": "flower",
+    "at": "flower#1",
+    "prompt": "close-up of a single white trumpet-shaped thorn apple flower opening in soft morning light, green leaves around it",
+    "check": "Is there a white trumpet-shaped flower?",
+    "clip": true,
+    "motion": "the petals open slowly and sway, slow camera push in"
+   }
+  ]
+ }
+}
