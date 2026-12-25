@@ -1,0 +1,399 @@
+{
+ "script": {
+  "title": "Why Hunter Filled a Giant's Coffin With Rocks",
+  "beats": [
+   {
+    "feel": "curiosity",
+    "lines": [
+     "A surgeon secretly filled a giant's coffin with rocks."
+    ]
+   },
+   {
+    "feel": "intrigue",
+    "lines": [
+     "The surgeon was John Hunter, in London.",
+     "He was an early advocate of careful observation in medicine.",
+     "He learned anatomy helping his elder brother William with dissections."
+    ]
+   },
+   {
+    "feel": "obsession",
+    "lines": [
+     "Hunter kept living animals.",
+     "He prepared their skeletons and organs as specimens.",
+     "In the end, he had nearly 14,000 preparations of humans and animals."
+    ]
+   },
+   {
+    "feel": "anticipation",
+    "lines": [
+     "In 1783, he moved to a large house in Leicester Square.",
+     "There was room for a teaching museum.",
+     "That same year, he went after the skeleton of the Irish giant Charles Byrne.",
+     "Byrne stood 7 feet 7 inches tall."
+    ]
+   },
+   {
+    "feel": "dread",
+    "lines": [
+     "But Byrne had asked to be buried at sea.",
+     "It was his clear deathbed wish."
+    ]
+   },
+   {
+    "feel": "recognition",
+    "lines": [
+     "You see, it's like a collector missing one rare coin.",
+     "The gap is all he can see."
+    ]
+   },
+   {
+    "feel": "shock",
+    "lines": [
+     "So Hunter bribed a member of the funeral party, possibly for £500.",
+     "At an overnight stop, he filled the coffin with rocks.",
+     "Then he published a scientific description of Byrne's skeleton."
+    ]
+   },
+   {
+    "feel": "irony",
+    "lines": [
+     "The skeleton stood in the Hunterian Museum until 2020.",
+     "And Hunter's house is said to have inspired the home of Dr Jekyll."
+    ]
+   }
+  ],
+  "key_words": [
+   "Hunter",
+   "giant",
+   "coffin",
+   "rocks",
+   "skeleton",
+   "Byrne",
+   "Jekyll"
+  ],
+  "claims": [
+   {
+    "claim": "In 1783 Hunter acquired the skeleton of the Irish giant Charles Byrne against Byrne's clear deathbed wishes; he had asked to be buried at sea.",
+    "url": "https://en.wikipedia.org/wiki/John_Hunter_%28surgeon%29"
+   },
+   {
+    "claim": "Hunter bribed a member of the funeral party (possibly for £500) and filled the coffin with rocks at an overnight stop, then published a scientific description of the anatomy and skeleton.",
+    "url": "https://en.wikipedia.org/wiki/John_Hunter_%28surgeon%29"
+   },
+   {
+    "claim": "John Hunter was a Scottish surgeon and an early advocate of careful observation and scientific methods in medicine.",
+    "url": "https://en.wikipedia.org/wiki/John_Hunter_%28surgeon%29"
+   },
+   {
+    "claim": "He learned anatomy by assisting his elder brother William with dissections in William's anatomy school in Central London.",
+    "url": "https://en.wikipedia.org/wiki/John_Hunter_%28surgeon%29"
+   },
+   {
+    "claim": "He built up a collection of living animals whose skeletons and other organs he prepared as anatomical specimens, amassing nearly 14,000 preparations of humans and other vertebrates.",
+    "url": "https://en.wikipedia.org/wiki/John_Hunter_%28surgeon%29"
+   },
+   {
+    "claim": "In 1783 Hunter moved to a large house in Leicester Square, where he arranged his collection into a teaching museum.",
+    "url": "https://en.wikipedia.org/wiki/John_Hunter_%28surgeon%29"
+   },
+   {
+    "claim": "Charles Byrne was 2.31 metres (7 feet 7 inches) tall.",
+    "url": "https://en.wikipedia.org/wiki/John_Hunter_%28surgeon%29"
+   },
+   {
+    "claim": "The skeleton was, until 2020, displayed in the Hunterian Museum at the Royal College of Surgeons in London.",
+    "url": "https://en.wikipedia.org/wiki/John_Hunter_%28surgeon%29"
+   },
+   {
+    "claim": "His Leicester Square house is said to have been the inspiration for the home of Dr Jekyll.",
+    "url": "https://en.wikipedia.org/wiki/John_Hunter_%28surgeon%29"
+   }
+  ]
+ },
+ "film": {
+  "era": "1780s",
+  "cast": {
+   "hunter": "a 55 year old Scottish surgeon, short and stocky, a broad ruddy face with a heavy brow and sharp pale blue eyes, his own reddish grey hair tied back loosely, clean shaven, wearing a crimson wool coat over a black waistcoat and a white linen stock, 1780s",
+   "byrne": "a 22 year old Irish giant, extremely tall and long limbed, a long gentle pale face with a big jaw and sad brown eyes, black curly hair, wearing a too short bottle green coat over a cream shirt, 1780s",
+   "william": "a 45 year old Scottish anatomist, slim and elegant, a narrow pale face with a pointed chin, a neat white powdered wig, wearing a pale grey silk coat with silver buttons and a lace cravat, 1750s",
+   "undertaker": "a 50 year old London undertaker, gaunt and stooped, a sallow hollow face with a long crooked nose and sly dark eyes, greasy black hair under a black tricorn hat, wearing a shabby black coat, 1780s"
+  },
+  "music": "mysterious",
+  "key_words": [
+   "Hunter#1",
+   "giant's#1",
+   "coffin#1",
+   "rocks#1",
+   "skeleton#1",
+   "Byrne#1",
+   "Jekyll#1"
+  ],
+  "shots": [
+   {
+    "name": "hook",
+    "at": 0,
+    "prompt": "medium shot, a stocky man lowering a heavy grey rock into a long open wooden coffin, he is {hunter}, 1780s barn at night, lantern light",
+    "check": "Is a man putting a rock into a coffin?",
+    "clip": true,
+    "motion": "he lowers the rock into the coffin, slow camera push in",
+    "who": "hunter"
+   },
+   {
+    "name": "rocks",
+    "at": "coffin#1",
+    "prompt": "close-up, a very long open wooden coffin filled with grey rocks, dark barn, flickering lantern light",
+    "check": "Is there a coffin filled with rocks?",
+    "move": "push",
+    "hit": "rocks#1"
+   },
+   {
+    "name": "lens",
+    "at": "John#1",
+    "prompt": "close-up, a stocky surgeon peering through a magnifying lens at a glass specimen jar, he is {hunter}, 1780s study, candle light",
+    "check": "Is a man looking through a magnifying lens?",
+    "clip": true,
+    "motion": "he leans closer to the lens, slow camera push in",
+    "who": "hunter",
+    "xfade": true
+   },
+   {
+    "name": "skull",
+    "at": "early#1",
+    "prompt": "medium shot, a stocky surgeon holding a candle close to a skull on his desk and studying it, he is {hunter}, 1780s study, warm candle light",
+    "check": "Is a man holding a candle near a skull?",
+    "clip": true,
+    "motion": "he turns the skull slowly in the candlelight, slow camera push in",
+    "who": "hunter"
+   },
+   {
+    "name": "theatre",
+    "at": "He#2",
+    "prompt": "wide shot, a round wooden anatomy theatre with rows of students looking down at a sheet-covered table, 1750s London, grey skylight",
+    "check": "Is there a round theatre with students?",
+    "move": "down"
+   },
+   {
+    "name": "brother",
+    "at": "William#1",
+    "prompt": "medium shot, a slim man in a powdered wig lifting a small scalpel over a sheet-covered table, he is {william}, 1750s anatomy school, grey skylight",
+    "check": "Is a man holding a scalpel over a table?",
+    "clip": true,
+    "motion": "he raises the scalpel slightly, slow camera push in",
+    "who": "william"
+   },
+   {
+    "name": "deer",
+    "at": "Hunter#2",
+    "prompt": "medium shot, a stocky man feeding a small deer by hand in a walled garden, he is {hunter}, 1780s London garden, soft daylight",
+    "check": "Is a man feeding a small deer?",
+    "clip": true,
+    "motion": "the deer nibbles from his hand, slow camera push in",
+    "who": "hunter"
+   },
+   {
+    "name": "wiring",
+    "at": "skeletons#1",
+    "prompt": "close-up, two hands fitting together the small bones of an animal skeleton on a wooden bench, 1780s workshop, candle light",
+    "check": "Are hands fitting bones of a skeleton together?",
+    "clip": true,
+    "motion": "the hands slot a bone into place, slow camera push in"
+   },
+   {
+    "name": "jars",
+    "at": "specimens#1",
+    "prompt": "close-up, rows of glass jars holding pale preserved organs on wooden shelves, 1780s, dim amber light",
+    "check": "Are there rows of glass jars on shelves?",
+    "move": "right"
+   },
+   {
+    "name": "collection",
+    "at": "nearly#1",
+    "prompt": "wide shot, an assistant carrying a lamp through a huge room crowded with shelves of glass jars and animal skeletons, 1780s, warm lamp light",
+    "check": "Is there a room full of jars and skeletons?",
+    "clip": true,
+    "motion": "the lamp swings gently as he walks, slow camera pull"
+   },
+   {
+    "name": "townhouse",
+    "at": "In#4",
+    "prompt": "wide shot, a grand brick townhouse on a leafy London square with carriages outside, 1783, morning light",
+    "check": "Is there a grand brick townhouse?",
+    "move": "up",
+    "xfade": true
+   },
+   {
+    "name": "door",
+    "at": "large#1",
+    "prompt": "medium shot, a stocky man unlocking the tall front door of a brick townhouse with a big iron key, he is {hunter}, 1783 London, morning light",
+    "check": "Is a man unlocking a front door?",
+    "clip": true,
+    "motion": "he turns the key and pushes the door, slow camera push in",
+    "who": "hunter"
+   },
+   {
+    "name": "museum",
+    "at": "room#1",
+    "prompt": "wide shot, a long hall lined with tall glass cases full of skeletons, 1780s, warm window light",
+    "check": "Is there a hall with glass cases of skeletons?",
+    "move": "push"
+   },
+   {
+    "name": "scheme",
+    "at": "That#1",
+    "prompt": "close-up, a stocky surgeon rubbing his chin and staring intently, he is {hunter}, 1780s study, low candle light",
+    "check": "Is a man rubbing his chin?",
+    "clip": true,
+    "motion": "he rubs his chin slowly, slow camera push in",
+    "who": "hunter"
+   },
+   {
+    "name": "empty_case",
+    "at": "skeleton#1",
+    "prompt": "close-up, a very tall empty glass display case standing in a dim hall, 1780s, cold window light",
+    "check": "Is there a tall empty glass case?",
+    "move": "up"
+   },
+   {
+    "name": "giant",
+    "at": "Charles#1",
+    "prompt": "medium shot, a very tall young man ducking under a low tavern doorframe, he is {byrne}, 1780s London tavern, warm firelight",
+    "check": "Is a very tall man ducking under a doorway?",
+    "clip": true,
+    "motion": "he bends his head under the frame, slow camera push in",
+    "who": "byrne"
+   },
+   {
+    "name": "towering",
+    "at": "feet#1",
+    "prompt": "wide shot, a giant young man in a green coat towering over ordinary men on a cobbled London street, 1780s, grey daylight",
+    "check": "Is a giant man towering over other men?",
+    "clip": true,
+    "motion": "the men look up at him, slow camera pull"
+   },
+   {
+    "name": "sick",
+    "at": "But#1",
+    "prompt": "medium shot, a giant pale young man lying ill in a long bed, his feet past the end, he is {byrne}, 1783 lodging room, dim candle light",
+    "check": "Is a very tall man lying ill in bed?",
+    "clip": true,
+    "motion": "his chest rises weakly, slow camera push in",
+    "who": "byrne",
+    "xfade": true
+   },
+   {
+    "name": "sea",
+    "at": "buried#1",
+    "prompt": "wide shot, a grey stormy sea under low clouds with a small rowing boat far out, 1780s, cold light",
+    "check": "Is there a grey sea with a small boat?",
+    "move": "pull"
+   },
+   {
+    "name": "grip",
+    "at": "clear#1",
+    "prompt": "close-up, a huge pale hand gripping a smaller hand beside a bed, dim candle light",
+    "check": "Is a huge hand gripping a smaller hand?",
+    "clip": true,
+    "motion": "the big hand squeezes tightly, slow camera push in"
+   },
+   {
+    "name": "tray",
+    "at": "You#1",
+    "prompt": "close-up, an open wooden coin tray lined with velvet, every slot filled with old coins except one empty slot, warm lamp light",
+    "check": "Is there a coin tray with one empty slot?",
+    "move": "push",
+    "xfade": true
+   },
+   {
+    "name": "magnifier",
+    "at": "rare#1",
+    "prompt": "close-up, fingers holding a magnifying glass over a single empty slot in a velvet coin tray, warm lamp light",
+    "check": "Is a magnifying glass held over a tray?",
+    "clip": true,
+    "motion": "the glass moves slowly over the slot, slow camera push in"
+   },
+   {
+    "name": "stare",
+    "at": "all#1",
+    "prompt": "close-up, a stocky surgeon narrowing his eyes and leaning forward into candlelight, he is {hunter}, 1780s, dark room",
+    "check": "Is a man narrowing his eyes?",
+    "clip": true,
+    "motion": "he leans forward slowly, slow camera push in",
+    "who": "hunter"
+   },
+   {
+    "name": "bribe",
+    "at": "So#1",
+    "prompt": "medium shot, a gaunt undertaker closing his fist around a pile of gold coins in a dark alley, he is {undertaker}, 1783 London, lantern light",
+    "check": "Is a man closing his fist around coins?",
+    "clip": true,
+    "motion": "his fingers close over the coins, slow camera push in",
+    "who": "undertaker",
+    "xfade": true,
+    "hit": "bribed#1"
+   },
+   {
+    "name": "procession",
+    "at": "funeral#1",
+    "prompt": "wide shot, a night funeral procession of mourners walking beside a horse cart carrying a very long coffin, 1783, lanterns glowing",
+    "check": "Is there a cart carrying a long coffin?",
+    "move": "left"
+   },
+   {
+    "name": "inn",
+    "at": "overnight#1",
+    "prompt": "wide shot, a dark inn yard at night with a covered horse cart parked by a stable, 1783, single lantern glow",
+    "check": "Is there a horse cart in a dark yard?",
+    "move": "push"
+   },
+   {
+    "name": "drop",
+    "at": "coffin#2",
+    "prompt": "close-up, two hands dropping a grey rock into a long open coffin, dark stable, lantern light",
+    "check": "Are hands dropping a rock into a coffin?",
+    "clip": true,
+    "motion": "the rock drops into the coffin, slow camera push in",
+    "hit": "rocks#2"
+   },
+   {
+    "name": "writing",
+    "at": "published#1",
+    "prompt": "medium shot, a stocky surgeon writing fast with a quill at a desk piled with papers, he is {hunter}, 1780s study, candle light",
+    "check": "Is a man writing with a quill?",
+    "clip": true,
+    "motion": "his quill races across the page, slow camera push in",
+    "who": "hunter"
+   },
+   {
+    "name": "sketch",
+    "at": "skeleton#2",
+    "prompt": "close-up, a quill drawing the outline of a very tall human skeleton on a large sheet of paper, candle light",
+    "check": "Is a quill drawing a skeleton?",
+    "clip": true,
+    "motion": "the quill traces a long leg bone, slow camera push in"
+   },
+   {
+    "name": "display",
+    "at": "Hunterian#1",
+    "prompt": "wide shot, visitors staring up at a very tall human skeleton inside a glass case in a museum hall, soft gallery light",
+    "check": "Are people looking up at a tall skeleton?",
+    "move": "push"
+   },
+   {
+    "name": "night_house",
+    "at": "Hunter's#1",
+    "prompt": "wide shot, a tall dark brick townhouse on a London square at night wrapped in fog, one window glowing, 1780s",
+    "check": "Is there a dark townhouse in fog?",
+    "move": "up",
+    "xfade": true
+   },
+   {
+    "name": "knocker",
+    "at": "home#1",
+    "prompt": "close-up, a heavy black front door with a brass knocker, fog drifting past, dim night light",
+    "check": "Is there a black door with a brass knocker?",
+    "move": "push"
+   }
+  ]
+ }
+}

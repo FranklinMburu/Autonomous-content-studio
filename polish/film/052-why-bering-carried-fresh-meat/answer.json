@@ -1,0 +1,441 @@
+{
+ "script": {
+  "title": "Why Bering's Naturalist Picked Berries",
+  "beats": [
+   {
+    "feel": "curiosity",
+    "lines": [
+     "A naturalist picked wild leaves and berries for a dying crew."
+    ]
+   },
+   {
+    "feel": "wonder",
+    "lines": [
+     "In 1741, Vitus Bering led the St. Peter toward North America.",
+     "On board was the naturalist Georg Steller.",
+     "They sighted Mount Saint Elias, a towering peak in Alaska.",
+     "On Kayak Island, Steller documented the plants and wildlife."
+    ]
+   },
+   {
+    "feel": "dread",
+    "lines": [
+     "Then Bering turned for home.",
+     "Storms battered the ship.",
+     "Scurvy spread through the crew, and Bering fell sick too.",
+     "Soon only 12 men could move."
+    ]
+   },
+   {
+    "feel": "frustration",
+    "lines": [
+     "Steller tried to treat the scurvy with local leaves and berries.",
+     "The officers dismissed him."
+    ]
+   },
+   {
+    "feel": "recognition",
+    "lines": [
+     "You see, it's like a lamp with no oil.",
+     "Nothing is broken. One thing is simply missing."
+    ]
+   },
+   {
+    "feel": "insight",
+    "lines": [
+     "Scurvy comes not from what is in the food, but from what is not.",
+     "It is a lack of vitamin C.",
+     "Later, a doctor named James Lind found that citrus juice prevented it."
+    ]
+   },
+   {
+    "feel": "shock",
+    "lines": [
+     "Steller and his assistant were some of the few who did not suffer from scurvy.",
+     "The ship was wrecked on an uninhabited island.",
+     "Bering died there in December 1741."
+    ]
+   },
+   {
+    "feel": "grit",
+    "lines": [
+     "The survivors built a boat from the wreckage and sailed home.",
+     "Out of 77 men aboard, only 46 survived."
+    ]
+   },
+   {
+    "feel": "irony",
+    "lines": [
+     "The island where Bering died now carries his name."
+    ]
+   }
+  ],
+  "key_words": [
+   "Bering",
+   "Steller",
+   "berries",
+   "scurvy",
+   "vitamin",
+   "island",
+   "wreckage"
+  ],
+  "claims": [
+   {
+    "claim": "Steller attempted to treat the crew's scurvy with local leaves and berries he had gathered, but officers dismissed him; Steller and his assistant were some of the few voyagers who did not suffer from scurvy.",
+    "url": "https://en.wikipedia.org/wiki/Great_Northern_Expedition"
+   },
+   {
+    "claim": "Bering recruited naturalist Georg Steller and led his expedition towards North America in the spring of 1741.",
+    "url": "https://en.wikipedia.org/wiki/Vitus_Bering"
+   },
+   {
+    "claim": "Bering and the crew of St. Peter sighted a towering peak on the Alaska mainland, Mount Saint Elias; at Kayak Island Steller documented the plants and wildlife.",
+    "url": "https://en.wikipedia.org/wiki/Great_Northern_Expedition"
+   },
+   {
+    "claim": "Bering turned westward; the ship was battered by storms; with only 12 members of the crew able to move, the expedition was shipwrecked on what later became known as Bering Island.",
+    "url": "https://en.wikipedia.org/wiki/Great_Northern_Expedition"
+   },
+   {
+    "claim": "Suffering from scurvy like many of his crew, Bering became too ill to command the ship.",
+    "url": "https://en.wikipedia.org/wiki/Vitus_Bering"
+   },
+   {
+    "claim": "Scurvy is due not to what is in the food but to what is missing from it: vitamin C (avitaminose C); later, James Lind discovered a method of preventing it by consuming citrus juice.",
+    "url": "https://openalex.org/W1564423581"
+   },
+   {
+    "claim": "In December 1741 Vitus Bering died on the uninhabited island, later named Bering Island in his honour.",
+    "url": "https://en.wikipedia.org/wiki/Vitus_Bering"
+   },
+   {
+    "claim": "The survivors built a new vessel from the remnants of the ship; out of 77 men aboard the St. Peter, only 46 survived.",
+    "url": "https://en.wikipedia.org/wiki/Vitus_Bering"
+   }
+  ]
+ },
+ "film": {
+  "era": "1740s",
+  "cast": {
+   "steller": "a 32 year old German naturalist, lean and restless, a narrow sunburnt face with bright hazel eyes, long untied light brown hair, clean shaven, wearing a weathered moss green wool coat, a canvas satchel over one shoulder and tall muddy boots, 1740s",
+   "bering": "a 60 year old Danish sea captain, heavy and tired, a broad pale puffy face with drooping grey eyes, a white powdered wig tied with a black ribbon, clean shaven, wearing a dark blue naval coat with brass buttons and red cuffs, 1740s",
+   "officer": "a 40 year old Swedish naval officer, tall and stiff, a hard square face with a hooked nose and narrow grey eyes, black hair in a short queue, black stubble, wearing a dark grey wool greatcoat and a black tricorn hat, 1740s",
+   "sailor": "a 22 year old Russian sailor, thin and pale, a gaunt young face with sunken cheeks and blue eyes, shaggy blond hair, wearing a ragged striped wool sweater and a brown knitted cap, 1740s",
+   "lind": "a 38 year old Scottish naval doctor, plump, a round rosy face with small blue eyes, a grey curled wig, wearing a plain black coat over a white shirt and a white neck stock, 1750s"
+  },
+  "music": "sad",
+  "key_words": [
+   "Bering#1",
+   "Steller#1",
+   "berries#1",
+   "Scurvy#1",
+   "vitamin#1",
+   "island#2",
+   "wreckage#1"
+  ],
+  "shots": [
+   {
+    "name": "hook",
+    "at": 0,
+    "prompt": "medium shot, a lean naturalist kneeling on a rocky shore picking red berries into a canvas satchel, he is {steller}, 1740s northern island, cold grey light",
+    "check": "Is a man kneeling and picking berries?",
+    "clip": true,
+    "motion": "his hand plucks berries into the bag, slow camera push in",
+    "who": "steller"
+   },
+   {
+    "name": "handful",
+    "at": "berries#1",
+    "prompt": "close-up, two cupped hands holding red berries and small green leaves, cold grey seaside light",
+    "check": "Are hands holding red berries and leaves?",
+    "clip": true,
+    "motion": "the hands lift the berries slightly, slow camera push in"
+   },
+   {
+    "name": "hold",
+    "at": "dying#1",
+    "prompt": "medium shot, sick sailors lying under rough blankets in the dark wooden hold of a ship, 1740s, dim lantern light",
+    "check": "Are sick men lying in a ship's hold?",
+    "move": "push"
+   },
+   {
+    "name": "captain",
+    "at": "Vitus#1",
+    "prompt": "medium shot, a heavy captain raising a brass spyglass on the deck of a wooden sailing ship, he is {bering}, 1741, bright sea light",
+    "check": "Is a man raising a spyglass on a ship?",
+    "clip": true,
+    "motion": "he lifts the spyglass to his eye, slow camera push in",
+    "who": "bering",
+    "xfade": true
+   },
+   {
+    "name": "ship",
+    "at": "North#1",
+    "prompt": "wide shot, a two-masted wooden sailing ship crossing a wide grey northern ocean, 1741, pale daylight",
+    "check": "Is there a wooden sailing ship on the ocean?",
+    "move": "left"
+   },
+   {
+    "name": "satchel",
+    "at": "naturalist#2",
+    "prompt": "medium shot, a lean naturalist opening a canvas satchel full of glass jars and dried plants on a ship deck, he is {steller}, 1741, sea light",
+    "check": "Is a man opening a satchel of jars?",
+    "clip": true,
+    "motion": "he pulls out a glass jar, slow camera push in",
+    "who": "steller"
+   },
+   {
+    "name": "mountain",
+    "at": "Mount#1",
+    "prompt": "wide shot, a towering snow-capped mountain rising above a forested coast, seen from the sea, 1741, clear cold light",
+    "check": "Is there a towering snowy mountain?",
+    "move": "up"
+   },
+   {
+    "name": "island",
+    "at": "Alaska#1",
+    "prompt": "wide shot, a rocky forested island shore with a wooden sailing ship anchored offshore, 1741, misty morning light",
+    "check": "Is there a forested island shore?",
+    "move": "right"
+   },
+   {
+    "name": "plant",
+    "at": "Steller#2",
+    "prompt": "medium shot, a lean naturalist crouching in a spruce forest and lifting a wild plant to study it, he is {steller}, 1741, soft green light",
+    "check": "Is a man crouching and holding a plant?",
+    "clip": true,
+    "motion": "he turns the plant in his fingers, slow camera push in",
+    "who": "steller"
+   },
+   {
+    "name": "jay",
+    "at": "plants#1",
+    "prompt": "close-up, a blue-crested jay hopping along a spruce branch, misty forest light",
+    "check": "Is there a blue bird on a branch?",
+    "clip": true,
+    "motion": "the bird hops and tilts its head, slow camera push in"
+   },
+   {
+    "name": "turn",
+    "at": "Then#1",
+    "prompt": "medium shot, a heavy tired captain turning away from the ship's rail, shoulders slumped, he is {bering}, 1741, grey evening light",
+    "check": "Is a man turning away from a ship rail?",
+    "clip": true,
+    "motion": "he turns slowly away from the rail, slow camera pull",
+    "who": "bering",
+    "xfade": true
+   },
+   {
+    "name": "storm",
+    "at": "Storms#1",
+    "prompt": "wide shot, a wooden sailing ship tossed on huge grey storm waves under black clouds, 1741, dark stormy light",
+    "check": "Is a ship tossed on huge waves?",
+    "clip": true,
+    "motion": "the ship rolls on the waves, slow camera push in",
+    "hit": "battered#1"
+   },
+   {
+    "name": "sailor",
+    "at": "Scurvy#1",
+    "prompt": "close-up, a pale young sailor lying in a hammock, sweating and shivering, he is {sailor}, dark ship hold, dim lantern light",
+    "check": "Is a pale man lying in a hammock?",
+    "clip": true,
+    "motion": "he shivers and turns his head, slow camera push in",
+    "who": "sailor"
+   },
+   {
+    "name": "bunk",
+    "at": "Bering#3",
+    "prompt": "medium shot, a heavy grey-faced captain lying ill in a narrow wooden bunk under a blanket, he is {bering}, 1741 ship cabin, dim candle light",
+    "check": "Is a sick man lying in a bunk?",
+    "clip": true,
+    "motion": "his chest rises slowly, slow camera push in",
+    "who": "bering"
+   },
+   {
+    "name": "deck",
+    "at": "only#1",
+    "prompt": "wide shot, an almost empty ship deck with slack ropes and a few men slumped against the mast, 1741, cold grey light",
+    "check": "Are men slumped on an empty deck?",
+    "move": "push"
+   },
+   {
+    "name": "offer",
+    "at": "Steller#3",
+    "prompt": "medium shot, a lean man in a moss green coat kneeling by a sick sailor and holding out a wooden bowl of leaves, 1741 ship hold, lantern light",
+    "check": "Is a man holding out a bowl to a sick sailor?",
+    "clip": true,
+    "motion": "he holds the bowl closer, slow camera push in",
+    "xfade": true
+   },
+   {
+    "name": "bowl",
+    "at": "leaves#2",
+    "prompt": "close-up, a wooden bowl of crushed green leaves and red berries held out in two hands, dim lantern light",
+    "check": "Is there a bowl of leaves and berries?",
+    "clip": true,
+    "motion": "the hands hold the bowl out, slow camera push in"
+   },
+   {
+    "name": "refuse",
+    "at": "officers#1",
+    "prompt": "medium shot, a stiff officer in a grey greatcoat waving one hand dismissively, he is {officer}, 1741 ship cabin, lantern light",
+    "check": "Is a man waving one hand dismissively?",
+    "clip": true,
+    "motion": "he flicks his hand away, slow camera push in",
+    "who": "officer",
+    "hit": "dismissed#1"
+   },
+   {
+    "name": "lamp",
+    "at": "You#1",
+    "prompt": "close-up, a small oil lamp flame flickering and going out on a wooden table, dark room",
+    "check": "Is a lamp flame going out?",
+    "clip": true,
+    "motion": "the flame shrinks and dies, slow camera push in",
+    "xfade": true
+   },
+   {
+    "name": "empty_lamp",
+    "at": "oil#1",
+    "prompt": "close-up, an empty glass oil lamp with a dry black wick on a wooden table, dim grey light",
+    "check": "Is there an empty glass lamp?",
+    "move": "push"
+   },
+   {
+    "name": "tip_lamp",
+    "at": "One#1",
+    "prompt": "close-up, a hand tipping an empty glass oil lamp to show it is dry inside, dim grey light",
+    "check": "Is a hand tipping an empty lamp?",
+    "clip": true,
+    "motion": "the hand tilts the lamp slowly, slow camera push in"
+   },
+   {
+    "name": "biscuit",
+    "at": "Scurvy#3",
+    "prompt": "close-up, a tin plate of hard ship biscuits and dried grey fish on a rough wooden table, 1740s ship, lantern light",
+    "check": "Is there a plate of hard biscuits?",
+    "move": "push"
+   },
+   {
+    "name": "push_plate",
+    "at": "food#1",
+    "prompt": "close-up, a thin hand pushing away a tin plate of hard biscuits, 1740s ship, lantern light",
+    "check": "Is a hand pushing away a plate?",
+    "clip": true,
+    "motion": "the hand slides the plate away, slow camera push in"
+   },
+   {
+    "name": "fresh",
+    "at": "It#1",
+    "prompt": "close-up, an open palm holding bright fresh green leaves and red berries, soft daylight",
+    "check": "Is a palm holding fresh leaves and berries?",
+    "clip": true,
+    "motion": "the fingers close gently, slow camera push in"
+   },
+   {
+    "name": "lind",
+    "at": "Later#1",
+    "prompt": "medium shot, a plump doctor squeezing a lemon into a pewter cup at a ship's table, he is {lind}, 1750s ship cabin, warm lamp light",
+    "check": "Is a man squeezing a lemon into a cup?",
+    "clip": true,
+    "motion": "he squeezes the lemon, slow camera push in",
+    "who": "lind"
+   },
+   {
+    "name": "citrus",
+    "at": "citrus#1",
+    "prompt": "close-up, halves of bright lemons and oranges on a wooden table, warm lamp light",
+    "check": "Are there cut lemons and oranges?",
+    "move": "push"
+   },
+   {
+    "name": "healthy",
+    "at": "Steller#4",
+    "prompt": "medium shot, a lean naturalist standing upright on a snowy beach chewing a green leaf, he is {steller}, 1741, cold grey light",
+    "check": "Is a man standing on a snowy beach?",
+    "clip": true,
+    "motion": "he chews and looks out to sea, slow camera push in",
+    "who": "steller",
+    "xfade": true
+   },
+   {
+    "name": "share",
+    "at": "assistant#1",
+    "prompt": "close-up, one hand passing a few red berries into another open hand, snowy beach, cold grey light",
+    "check": "Is a hand passing berries to another hand?",
+    "clip": true,
+    "motion": "the berries drop into the open palm, slow camera push in"
+   },
+   {
+    "name": "shelters",
+    "at": "not#3",
+    "prompt": "wide shot, sick men lying in hollows dug into a snowy sandy beach, covered with sailcloth, 1741, bleak grey light",
+    "check": "Are sick men lying in hollows on a beach?",
+    "move": "left"
+   },
+   {
+    "name": "wreck",
+    "at": "ship#2",
+    "prompt": "wide shot, a wrecked wooden sailing ship lying on its side on a rocky beach, broken masts, 1741, grey light",
+    "check": "Is there a wrecked ship on a beach?",
+    "move": "push",
+    "hit": "wrecked#1"
+   },
+   {
+    "name": "dying",
+    "at": "Bering#4",
+    "prompt": "medium shot, a heavy grey-faced captain lying under furs in a sandy hollow, eyes closed, he is {bering}, 1741 island, cold dim light",
+    "check": "Is a man lying under furs?",
+    "clip": true,
+    "motion": "his breath clouds in the cold air, slow camera push in",
+    "who": "bering"
+   },
+   {
+    "name": "snow",
+    "at": "1741#2",
+    "prompt": "wide shot, snow falling on a bleak empty island beach under heavy clouds, 1741, dim grey light",
+    "check": "Is snow falling on an empty beach?",
+    "move": "down"
+   },
+   {
+    "name": "build",
+    "at": "built#1",
+    "prompt": "medium shot, gaunt men hammering wooden planks onto the frame of a small boat on a beach, 1742, grey daylight",
+    "check": "Are men hammering planks onto a boat?",
+    "clip": true,
+    "motion": "a hammer swings down, slow camera push in"
+   },
+   {
+    "name": "sail",
+    "at": "sailed#1",
+    "prompt": "wide shot, a small wooden boat with one sail leaving a snowy island across grey water, 1742, pale light",
+    "check": "Is a small boat sailing away?",
+    "move": "pull"
+   },
+   {
+    "name": "survivors",
+    "at": "77#1",
+    "prompt": "medium shot, a few gaunt survivors huddled together in a small wooden boat, 1742, pale sea light",
+    "check": "Are gaunt men huddled in a boat?",
+    "clip": true,
+    "motion": "they pull their coats tighter, slow camera push in"
+   },
+   {
+    "name": "coast",
+    "at": "The#13",
+    "prompt": "wide shot, a bleak treeless island coast under low clouds with waves breaking, cold grey light",
+    "check": "Is there a bleak island coast?",
+    "move": "up",
+    "xfade": false
+   },
+   {
+    "name": "waves",
+    "at": "died#2",
+    "prompt": "close-up, cold waves washing over grey pebbles on an island shore, dim grey light",
+    "check": "Are waves washing over pebbles?",
+    "move": "down"
+   }
+  ]
+ }
+}
