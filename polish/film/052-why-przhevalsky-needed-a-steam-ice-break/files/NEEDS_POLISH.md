@@ -9,4 +9,4 @@ Problems left by the free models (the copy-paste polish fixes them):
 - script: not supported by the sources, fix or remove: That channel let horse‑drawn sleds move forward when they would otherwise be stuck.
 - script: not supported by the sources, fix or remove: Ironically, the same ice‑breaker later helped Russian troops rush across frozen rivers during the Great Game.
 - script: narration has 113 words; it must be 150-210
-- the free models could not write the cast
+- the free models could not write the shots for part 1
