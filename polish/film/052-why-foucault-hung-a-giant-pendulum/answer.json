@@ -1,0 +1,436 @@
+{
+ "script": {
+  "title": "Why Foucault Hung a Giant Pendulum",
+  "beats": [
+   {
+    "feel": "curiosity",
+    "lines": [
+     "Léon Foucault hung a heavy ball from a dome on a 67-metre wire."
+    ]
+   },
+   {
+    "feel": "intrigue",
+    "lines": [
+     "In 1661, Vincenzo Viviani, a student of Galileo, saw a pendulum veer off its line.",
+     "Viviani called it a nuisance.",
+     "He hung his ball on two ropes instead of one."
+    ]
+   },
+   {
+    "feel": "wonder",
+    "lines": [
+     "Much later, Foucault watched a thin rod on a spinning lathe.",
+     "The frame turned. But the rod kept shaking in the same plane."
+    ]
+   },
+   {
+    "feel": "recognition",
+    "lines": [
+     "You see, it's like swinging a bag while you slowly turn around.",
+     "The bag keeps swinging the same way. Only you move."
+    ]
+   },
+   {
+    "feel": "tension",
+    "lines": [
+     "In 1851, Foucault hung a 28-kilogram lead ball, coated in brass, inside the Panthéon in Paris.",
+     "The ball swung back and forth, keeping its direction in space.",
+     "But the Earth kept turning beneath it, from west to east.",
+     "So the line of the swing seemed to creep around, about 11.3 degrees every hour."
+    ]
+   },
+   {
+    "feel": "awe",
+    "lines": [
+     "It was the first simple, direct evidence of the Earth's rotation."
+    ]
+   },
+   {
+    "feel": "frustration",
+    "lines": [
+     "But the Church complained. That December, the pendulum was removed."
+    ]
+   },
+   {
+    "feel": "shock",
+    "lines": [
+     "The original ball went to a Paris museum.",
+     "In 2010, its cable snapped.",
+     "The ball smashed into the marble floor, damaged beyond repair."
+    ]
+   }
+  ],
+  "key_words": [
+   "dome",
+   "67-metre",
+   "Viviani",
+   "Galileo",
+   "nuisance",
+   "lathe",
+   "plane",
+   "bag",
+   "1851",
+   "28-kilogram",
+   "Panthéon",
+   "Earth",
+   "11.3",
+   "rotation",
+   "Church",
+   "2010",
+   "marble"
+  ],
+  "claims": [
+   {
+    "claim": "Foucault suspended a 28-kilogram brass-coated lead bob with a 67-metre-long wire from the dome of the Panthéon, Paris.",
+    "url": "https://en.wikipedia.org/wiki/Foucault_pendulum"
+   },
+   {
+    "claim": "Veering of a pendulum was observed already in 1661 by Vincenzo Viviani, a student of Galileo; he regarded it as a nuisance that should be overcome by suspending the bob on two ropes instead of one.",
+    "url": "https://en.wikipedia.org/wiki/Foucault_pendulum"
+   },
+   {
+    "claim": "Foucault was inspired by observing a thin flexible rod on the axis of a lathe, which vibrated in the same plane despite the rotation of the supporting frame of the lathe.",
+    "url": "https://en.wikipedia.org/wiki/Foucault_pendulum"
+   },
+   {
+    "claim": "The inertia of matter ensures the pendulum's plane an unchanging position in space while the earth continues to rotate from west to east.",
+    "url": "https://en.wikipedia.org/wiki/Foucault_pendulum"
+   },
+   {
+    "claim": "At the Panthéon the plane of the pendulum's swing rotated clockwise approximately 11.3° per hour.",
+    "url": "https://en.wikipedia.org/wiki/Foucault_pendulum"
+   },
+   {
+    "claim": "Foucault introduced his pendulum in 1851 in the first experiment to give simple, direct evidence of the Earth's rotation.",
+    "url": "https://en.wikipedia.org/wiki/Foucault_pendulum"
+   },
+   {
+    "claim": "In 1851 the Foucault Pendulum was hung beneath the dome; on complaints from the Church, it was removed in December of the same year.",
+    "url": "https://en.wikipedia.org/wiki/Panth%C3%A9on"
+   },
+   {
+    "claim": "The original bob was moved in 1855 to the Conservatoire des Arts et Métiers in Paris; on April 6, 2010, the cable snapped, causing irreparable damage to the bob and to the marble flooring.",
+    "url": "https://en.wikipedia.org/wiki/Foucault_pendulum"
+   }
+  ]
+ },
+ "film": {
+  "era": "1850s",
+  "cast": {
+   "foucault": "a 32 year old French physicist, slight and narrow-shouldered, a pale oval face with large dark eyes, thick wavy dark brown hair, a full short dark brown beard, wearing a light grey frock coat over a dark red silk waistcoat with a black bow cravat, 1850s",
+   "viviani": "a 39 year old Italian mathematician, tall, a long olive face with a hooked nose, long curly black hair to his shoulders, a thin black moustache, wearing a black doublet with a wide white lace collar, 1660s Florence",
+   "priest": "a 60 year old French Catholic priest, gaunt, sunken grey eyes, a shaved head with a white fringe, clean shaven, wearing a black cassock with a purple sash and a silver cross on a chain, 1850s"
+  },
+  "music": "mysterious",
+  "key_words": [
+   "dome#1",
+   "67-metre#1",
+   "Viviani#1",
+   "nuisance#1",
+   "lathe#1",
+   "plane#1",
+   "bag#1",
+   "1851#1",
+   "28-kilogram#1",
+   "Panthéon#1",
+   "Earth#1",
+   "rotation#1",
+   "Church#1",
+   "snapped#1",
+   "marble#1"
+  ],
+  "shots": [
+   {
+    "name": "hook",
+    "at": 0,
+    "prompt": "medium shot, a physicist steadying a huge brass ball hanging from a thin wire, he is {foucault}, inside a vast stone domed hall, cold daylight",
+    "check": "Is a man steadying a hanging brass ball?",
+    "clip": true,
+    "motion": "he lets go of the ball gently, slow camera push in",
+    "who": "foucault"
+   },
+   {
+    "name": "dome",
+    "at": "ball#1",
+    "prompt": "low angle, looking straight up into a vast painted stone dome with a thin wire hanging down from its centre, soft daylight",
+    "check": "Is this the inside of a huge dome?",
+    "move": "up"
+   },
+   {
+    "name": "wire",
+    "at": "67-metre#1",
+    "prompt": "extreme close-up, a thin steel wire stretching up into shadow from a brass hook, cold light",
+    "check": "Is there a thin wire on a brass hook?",
+    "move": "up"
+   },
+   {
+    "name": "viviani",
+    "at": "In#1",
+    "prompt": "medium shot, a tall man with long curly black hair leaning over a desk and watching a small swinging weight, he is {viviani}, 1660s Florence study, candle light",
+    "check": "Is a man watching a swinging weight?",
+    "clip": true,
+    "motion": "his eyes follow the swing, slow camera push in",
+    "who": "viviani",
+    "xfade": true
+   },
+   {
+    "name": "veer",
+    "at": "saw#1",
+    "prompt": "close-up, a small iron weight on a cord swinging above a wooden desk and drifting sideways, candle light, 1660s",
+    "check": "Is a weight on a cord swinging?",
+    "clip": true,
+    "motion": "the weight swings and drifts, slow camera move right"
+   },
+   {
+    "name": "nuisance",
+    "at": "Viviani#2",
+    "prompt": "medium shot, a tall man frowning and waving one hand in annoyance at a swinging weight, he is {viviani}, candlelit 1660s study",
+    "check": "Is a man waving his hand in annoyance?",
+    "clip": true,
+    "motion": "he waves his hand and frowns, slow camera push in",
+    "who": "viviani",
+    "hit": "nuisance#1"
+   },
+   {
+    "name": "tie",
+    "at": "He#1",
+    "prompt": "close-up, hands tying a second rope to a small iron ball on a wooden desk, candle light, 1660s",
+    "check": "Are hands tying a rope to an iron ball?",
+    "clip": true,
+    "motion": "the hands pull the knot tight, slow camera push in"
+   },
+   {
+    "name": "tworopes",
+    "at": "two#1",
+    "prompt": "close-up, a small iron ball hanging from two ropes in a V shape above a wooden desk, candle light",
+    "check": "Is a ball hanging from two ropes?",
+    "move": "push"
+   },
+   {
+    "name": "lathe",
+    "at": "Much#1",
+    "prompt": "medium shot, a bearded physicist leaning close over an old iron lathe in a cluttered workshop, he is {foucault}, 1850s Paris, window light",
+    "check": "Is a man leaning over an iron lathe?",
+    "clip": true,
+    "motion": "he leans closer and squints, slow camera push in",
+    "who": "foucault",
+    "xfade": true
+   },
+   {
+    "name": "rod",
+    "at": "rod#1",
+    "prompt": "close-up, a thin steel rod sticking out of the spinning chuck of an iron lathe, metal shavings, warm workshop light",
+    "check": "Is a thin rod in a spinning lathe?",
+    "clip": true,
+    "motion": "the chuck spins, slow camera push in"
+   },
+   {
+    "name": "frame",
+    "at": "The#1",
+    "prompt": "close-up, a hand cranking the big iron wheel of an old lathe, the frame turning, workshop light",
+    "check": "Is a hand cranking an iron wheel?",
+    "clip": true,
+    "motion": "the hand turns the wheel, slow camera move left"
+   },
+   {
+    "name": "eyes",
+    "at": "But#1",
+    "prompt": "close-up, a bearded man's eyes widening in surprise as he stares at a spinning machine, he is {foucault}, workshop window light",
+    "check": "Is a man staring in surprise?",
+    "clip": true,
+    "motion": "his eyes widen, slow camera push in",
+    "who": "foucault"
+   },
+   {
+    "name": "vibrate",
+    "at": "shaking#1",
+    "prompt": "extreme close-up, the tip of a thin steel rod vibrating up and down in one blur, iron lathe behind, warm light",
+    "check": "Is a thin steel rod vibrating?",
+    "clip": true,
+    "motion": "the rod tip shivers up and down, slow camera push in"
+   },
+   {
+    "name": "bag",
+    "at": "You#1",
+    "prompt": "close-up, a hand swinging a small cloth bag on a string back and forth, a cobbled Paris square, soft daylight",
+    "check": "Is a hand swinging a cloth bag?",
+    "clip": true,
+    "motion": "the bag swings back and forth, slow camera push in",
+    "xfade": true
+   },
+   {
+    "name": "turn",
+    "at": "bag#1",
+    "prompt": "wide shot, a girl in a blue dress slowly turning on the spot while swinging a cloth bag on a string, 1850s cobbled square, daylight",
+    "check": "Is a girl turning while swinging a bag?",
+    "clip": true,
+    "motion": "she turns slowly as the bag swings, slow camera push in"
+   },
+   {
+    "name": "sameway",
+    "at": "The#4",
+    "prompt": "close-up, a cloth bag swinging steadily on a string against a pale sky, soft daylight",
+    "check": "Is a cloth bag swinging on a string?",
+    "clip": true,
+    "motion": "the bag swings in one line, slow camera push in"
+   },
+   {
+    "name": "feet",
+    "at": "Only#1",
+    "prompt": "close-up, a girl's small boots turning slowly on grey cobblestones, soft daylight, 1850s",
+    "check": "Are small boots turning on cobblestones?",
+    "clip": true,
+    "motion": "the boots step around in a circle, slow camera push in"
+   },
+   {
+    "name": "pantheon",
+    "at": "In#3",
+    "prompt": "wide shot, a huge neoclassical stone building with tall columns and a great dome in Paris, carriages in front, 1851, morning light",
+    "check": "Is there a huge domed stone building with columns?",
+    "move": "push",
+    "xfade": true
+   },
+   {
+    "name": "lift",
+    "at": "28-kilogram#1",
+    "prompt": "medium shot, a bearded physicist lifting a heavy brass ball with both hands onto a wooden stand, he is {foucault}, vast stone hall, daylight",
+    "check": "Is a man lifting a heavy brass ball?",
+    "clip": true,
+    "motion": "he lifts the ball and sets it down, slow camera push in",
+    "who": "foucault"
+   },
+   {
+    "name": "hang",
+    "at": "inside#1",
+    "prompt": "wide shot, a brass ball hanging on a long wire from a high dome above a marble floor, empty stone hall, soft daylight",
+    "check": "Is a brass ball hanging on a long wire?",
+    "move": "down"
+   },
+   {
+    "name": "swing",
+    "at": "The#7",
+    "prompt": "medium shot, a heavy brass ball swinging low across a polished marble floor, columns behind, soft daylight",
+    "check": "Is a brass ball swinging over a marble floor?",
+    "clip": true,
+    "motion": "the ball swings across the frame, slow camera move right"
+   },
+   {
+    "name": "tip",
+    "at": "keeping#1",
+    "prompt": "close-up, the pointed brass tip under a swinging ball gliding just above a stone floor, soft daylight",
+    "check": "Is a pointed brass tip gliding above the floor?",
+    "clip": true,
+    "motion": "the tip glides past, slow camera push in"
+   },
+   {
+    "name": "globe",
+    "at": "But#2",
+    "prompt": "close-up, a large brass globe of the Earth slowly turning on its stand in a stone hall, soft daylight",
+    "check": "Is a brass globe turning?",
+    "clip": true,
+    "motion": "the globe turns slowly, slow camera push in"
+   },
+   {
+    "name": "above",
+    "at": "beneath#1",
+    "prompt": "high angle, looking down on a brass ball swinging above a round marble floor with a crowd of 1850s Parisians around it",
+    "check": "Is a ball swinging above a round floor?",
+    "move": "down"
+   },
+   {
+    "name": "mark",
+    "at": "So#1",
+    "prompt": "medium shot, a bearded physicist kneeling and drawing a chalk mark on the marble floor beside a swinging ball, he is {foucault}, daylight",
+    "check": "Is a man kneeling and marking the floor?",
+    "clip": true,
+    "motion": "he draws a short chalk line, slow camera push in",
+    "who": "foucault"
+   },
+   {
+    "name": "marks",
+    "at": "creep#1",
+    "prompt": "close-up, a fan of short white chalk lines on a marble floor spreading around in a slow arc, soft daylight",
+    "check": "Are there white chalk lines on a marble floor?",
+    "move": "right"
+   },
+   {
+    "name": "crowd",
+    "at": "It#3",
+    "prompt": "medium shot, a crowd of 1850s gentlemen in top hats and ladies in bonnets gasping and pointing at a swinging ball, stone hall, daylight",
+    "check": "Are people in top hats pointing?",
+    "clip": true,
+    "motion": "they point and gasp, slow camera push in",
+    "hit": "rotation#1"
+   },
+   {
+    "name": "proud",
+    "at": "evidence#1",
+    "prompt": "medium close-up, a bearded physicist smiling and looking up along a long wire, he is {foucault}, vast domed hall, warm daylight",
+    "check": "Is a man smiling and looking up?",
+    "clip": true,
+    "motion": "he smiles and lifts his chin, slow camera push in",
+    "who": "foucault"
+   },
+   {
+    "name": "church",
+    "at": "But#3",
+    "prompt": "medium shot, a gaunt priest in a black cassock pointing sternly toward the dome, he is {priest}, stone hall, cold grey light",
+    "check": "Is a priest pointing sternly?",
+    "clip": true,
+    "motion": "he jabs his finger upward, slow camera push in",
+    "who": "priest",
+    "xfade": true,
+    "hit": "Church#1"
+   },
+   {
+    "name": "removed",
+    "at": "That#1",
+    "prompt": "medium shot, workmen in caps lowering a heavy brass ball on ropes onto a wooden cart, cold December light, 1851 stone hall",
+    "check": "Are workmen lowering a brass ball?",
+    "clip": true,
+    "motion": "they lower the ball slowly, slow camera push in"
+   },
+   {
+    "name": "crate",
+    "at": "The#15",
+    "prompt": "medium shot, two workmen carrying a brass ball in an open wooden crate down stone steps, winter Paris street, grey light",
+    "check": "Are men carrying a brass ball in a crate?",
+    "clip": true,
+    "motion": "they step down carefully, slow camera move left"
+   },
+   {
+    "name": "museum",
+    "at": "Paris#2",
+    "prompt": "wide shot, a long stone museum hall with tall arched windows and a brass ball hanging from a high ceiling, soft daylight",
+    "check": "Is a brass ball hanging in a long hall?",
+    "move": "push"
+   },
+   {
+    "name": "snap",
+    "at": "In#7",
+    "prompt": "close-up, a thick steel cable fraying and snapping apart high under a ceiling, sparks of broken strands, dim light",
+    "check": "Is a steel cable snapping?",
+    "clip": true,
+    "motion": "the strands fly apart, slow camera push in",
+    "xfade": true,
+    "hit": "snapped#1"
+   },
+   {
+    "name": "crash",
+    "at": "The#16",
+    "prompt": "medium shot, a heavy brass ball crashing onto a white marble floor, cracks bursting outward, dust rising, soft light",
+    "check": "Is a brass ball crashing onto a marble floor?",
+    "clip": true,
+    "motion": "the floor cracks and dust rises, slow camera push in",
+    "hit": "smashed#1"
+   },
+   {
+    "name": "dented",
+    "at": "floor#1",
+    "prompt": "close-up, a dented brass ball resting on cracked white marble, broken chips around it, quiet soft light",
+    "check": "Is a dented brass ball on cracked marble?",
+    "move": "pull"
+   }
+  ]
+ }
+}
