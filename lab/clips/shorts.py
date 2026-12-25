@@ -24,6 +24,7 @@ ROOT = Path(__file__).resolve().parents[2]
 sys.path.insert(0, str(ROOT)); sys.path.insert(0, str(ROOT / "lab" / "clips"))
 import ai_pass as AI  # noqa: E402
 from studio.clips import gates, layout, signals, sources  # noqa: E402
+from studio.clips.fmt import score, scores_line  # noqa: E402
 from studio.clips.__main__ import bar  # noqa: E402
 from studio.clips.edit import make_clip  # noqa: E402
 from studio.clips.render import render  # noqa: E402
@@ -319,9 +320,9 @@ def main():
     (out / "posts.json").write_text(json.dumps(posts, indent=1, ensure_ascii=False))
     print("\n== SHORTS")
     for p in sorted(posts, key=lambda p: -(p["scores"]["overall"] or 0)):
-        print(f"{p['id']}  overall {p['scores']['overall'] or 0:.1f}  checks {p['checks_passed']}  {p['duration_s']} s  {p['layout']}  "
+        print(f"{p['id']}  overall {score(p['scores']['overall'], '.1f')}  checks {p['checks_passed']}  {p['duration_s']} s  {p['layout']}  "
               f"band {p['predicted_views']}\n   {p['title']}\n   hook: {p['hook']}\n   scores: "
-              + " ".join(f"{k} {v:g}" for k, v in p["scores"].items()) + f"\n   fix: {p['fix'][:160]}")
+              + scores_line(p["scores"]) + f"\n   fix: {p['fix'][:160]}")
 
 
 if __name__ == "__main__":
