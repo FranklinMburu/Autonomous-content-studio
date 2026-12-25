@@ -1,0 +1,467 @@
+{
+ "script": {
+  "title": "Why James Lind Tested Citrus",
+  "beats": [
+   {
+    "feel": "curiosity",
+    "lines": [
+     "A ship surgeon handed two sick sailors two oranges and one lemon."
+    ]
+   },
+   {
+    "feel": "dread",
+    "lines": [
+     "In 1740, George Anson sailed around the world.",
+     "Out of 1900 men, 1400 died, most of them reportedly from scurvy.",
+     "Scurvy brought bleeding gums and swollen legs."
+    ]
+   },
+   {
+    "feel": "doubt",
+    "lines": [
+     "Doctors thought scurvy was the body rotting.",
+     "Surgeon James Lind thought acids could help.",
+     "In 1747, his ship had been two months at sea. Then scurvy struck."
+    ]
+   },
+   {
+    "feel": "tension",
+    "lines": [
+     "So Lind took twelve sick sailors and made six groups of two.",
+     "All of them ate the same food.",
+     "Each pair got one extra.",
+     "Cider. Twenty-five drops of sulfuric acid. Vinegar. Seawater. A spicy paste.",
+     "Or two oranges and one lemon."
+    ]
+   },
+   {
+    "feel": "recognition",
+    "lines": [
+     "You see, it's like baking six cakes from one recipe, each with one new extra.",
+     "If one rises, you know why."
+    ]
+   },
+   {
+    "feel": "relief",
+    "lines": [
+     "After six days, the fruit ran out.",
+     "By then, one sailor was fit for duty.",
+     "The other had almost recovered."
+    ]
+   },
+   {
+    "feel": "frustration",
+    "lines": [
+     "In 1753, Lind published his results. The book was mostly ignored.",
+     "Lind even boiled lemon juice into a syrup, and boiling destroys vitamin C."
+    ]
+   },
+   {
+    "feel": "surprise",
+    "lines": [
+     "Lind died in 1794.",
+     "The following year, the navy ordered lemon juice for the whole fleet."
+    ]
+   }
+  ],
+  "key_words": [
+   "oranges",
+   "lemon",
+   "Anson",
+   "1400",
+   "scurvy",
+   "rotting",
+   "acids",
+   "twelve",
+   "sulfuric",
+   "recipe",
+   "fit",
+   "ignored",
+   "boiled",
+   "vitamin",
+   "1794",
+   "fleet"
+  ],
+  "claims": [
+   {
+    "claim": "Lind divided twelve scorbutic sailors into six groups of two; group five was given two oranges and one lemon.",
+    "url": "https://en.wikipedia.org/wiki/James_Lind"
+   },
+   {
+    "claim": "In 1740, then-Commodore George Anson's circumnavigation: out of 1900 men, 1400 died, most of them allegedly from scurvy.",
+    "url": "https://en.wikipedia.org/wiki/James_Lind"
+   },
+   {
+    "claim": "Scurvy is characterized by weakness, easy bruising, bleeding gums and swollen legs.",
+    "url": "https://doi.org/10.1111/j.1753-4887.2009.00205.x"
+   },
+   {
+    "claim": "The medical establishment believed scurvy was a disease of putrefaction; Lind thought scurvy was due to putrefaction of the body that could be helped by acids.",
+    "url": "https://en.wikipedia.org/wiki/James_Lind"
+   },
+   {
+    "claim": "By 1747 Lind was ship surgeon of HMS Salisbury; the experiment began after two months at sea when the ship was afflicted with scurvy.",
+    "url": "https://en.wikipedia.org/wiki/James_Lind"
+   },
+   {
+    "claim": "They all received the same diet, but in addition group one was given a quart of cider daily, group two twenty-five drops of elixir of vitriol (sulfuric acid), group three six spoonfuls of vinegar, group four half a pint of seawater, group five two oranges and one lemon, and the last group a spicy paste plus a drink of barley water.",
+    "url": "https://en.wikipedia.org/wiki/James_Lind"
+   },
+   {
+    "claim": "The treatment of group five stopped after six days when they ran out of fruit, but by that time one sailor was fit for duty while the other had almost recovered.",
+    "url": "https://en.wikipedia.org/wiki/James_Lind"
+   },
+   {
+    "claim": "In 1753, he published A treatise of the scurvy, which was mostly ignored.",
+    "url": "https://en.wikipedia.org/wiki/James_Lind"
+   },
+   {
+    "claim": "Lind switched to a boiled concentrate or 'rob', in which the boiling process destroys vitamin C.",
+    "url": "https://en.wikipedia.org/wiki/James_Lind"
+   },
+   {
+    "claim": "Lind died at Gosport on 13 July 1794.",
+    "url": "https://en.wikipedia.org/wiki/James_Lind"
+   },
+   {
+    "claim": "Lemon juice was issued on the Suffolk in 1794; the following year, the Admiralty accepted the Board's recommendation that lemon juice be issued routinely to the whole fleet.",
+    "url": "https://en.wikipedia.org/wiki/James_Lind"
+   }
+  ]
+ },
+ "film": {
+  "era": "1740s",
+  "cast": {
+   "lind": "a 30 year old Scottish naval surgeon, slim, a narrow pale freckled face with a pointed chin and light green eyes, reddish-brown hair tied back with a black ribbon, clean shaven, wearing a bottle green wool coat with pewter buttons over a buff linen waistcoat and a white neckcloth, 1740s",
+   "sailor_young": "a 22 year old English sailor, thin and pale, a long face with hollow cheeks, messy ginger hair, clean shaven, wearing a loose white linen shirt, a blue and white striped neckerchief and tarred canvas trousers, 1740s",
+   "sailor_old": "a 45 year old English sailor, heavy set and weary, a broad weathered brown face, a bald head with a grey fringe, a bushy salt-and-pepper beard, a gold earring, wearing a faded red checked wool shirt and a short dark blue jacket, 1740s",
+   "physician": "a 60 year old London physician, plump, a pink double-chinned face, a large powdered white full-bottomed wig, wearing a black silk gown over a burgundy coat with white lace cuffs, 1740s"
+  },
+  "music": "curious",
+  "key_words": [
+   "oranges#1",
+   "lemon#1",
+   "Anson#1",
+   "1400#1",
+   "scurvy#1",
+   "rotting#1",
+   "acids#1",
+   "twelve#1",
+   "sulfuric#1",
+   "oranges#2",
+   "recipe#1",
+   "fit#1",
+   "ignored#1",
+   "boiled#1",
+   "vitamin#1",
+   "1794#1",
+   "fleet#1"
+  ],
+  "shots": [
+   {
+    "name": "hook",
+    "at": 0,
+    "prompt": "medium shot, a surgeon handing an orange to a pale sailor lying in a canvas hammock, he is {lind}, below deck of a wooden warship, warm lantern light",
+    "check": "Is a man handing an orange to a man in a hammock?",
+    "clip": true,
+    "motion": "he holds out the orange toward the hammock, slow camera push in",
+    "who": "lind"
+   },
+   {
+    "name": "fruit",
+    "at": "two#2",
+    "prompt": "close-up, two hands cupping two bright oranges and one yellow lemon above a rough wooden barrel, dim ship hold, lantern light",
+    "check": "Are hands holding oranges and a lemon?",
+    "clip": true,
+    "motion": "the hands lift the fruit slightly, slow camera push in"
+   },
+   {
+    "name": "commodore",
+    "at": "In#1",
+    "prompt": "medium shot, a tall naval commodore in a dark blue coat spinning a large wooden globe in a ship's great cabin, 1740s, golden window light",
+    "check": "Is a man spinning a wooden globe?",
+    "clip": true,
+    "motion": "he turns the globe with one hand, slow camera push in",
+    "xfade": true
+   },
+   {
+    "name": "anson",
+    "at": "sailed#1",
+    "prompt": "wide shot, a large wooden warship with full white sails crossing a vast open ocean under a pale sky, 1740s",
+    "check": "Is a sailing warship on the open ocean?",
+    "move": "right"
+   },
+   {
+    "name": "sickbay",
+    "at": "Out#1",
+    "prompt": "wide shot, dozens of sick sailors lying in rows of canvas hammocks below the low beams of a wooden ship, dim lantern light",
+    "check": "Are many sick sailors lying in hammocks?",
+    "move": "pull"
+   },
+   {
+    "name": "empty",
+    "at": "1400#1",
+    "prompt": "medium shot, rows of empty canvas hammocks swaying gently in a dark wooden ship deck, a single lantern swinging",
+    "check": "Are there empty hammocks?",
+    "clip": true,
+    "motion": "the empty hammocks sway with the ship, slow camera pull back",
+    "hit": "died#1"
+   },
+   {
+    "name": "gums",
+    "at": "scurvy#1",
+    "prompt": "close-up, a pale sailor grimacing and touching his sore mouth with two fingers, he is {sailor_old}, dark ship hold, lantern light",
+    "check": "Is a man touching his mouth in pain?",
+    "clip": true,
+    "motion": "he winces and presses his mouth, slow camera push in",
+    "who": "sailor_old"
+   },
+   {
+    "name": "legs",
+    "at": "swollen#1",
+    "prompt": "close-up, a sailor's bare swollen lower legs resting on a wooden bunk while a hand presses the puffy skin, dim lantern light",
+    "check": "Are there swollen legs on a bunk?",
+    "clip": true,
+    "motion": "a finger presses the swollen skin, slow camera push in"
+   },
+   {
+    "name": "doctors",
+    "at": "Doctors#1",
+    "prompt": "medium shot, a plump physician in a powdered wig shaking his head beside a sickbed, he is {physician}, 1740s London bedroom with heavy curtains, grey daylight",
+    "check": "Is a man in a white wig shaking his head?",
+    "clip": true,
+    "motion": "he shakes his head slowly, slow camera push in",
+    "who": "physician",
+    "xfade": true
+   },
+   {
+    "name": "acids",
+    "at": "Surgeon#2",
+    "prompt": "medium shot, a slim surgeon holding a small glass bottle up to a lantern and peering at it, he is {lind}, cramped ship cabin with wooden shelves, warm light",
+    "check": "Is a man holding up a glass bottle?",
+    "clip": true,
+    "motion": "he tilts the bottle and looks closely, slow camera push in",
+    "who": "lind"
+   },
+   {
+    "name": "salisbury",
+    "at": "In#2",
+    "prompt": "wide shot, a wooden warship rolling through grey choppy waves in the Bay of Biscay, low clouds, cold daylight",
+    "check": "Is a wooden warship on grey waves?",
+    "move": "left"
+   },
+   {
+    "name": "rail",
+    "at": "two#3",
+    "prompt": "medium shot, a thin young sailor leaning on the ship rail staring at endless grey sea, he is {sailor_young}, wet wooden deck, overcast light",
+    "check": "Is a man leaning on a ship rail?",
+    "clip": true,
+    "motion": "he sighs and lowers his head, slow camera push in",
+    "who": "sailor_young"
+   },
+   {
+    "name": "struck",
+    "at": "Then#1",
+    "prompt": "medium shot, a young sailor collapsing weakly onto a coil of rope on deck, other sailors rushing toward him, grey daylight",
+    "check": "Is a sailor collapsing on a ship deck?",
+    "clip": true,
+    "motion": "he slumps down onto the ropes, slow camera push in",
+    "hit": "struck#1"
+   },
+   {
+    "name": "count",
+    "at": "So#1",
+    "prompt": "medium shot, a slim surgeon walking between hammocks and pointing at sick sailors one by one, he is {lind}, below deck, lantern light",
+    "check": "Is a man pointing at sailors in hammocks?",
+    "clip": true,
+    "motion": "he points from one hammock to the next, slow camera move right",
+    "who": "lind"
+   },
+   {
+    "name": "pairs",
+    "at": "six#1",
+    "prompt": "high angle wide shot, twelve sick sailors lying in hammocks hung in six neat pairs in the forward hold of a wooden ship, lantern light",
+    "check": "Are sailors lying in hammocks?",
+    "move": "down"
+   },
+   {
+    "name": "gruel",
+    "at": "All#1",
+    "prompt": "close-up, a wooden ladle pouring grey oat gruel into a row of wooden bowls on a ship table, steam rising, lantern light",
+    "check": "Is a ladle pouring gruel into bowls?",
+    "clip": true,
+    "motion": "the ladle tips and gruel pours, slow camera push in"
+   },
+   {
+    "name": "cider",
+    "at": "Each#1",
+    "prompt": "close-up, a hand pouring golden cider from a stone jug into a tin cup, ship cabin, warm lantern light",
+    "check": "Is cider being poured into a cup?",
+    "clip": true,
+    "motion": "the cider pours and foams in the cup, slow camera push in"
+   },
+   {
+    "name": "drops",
+    "at": "Twenty-five#1",
+    "prompt": "extreme close-up, a glass dropper releasing clear drops into a tin cup of water, dark ship cabin, lantern glow",
+    "check": "Is a glass dropper dripping into a cup?",
+    "clip": true,
+    "motion": "drops fall one by one into the cup, slow camera push in"
+   },
+   {
+    "name": "vinegar",
+    "at": "Vinegar#1",
+    "prompt": "medium close-up, a thin young sailor sipping from a tin cup and grimacing at the sour taste, he is {sailor_young}, ship hold, lantern light",
+    "check": "Is a man grimacing while drinking from a cup?",
+    "clip": true,
+    "motion": "he sips and screws up his face, slow camera push in",
+    "who": "sailor_young"
+   },
+   {
+    "name": "orange",
+    "at": "Or#1",
+    "prompt": "close-up, a pale sailor biting into a peeled orange in his hammock, juice running down his beard, he is {sailor_old}, warm lantern light",
+    "check": "Is a man biting into an orange?",
+    "clip": true,
+    "motion": "he bites the orange and chews, slow camera push in",
+    "who": "sailor_old",
+    "hit": "oranges#2"
+   },
+   {
+    "name": "batter",
+    "at": "You#1",
+    "prompt": "close-up, hands stirring thick cake batter in a large clay bowl on a farmhouse kitchen table, warm firelight",
+    "check": "Are hands stirring batter in a bowl?",
+    "clip": true,
+    "motion": "the spoon stirs the batter round, slow camera push in",
+    "xfade": true
+   },
+   {
+    "name": "cakes",
+    "at": "baking#1",
+    "prompt": "close-up, six small round tins of cake batter in a row on a floured wooden table, old farmhouse kitchen, firelight",
+    "check": "Are there six cake tins?",
+    "move": "right"
+   },
+   {
+    "name": "berries",
+    "at": "each#2",
+    "prompt": "close-up, a hand dropping red berries into one tin of cake batter on a floured table, farmhouse kitchen, firelight",
+    "check": "Is a hand dropping berries into a cake tin?",
+    "clip": true,
+    "motion": "the berries drop into the batter, slow camera push in"
+   },
+   {
+    "name": "risen",
+    "at": "If#1",
+    "prompt": "close-up, a tall golden cake rising high out of its tin inside a glowing brick oven",
+    "check": "Is a tall golden cake rising in an oven?",
+    "clip": true,
+    "motion": "the cake swells upward, slow camera push in"
+   },
+   {
+    "name": "peels",
+    "at": "After#1",
+    "prompt": "close-up, an empty wooden crate holding only a few orange peels on a ship floor, dim lantern light",
+    "check": "Is there an empty crate with orange peels?",
+    "move": "push",
+    "xfade": true
+   },
+   {
+    "name": "smile",
+    "at": "By#1",
+    "prompt": "medium shot, a slim surgeon smiling and helping a thin sailor climb out of a hammock, he is {lind}, below deck, warm lantern light",
+    "check": "Is a man helping a sailor out of a hammock?",
+    "clip": true,
+    "motion": "he steadies the sailor's arm, slow camera push in",
+    "who": "lind"
+   },
+   {
+    "name": "duty",
+    "at": "fit#1",
+    "prompt": "medium shot, a thin young sailor hauling hard on a thick rope on a sunny deck, he is {sailor_young}, white sails above, bright daylight",
+    "check": "Is a man pulling a rope on a ship deck?",
+    "clip": true,
+    "motion": "he pulls the rope hand over hand, slow camera push in",
+    "who": "sailor_young",
+    "hit": "duty#1"
+   },
+   {
+    "name": "recover",
+    "at": "The#5",
+    "prompt": "medium shot, a bearded sailor sitting up in his hammock and stretching his arms, he is {sailor_old}, below deck, morning light through a gun port",
+    "check": "Is a man sitting up and stretching in a hammock?",
+    "clip": true,
+    "motion": "he stretches his arms and smiles, slow camera push in",
+    "who": "sailor_old"
+   },
+   {
+    "name": "write",
+    "at": "In#3",
+    "prompt": "medium shot, a surgeon writing with a quill pen at a candlelit desk piled with papers, he is {lind}, Edinburgh study with stone walls, night",
+    "check": "Is a man writing with a quill?",
+    "clip": true,
+    "motion": "his quill moves across the page, slow camera push in",
+    "who": "lind",
+    "xfade": true
+   },
+   {
+    "name": "ignored",
+    "at": "The#6",
+    "prompt": "close-up, a thick leather book lying closed on a dusty shelf, covered in cobwebs, dim grey light",
+    "check": "Is a dusty book covered in cobwebs?",
+    "move": "push",
+    "hit": "ignored#1"
+   },
+   {
+    "name": "pot",
+    "at": "Lind#4",
+    "prompt": "medium shot, a surgeon stirring a copper pot of lemon juice over a hearth fire, he is {lind}, stone kitchen, orange firelight",
+    "check": "Is a man stirring a copper pot over a fire?",
+    "clip": true,
+    "motion": "he stirs the pot as steam rises, slow camera push in",
+    "who": "lind"
+   },
+   {
+    "name": "syrup",
+    "at": "syrup#1",
+    "prompt": "extreme close-up, thick golden syrup bubbling and steaming in a copper pot, orange firelight",
+    "check": "Is golden syrup bubbling in a pot?",
+    "clip": true,
+    "motion": "bubbles pop and steam curls up, slow camera push in"
+   },
+   {
+    "name": "grave",
+    "at": "Lind#5",
+    "prompt": "wide shot, a mossy grey gravestone in a quiet English churchyard beside an old stone church, soft evening light",
+    "check": "Is there a gravestone in a churchyard?",
+    "move": "push"
+   },
+   {
+    "name": "order",
+    "at": "The#7",
+    "prompt": "close-up, a hand pressing a brass seal into red wax on a folded paper, dark wood admiralty desk, candle light",
+    "check": "Is a hand pressing a seal into red wax?",
+    "clip": true,
+    "motion": "the seal presses down into the wax, slow camera push in",
+    "xfade": true
+   },
+   {
+    "name": "ration",
+    "at": "lemon#4",
+    "prompt": "medium shot, sailors lining up on deck holding out tin cups as a man pours yellow lemon juice into them, bright daylight",
+    "check": "Are sailors holding out tin cups?",
+    "clip": true,
+    "motion": "the juice pours into a cup, slow camera move left"
+   },
+   {
+    "name": "fleet",
+    "at": "whole#1",
+    "prompt": "wide shot, a great fleet of wooden warships with white sails spread across a sunlit sea, 1790s",
+    "check": "Is there a fleet of sailing warships?",
+    "move": "pull",
+    "hit": "fleet#1"
+   }
+  ]
+ }
+}
