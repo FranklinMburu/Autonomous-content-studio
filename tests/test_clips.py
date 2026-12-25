@@ -210,6 +210,28 @@ def test_bar_cites_evidence():
     check(abs(sum(v["weight"] for v in b["rubric"].values()) - 1.0) < 1e-6, "rubric weights sum to 1")
 
 
+def test_pool_fills_the_largest_gaps():
+    # 6 Dec 2026 (Clipping Lab): the judge's pool keeps the signal picks and fills the rest at the largest gaps
+    import importlib.util
+    spec = importlib.util.spec_from_file_location("recall", Path(__file__).resolve().parents[1] / "lab/clips/recall.py")
+    r = importlib.util.module_from_spec(spec); spec.loader.exec_module(r)
+    pts = r.fill_gaps([100, 110, 120], 8, 1000)
+    check(len(pts) == 8 and {100, 110, 120} <= set(pts), "gap fill keeps the signal picks and reaches the pool size")
+    check(max(b - a for a, b in zip([0] + pts, pts + [1000])) <= 220, "gap fill leaves no gap wider than 220 s here")
+    check(r.fill_gaps([], 0, 1000) == [], "an empty pool stays empty")
+
+
+def test_pool_is_an_even_grid():
+    # 11 Dec 2026 (Clipping Lab): the judge's pool is an evenly spaced grid; the signals only set its size
+    import importlib.util
+    spec = importlib.util.spec_from_file_location("recall", Path(__file__).resolve().parents[1] / "lab/clips/recall.py")
+    r = importlib.util.module_from_spec(spec); spec.loader.exec_module(r)
+    check(r.POOL_FILL == 0, "the pool's default is the even grid")
+    g = r.even_grid(10, 1000)
+    check(g == [50, 150, 250, 350, 450, 550, 650, 750, 850, 950], "even grid: one point in the middle of each slice")
+    check(r.even_grid(0, 1000) == [], "an empty grid stays empty")
+
+
 if __name__ == "__main__":
     for name, fn in list(globals().items()):
         if name.startswith("test_") and callable(fn):
