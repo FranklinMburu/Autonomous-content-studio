@@ -1,0 +1,390 @@
+{
+ "script": {
+  "title": "Why Mantegazza Called Cocaine A Miracle Drug",
+  "beats": [
+   {
+    "lines": [
+     "A surgeon chewed coca leaves and tested the drug on his own body.",
+     "That surgeon was Paolo Mantegazza."
+    ],
+    "feel": "curiosity"
+   },
+   {
+    "feel": "intrigue",
+    "lines": [
+     "Mantegazza practised as a doctor in Argentina and Paraguay.",
+     "In South America, Mantegazza had seen Indigenous people use coca.",
+     "Mantegazza returned to Italy in 1858 and became a surgeon at Milan Hospital."
+    ]
+   },
+   {
+    "feel": "wonder",
+    "lines": [
+     "In 1859, Mantegazza tested coca leaves on himself.",
+     "Mantegazza wrote that two coca leaves carried him flying through 77,438 words.",
+     "Mantegazza believed cocaine was a miracle drug that would change humankind."
+    ]
+   },
+   {
+    "lines": [
+     "You see, it's like putting ice on a scraped knee.",
+     "The sting fades only where the ice touches."
+    ],
+    "feel": "recognition"
+   },
+   {
+    "lines": [
+     "Cocaine makes the skin numb where it is applied.",
+     "Cocaine squeezes blood vessels smaller, so wounds bleed less.",
+     "Topical cocaine has limited absorption into the bloodstream.",
+     "Its mind-altering effects stay minimal."
+    ],
+    "feel": "awe"
+   },
+   {
+    "lines": [
+     "Yet Mantegazza wrote that he would rather have ten years with coca.",
+     "Mantegazza would rather have that than countless centuries without it.",
+     "Today, cocaine is rarely prescribed because its abuse potential is huge."
+    ],
+    "feel": "surprise"
+   }
+  ],
+  "key_words": [
+   "coca",
+   "Mantegazza",
+   "South America",
+   "Milan",
+   "1859",
+   "77,438",
+   "miracle",
+   "numb",
+   "bleed",
+   "ten years",
+   "rarely prescribed"
+  ],
+  "claims": [
+   {
+    "claim": "Mantegazza practised as a doctor in Argentina and Paraguay, then returned to Italy in 1858 and was appointed surgeon at Milan Hospital.",
+    "url": "https://en.wikipedia.org/wiki/Paolo_Mantegazza"
+   },
+   {
+    "claim": "After returning from South America, where he had witnessed the use of coca by indigenous people, Mantegazza tested coca leaves on himself in 1859 and wrote that two coca leaves carried him flying through 77,438 words of his own writing.",
+    "url": "https://en.wikipedia.org/wiki/Paolo_Mantegazza"
+   },
+   {
+    "claim": "Mantegazza believed drugs and certain foods would change humankind in the future and defended the experimental investigation and use of cocaine as one of these miracle drugs.",
+    "url": "https://en.wikipedia.org/wiki/Paolo_Mantegazza"
+   },
+   {
+    "claim": "Cocaine was historically a standard topical medication used as a local anesthetic with intrinsic vasoconstrictor properties, and is used to help control pain and bleeding during surgery.",
+    "url": "https://en.wikipedia.org/wiki/Cocaine"
+   },
+   {
+    "claim": "When used topically, cocaine is generally safe; although some absorption and systemic effects may occur, its absorption into the bloodstream is limited and its psychoactive effects are minimal.",
+    "url": "https://en.wikipedia.org/wiki/Cocaine"
+   },
+   {
+    "claim": "Cocaine is rarely prescribed in modern medicine due to its high potential for abuse and significant risk of adverse effects.",
+    "url": "https://en.wikipedia.org/wiki/Cocaine"
+   },
+   {
+    "claim": "Mantegazza wrote that he would rather have a life span of ten years with coca than one of countless centuries without coca.",
+    "url": "https://en.wikipedia.org/wiki/Paolo_Mantegazza"
+   }
+  ]
+ },
+ "film": {
+  "era": "1850s",
+  "cast": {
+   "mantegazza": "a 28 year old Italian doctor, tall and lean, a long olive face with a strong nose and deep dark eyes, thick black wavy hair swept back, a full short black beard, wearing a deep plum frock coat over a cream waistcoat with a white shirt and black cravat, 1850s",
+   "indigenous": "a 40 year old Indigenous Andean woman, sturdy build, a broad brown face with warm dark eyes, long straight black hair in a single braid, wearing a handwoven red and ochre wool shawl over a plain cream cotton tunic and a small brown felt hat, 1850s",
+   "patient": "a 30 year old Italian farm labourer, stocky, a sunburnt square face with a heavy jaw, a shaggy chestnut brown beard, curly chestnut hair, wearing a faded mustard yellow linen shirt and brown braces, 1850s",
+   "modern": "a 62 year old modern hospital pharmacist, a tall thin man with a shaved head and a short white goatee, wearing a navy blue cardigan over a mustard yellow shirt, today"
+  },
+  "key_words": [
+   "coca#1",
+   "Mantegazza#1",
+   "Milan#1",
+   "1859#1",
+   "miracle#1",
+   "ice#1",
+   "numb#1",
+   "bleed#1",
+   "centuries#1",
+   "Today#1"
+  ],
+  "music": "curious",
+  "shots": [
+   {
+    "name": "hook",
+    "at": 0,
+    "who": "mantegazza",
+    "prompt": "close-up, a bearded doctor chewing a mouthful of green coca leaves, more leaves in his open palm, he is {mantegazza}, a lamp-lit 1850s study with books, warm oil lamp light",
+    "check": "Is a man chewing leaves?",
+    "clip": true,
+    "motion": "he chews slowly, slow camera push in"
+   },
+   {
+    "name": "pulse",
+    "at": "tested#1",
+    "prompt": "close-up, a man holding a brass pocket watch while two fingers press his own wrist to count his pulse, a wooden desk with green leaves, warm lamp light",
+    "check": "Is a man holding a pocket watch?",
+    "clip": true,
+    "motion": "his eyes follow the watch hand, slow camera push in"
+   },
+   {
+    "name": "name",
+    "at": "that#1",
+    "who": "mantegazza",
+    "prompt": "medium shot, a tall bearded doctor buttoning his plum frock coat in front of a tall window, he is {mantegazza}, an 1850s room, soft morning light",
+    "check": "Is a man buttoning his coat?",
+    "clip": true,
+    "motion": "he fastens a button and looks up, slow camera push in"
+   },
+   {
+    "name": "argentina",
+    "at": "practised#1",
+    "prompt": "medium shot, a bearded doctor kneeling beside a sick man on a straw mat and pressing his ear to the man's chest, a sunlit adobe house, 1850s South America",
+    "check": "Is a man kneeling beside a sick man?",
+    "clip": true,
+    "motion": "he listens and nods, slow camera push in",
+    "xfade": true
+   },
+   {
+    "name": "paraguay",
+    "at": "argentina#1",
+    "prompt": "wide shot of a red dirt road winding through green hills with palm trees and a small adobe village, hot sun, 1850s",
+    "check": "Is there a dirt road?",
+    "move": "right"
+   },
+   {
+    "name": "chew",
+    "at": "in#2",
+    "who": "indigenous",
+    "prompt": "medium shot, an Andean woman taking green coca leaves from a woven pouch and chewing them, she is {indigenous}, a stone village in high mountains, bright highland daylight",
+    "check": "Is a woman chewing leaves?",
+    "clip": true,
+    "motion": "she chews slowly, slow camera push in"
+   },
+   {
+    "name": "offer",
+    "at": "seen#1",
+    "prompt": "close-up of a brown hand holding out a small pile of green coca leaves toward a man's open palm, a stone village, warm afternoon light",
+    "check": "Is a hand holding green leaves?",
+    "clip": true,
+    "motion": "the leaves are placed into the open palm, slow camera push in"
+   },
+   {
+    "name": "harbour",
+    "at": "mantegazza#4",
+    "prompt": "wide shot of a tall wooden sailing ship entering a busy 1850s Italian harbour with stone quays, bright sea light",
+    "check": "Is there a sailing ship?",
+    "move": "push",
+    "xfade": true
+   },
+   {
+    "name": "milan",
+    "at": "became#1",
+    "prompt": "wide shot of a long 1850s Milan hospital ward with rows of iron beds under tall arched windows, cool morning light",
+    "check": "Are there rows of beds?",
+    "move": "left"
+   },
+   {
+    "name": "test",
+    "at": "in#4",
+    "who": "mantegazza",
+    "prompt": "medium shot, a bearded doctor sitting at his desk putting coca leaves into his mouth, he is {mantegazza}, an 1850s study at night, warm oil lamp light",
+    "check": "Is a man putting leaves in his mouth?",
+    "clip": true,
+    "motion": "he chews and leans back, slow camera push in",
+    "xfade": true
+   },
+   {
+    "name": "mirror",
+    "at": "on#2",
+    "who": "mantegazza",
+    "prompt": "close-up, a bearded man staring into a small hand mirror and studying his own face, he is {mantegazza}, an 1850s study, candle light",
+    "check": "Is a man holding a mirror?",
+    "clip": true,
+    "motion": "he tilts the mirror closer, slow camera push in"
+   },
+   {
+    "name": "quill",
+    "at": "mantegazza#6",
+    "prompt": "extreme close-up of a quill pen racing across cream paper, ink-stained fingers, an 1850s wooden desk, warm candlelight",
+    "check": "Is there a quill pen?",
+    "clip": true,
+    "motion": "the quill races across the page, slow camera push in"
+   },
+   {
+    "name": "leaves2",
+    "at": "two#1",
+    "prompt": "close-up of two green coca leaves lying on top of a tall pile of inky paper pages on a wooden desk, warm lamp light",
+    "check": "Are there two green leaves?",
+    "move": "push"
+   },
+   {
+    "name": "flying",
+    "at": "flying#1",
+    "prompt": "wide shot of hundreds of loose paper pages swirling up into the air inside a lamp-lit study, warm light",
+    "check": "Are paper pages flying in the air?",
+    "clip": true,
+    "motion": "the pages flutter and swirl upward, slow camera pull back",
+    "hit": "flying#1"
+   },
+   {
+    "name": "miracle",
+    "at": "mantegazza#7",
+    "who": "mantegazza",
+    "prompt": "medium shot, a bearded man rising from his desk and lifting both hands in delight, he is {mantegazza}, an 1850s study with scattered pages, candle light",
+    "check": "Is a man lifting both hands?",
+    "clip": true,
+    "motion": "he raises his hands and looks up, slow camera push in",
+    "hit": "miracle#1"
+   },
+   {
+    "name": "crowd",
+    "at": "would#1",
+    "prompt": "wide shot of a crowded 1850s Italian city square with people in long coats and bonnets walking past a stone fountain, bright morning",
+    "check": "Is there a crowded square?",
+    "move": "push"
+   },
+   {
+    "name": "knee",
+    "at": "you#1",
+    "who": "patient",
+    "prompt": "medium close-up, a man sitting on a wooden bench wincing at his own red scraped knee, he is {patient}, an 1850s farmyard, warm afternoon light",
+    "check": "Is a man looking at his knee?",
+    "clip": true,
+    "motion": "he winces and touches near the scrape, slow camera push in",
+    "xfade": true
+   },
+   {
+    "name": "ice",
+    "at": "ice#1",
+    "prompt": "close-up of a hand pressing a block of ice onto a red scraped knee, an 1850s farmyard, warm afternoon light",
+    "check": "Is there a block of ice?",
+    "clip": true,
+    "motion": "the hand presses the ice gently, slow camera push in"
+   },
+   {
+    "name": "melt",
+    "at": "sting#1",
+    "prompt": "extreme close-up of a melting block of ice resting on a red scraped knee, water drops running down the skin, warm light",
+    "check": "Is there ice on a knee?",
+    "clip": true,
+    "motion": "the ice slowly melts and water trickles, slow camera push in"
+   },
+   {
+    "name": "brush",
+    "at": "cocaine#2",
+    "prompt": "close-up of a hand painting clear liquid onto a bare forearm with a small soft brush, a wooden table, 1850s surgery room, cool window light",
+    "check": "Is a brush painting a forearm?",
+    "clip": true,
+    "motion": "the brush strokes the skin, slow camera push in",
+    "xfade": true
+   },
+   {
+    "name": "numb",
+    "at": "numb#1",
+    "prompt": "extreme close-up of a fingertip pressing into the pale skin of a forearm, a wooden table, soft window light",
+    "check": "Is a finger pressing on skin?",
+    "clip": true,
+    "motion": "the finger presses and lifts, slow camera push in",
+    "hit": "numb#1"
+   },
+   {
+    "name": "cut",
+    "at": "cocaine#3",
+    "prompt": "extreme close-up of a small cut on a forearm with a thin line of red blood, a cotton pad dabbing it, warm lamp light",
+    "check": "Is there a small cut on an arm?",
+    "clip": true,
+    "motion": "the pad dabs the cut, slow camera push in"
+   },
+   {
+    "name": "cloth",
+    "at": "wounds#1",
+    "prompt": "close-up of a clean white cloth lifted away from a small cut that has almost stopped bleeding, an 1850s surgery table, warm lamp light",
+    "check": "Is there a white cloth?",
+    "clip": true,
+    "motion": "the cloth lifts slowly away, slow camera push in"
+   },
+   {
+    "name": "bottle",
+    "at": "topical#1",
+    "who": "mantegazza",
+    "prompt": "medium close-up, a bearded man holding up a small glass bottle of clear liquid against the window light, he is {mantegazza}, an 1850s surgery room, bright window light",
+    "check": "Is a man holding up a glass bottle?",
+    "clip": true,
+    "motion": "he turns the bottle slowly, slow camera push in"
+   },
+   {
+    "name": "microscope",
+    "at": "absorption#1",
+    "prompt": "close-up of a brass microscope on a wooden laboratory table beside small glass dishes, 1850s, warm lamp light",
+    "check": "Is there a brass microscope?",
+    "move": "push"
+   },
+   {
+    "name": "calm",
+    "at": "its#1",
+    "who": "patient",
+    "prompt": "medium shot, a man sitting up calmly on a hospital cot sipping water from a tin cup, he is {patient}, an 1850s ward, soft morning light",
+    "check": "Is a man drinking from a cup?",
+    "clip": true,
+    "motion": "he sips and lowers the cup, slow camera push in"
+   },
+   {
+    "name": "writing",
+    "at": "yet#1",
+    "who": "mantegazza",
+    "prompt": "medium shot, a bearded man writing fast at a desk piled with coca leaves, he is {mantegazza}, an 1850s study at night, oil lamp light",
+    "check": "Is a man writing at a desk?",
+    "clip": true,
+    "motion": "his quill moves quickly, slow camera push in",
+    "xfade": true
+   },
+   {
+    "name": "candle",
+    "at": "ten#1",
+    "prompt": "close-up of a single candle burning low beside a small heap of green coca leaves on a dark wooden desk",
+    "check": "Is there a burning candle?",
+    "move": "push"
+   },
+   {
+    "name": "lips",
+    "at": "mantegazza#9",
+    "who": "mantegazza",
+    "prompt": "close-up, a bearded man pressing a green coca leaf to his lips with his eyes closed, he is {mantegazza}, an 1850s study, candle light",
+    "check": "Is a man holding a leaf to his lips?",
+    "clip": true,
+    "motion": "he breathes in slowly, slow camera push in"
+   },
+   {
+    "name": "ruins",
+    "at": "centuries#1",
+    "prompt": "wide shot of ancient crumbling stone ruins under a vast starry night sky",
+    "check": "Are there stone ruins?",
+    "move": "pull",
+    "hit": "centuries#1"
+   },
+   {
+    "name": "cabinet",
+    "at": "today#1",
+    "who": "modern",
+    "prompt": "medium shot, a pharmacist locking a glass medicine cabinet with a small key, he is {modern}, a modern hospital pharmacy, cool white light",
+    "check": "Is a man locking a cabinet?",
+    "clip": true,
+    "motion": "he turns the key and steps back, slow camera push in"
+   },
+   {
+    "name": "vial",
+    "at": "abuse#1",
+    "prompt": "close-up of a single small glass vial standing alone on an empty pharmacy shelf, cool clinical light",
+    "check": "Is there a glass vial?",
+    "move": "push"
+   }
+  ]
+ }
+}
