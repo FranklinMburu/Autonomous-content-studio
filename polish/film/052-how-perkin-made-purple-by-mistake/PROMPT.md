@@ -219,12 +219,12 @@ WORD LIST OF THE DRAFT NARRATION (start time, WORD#N)
 36.51s That#2
 36.69s waste#1
 36.96s product#1
-37.54s soon#1
+37.53s soon#1
 37.84s colored#1
 38.21s silk#1
-38.49s for#2
-38.64s queens#1
-39.29s and#3
+38.48s for#2
+38.63s queens#1
+39.28s and#3
 39.41s sparked#1
 39.76s industry#1
 40.72s By#1
@@ -238,8 +238,8 @@ WORD LIST OF THE DRAFT NARRATION (start time, WORD#N)
 42.87s built#1
 43.05s a#9
 43.12s factory#1
-43.91s The#8
-44.01s cheap#1
+43.90s The#8
+44.00s cheap#1
 44.28s purple#2
 44.68s replaced#1
 45.13s expensive#1
@@ -248,7 +248,7 @@ WORD LIST OF THE DRAFT NARRATION (start time, WORD#N)
 46.78s and#5
 46.88s made#1
 47.13s fashion#1
-47.51s affordable#1
+47.50s affordable#1
 48.49s Today#1
 48.84s mauveine’s#1
 49.31s chemistry#1
