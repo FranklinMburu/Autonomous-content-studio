@@ -1,0 +1,460 @@
+{
+ "script": {
+  "title": "Why Nelson Painted His Fleet Yellow and Black",
+  "beats": [
+   {
+    "feel": "curiosity",
+    "lines": [
+     "Horatio Nelson ordered every ship in his fleet painted yellow and black."
+    ]
+   },
+   {
+    "feel": "worry",
+    "lines": [
+     "It was 1805. Napoleon planned to invade Britain.",
+     "A French and Spanish fleet under Villeneuve sailed from Cádiz."
+    ]
+   },
+   {
+    "feel": "dread",
+    "lines": [
+     "Nelson had 27 ships of the line. Villeneuve had 33.",
+     "Nelson was outnumbered and outgunned."
+    ]
+   },
+   {
+    "feel": "determination",
+    "lines": [
+     "Back then, fleets fought in two parallel lines, often with no clear winner.",
+     "Nelson wanted chaos instead.",
+     "Two columns would sail straight into the enemy line and break it into pieces.",
+     "Then his well-trained crews could fight ship to ship."
+    ]
+   },
+   {
+    "feel": "cunning",
+    "lines": [
+     "So Nelson had every ship painted in a yellow and black pattern.",
+     "It made them easy to tell apart from the enemy.",
+     "Later, people called it the Nelson Chequer."
+    ]
+   },
+   {
+    "feel": "recognition",
+    "lines": [
+     "You see, it's like two football teams in different shirts.",
+     "One glance, and you know who is on your side."
+    ]
+   },
+   {
+    "feel": "tension",
+    "lines": [
+     "On 21 October 1805, Nelson's two columns cut the French and Spanish line in three.",
+     "Nelson could not even spot the French flagship. The enemy flew no command pennants."
+    ]
+   },
+   {
+    "feel": "triumph",
+    "lines": [
+     "18 French and Spanish ships were captured or destroyed. The British lost none."
+    ]
+   },
+   {
+    "feel": "grief",
+    "lines": [
+     "But a French marksman shot Nelson from high on the French ship Redoutable.",
+     "Nelson died shortly before the battle ended."
+    ]
+   },
+   {
+    "feel": "irony",
+    "lines": [
+     "Villeneuve was captured, and later attended Nelson's funeral as a prisoner."
+    ]
+   }
+  ],
+  "key_words": [
+   "Nelson",
+   "yellow and black",
+   "Napoleon",
+   "Villeneuve",
+   "Cádiz",
+   "outnumbered",
+   "parallel lines",
+   "chaos",
+   "two columns",
+   "well-trained",
+   "Nelson Chequer",
+   "football",
+   "flagship",
+   "captured",
+   "destroyed",
+   "marksman",
+   "Redoutable",
+   "funeral"
+  ],
+  "claims": [
+   {
+    "claim": "In preparation for the battle, Nelson ordered the ships of his fleet to be painted in a distinctive yellow and black pattern (later known as the Nelson Chequer) that would make them easy to distinguish from their opponents.",
+    "url": "https://en.wikipedia.org/wiki/Battle_of_Trafalgar"
+   },
+   {
+    "claim": "In 1805 Napoleon renewed his determination to invade Britain.",
+    "url": "https://en.wikipedia.org/wiki/Battle_of_Trafalgar"
+   },
+   {
+    "claim": "A Franco-Spanish fleet under French Vice-admiral Pierre-Charles Villeneuve sailed from Cádiz on 18 October 1805.",
+    "url": "https://en.wikipedia.org/wiki/Battle_of_Trafalgar"
+   },
+   {
+    "claim": "On 21 October, Admiral Nelson had 27 ships of the line; Villeneuve fielded 33 ships of the line.",
+    "url": "https://en.wikipedia.org/wiki/Battle_of_Trafalgar"
+   },
+   {
+    "claim": "Nelson was outnumbered and outgunned.",
+    "url": "https://en.wikipedia.org/wiki/Battle_of_Trafalgar"
+   },
+   {
+    "claim": "The prevailing tactic was to approach in a single line of battle and engage in parallel lines, which often led to inconclusive battles.",
+    "url": "https://en.wikipedia.org/wiki/Battle_of_Trafalgar"
+   },
+   {
+    "claim": "Nelson wanted to break the line into a chaotic melee which would force his opponents to fight his well-trained crews ship to ship.",
+    "url": "https://en.wikipedia.org/wiki/Battle_of_Trafalgar"
+   },
+   {
+    "claim": "Nelson sailed his fleet directly at the Franco-Spanish line in two columns, hoping to break the line into pieces.",
+    "url": "https://en.wikipedia.org/wiki/Battle_of_Trafalgar"
+   },
+   {
+    "claim": "The battle was fought on 21 October 1805; both columns split the Franco-Spanish fleet in three groups.",
+    "url": "https://en.wikipedia.org/wiki/Battle_of_Trafalgar"
+   },
+   {
+    "claim": "Nelson could not immediately make out the French flagship as the French and Spanish were not flying command pennants.",
+    "url": "https://en.wikipedia.org/wiki/Battle_of_Trafalgar"
+   },
+   {
+    "claim": "18 French and Spanish ships were ultimately captured or destroyed while the British lost none.",
+    "url": "https://en.wikipedia.org/wiki/Battle_of_Trafalgar"
+   },
+   {
+    "claim": "A musket bullet fired from the mizzentop of Redoutable struck Nelson; Nelson was shot by a French marksman and died shortly before the battle ended.",
+    "url": "https://en.wikipedia.org/wiki/Battle_of_Trafalgar"
+   },
+   {
+    "claim": "Villeneuve was captured along with his flagship and later attended Nelson's state funeral while a captive on parole in Britain.",
+    "url": "https://en.wikipedia.org/wiki/Battle_of_Trafalgar"
+   }
+  ]
+ },
+ "film": {
+  "era": "1805",
+  "cast": {
+   "nelson": "a 47 year old British admiral, short and slight, a thin pale weathered face with a long nose, empty right coat sleeve pinned across his chest, greying sandy hair tied back, clean shaven, wearing a dark blue admiral's coat with gold epaulettes, four silver star medals and white breeches, 1805",
+   "villeneuve": "a 42 year old French admiral, tall and narrow shouldered, a long pale face with a hooked nose and tired dark eyes, dark curly hair grey at the temples, clean shaven, wearing a dark blue French naval coat with a scarlet collar, heavy gold embroidery and a red sash, 1805",
+   "sailor": "a 22 year old British sailor, broad and muscular, a sunburnt freckled face, ginger hair in a short pigtail, clean shaven, wearing a loose white canvas shirt, a short pale blue jacket and a black tarred round hat, 1805",
+   "marksman": "a 26 year old French marine sharpshooter, lean, a narrow olive skinned face with a crooked nose, black hair in a short queue, thin black sideburns, wearing a dark blue tunic with red cuffs, a white crossbelt and a black bicorne hat, 1805",
+   "napoleon": "a 36 year old French emperor, short and stocky, a pale round face with grey-blue eyes, short dark brown hair combed forward, clean shaven, wearing a dark green coat with a red collar over a white waistcoat, 1805"
+  },
+  "key_words": [
+   "Nelson",
+   "yellow and black",
+   "Napoleon",
+   "Villeneuve",
+   "outnumbered",
+   "two columns",
+   "Nelson Chequer",
+   "football",
+   "flagship",
+   "marksman",
+   "Redoutable",
+   "funeral"
+  ],
+  "music": "epic",
+  "shots": [
+   {
+    "name": "hook",
+    "at": 0,
+    "who": "sailor",
+    "clip": true,
+    "prompt": "medium close-up, a sailor painting a broad bright yellow band along a black wooden warship hull with a big brush, he is {sailor}, Atlantic dockside, morning sun",
+    "motion": "he drags the brush along the hull, slow camera push in",
+    "check": "Is a man painting a ship hull yellow?"
+   },
+   {
+    "name": "brush",
+    "at": "painted#1",
+    "clip": true,
+    "prompt": "extreme close-up, a wide brush spreading thick yellow paint along tarred black wooden planks of a ship hull, wet shine, bright daylight",
+    "motion": "the brush slides along the planks, slow camera push in",
+    "check": "Is a brush spreading yellow paint on wood?"
+   },
+   {
+    "name": "napoleon",
+    "at": "It#1",
+    "who": "napoleon",
+    "clip": true,
+    "prompt": "medium shot, an emperor leaning over a large map on a camp table and pressing one finger on it, he is {napoleon}, a canvas army tent, warm candlelight",
+    "motion": "he presses his finger down on the map, slow camera push in",
+    "check": "Is a man pointing at a map on a table?",
+    "xfade": true
+   },
+   {
+    "name": "cadiz",
+    "at": "A#1",
+    "move": "push",
+    "prompt": "wide shot, a fleet of tall French and Spanish sailing warships leaving a white walled harbour town under full sail, calm blue water, morning haze",
+    "check": "Are many sailing warships leaving a harbour?"
+   },
+   {
+    "name": "villeneuve",
+    "at": "Villeneuve#1",
+    "who": "villeneuve",
+    "clip": true,
+    "prompt": "medium shot, an admiral raising a brass spyglass to his eye on the quarterdeck of a big warship, he is {villeneuve}, sails behind him, pale morning light",
+    "motion": "he lifts the spyglass and scans the sea, slow camera push in",
+    "check": "Is a man looking through a spyglass?"
+   },
+   {
+    "name": "nelson_counts",
+    "at": "Nelson#2",
+    "who": "nelson",
+    "clip": true,
+    "prompt": "medium shot, a one-armed admiral pointing out to sea from the rail of his flagship, he is {nelson}, grey Atlantic swell behind, overcast light",
+    "motion": "he points and moves his arm along the horizon, slow camera push in",
+    "check": "Is a man pointing out to sea?"
+   },
+   {
+    "name": "enemy_line",
+    "at": "Villeneuve#2",
+    "move": "right",
+    "prompt": "wide shot, a long line of huge dark wooden warships with rows of cannons along their sides, grey sea and low clouds",
+    "check": "Is there a long line of warships?"
+   },
+   {
+    "name": "outnumbered",
+    "at": "Nelson#3",
+    "who": "nelson",
+    "clip": true,
+    "prompt": "close-up, a one-armed admiral gripping the wooden rail and frowning hard at the horizon, he is {nelson}, wind in his hair, cold grey light",
+    "motion": "his hand tightens on the rail, slow camera push in",
+    "check": "Is a man frowning and gripping a rail?",
+    "hit": "outnumbered#1"
+   },
+   {
+    "name": "parallel",
+    "at": "Back#1",
+    "move": "down",
+    "prompt": "high angle wide shot, two straight parallel lines of sailing warships firing cannons at each other across open water, white smoke clouds between them",
+    "check": "Are two lines of ships firing at each other?",
+    "xfade": true
+   },
+   {
+    "name": "no_winner",
+    "at": "often#1",
+    "move": "pull",
+    "prompt": "wide shot, battered sailing warships drifting apart through thick grey gun smoke on a calm sea, torn sails, late afternoon light",
+    "check": "Are warships drifting apart in smoke?"
+   },
+   {
+    "name": "chaos",
+    "at": "Nelson#4",
+    "who": "nelson",
+    "clip": true,
+    "prompt": "medium shot, a one-armed admiral slapping his hand down on a sea chart spread on a cabin table, he is {nelson}, a wood panelled ship cabin, lantern light",
+    "motion": "his hand comes down on the chart, slow camera push in",
+    "check": "Is a man slapping his hand on a table?"
+   },
+   {
+    "name": "columns",
+    "at": "Two#2",
+    "move": "push",
+    "prompt": "high angle wide shot, two long columns of sailing warships heading straight toward a long line of enemy ships, open blue sea, bright sun",
+    "check": "Are there two columns of sailing ships?"
+   },
+   {
+    "name": "break",
+    "at": "line#2",
+    "move": "push",
+    "prompt": "wide shot, the bow of a big British warship pushing through a gap between two enemy warships, cannon smoke, splashing waves",
+    "check": "Is a warship sailing between two ships?",
+    "hit": "break#1"
+   },
+   {
+    "name": "crews",
+    "at": "well-trained#1",
+    "clip": true,
+    "prompt": "medium shot, sailors hauling a heavy black cannon forward on its wooden carriage on a gun deck, sunlight through the gun ports",
+    "motion": "the sailors heave and the cannon rolls forward, slow camera push in",
+    "check": "Are men hauling a cannon?"
+   },
+   {
+    "name": "bucket",
+    "at": "So#1",
+    "who": "sailor",
+    "clip": true,
+    "prompt": "medium shot, a sailor dipping a wide brush into a wooden bucket of yellow paint on a ship deck, he is {sailor}, coiled ropes around him, bright sun",
+    "motion": "he lifts the dripping brush from the bucket, slow camera push in",
+    "check": "Is a man dipping a brush into paint?",
+    "xfade": true
+   },
+   {
+    "name": "hull_side",
+    "at": "yellow#2",
+    "move": "left",
+    "prompt": "wide shot, the side of a wooden warship painted in bold yellow bands with black gun ports along its hull, sitting on calm water, sunny day",
+    "check": "Is a ship hull painted yellow and black?"
+   },
+   {
+    "name": "fleet_bands",
+    "at": "It#3",
+    "move": "right",
+    "prompt": "wide shot, a row of sailing warships with yellow and black hulls under white sails crossing a deep blue sea, bright morning light",
+    "check": "Are sailing ships with yellow and black hulls at sea?"
+   },
+   {
+    "name": "lookout",
+    "at": "apart#1",
+    "clip": true,
+    "prompt": "medium shot, a young lookout high in the rigging pointing toward distant ships, ropes and sails around him, wind, bright sky",
+    "motion": "he points and leans forward, slow camera push in",
+    "check": "Is a man in the rigging pointing?"
+   },
+   {
+    "name": "hand_hull",
+    "at": "Later#1",
+    "clip": true,
+    "prompt": "close-up, a hand sliding along freshly painted yellow and black hull planks of a ship, water glinting below, warm sunlight",
+    "motion": "the hand slides along the planks, slow camera push in",
+    "check": "Is a hand touching yellow and black planks?"
+   },
+   {
+    "name": "football",
+    "at": "You#1",
+    "clip": true,
+    "prompt": "wide shot, village boys in red shirts and boys in blue shirts kicking a leather ball across a green field, sunny afternoon",
+    "motion": "the ball rolls and the boys run a few steps, slow camera pan",
+    "check": "Are boys playing football on a field?"
+   },
+   {
+    "name": "teams",
+    "at": "teams#1",
+    "clip": true,
+    "prompt": "medium shot, a boy in a red shirt and a boy in a blue shirt racing for a leather ball on grass, sunny afternoon",
+    "motion": "they lean toward the ball, slow camera push in",
+    "check": "Are two boys chasing a ball?"
+   },
+   {
+    "name": "pass",
+    "at": "you#2",
+    "clip": true,
+    "prompt": "close-up, a boy in a red shirt glancing sideways and kicking a leather ball to a teammate in red, green grass, warm sun",
+    "motion": "he glances and taps the ball sideways, slow camera push in",
+    "check": "Is a boy kicking a ball?"
+   },
+   {
+    "name": "cut_line",
+    "at": "On#2",
+    "move": "down",
+    "prompt": "high angle wide shot, two columns of sailing warships slicing through a long curved line of enemy ships, white cannon smoke rising, grey sea",
+    "check": "Are ships cutting through a line of ships?",
+    "xfade": true
+   },
+   {
+    "name": "broadside",
+    "at": "cut#1",
+    "move": "push",
+    "prompt": "wide shot, a big wooden warship firing a broadside of orange flashes into an enemy ship at close range, thick smoke, rough sea",
+    "check": "Is a warship firing its cannons?",
+    "hit": "cut#1"
+   },
+   {
+    "name": "spyglass",
+    "at": "Nelson#7",
+    "who": "nelson",
+    "clip": true,
+    "prompt": "close-up, a one-armed admiral squinting through a brass spyglass on a smoky deck, he is {nelson}, drifting gun smoke, hazy light",
+    "motion": "he lowers the spyglass slightly and squints, slow camera push in",
+    "check": "Is a man looking through a spyglass?"
+   },
+   {
+    "name": "bare_masts",
+    "at": "The#7",
+    "move": "up",
+    "prompt": "low angle shot, tall bare wooden masts and rigging of a big warship rising into drifting smoke, pale sky",
+    "check": "Are there tall ship masts?"
+   },
+   {
+    "name": "burning",
+    "at": "18#1",
+    "move": "push",
+    "prompt": "wide shot, a wooden warship burning with orange flames along its deck and black smoke rising, broken masts, grey sea",
+    "check": "Is a warship burning?"
+   },
+   {
+    "name": "surrender",
+    "at": "captured#1",
+    "clip": true,
+    "prompt": "medium shot, French sailors raising their hands in surrender on a smoky broken deck, a British officer stepping aboard, grey light",
+    "motion": "the sailors lift their hands slowly, smoke drifts, slow camera push in",
+    "check": "Are sailors raising their hands?"
+   },
+   {
+    "name": "marksman",
+    "at": "But#1",
+    "who": "marksman",
+    "clip": true,
+    "prompt": "close-up, a sharpshooter aiming a long musket from a platform high on a ship's mast, he is {marksman}, ropes around him, smoke below",
+    "motion": "he steadies the musket and squints, slow camera push in",
+    "check": "Is a man aiming a musket?",
+    "xfade": true
+   },
+   {
+    "name": "hit",
+    "at": "shot#1",
+    "who": "nelson",
+    "clip": true,
+    "prompt": "medium shot, a one-armed admiral clutching his shoulder and sinking to one knee on a wooden deck, he is {nelson}, gun smoke, dim light",
+    "motion": "he sinks slowly to one knee, smoke drifts, slow camera push in",
+    "check": "Is a man clutching his shoulder on a deck?",
+    "hit": "shot#1"
+   },
+   {
+    "name": "redoutable",
+    "at": "French#6",
+    "move": "up",
+    "prompt": "wide shot, a French warship locked alongside a bigger warship, riflemen high in its rigging, thick smoke, grey sea",
+    "check": "Are two warships side by side?"
+   },
+   {
+    "name": "dying",
+    "at": "Nelson#9",
+    "who": "nelson",
+    "clip": true,
+    "prompt": "close-up, a pale one-armed admiral lying on a blanket below deck, eyes half closed, he is {nelson}, a low wooden ceiling, dim lantern light",
+    "motion": "his eyes slowly close, lantern light flickers, slow camera push in",
+    "check": "Is a man lying down with eyes half closed?",
+    "hit": "died#1"
+   },
+   {
+    "name": "sword",
+    "at": "Villeneuve#3",
+    "who": "villeneuve",
+    "clip": true,
+    "prompt": "medium shot, an admiral handing his sword to a British officer on a ruined deck, he is {villeneuve}, smoke behind, grey evening light",
+    "motion": "he holds out the sword and bows his head, slow camera push in",
+    "check": "Is a man handing over a sword?"
+   },
+   {
+    "name": "funeral",
+    "at": "Nelson's#2",
+    "who": "villeneuve",
+    "clip": true,
+    "prompt": "medium shot, an admiral standing bareheaded beside a draped coffin in a candlelit stone cathedral, he is {villeneuve}, a crowd of mourners behind",
+    "motion": "he lowers his head, candles flicker, slow camera push in",
+    "check": "Is a man standing beside a coffin?"
+   }
+  ]
+ }
+}
