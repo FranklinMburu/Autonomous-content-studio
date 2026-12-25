@@ -1,0 +1,58 @@
+name: Clips lab, setup cap A/B (no publish)
+
+# 25 Dec 2026 test: for each moment, one editor answer, two cuts (A = today, B = setup cap), both reviewed.
+# Nothing is published: no release, no board cards. Results in the log ("AB ...") and the artifact.
+on:
+  push:
+    branches: ["clips-lab/**"]
+
+permissions:
+  contents: read
+
+jobs:
+  ab:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    strategy:
+      fail-fast: false
+      max-parallel: 3
+      matrix:
+        include:
+          - {cfg: lab/clips/ab_lacy.json, n: 1, tag: lacy}
+          - {cfg: lab/clips/ab_lacy.json, n: 2, tag: lacy}
+          - {cfg: lab/clips/ab_lacy.json, n: 3, tag: lacy}
+          - {cfg: lab/clips/ab_kai.json, n: 1, tag: kai}
+          - {cfg: lab/clips/ab_kai.json, n: 2, tag: kai}
+          - {cfg: lab/clips/ab_kai.json, n: 3, tag: kai}
+          - {cfg: lab/clips/ab_kai.json, n: 4, tag: kai}
+          - {cfg: lab/clips/ab_kai.json, n: 5, tag: kai}
+          - {cfg: lab/clips/ab_kai.json, n: 6, tag: kai}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+          cache-dependency-path: lab/clips/requirements-shorts.txt
+      - name: Speech model cache
+        uses: actions/cache@v4
+        with:
+          path: ~/.cache/huggingface
+          key: whisper-small-en-v1
+      - name: Tools
+        run: |
+          for i in 1 2; do timeout 180 sh -c 'sudo apt-get update -qq && sudo apt-get install -y -qq --no-install-recommends ffmpeg tesseract-ocr fonts-noto-color-emoji > /dev/null' && break; done
+          pip install -q -r lab/clips/requirements-shorts.txt
+      - name: A/B ${{ matrix.tag }} ${{ matrix.n }}
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+        run: python lab/clips/setup_ab.py --config ${{ matrix.cfg }} --only ${{ matrix.n }} --out ab --id-tag ${{ matrix.tag }}
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: ab-${{ matrix.tag }}-${{ matrix.n }}
+          path: |
+            ab/result-*.json
+            ab/*/*/short.mp4
+            ab/*/*/post.json
+          if-no-files-found: ignore
