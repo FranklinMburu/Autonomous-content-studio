@@ -1,0 +1,495 @@
+{
+ "script": {
+  "title": "Why Newton Put a Mirror in His Telescope",
+  "beats": [
+   {
+    "feel": "curiosity",
+    "lines": [
+     "Isaac Newton built a telescope with a mirror where the lens should be."
+    ]
+   },
+   {
+    "feel": "wonder",
+    "lines": [
+     "The first known telescopes were invented in the Netherlands. They used glass lenses.",
+     "In 1608, a spectacle maker, Hans Lipperhey, submitted a patent.",
+     "In 1609, Galileo built his own version."
+    ]
+   },
+   {
+    "feel": "frustration",
+    "lines": [
+     "But a glass lens has a flaw.",
+     "It cannot focus all colors to the same point.",
+     "So images get fringes of color, where dark meets bright."
+    ]
+   },
+   {
+    "feel": "desperation",
+    "lines": [
+     "In the earliest uses of lenses, the flaw was reduced by increasing the focal length.",
+     "That could result in extremely long telescopes."
+    ]
+   },
+   {
+    "feel": "insight",
+    "lines": [
+     "Newton had a theory. White light is made of a spectrum of colors.",
+     "He concluded that uneven refraction of light caused the flaw."
+    ]
+   },
+   {
+    "feel": "recognition",
+    "lines": [
+     "You see, it's like sunlight through a glass of water, spreading a rainbow across the table."
+    ]
+   },
+   {
+    "feel": "determination",
+    "lines": [
+     "So in 1668, Newton built the first practical reflecting telescope.",
+     "Instead of a lens, a mirror collected and focused the light.",
+     "And mirrors have no such flaw."
+    ]
+   },
+   {
+    "feel": "irony",
+    "lines": [
+     "But reflectors were hampered by metal mirrors that tarnished fast.",
+     "This was eased in 1857, with silver coated glass mirrors.",
+     "And lens telescopes have a size limit of about 1 meter.",
+     "So the vast majority of large research telescopes have been reflectors."
+    ]
+   }
+  ],
+  "key_words": [
+   "newton",
+   "mirror",
+   "netherlands",
+   "lipperhey",
+   "galileo",
+   "flaw",
+   "fringes",
+   "rainbow",
+   "reflecting",
+   "tarnished",
+   "silver",
+   "meter"
+  ],
+  "claims": [
+   {
+    "claim": "The first known practical telescopes were refracting telescopes with glass lenses and were invented in the Netherlands at the beginning of the 17th century.",
+    "url": "https://en.wikipedia.org/wiki/Telescope"
+   },
+   {
+    "claim": "The earliest existing record of a telescope was a 1608 patent submitted to the government in the Netherlands by Middelburg spectacle maker Hans Lipperhey.",
+    "url": "https://en.wikipedia.org/wiki/Telescope"
+   },
+   {
+    "claim": "Galileo heard about it and, in 1609, built his own version.",
+    "url": "https://en.wikipedia.org/wiki/Telescope"
+   },
+   {
+    "claim": "Chromatic aberration is a failure of a lens to focus all colors to the same point.",
+    "url": "https://en.wikipedia.org/wiki/Chromatic_aberration"
+   },
+   {
+    "claim": "Chromatic aberration manifests itself as fringes of color along boundaries that separate dark and bright parts of the image.",
+    "url": "https://en.wikipedia.org/wiki/Chromatic_aberration"
+   },
+   {
+    "claim": "In the earliest uses of lenses, chromatic aberration was reduced by increasing the focal length of the lens, which could result in extremely long telescopes such as the very long aerial telescopes of the 17th century.",
+    "url": "https://en.wikipedia.org/wiki/Chromatic_aberration"
+   },
+   {
+    "claim": "Isaac Newton's theories about white light being composed of a spectrum of colors led him to the conclusion that uneven refraction of light caused chromatic aberration.",
+    "url": "https://en.wikipedia.org/wiki/Chromatic_aberration"
+   },
+   {
+    "claim": "This led him to build the first reflecting telescope, his Newtonian telescope, in 1668.",
+    "url": "https://en.wikipedia.org/wiki/Chromatic_aberration"
+   },
+   {
+    "claim": "In 1668, Isaac Newton built the first practical reflecting telescope.",
+    "url": "https://en.wikipedia.org/wiki/Telescope"
+   },
+   {
+    "claim": "The idea that the objective, or light-gathering element, could be a mirror instead of a lens was investigated; the reflecting telescope uses mirrors to collect and focus light.",
+    "url": "https://en.wikipedia.org/wiki/Telescope"
+   },
+   {
+    "claim": "Modern telescopes continue to use mirrors, which have no chromatic aberration.",
+    "url": "https://en.wikipedia.org/wiki/Chromatic_aberration"
+   },
+   {
+    "claim": "Reflecting telescopes were hampered by the use of fast tarnishing speculum metal mirrors, a problem alleviated by the introduction of silver coated glass mirrors in 1857.",
+    "url": "https://en.wikipedia.org/wiki/Telescope"
+   },
+   {
+    "claim": "The maximum physical size limit for refracting telescopes is about 1 meter, dictating that the vast majority of large optical research telescopes built since the turn of the 20th century have been reflectors.",
+    "url": "https://en.wikipedia.org/wiki/Telescope"
+   }
+  ]
+ },
+ "film": {
+  "era": "1660s",
+  "cast": {
+   "newton": "a 25 year old English scholar, slim, a pale narrow face with a pointed chin and grey-blue eyes, long straight light brown hair falling past his shoulders, clean shaven, wearing a plain black wool coat with a wide white linen falling collar, 1660s",
+   "lipperhey": "a 38 year old Dutch spectacle maker, stocky, a broad ruddy face, a short ginger beard and moustache, cropped ginger hair under a black flat cap, wearing a brown leather apron over a mustard ochre doublet with a small white ruff, early 1600s",
+   "galileo": "a 45 year old Italian scholar, sturdy, a broad tanned face, a thick reddish-brown full beard, receding brown hair, wearing a long black scholar's gown over a dark red doublet, early 1600s",
+   "astronomer": "a 60 year old Dutch astronomer, thin and stooped, a long lined face, a white pointed goatee and white curled moustache, long white hair under a wide-brimmed black felt hat, wearing a dark plum cloak, 1660s",
+   "maker": "a 35 year old English telescope maker, tall and heavy, a round olive face with bushy black eyebrows, a white powdered wig tied back, wearing a sky blue waistcoat with brass buttons over a white shirt with rolled sleeves, 1700s",
+   "girl": "a 9 year old girl, small, a round freckled face with a gap-toothed grin, two thick black braids, wearing a bright orange striped jumper, today"
+  },
+  "key_words": [
+   "newton#1",
+   "mirror#1",
+   "lipperhey#1",
+   "galileo#1",
+   "flaw#1",
+   "fringes#1",
+   "rainbow#1",
+   "reflecting#1",
+   "tarnished#1",
+   "silver#1"
+  ],
+  "music": "curious",
+  "shots": [
+   {
+    "name": "hook",
+    "at": 0,
+    "who": "newton",
+    "prompt": "medium shot, a man raising a short wooden telescope tube to the candle and peering into its open end, a round shiny mirror glinting inside, he is {newton}, 1660s study, warm candlelight",
+    "check": "Is a man holding a short telescope tube?",
+    "clip": true,
+    "motion": "he tilts the tube toward the candle and peers in, slow camera push in"
+   },
+   {
+    "name": "mirror",
+    "at": "mirror#1",
+    "prompt": "close-up of a round polished curved metal mirror gleaming at the bottom of a short wooden tube, dark study, warm candlelight",
+    "check": "Is there a round shiny mirror?",
+    "clip": true,
+    "motion": "candlelight flickers across the mirror surface, slow camera push in"
+   },
+   {
+    "name": "lens",
+    "at": "lens#1",
+    "prompt": "close-up, a hand setting a round glass lens down on a dark oak table beside a wooden tube, 1660s study, candlelight",
+    "check": "Is there a round glass lens?",
+    "clip": true,
+    "motion": "the hand lets go of the lens and pulls away, slow camera pull back"
+   },
+   {
+    "name": "oldscope",
+    "at": "first#1",
+    "prompt": "close-up of an early telescope of brown leather and brass resting in an open wooden case, soft grey window light, early 1600s",
+    "check": "Is there an old telescope in a wooden case?",
+    "move": "push",
+    "xfade": true
+   },
+   {
+    "name": "dutch",
+    "at": "invented#1",
+    "prompt": "wide shot of a Dutch canal town with brick gabled houses and a windmill along the water, early 1600s, soft grey morning light",
+    "check": "Is there a canal town with a windmill?",
+    "move": "right"
+   },
+   {
+    "name": "polish",
+    "at": "used#1",
+    "prompt": "close-up, two hands rubbing a small round glass lens with a linen cloth at a wooden bench, early 1600s workshop, window light",
+    "check": "Are hands rubbing a glass lens?",
+    "clip": true,
+    "motion": "the hands rub the lens in small circles, slow camera push in"
+   },
+   {
+    "name": "lipperhey",
+    "at": "1608#1",
+    "who": "lipperhey",
+    "prompt": "medium shot, a spectacle maker grinding a small glass lens on a spinning stone wheel, he is {lipperhey}, cluttered early 1600s Dutch workshop, window light",
+    "check": "Is a man grinding a lens on a wheel?",
+    "clip": true,
+    "motion": "he presses the lens to the turning wheel, slow camera push in"
+   },
+   {
+    "name": "patent",
+    "at": "submitted#1",
+    "prompt": "close-up, a hand sliding a rolled parchment tied with a red ribbon across a dark wooden table, early 1600s government hall, window light",
+    "check": "Is a hand sliding a rolled parchment?",
+    "clip": true,
+    "motion": "the hand pushes the parchment forward, slow camera push in"
+   },
+   {
+    "name": "galileo",
+    "at": "1609#1",
+    "who": "galileo",
+    "prompt": "medium shot, a bearded scholar raising a long thin telescope to his eye on a stone balcony, he is {galileo}, early 1600s Italian rooftops at dusk",
+    "check": "Is a man holding a telescope to his eye?",
+    "clip": true,
+    "motion": "he steadies the telescope at his eye, slow camera pull back"
+   },
+   {
+    "name": "squint",
+    "at": "but#1",
+    "who": "astronomer",
+    "prompt": "medium shot, an old astronomer frowning as he squints into a long telescope at night, he is {astronomer}, rooftop terrace, cold moonlight",
+    "check": "Is an old man squinting into a telescope?",
+    "clip": true,
+    "motion": "he frowns and rubs one eye, slow camera push in",
+    "xfade": true
+   },
+   {
+    "name": "flaw",
+    "at": "flaw#1",
+    "prompt": "extreme close-up of a round glass lens held up against a dark night sky, a thin rainbow-coloured glow around its rim",
+    "check": "Is there a round glass lens?",
+    "move": "push",
+    "hit": "flaw#1"
+   },
+   {
+    "name": "split",
+    "at": "cannot#1",
+    "prompt": "close-up of a beam of candlelight passing through a round glass lens and spreading into red and blue streaks on a dark plaster wall",
+    "check": "Are there red and blue streaks of light?",
+    "move": "push"
+   },
+   {
+    "name": "twist",
+    "at": "same#1",
+    "who": "astronomer",
+    "prompt": "close-up, an old astronomer twisting a long telescope tube back and forth in frustration, he is {astronomer}, rooftop terrace at night, cold moonlight",
+    "check": "Is an old man twisting a telescope tube?",
+    "clip": true,
+    "motion": "he twists the tube a little and frowns, slow camera push in"
+   },
+   {
+    "name": "moon",
+    "at": "images#1",
+    "prompt": "extreme close-up of a bright white moon with a blurry purple and green fringe along its edge against a black sky",
+    "check": "Is there a moon with a colored fringe?",
+    "clip": true,
+    "motion": "the coloured fringe shimmers softly, slow camera pull back"
+   },
+   {
+    "name": "rub",
+    "at": "where#2",
+    "who": "astronomer",
+    "prompt": "close-up, an old astronomer lowering his telescope and rubbing his tired eyes, he is {astronomer}, dark rooftop terrace, cold moonlight",
+    "check": "Is an old man rubbing his eyes?",
+    "clip": true,
+    "motion": "he rubs his eyes slowly, slow camera push in"
+   },
+   {
+    "name": "crowd",
+    "at": "earliest#1",
+    "prompt": "wide shot, three astronomers in cloaks hauling on a rope to raise a long thin tube up a tall wooden mast, 1660s field, dusk light",
+    "check": "Are men hauling on a rope?",
+    "clip": true,
+    "motion": "they pull the rope hand over hand, slow camera pan up"
+   },
+   {
+    "name": "focal",
+    "at": "reduced#1",
+    "prompt": "close-up, a hand slowly lifting a glass lens away from a sheet of paper on a table, a bright dot of light sharpening, 1660s, sunbeam",
+    "check": "Is a hand holding a glass lens over paper?",
+    "clip": true,
+    "motion": "the hand lifts the lens a little higher, slow camera push in"
+   },
+   {
+    "name": "dot",
+    "at": "focal#1",
+    "prompt": "extreme close-up of a tiny bright dot of focused sunlight burning on a sheet of cream paper, dark wooden table",
+    "check": "Is there a bright dot of light on paper?",
+    "move": "push"
+   },
+   {
+    "name": "eyepiece",
+    "at": "that#1",
+    "who": "astronomer",
+    "prompt": "low angle, an old astronomer stooping to peer into an eyepiece at the end of a long cord stretched into the dark, he is {astronomer}, 1660s field at night",
+    "check": "Is an old man peering into an eyepiece?",
+    "clip": true,
+    "motion": "he leans closer and squints, slow camera push in"
+   },
+   {
+    "name": "aerial",
+    "at": "extremely#1",
+    "prompt": "wide shot of an extremely long thin telescope tube hanging high from a tall wooden mast in a grassy field, starry night, 1660s",
+    "check": "Is there a long tube hanging from a mast?",
+    "move": "up"
+   },
+   {
+    "name": "prism",
+    "at": "newton#2",
+    "who": "newton",
+    "prompt": "medium shot, a young man holding a glass prism up into a narrow beam of sunlight in a dark room, he is {newton}, 1660s study, shuttered window",
+    "check": "Is a man holding up a glass prism?",
+    "clip": true,
+    "motion": "he turns the prism slowly in the beam, slow camera push in",
+    "xfade": true
+   },
+   {
+    "name": "beam",
+    "at": "white#1",
+    "prompt": "close-up of a narrow beam of white sunlight shining through a small round hole in a dark wooden window shutter",
+    "check": "Is there a beam of sunlight through a hole?",
+    "move": "push"
+   },
+   {
+    "name": "band",
+    "at": "spectrum#1",
+    "prompt": "close-up of a band of rainbow colours spread across a whitewashed wall in a dark room, a hand moving through the colours, 1660s",
+    "check": "Is there a band of rainbow colours on a wall?",
+    "clip": true,
+    "motion": "the hand passes slowly through the colours, slow camera pan right"
+   },
+   {
+    "name": "bend",
+    "at": "uneven#1",
+    "who": "newton",
+    "prompt": "close-up, a young man tilting a round glass lens in a beam of light, red and blue edges glowing on his fingers, he is {newton}, dark 1660s study",
+    "check": "Is a man tilting a glass lens?",
+    "clip": true,
+    "motion": "he tilts the lens slowly, the colours shift, slow camera push in"
+   },
+   {
+    "name": "flame",
+    "at": "caused#1",
+    "prompt": "extreme close-up of a candle flame seen through a thick glass lens, a blurry red and blue fringe around the flame, dark room",
+    "check": "Is there a candle flame seen through a lens?",
+    "move": "pull"
+   },
+   {
+    "name": "girl",
+    "at": "you#1",
+    "who": "girl",
+    "prompt": "close-up, a girl setting a glass of water on a sunny kitchen windowsill, she is {girl}, bright morning sunlight",
+    "check": "Is a girl setting down a glass of water?",
+    "clip": true,
+    "motion": "she sets the glass down and smiles, slow camera push in",
+    "xfade": true
+   },
+   {
+    "name": "water",
+    "at": "sunlight#1",
+    "prompt": "close-up of bright sunlight shining through a clear glass of water on a white windowsill, sparkling light",
+    "check": "Is there a glass of water in sunlight?",
+    "clip": true,
+    "motion": "the water ripples and sparkles gently, slow camera push in"
+   },
+   {
+    "name": "rainbow",
+    "at": "rainbow#1",
+    "prompt": "close-up, a small rainbow spreading across a wooden kitchen table, a child's fingertip touching the colours, morning sunlight",
+    "check": "Is there a rainbow on a table?",
+    "clip": true,
+    "motion": "the fingertip slides through the rainbow, slow camera pull back"
+   },
+   {
+    "name": "build",
+    "at": "1668#1",
+    "who": "newton",
+    "prompt": "medium shot, a young man polishing a small round metal mirror with a cloth at a cluttered workbench, he is {newton}, 1660s workshop, warm candlelight",
+    "check": "Is a man polishing a round metal mirror?",
+    "clip": true,
+    "motion": "he rubs the mirror in slow circles, slow camera push in",
+    "xfade": true
+   },
+   {
+    "name": "reflector",
+    "at": "practical#1",
+    "prompt": "close-up of a small stubby telescope with a wooden tube on a round wooden ball stand on a table, warm candlelight, 1660s",
+    "check": "Is there a small stubby telescope?",
+    "move": "push",
+    "hit": "practical#1"
+   },
+   {
+    "name": "side",
+    "at": "instead#1",
+    "who": "newton",
+    "prompt": "close-up, a young man pressing one eye to a small eyepiece on the side of a short telescope tube, he is {newton}, open window at night, moonlight",
+    "check": "Is a man looking into a small telescope?",
+    "clip": true,
+    "motion": "he narrows his eye and holds still, slow camera push in"
+   },
+   {
+    "name": "moonbeam",
+    "at": "collected#1",
+    "prompt": "close-up of moonlight pouring into the open end of a short wooden telescope tube on a windowsill, night",
+    "check": "Is there a short telescope on a windowsill?",
+    "move": "down"
+   },
+   {
+    "name": "sharp",
+    "at": "mirrors#1",
+    "prompt": "extreme close-up of a crisp sharp white moon with clean edges against a black sky, starlight",
+    "check": "Is there a sharp white moon?",
+    "move": "pull"
+   },
+   {
+    "name": "dull",
+    "at": "but#2",
+    "who": "maker",
+    "prompt": "medium shot, a heavy man frowning at a round metal mirror gone dull and dark in his hands, he is {maker}, 1700s workshop, grey window light",
+    "check": "Is a man frowning at a round mirror?",
+    "clip": true,
+    "motion": "he turns the dull mirror over and sighs, slow camera push in",
+    "xfade": true
+   },
+   {
+    "name": "tarnish",
+    "at": "mirrors#2",
+    "prompt": "close-up of a round metal mirror covered in dark brown tarnish stains, lying on a workbench, grey light",
+    "check": "Is there a stained round metal mirror?",
+    "move": "push",
+    "hit": "tarnished#1"
+   },
+   {
+    "name": "silver",
+    "at": "This#1",
+    "prompt": "medium shot, a craftsman lifting a gleaming silver-coated round glass mirror out of a shallow tray, 1850s workshop, warm gaslight",
+    "check": "Is a man lifting a shiny round mirror?",
+    "clip": true,
+    "motion": "he lifts the mirror and it catches the light, slow camera push in"
+   },
+   {
+    "name": "pour",
+    "at": "coated#1",
+    "prompt": "close-up, a hand pouring shiny silver liquid onto a round glass disc on a workbench, 1850s workshop, warm gaslight",
+    "check": "Is a hand pouring silver liquid onto glass?",
+    "clip": true,
+    "motion": "the silver liquid spreads across the glass, slow camera push in"
+   },
+   {
+    "name": "biglens",
+    "at": "lens#4",
+    "prompt": "medium shot, a man in a work apron spreading his arms beside a huge round glass lens standing upright on a wooden frame, 1890s workshop, daylight",
+    "check": "Is a man beside a huge round glass lens?",
+    "clip": true,
+    "motion": "he spreads his arms wide beside the lens, slow camera pull back"
+   },
+   {
+    "name": "refractor",
+    "at": "about#1",
+    "prompt": "low angle wide shot of a giant long telescope tube aimed out of an open wooden dome at the night sky, starlight",
+    "check": "Is there a giant long telescope tube?",
+    "move": "up"
+   },
+   {
+    "name": "domes",
+    "at": "vast#1",
+    "prompt": "wide shot of white observatory domes on a dark mountain ridge under a sky full of stars",
+    "check": "Are there observatory domes on a mountain?",
+    "move": "pull"
+   },
+   {
+    "name": "bigmirror",
+    "at": "reflectors#2",
+    "prompt": "close-up of a huge round silver telescope mirror gleaming in a dark dome, reflecting stars",
+    "check": "Is there a huge round silver mirror?",
+    "move": "pull"
+   }
+  ]
+ }
+}
