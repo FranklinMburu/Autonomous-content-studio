@@ -1,0 +1,528 @@
+{
+ "script": {
+  "title": "Why Wells Chose Laughing Gas",
+  "beats": [
+   {
+    "feel": "curiosity",
+    "lines": [
+     "Horace Wells pressed a bag of laughing gas to a patient's mouth."
+    ]
+   },
+   {
+    "feel": "wonder",
+    "lines": [
+     "A young Humphry Davy had studied this gas in Bristol.",
+     "In 1800, Davy noted that it could relieve pain.",
+     "He said it might help in surgery.",
+     "Davy coined its name, laughing gas."
+    ]
+   },
+   {
+    "feel": "amusement",
+    "lines": [
+     "Meanwhile, the British upper class held laughing gas parties.",
+     "Guests got the giggles and burst out laughing.",
+     "Doctors waited another 44 years to try it."
+    ]
+   },
+   {
+    "feel": "hope",
+    "lines": [
+     "On 11 December 1844, dentist Horace Wells used it for a tooth extraction.",
+     "Gardner Colton and John Riggs helped him.",
+     "The pulled tooth caused no pain."
+    ]
+   },
+   {
+    "feel": "pride",
+    "lines": [
+     "In the next weeks, Wells treated 12 to 15 patients in Hartford, Connecticut.",
+     "By his own record, he only failed in two cases."
+    ]
+   },
+   {
+    "feel": "recognition",
+    "lines": [
+     "You see, it's like laughing so hard you forget you stubbed your toe."
+    ]
+   },
+   {
+    "feel": "dread",
+    "lines": [
+     "In January 1845, Wells showed his method to doctors in Boston.",
+     "It was partly unsuccessful.",
+     "His colleagues were left doubtful about its safety.",
+     "Other dentists did not adopt it."
+    ]
+   },
+   {
+    "feel": "surprise",
+    "lines": [
+     "The method only came into general use in 1863.",
+     "That year, his old helper Gardner Colton used it in his clinics.",
+     "Over the next three years, Colton and his associates gave it to more than 25,000 patients.",
+     "Today, dentists still use it to calm anxious patients."
+    ]
+   }
+  ],
+  "key_words": [
+   "laughing gas",
+   "Humphry Davy",
+   "pain",
+   "surgery",
+   "parties",
+   "giggles",
+   "44",
+   "1844",
+   "Horace Wells",
+   "12 to 15",
+   "toe",
+   "Boston",
+   "doubtful",
+   "1863",
+   "25,000",
+   "anxious"
+  ],
+  "claims": [
+   {
+    "claim": "In the early days, nitrous oxide was given through simple inhalers consisting of a breathing bag made of rubber cloth.",
+    "url": "https://en.wikipedia.org/wiki/Nitrous_oxide"
+   },
+   {
+    "claim": "A young Humphry Davy examined nitrous oxide at the Pneumatic Institution in Hotwells (Bristol).",
+    "url": "https://en.wikipedia.org/wiki/Nitrous_oxide"
+   },
+   {
+    "claim": "In Researches, Chemical and Philosophical (1800), Davy notes the analgesic effect of nitrous oxide and its potential to be used for surgical operations.",
+    "url": "https://en.wikipedia.org/wiki/Nitrous_oxide"
+   },
+   {
+    "claim": "Davy coined the name laughing gas for nitrous oxide.",
+    "url": "https://en.wikipedia.org/wiki/Nitrous_oxide"
+   },
+   {
+    "claim": "Laughing gas parties for the British upper class began in 1799; some people get the giggles and erupt in laughter.",
+    "url": "https://en.wikipedia.org/wiki/Nitrous_oxide"
+   },
+   {
+    "claim": "Another 44 years elapsed before doctors attempted to use it for anaesthesia.",
+    "url": "https://en.wikipedia.org/wiki/Nitrous_oxide"
+   },
+   {
+    "claim": "Dentist Horace Wells, with assistance by Gardner Quincy Colton and John Mankey Riggs, demonstrated insensitivity to pain from a dental extraction on 11 December 1844.",
+    "url": "https://en.wikipedia.org/wiki/Nitrous_oxide"
+   },
+   {
+    "claim": "In the following weeks, Wells treated the first 12 to 15 patients with nitrous oxide in Hartford, Connecticut, and, according to his own record, only failed in two cases.",
+    "url": "https://en.wikipedia.org/wiki/Nitrous_oxide"
+   },
+   {
+    "claim": "Wells, in January 1845 at his first public demonstration in Boston, had been partly unsuccessful, leaving his colleagues doubtful regarding its efficacy and safety.",
+    "url": "https://en.wikipedia.org/wiki/Nitrous_oxide"
+   },
+   {
+    "claim": "Wells travelled to Boston to demonstrate nitrous oxide to physicians and dentists; the demonstration probably occurred around the end of January 1845.",
+    "url": "https://doi.org/10.1097/aln.0b013e3182a771ea"
+   },
+   {
+    "claim": "The method was not immediately adopted by other dentists.",
+    "url": "https://en.wikipedia.org/wiki/Nitrous_oxide"
+   },
+   {
+    "claim": "The method did not come into general use until 1863, when Gardner Quincy Colton started to use it in all his Colton Dental Association clinics.",
+    "url": "https://en.wikipedia.org/wiki/Nitrous_oxide"
+   },
+   {
+    "claim": "Over the following three years, Colton and his associates administered nitrous oxide to more than 25,000 patients.",
+    "url": "https://en.wikipedia.org/wiki/Nitrous_oxide"
+   },
+   {
+    "claim": "Today, nitrous oxide is used in dentistry as an anxiolytic.",
+    "url": "https://en.wikipedia.org/wiki/Nitrous_oxide"
+   }
+  ]
+ },
+ "film": {
+  "era": "1840s",
+  "cast": {
+   "wells": "a 29 year old American dentist, slim and boyish, a smooth pale oval face with soft grey eyes, light brown wavy hair parted on the side and curling over the ears, clean shaven, wearing a sky blue tailcoat over a white waistcoat with a high white collar and a black silk stock, 1840s",
+   "davy": "a 21 year old English chemist, small and slight, a boyish pink face with bright brown eyes, tousled curly chestnut hair, clean shaven, wearing a bottle green coat over a buff waistcoat and a loose white neckcloth, 1800",
+   "patient": "a 40 year old American farmer, heavy set, a broad sunburnt face with a bushy black beard, wild black hair, wearing a red checked flannel shirt with brown braces, 1840s",
+   "colton": "a 45 year old American lecturer, tall and lanky, a long narrow face with a hooked nose, slicked jet black hair, a thin black goatee, wearing a deep purple frock coat over a yellow silk waistcoat, 1860s",
+   "guest": "a 35 year old English gentleman, plump, a round rosy face with a double chin, a white powdered wig tied back with a black ribbon, wearing a pale pink silk coat with gold embroidery, 1799",
+   "doctor": "a 60 year old Boston surgeon, tall and gaunt, a hollow-cheeked stern face, white hair brushed back, long white side whiskers, wearing a black frock coat with a black cravat, 1840s"
+  },
+  "music": "curious",
+  "key_words": [
+   "laughing#1",
+   "pain#1",
+   "surgery#1",
+   "parties#1",
+   "giggles#1",
+   "44#1",
+   "1844#1",
+   "wells#2",
+   "12#1",
+   "toe#1",
+   "boston#1",
+   "doubtful#1",
+   "1863#1",
+   "25,000#1",
+   "anxious#1"
+  ],
+  "shots": [
+   {
+    "name": "hook",
+    "at": 0,
+    "prompt": "close-up, a young dentist in a sky blue tailcoat pressing the wooden mouthpiece of a brown rubber bag to a bearded man's lips, 1840s dental room, warm window light",
+    "check": "Is a man holding a rubber bag to someone's mouth?",
+    "clip": true,
+    "motion": "he presses the mouthpiece gently to the lips, slow camera push in"
+   },
+   {
+    "name": "bag",
+    "at": "laughing#1",
+    "prompt": "extreme close-up of a brown rubber cloth breathing bag swelling with gas, a wooden mouthpiece at its end, 1840s dental room, warm light",
+    "check": "Is there a brown rubber bag?",
+    "move": "push"
+   },
+   {
+    "name": "breathe",
+    "at": "patient's#1",
+    "prompt": "close-up, a bearded man breathing in deeply through a wooden mouthpiece, eyes closing, he is {patient}, 1840s dental chair, warm window light",
+    "check": "Is a bearded man breathing through a mouthpiece?",
+    "who": "patient",
+    "clip": true,
+    "motion": "his chest rises and his eyes close, slow camera push in"
+   },
+   {
+    "name": "davy",
+    "at": "humphry#1",
+    "prompt": "medium shot, a young chemist leaning over a bubbling glass flask in a cellar laboratory full of pipes and jars, he is {davy}, 1800, orange furnace glow",
+    "check": "Is a young man leaning over a bubbling flask?",
+    "who": "davy",
+    "clip": true,
+    "motion": "he leans closer to the bubbling flask, slow camera push in",
+    "xfade": true
+   },
+   {
+    "name": "bristol",
+    "at": "bristol#1",
+    "prompt": "wide shot of pale stone Georgian houses stepping up a green hill above a river gorge, Bristol, 1800, misty morning light",
+    "check": "Are there stone houses on a hill?",
+    "move": "right"
+   },
+   {
+    "name": "quill",
+    "at": "1800#1",
+    "prompt": "close-up, a young man writing fast with a quill in a thick notebook by candlelight, he is {davy}, 1800 study, warm candle light",
+    "check": "Is a man writing with a quill?",
+    "who": "davy",
+    "clip": true,
+    "motion": "his quill scratches across the page, slow camera push in"
+   },
+   {
+    "name": "inhale",
+    "at": "relieve#1",
+    "prompt": "close-up, a young man breathing from a green silk bag with a mouthpiece and smiling dreamily, he is {davy}, 1800 cellar laboratory, warm glow",
+    "check": "Is a man breathing from a silk bag?",
+    "who": "davy",
+    "clip": true,
+    "motion": "he breathes in and smiles slowly, slow camera push in"
+   },
+   {
+    "name": "knives",
+    "at": "help#1",
+    "prompt": "close-up of old steel surgical knives and a bone saw laid out on a worn wooden table, 1800, cold candle light",
+    "check": "Are there surgical knives on a table?",
+    "move": "left"
+   },
+   {
+    "name": "laugh",
+    "at": "coined#1",
+    "prompt": "medium close-up, a young man laughing with his head thrown back while holding a green silk gas bag, he is {davy}, 1800 cellar laboratory, warm glow",
+    "check": "Is a young man laughing?",
+    "who": "davy",
+    "clip": true,
+    "motion": "he throws his head back laughing, slow camera push in",
+    "hit": "laughing#2"
+   },
+   {
+    "name": "lady",
+    "at": "british#1",
+    "prompt": "close-up, an elegant lady in a pale blue silk gown breathing from a silk bag mouthpiece and smiling, 1799 drawing room, golden candle light",
+    "check": "Is a woman breathing from a silk bag?",
+    "clip": true,
+    "motion": "she breathes in and smiles, slow camera push in"
+   },
+   {
+    "name": "giggle",
+    "at": "guests#1",
+    "prompt": "close-up, a plump gentleman in a powdered wig giggling with a silk bag mouthpiece at his lips, he is {guest}, 1799 drawing room, golden candle light",
+    "check": "Is a man in a wig giggling?",
+    "who": "guest",
+    "clip": true,
+    "motion": "he giggles and his shoulders shake, slow camera push in"
+   },
+   {
+    "name": "ladies",
+    "at": "burst#1",
+    "prompt": "medium shot, two young ladies in pale silk gowns bursting into laughter and clutching each other, 1799 drawing room, golden candle light",
+    "check": "Are two women laughing?",
+    "clip": true,
+    "motion": "they laugh and lean on each other, slow camera push in"
+   },
+   {
+    "name": "dust",
+    "at": "waited#1",
+    "prompt": "close-up of an old green silk gas bag lying forgotten under thick dust on a cellar shelf, cobwebs, dim grey light",
+    "check": "Is there a dusty silk bag on a shelf?",
+    "move": "push"
+   },
+   {
+    "name": "snow",
+    "at": "on#1",
+    "prompt": "wide shot of a snowy New England town street with white wooden houses and a church steeple, 1844, winter dusk",
+    "check": "Is there a snowy street with wooden houses?",
+    "move": "right",
+    "xfade": true
+   },
+   {
+    "name": "dentist",
+    "at": "dentist#1",
+    "prompt": "medium shot, a young dentist holding up a full brown rubber gas bag and smiling, he is {wells}, 1840s Hartford dental room, warm window light",
+    "check": "Is a man holding up a rubber bag?",
+    "who": "wells",
+    "clip": true,
+    "motion": "he lifts the bag and smiles, slow camera push in"
+   },
+   {
+    "name": "forceps",
+    "at": "tooth#1",
+    "prompt": "close-up, a hand lifting steel dental forceps from a wooden tray beside a dental chair, 1840s, warm window light",
+    "check": "Is a hand lifting steel forceps?",
+    "clip": true,
+    "motion": "the hand lifts the forceps, slow camera push in"
+   },
+   {
+    "name": "colton",
+    "at": "gardner#1",
+    "prompt": "medium shot, a tall lanky man in a deep purple frock coat squeezing a rubber gas bag, he is {colton}, 1840s dental room, warm light",
+    "check": "Is a tall man squeezing a rubber bag?",
+    "who": "colton",
+    "clip": true,
+    "motion": "he squeezes the bag gently, slow camera push in"
+   },
+   {
+    "name": "riggs",
+    "at": "riggs#1",
+    "prompt": "medium shot, a stout bald dentist in a brown coat rolling up his sleeves beside a dental chair, 1840s dental room, warm window light",
+    "check": "Is a bald man rolling up his sleeves?",
+    "clip": true,
+    "motion": "he rolls up one sleeve, slow camera push in"
+   },
+   {
+    "name": "tooth",
+    "at": "pulled#1",
+    "prompt": "extreme close-up of steel dental forceps holding up a pulled tooth, warm window light",
+    "check": "Are forceps holding a tooth?",
+    "hit": "tooth#2",
+    "clip": true,
+    "motion": "the forceps lift the tooth slowly, slow camera push in"
+   },
+   {
+    "name": "nopain",
+    "at": "no#1",
+    "prompt": "close-up, a young man in a dental chair opening his eyes and smiling in surprise, he is {wells}, 1840s dental room, warm light",
+    "check": "Is a man in a chair smiling?",
+    "who": "wells",
+    "clip": true,
+    "motion": "he opens his eyes and smiles, slow camera push in"
+   },
+   {
+    "name": "waiting",
+    "at": "in#4",
+    "prompt": "wide shot, a row of men and women in 1840s coats waiting on wooden chairs in a small dental office, warm window light",
+    "check": "Are people waiting on chairs?",
+    "move": "right"
+   },
+   {
+    "name": "treat",
+    "at": "treated#1",
+    "prompt": "close-up, a dentist holding a rubber bag mouthpiece to a seated woman's lips, 1840s dental chair, warm window light",
+    "check": "Is a woman breathing from a mouthpiece?",
+    "clip": true,
+    "motion": "she breathes in slowly, slow camera push in"
+   },
+   {
+    "name": "hartford",
+    "at": "hartford#1",
+    "prompt": "wide shot of a snowy 1840s Hartford street with brick shops and a white church steeple, horse sleighs, winter morning",
+    "check": "Is there a snowy street with a steeple?",
+    "move": "up"
+   },
+   {
+    "name": "ledger",
+    "at": "record#1",
+    "prompt": "close-up, a dentist writing with a quill in a brown leather ledger at a desk, he is {wells}, 1840s office, lamp light",
+    "check": "Is a man writing in a ledger?",
+    "who": "wells",
+    "clip": true,
+    "motion": "his quill moves across the page, slow camera push in"
+   },
+   {
+    "name": "wince",
+    "at": "two#1",
+    "prompt": "close-up, a bearded man wincing in a dental chair and gripping the armrests, he is {patient}, 1840s dental room, warm light",
+    "check": "Is a man wincing in a chair?",
+    "who": "patient",
+    "clip": true,
+    "motion": "he winces and squeezes the armrests, slow camera push in"
+   },
+   {
+    "name": "giggle2",
+    "at": "you#1",
+    "prompt": "close-up, a girl doubled over laughing at a wooden kitchen table, 1840s farmhouse kitchen, bright morning light",
+    "check": "Is a girl laughing?",
+    "clip": true,
+    "motion": "she laughs and shakes, slow camera push in",
+    "xfade": true
+   },
+   {
+    "name": "tears",
+    "at": "you#2",
+    "prompt": "close-up, a boy laughing so hard that tears run down his cheeks, 1840s farmhouse kitchen, morning light",
+    "check": "Is a boy laughing with tears?",
+    "clip": true,
+    "motion": "he laughs and wipes a tear, slow camera push in"
+   },
+   {
+    "name": "toe",
+    "at": "stubbed#1",
+    "prompt": "close-up of a bare foot bumping its toes against a wooden table leg, wooden farmhouse floor, morning light",
+    "check": "Is a bare foot against a table leg?",
+    "move": "push"
+   },
+   {
+    "name": "hall",
+    "at": "in#7",
+    "prompt": "wide shot of a crowded public hall with wooden benches, tall windows and men in dark coats, Boston, 1845, winter light",
+    "check": "Is there a crowded hall?",
+    "move": "right",
+    "xfade": true
+   },
+   {
+    "name": "demo",
+    "at": "wells#4",
+    "prompt": "medium shot, a young dentist on a small wooden stage holding up a rubber gas bag to a crowd, he is {wells}, 1845 Boston hall, winter window light",
+    "check": "Is a man on a stage holding up a bag?",
+    "who": "wells",
+    "clip": true,
+    "motion": "he raises the bag toward the crowd, slow camera push in"
+   },
+   {
+    "name": "benches",
+    "at": "doctors#2",
+    "prompt": "medium shot, rows of doctors in black frock coats leaning forward on wooden benches to watch, 1845 Boston hall, grey winter light",
+    "check": "Are men in black coats sitting on benches?",
+    "clip": true,
+    "motion": "the doctors lean forward, slow camera push in"
+   },
+   {
+    "name": "cry",
+    "at": "partly#1",
+    "prompt": "close-up, a young man in a chair crying out with one hand clutching his jaw, 1845 Boston hall, winter light",
+    "check": "Is a man crying out holding his jaw?",
+    "clip": true,
+    "motion": "he cries out and clutches his jaw, slow camera push in",
+    "hit": "unsuccessful#1"
+   },
+   {
+    "name": "doubt",
+    "at": "colleagues#1",
+    "prompt": "medium shot, a gaunt old surgeon folding his arms and shaking his head, he is {doctor}, 1845 Boston hall, winter light",
+    "check": "Is an old man shaking his head?",
+    "who": "doctor",
+    "clip": true,
+    "motion": "he shakes his head slowly, slow camera push in"
+   },
+   {
+    "name": "shelfbag",
+    "at": "other#1",
+    "prompt": "medium shot, a dentist pushing a rubber gas bag into a wooden cupboard and shutting the door, 1840s dental office, dim light",
+    "check": "Is a man shutting a cupboard?",
+    "clip": true,
+    "motion": "he shuts the cupboard door, slow camera push in"
+   },
+   {
+    "name": "newyork",
+    "at": "method#2",
+    "prompt": "wide shot of a busy New York street with horse carriages and tall brick buildings, 1860s, bright afternoon light",
+    "check": "Is there a busy street with carriages?",
+    "move": "left",
+    "xfade": true
+   },
+   {
+    "name": "newclinic",
+    "at": "1863#1",
+    "prompt": "wide shot of a bright new dental clinic room with tall windows and polished wooden chairs, 1860s New York, morning light",
+    "check": "Is there a bright room with wooden chairs?",
+    "move": "push"
+   },
+   {
+    "name": "colton2",
+    "at": "helper#1",
+    "prompt": "medium shot, a tall lanky man holding a rubber gas bag to a seated patient's lips, he is {colton}, 1860s dental clinic, bright window light",
+    "check": "Is a tall man holding a bag to a patient?",
+    "who": "colton",
+    "clip": true,
+    "motion": "he holds the mouthpiece steady, slow camera push in"
+   },
+   {
+    "name": "clinic",
+    "at": "clinics#1",
+    "prompt": "wide shot of a bright clinic room with a row of dental chairs and patients seated in each, 1860s, window light",
+    "check": "Is there a row of dental chairs?",
+    "move": "left"
+   },
+   {
+    "name": "queue",
+    "at": "three#1",
+    "prompt": "wide shot, a long line of men and women in 1860s coats waiting down a staircase to a clinic door, bright light",
+    "check": "Is there a long line of people?",
+    "move": "up"
+   },
+   {
+    "name": "associates",
+    "at": "associates#1",
+    "prompt": "medium shot, two dentists in dark coats holding rubber gas bags to two seated patients side by side, 1860s clinic, bright window light",
+    "check": "Are two dentists holding bags to patients?",
+    "clip": true,
+    "motion": "the patients breathe in slowly, slow camera push in"
+   },
+   {
+    "name": "crowd",
+    "at": "25,000#1",
+    "prompt": "high angle wide shot of a huge crowd of people in 1860s hats filling a city street, bright day",
+    "check": "Is there a huge crowd?",
+    "move": "pull",
+    "hit": "25,000#1"
+   },
+   {
+    "name": "today",
+    "at": "today#1",
+    "prompt": "close-up of a small brown rubber gas bag lying on a clean white tray beside a dental chair, soft light",
+    "check": "Is there a rubber bag on a tray?",
+    "move": "push"
+   },
+   {
+    "name": "calm",
+    "at": "calm#1",
+    "prompt": "close-up, a nervous woman's tight hands slowly relaxing on the armrest of a dental chair, soft light",
+    "check": "Are hands resting on an armrest?",
+    "clip": true,
+    "motion": "her fingers loosen and relax, slow camera push in"
+   }
+  ]
+ }
+}
