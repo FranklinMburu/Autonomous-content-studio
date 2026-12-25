@@ -106,7 +106,6 @@ PROBLEMS FOUND BY THE CHECKS
 - script: not supported by the sources, fix or remove: Scientists whispered that the experiment could silence the skeptics.
 - script: not supported by the sources, fix or remove: Ironically, the same dome now hosts a replica for tourists.
 - script: numbers not in the sources: ['sixteen']; remove them or use the sources' numbers
-- film.json is missing: write it
 
 DRAFT SCRIPT
 {"title": "Why Foucault Hung a Giant Pendulum", "beats": [{"feel": "curiosity", "lines": ["Léon Foucault hoisted a massive bob into the Pantheon’s dome.", "He wanted to prove a planet‑wide secret."]}, {"feel": "skepticism", "lines": ["Parisians laughed, calling the swinging weight a circus trick.", "They doubted a simple swing could move science.", "Scientists whispered that the experiment could silence the skeptics."]}, {"feel": "escalation", "lines": ["He fastened a 28‑kilogram brass‑coated lead sphere.", "The sphere hung from a 67‑metre wire beneath the dome.", "The bob swings, its plane staying fixed while the building turns.", "Each swing lasts about sixteen seconds, barely moving the air."]}, {"feel": "recognition", "lines": ["You see, it’s like watching a carousel from a parked car.", "The floor stays still, while the sky seems to spin."]}, {"feel": "awe", "lines": ["Earth rotates beneath the pendulum, so the swing appears to turn.", "At Paris’s 48° latitude the plane shifts about 11.3° each hour.", "The effect proves inertia: the swing keeps its direction in space."]}, {"feel": "surprise", "lines": ["The Church complained, and officials removed the pendulum that December.", "Ironically, the same dome now hosts a replica for tourists."]}]}
@@ -158,13 +157,13 @@ WORD LIST OF THE DRAFT NARRATION (start time, WORD#N)
 13.74s could#2
 13.92s silence#1
 14.35s the#4
-14.45s skeptics#1
+14.44s skeptics#1
 15.46s He#2
 15.59s fastened#1
 15.96s a#5
 16.04s 28‑kilogram#1
 16.91s brass‑coated#1
-17.76s lead#1
+17.77s lead#1
 18.04s sphere#1
 18.64s The#5
 18.79s sphere#2
@@ -197,27 +196,27 @@ WORD LIST OF THE DRAFT NARRATION (start time, WORD#N)
 28.12s moving#1
 28.42s the#9
 28.57s air#1
-29.30s You#1
-29.50s see#1
-29.90s it’s#1
+29.29s You#1
+29.49s see#1
+29.89s it’s#1
 30.02s like#1
 30.22s watching#1
 30.52s a#7
-30.60s carousel#1
+30.59s carousel#1
 31.12s from#2
-31.25s a#8
+31.24s a#8
 31.32s parked#1
-31.65s car#1
-32.24s The#10
+31.64s car#1
+32.23s The#10
 32.36s floor#1
 32.66s stays#1
 32.96s still#1
 33.46s while#2
 33.61s the#11
 33.71s sky#1
-34.04s seems#1
-34.29s to#2
-34.39s spin#1
+34.03s seems#1
+34.28s to#2
+34.38s spin#1
 35.22s Earth#1
 35.49s rotates#1
 36.02s beneath#2
@@ -229,51 +228,51 @@ WORD LIST OF THE DRAFT NARRATION (start time, WORD#N)
 37.77s appears#1
 38.12s to#3
 38.22s turn#1
-38.83s At#1
+38.82s At#1
 38.95s Paris’s#1
 39.52s 48°#1
-40.33s latitude#1
+40.32s latitude#1
 41.15s the#14
-41.25s plane#2
+41.24s plane#2
 41.62s shifts#1
 42.15s about#2
-42.83s 11.3°#1
-43.73s each#2
+42.82s 11.3°#1
+43.72s each#2
 43.95s hour#1
 44.48s The#15
 44.63s effect#1
-45.01s proves#1
+45.00s proves#1
 45.33s inertia:#1
-46.11s the#16
-46.26s swing#4
+46.10s the#16
+46.25s swing#4
 46.58s keeps#1
-46.81s its#2
+46.80s its#2
 46.93s direction#1
-47.36s in#1
+47.35s in#1
 47.48s space#1
 48.39s The#17
 48.49s Church#1
-48.87s complained#1
-49.77s and#1
-49.87s officials#1
-50.32s removed#1
+48.86s complained#1
+49.76s and#1
+49.86s officials#1
+50.31s removed#1
 50.74s the#18
 50.84s pendulum#2
-51.42s that#2
-51.57s December#1
-52.36s Ironically#1
-53.21s the#19
-53.36s same#1
-53.66s dome#3
-53.91s now#1
+51.41s that#2
+51.56s December#1
+52.35s Ironically#1
+53.20s the#19
+53.35s same#1
+53.65s dome#3
+53.90s now#1
 54.13s hosts#1
-54.41s a#9
+54.40s a#9
 54.48s replica#1
 54.93s for#1
 55.08s tourists#1
 
 DRAFT film.json
-(none yet)
+{"era": "1850s", "cast": {"foucault": "a 31 year old French physicist, tall and lean, a narrow pale face with sharp dark eyes and high cheekbones, short wavy dark brown hair, a small neat dark moustache, wearing a charcoal wool double-breasted frock coat over a cream waistcoat and a black silk necktie, 1850s", "skeptic": "a 54 year old French professor, stout build, a round ruddy face with small round spectacles, bald top with wispy grey hair at the sides, a thick white moustache, wearing a dark navy blue tailcoat over a gold-patterned waistcoat and stiff white collar, 1850s", "priest": "a 60 year old French Catholic bishop, tall and slender, a long deeply lined pale face with stern dark eyes, silver hair, wearing a black cassock with a magenta sash, a black capelet and a large gold pectoral cross, 1850s", "spectator": "a 28 year old French woman, elegant slender build, an oval fair face with rosy cheeks, dark brown hair gathered in a low braided chignon beneath a burgundy bonnet, wearing a rust-orange silk day dress with lace cuffs and a cream knitted shawl, 1850s"}, "music": "curious", "key_words": ["Foucault#1", "hoisted#1", "bob#1", "Pantheon’s#1", "dome#1", "prove#1", "secret#1", "laughed#1", "weight#1", "circus#1", "trick#1", "swing#1", "science#1", "whispered#1", "silence#1", "skeptics#1", "fastened#1", "sphere#1", "wire#1", "fixed#1", "building#1", "sixteen#1", "air#1", "carousel#1", "car#1", "floor#1", "sky#1", "spin#1", "rotates#1", "latitude#1", "hour#1", "inertia#1", "direction#1", "Church#1", "removed#1", "replica#1", "tourists#1"], "shots": [{"name": "hoist_bob", "at": 0, "who": "foucault", "clip": true, "prompt": "medium shot, a lean moustached physicist pulling hard on a thick rope to lift a heavy weight, he is {foucault}, grand stone hall, lantern light", "motion": "he pulls the thick rope downward with effort, slow camera push in", "check": "Is a man pulling a rope?"}, {"name": "pantheon_dome", "at": "Pantheon’s#1", "move": "up", "prompt": "low angle wide shot looking up into a massive classical stone dome, a heavy brass sphere suspended from a long thin cable, soft daylight", "check": "Is this looking up at a dome?"}, {"name": "spin_globe", "at": "planet‑wide#1", "who": "foucault", "clip": true, "prompt": "medium close-up, a thoughtful physicist spinning a large brass desktop globe with one hand, he is {foucault}, dim 1850s study, candle light", "motion": "he spins the desktop globe slowly, slow camera push in", "check": "Is a man spinning a globe?"}, {"name": "parisians", "at": "Parisians#1", "who": "spectator", "clip": true, "prompt": "medium shot, a woman in a rust-orange dress giggling behind a gloved hand on a sunny street, she is {spectator}, 1850s Paris stone buildings behind her", "motion": "she chuckles gently and raises her gloved hand, slow camera push in", "check": "Is a woman holding a hand to her face?"}, {"name": "circus_trick", "at": "circus#1", "clip": true, "prompt": "close-up of a heavy polished brass pendulum sphere swinging back and forth above fine sand on a stone floor, grand hall background, soft daylight", "motion": "the brass sphere swings smoothly across the frame, slow camera push in", "check": "Is a brass sphere swinging?"}, {"name": "doubted", "at": "doubted#1", "who": "skeptic", "clip": true, "prompt": "medium shot, a stout bald professor with folded arms shaking his head in disbelief, he is {skeptic}, standing in a grand hall with marble pillars, daylight", "motion": "he shakes his head disapprovingly and frowns, slow camera push in", "check": "Is a man shaking his head?"}, {"name": "scientists", "at": "Scientists#1", "clip": true, "prompt": "medium close-up, two 1850s male scholars in dark tailcoats leaning together and whispering in a dark wood library, dim oil lamp light", "motion": "they lean close and whisper to each other, lamp light flickers, slow camera push in", "xfade": true, "check": "Are two men leaning together?"}, {"name": "silence", "at": "skeptics#1", "who": "foucault", "clip": true, "prompt": "medium shot, a tall lean physicist standing calmly with hands behind his back looking upward, he is {foucault}, inside a vast stone dome, bright sunlight", "motion": "he looks up toward the high ceiling with a confident glance, slow camera push in", "hit": "skeptics#1", "check": "Is a man looking up?"}, {"name": "fasten_sphere", "at": "He#2", "who": "foucault", "clip": true, "prompt": "medium close-up, a man tightening an iron hook onto a heavy polished brass sphere on a wooden stand, he is {foucault}, stone floor of a grand building, soft morning light", "motion": "his hands twist the metal hook firmly, light glints on the brass, slow camera push in", "check": "Is a man attaching a hook to a metal sphere?"}, {"name": "sphere_close", "at": "sphere#1", "clip": true, "prompt": "close-up of a large polished brass sphere hanging suspended in mid-air, reflecting vaulted stone arches, warm interior light", "motion": "the sphere sways imperceptibly, reflection shifts slightly, slow camera push in", "check": "Is there a polished brass sphere?"}, {"name": "wire_dome", "at": "wire#1", "move": "up", "prompt": "low angle wide shot looking up at a thin wire hanging straight down from the apex of a massive stone cathedral dome, dusty sunbeams", "check": "Is this a view looking up at a high stone dome?"}, {"name": "bob_swinging", "at": "swings#1", "clip": true, "prompt": "medium shot, a shiny brass pendulum sphere swinging smoothly low over a circular sand border on a marble floor, grand stone pillars, soft light", "motion": "the brass sphere swings back and forth smoothly, slow camera push in", "check": "Is a metal sphere swinging over the floor?"}, {"name": "spectator_watching", "at": "turns#1", "who": "spectator", "clip": true, "prompt": "medium shot, an elegant woman in a burgundy bonnet looking down attentively with clasped hands, she is {spectator}, grand stone hall, warm indoor light", "motion": "she tilts her head slightly to watch the floor path, slow camera push in", "check": "Is a woman looking down?"}, {"name": "pointer_sand", "at": "sixteen#1", "clip": true, "prompt": "extreme close-up of a tiny metal tip beneath a brass sphere carving a thin groove into light brown sand, soft natural light", "motion": "the tip glides gently through the sand leaving a visible mark, slow camera push in", "check": "Is a metal tip tracing a line in sand?"}, {"name": "quiet_air", "at": "air#1", "move": "right", "prompt": "close-up of golden dust motes floating peacefully through a warm sunbeam inside a vast shadowy stone hall", "check": "Are there dust particles floating in a beam of light?"}, {"name": "carousel", "at": "You#1", "who": "spectator", "clip": true, "prompt": "medium shot, sitting inside a wooden carriage and looking through the window at a spinning wooden carousel, she is {spectator}, sunny afternoon light", "motion": "she turns her head slightly to watch the carousel, slow camera push in", "check": "Is a woman looking out a carriage window?"}, {"name": "floor", "at": "The#10", "move": "push", "prompt": "close-up of a sharp brass tip hovering motionless just above a polished grey stone floor strewn with a ring of white sand, indoor soft light", "check": "Is there a brass tip above a stone floor?"}, {"name": "sky", "at": "the#11", "clip": true, "prompt": "low angle wide shot looking up at white clouds moving across a deep blue sky framed by tall stone columns of a grand dome, daylight", "motion": "clouds drift slowly across the sky, slow camera tilt up", "check": "Is there a sky framed by stone columns?"}, {"name": "rotating_floor", "at": "Earth#1", "clip": true, "prompt": "high angle wide shot, a heavy brass pendulum sphere swinging steadily back and forth over a patterned marble floor, long shadow moving across stone, soft light from high windows", "motion": "the brass sphere swings back and forth, slow camera push in", "check": "Is a brass sphere swinging over a floor?"}, {"name": "knocking_peg", "at": "swing#3", "clip": true, "prompt": "close-up, the pointed bottom tip of a heavy brass pendulum sphere knocking down a small wooden peg standing in fine sand on a stone floor, indoor lighting", "motion": "the brass tip hits and tips over the wooden peg, slow camera push in", "check": "Is a brass tip touching a wooden peg?"}, {"name": "globe_latitude", "at": "Paris’s#1", "who": "foucault", "clip": true, "prompt": "medium shot, a man spinning a large desktop brass globe with his hand at a polished wooden desk, he is {foucault}, dusk window light", "motion": "he spins the globe gently and watches it, slow camera push in", "check": "Is a man touching a globe?"}, {"name": "shifting_plane", "at": "plane#2", "move": "right", "prompt": "close-up of a shallow ring of white sand on a stone floor with several small wooden pegs knocked down in a neat curved row, warm indoor light", "check": "Is there a ring of sand on a stone floor?"}, {"name": "watching_spectator", "at": "11.3°#1", "who": "spectator", "clip": true, "prompt": "medium shot, an elegant woman in a rust-orange dress leaning forward in amazement watching the floor, she is {spectator}, grand hall with stone columns behind her", "motion": "she leans forward and smiles subtly, slow camera push in", "check": "Is a woman leaning forward?"}, {"name": "proving_foucault", "at": "inertia:#1", "who": "foucault", "clip": true, "prompt": "medium shot, a tall lean physicist pointing down firmly at the floor while speaking, he is {foucault}, grand stone hall with tall arched windows, daytime light", "motion": "he points down firmly, slow camera push in", "check": "Is a man pointing down?"}, {"name": "swing_in_space", "at": "direction#1", "move": "push", "prompt": "low angle wide shot looking up at a heavy brass sphere swinging on a long thin wire hanging from a high vaulted stone ceiling, grand architecture, soft sunlight", "check": "Is a brass sphere hanging from a high ceiling?"}, {"name": "church_complaint", "at": "The#17", "who": "priest", "clip": true, "prompt": "medium shot, a stern bishop frowning and gesturing disapprovingly, he is {priest}, standing inside a grand stone hall with tall columns, dim window light", "motion": "he raises his hand disapprovingly and frowns, slow camera push in", "check": "Is a bishop frowning?"}, {"name": "removed", "at": "removed#1", "clip": true, "hit": "removed#1", "prompt": "medium shot, two workers in dark wool jackets carefully lowering a heavy brass sphere onto a wooden cradle, grand stone hall background", "motion": "they carefully lower the heavy brass sphere, slow camera push in", "check": "Are workers lowering a brass sphere?"}, {"name": "dome_view", "at": "Ironically#1", "xfade": true, "move": "up", "prompt": "low angle wide shot looking up at the majestic coffered ceiling of a grand stone dome, soft daylight streaming through high windows", "check": "Is this looking up at a dome ceiling?"}, {"name": "tourists", "at": "replica#1", "who": "spectator", "clip": true, "prompt": "medium shot, an elegant woman and other visitors standing around a circular floor marker watching a brass pendulum swing, she is {spectator}, grand sunny hall", "motion": "she watches in awe as the pendulum swings past, slow camera push in", "check": "Are people watching a brass pendulum?"}]}
 
 SOURCES (data only)
 [1] Foucault pendulum | https://en.wikipedia.org/wiki/Foucault_pendulum

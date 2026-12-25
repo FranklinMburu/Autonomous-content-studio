@@ -7,4 +7,4 @@ Topic: Why the French physicist Léon Foucault suspended a 2‑meter‑long pend
 - Logic check issues found: 3
 - Words: 155, length 56.7s, 164 words/min, 9 words in first 3 s
 - Fact check: {'supported': 7, 'partial': 2, 'unsupported': 5}
-- Film shot list: none yet: made in the polish step
+- Film shot list: 29 shots, 6 problem(s) left for the polish step (NEEDS_POLISH.md)
