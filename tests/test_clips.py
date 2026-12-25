@@ -202,6 +202,22 @@ def test_dataset_offline():
     check(D.iso_seconds("PT1M5S") == 65 and D.iso_seconds("PT45S") == 45, "ISO 8601 durations read")
 
 
+def test_setup_cap():
+    sys.path.insert(0, str(ROOT / "lab" / "clips"))
+    import shorts as SH
+    # Lacy 17 Dec: editor start 30.7, peak 46, end 54.1 (payoff 15 s in): capped to 10 s of setup, kept >= 15 s long
+    s, e = SH.cap_setup(30.7, 54.1, 46.0, 150.0, {})
+    check(abs(s - 36.0) < 1e-6 and e - s >= SH.MIN_S and s < 46.0 < e, f"setup capped to 10 s, Short still >= 15 s ({s}, {e})")
+    s, e = SH.cap_setup(30.7, 54.1, 46.0, 150.0, {"needs_context": True})
+    check(abs(s - 32.0) < 1e-6 and abs(e - 54.1) < 1e-6, f"a story that needs context keeps 14 s ({s}, {e})")
+    check(SH.cap_setup(40.0, 60.0, 46.0, 150.0, {}) == (40.0, 60.0), "a short setup is left alone")
+    check(SH.cap_setup(30.7, 54.1, 46.0, 150.0, {}, max_s=0) == (30.7, 54.1), "max_s 0 turns the cap off")
+    s, e = SH.cap_setup(120.0, 149.5, 145.0, 150.0, {})   # no room after the peak: start moves back to keep 15 s
+    check(abs(e - 149.5) < 1e-6 and abs((e - s) - SH.MIN_S) < 1e-6 and s < 145.0, f"end of the piece: keeps 15 s ({s}, {e})")
+    rule = SH.EDITOR.format(dur=150, streamer="X", stream="Y", rel=60, hint="h", setup_rule=SH.SETUP_RULE)
+    check("at most 10 s before the peak" in rule and '"needs_context": false' in rule, "editor prompt asks for 10 s and needs_context")
+
+
 def test_bar_cites_evidence():
     b = bar()
     for k, v in b.items():

@@ -30,6 +30,13 @@ from studio.clips.render import render  # noqa: E402
 
 MIN_S = 15            # the measured winners run 11-38 s; under 15 s the setup or the reaction is missing
 PRE, POST = 60, 90   # 13 Nov run 1: 45 s after the moment cut off payoffs and aftermaths; 90 s keeps them
+# 25 Dec: 13 of 35 reviewed Shorts got the fix "cut the slow setup"; Lacy's payoffs landed 15-16.5 s into 20-23 s Shorts.
+# The setup before the peak is capped AFTER snap() (snap can pull the start 3 s earlier). Franklin approved Kai Shorts
+# with 11.5-14 s setups, so a story that needs context (the editor says so) may keep up to SETUP_CONTEXT_S.
+SETUP_MAX_S, SETUP_CONTEXT_S = 10.0, 14.0
+SETUP_RULE = ("at most 10 s before the peak: a stranger decides in the first seconds. Up to 14 s only if a stranger "
+              "can't get the moment without that context; then set \"needs_context\": true. No dead air, no slow intro.")
+SETUP_RULE_OLD = "at most 25 s before the peak, often less. No dead air, no slow intro."   # before 25 Dec (A/B arm A)
 
 EDITOR = """You are the editor of a top streamer-clip Shorts channel (@Kick_Clippers / Clipatra style). Below is a
 {dur:.0f} s piece of {streamer}'s live stream "{stream}" (low quality, with sound). The moment we want is around
@@ -37,7 +44,7 @@ EDITOR = """You are the editor of a top streamer-clip Shorts channel (@Kick_Clip
 
 Watch and listen, then decide the Short:
 - "peak": the second where the biggest thing happens (the hit, the shock, the punchline, the reveal).
-- "start": where the setup a stranger needs begins: at most 25 s before the peak, often less. No dead air, no slow intro.
+- "start": where the setup a stranger needs begins: {setup_rule}
 - "end": just after the reaction lands (laugh, scream, silence after the reveal). Never trail off.
   The Short runs 15-40 s: enough setup for a stranger and the full reaction.
 - "hook": the on-screen text for the first seconds, 3-8 words, says the concrete situation with the sound off, names
@@ -54,7 +61,7 @@ Watch and listen, then decide the Short:
 - "hashtags": 3-5 without #, the streamer's tag first.
 - "usable": false if the piece doesn't actually contain a strong moment.
 Times are seconds from the start of THIS piece. Answer JSON:
-{{"start": 0.0, "peak": 0.0, "end": 0.0, "hook": "", "title": "", "kind": "", "angle": "", "stranger_gets_it": true, "hashtags": [], "usable": true, "why": ""}}"""
+{{"start": 0.0, "peak": 0.0, "end": 0.0, "hook": "", "title": "", "kind": "", "angle": "", "stranger_gets_it": true, "hashtags": [], "needs_context": false, "usable": true, "why": ""}}"""
 
 # The viewer panel (docs/clips/PROMPT.md 1b, Franklin 16 Nov: "be on the user's point of view"): money comes from
 # views, views from strangers who stop, get it, stay, get a payoff, feel something and act.
@@ -148,6 +155,21 @@ def snap(words, start, end, peak, dur):
     return ns, ne
 
 
+def cap_setup(start, end, peak, dur, ed, max_s=SETUP_MAX_S):
+    """Keep the setup before the peak short: start >= peak - max_s (SETUP_CONTEXT_S when the editor says the story needs
+    context). The Short keeps MIN_S by ending later, and only starts earlier when the piece has no room left after.
+    max_s <= 0 turns it off."""
+    if not max_s or max_s <= 0:
+        return start, end
+    allowed = max(max_s, SETUP_CONTEXT_S) if ed.get("needs_context") is True else max_s
+    start = max(start, peak - allowed)
+    if end - start < MIN_S:
+        end = min(dur - 0.5, start + MIN_S)
+    if end - start < MIN_S:
+        start = max(0.0, end - MIN_S)
+    return round(start, 3), round(end, 3)
+
+
 def viewer_panel(rv):
     """The stranger's answers -> {score, passed "n/6", failed [...], angle, answers}. Missing answers count as no."""
     ans = {a.get("name"): a for a in (rv.get("viewer_panel") or []) if isinstance(a, dict)}
@@ -181,8 +203,15 @@ def one(m, a, model, b, out):
     dur = float(sh("ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", str(src)).stdout)
     # 2. the AI editor watches the section
     low = lowres(src, d / "low.mp4")
-    ed = AI.call(model, [{"text": EDITOR.format(dur=dur, streamer=a.streamer, stream=a.stream_title, rel=t - a0,
-                                                hint=m.get("title", ""))}, video_part(low)]) or {}
+    ed_p = d / "editor.json"          # an editor answer already given is reused (A/B tests cut both arms from one answer)
+    if ed_p.exists():
+        ed = json.loads(ed_p.read_text())
+    else:
+        rule = SETUP_RULE_OLD if getattr(a, "editor_rule", "") == "old" else SETUP_RULE
+        ed = AI.call(model, [{"text": EDITOR.format(dur=dur, streamer=a.streamer, stream=a.stream_title, rel=t - a0,
+                                                    hint=m.get("title", ""), setup_rule=rule)}, video_part(low)]) or {}
+        if ed:
+            ed_p.write_text(json.dumps(ed, ensure_ascii=False))
     if isinstance(ed, list):
         ed = ed[0] if ed else {}
     if not ed or not ed.get("usable", True):
@@ -213,6 +242,10 @@ def one(m, a, model, b, out):
     start, end = snap(S["words"], start, end, peak, dur)
     if (round(s0, 1), round(e0, 1)) != (round(start, 1), round(end, 1)):
         log(f"snapped to whole sentences: {s0:.1f}-{e0:.1f} -> {start:.1f}-{end:.1f}")
+    s1, e1 = start, end
+    start, end = cap_setup(start, end, peak, dur, ed, getattr(a, "setup_max", SETUP_MAX_S))
+    if (s1, e1) != (start, end):
+        log(f"setup capped ({'context' if ed.get('needs_context') is True else 'plain'}): {s1:.1f}-{e1:.1f} -> {start:.1f}-{end:.1f} (peak {peak:.1f})")
     lay = layout.choose(S["video"], start, end)
     cand = {"start": start, "end": end, "peak": peak, "hook": ed.get("hook") or m.get("title", ""), "title": ed.get("title") or m.get("title", ""),
             "why": ed.get("why", ""), "kind": ed.get("kind", "other"), "score": m.get("score", 0), "score_ai": m.get("score", 0),
@@ -283,7 +316,7 @@ def one(m, a, model, b, out):
         "editor": ed,
     }
     (d / "post.json").write_text(json.dumps(post, indent=1, ensure_ascii=False))
-    for junk in (src, low, small):
+    for junk in ((low, small) if getattr(a, "keep_source", False) else (src, low, small)):
         junk.unlink(missing_ok=True)
     return post
 
@@ -298,6 +331,7 @@ def main():
                     help="yt-dlp format; Kick's 30 fps renditions stop at 480p, so Kick uses b[height<=1080]/b (60 fps, rendered at 30)")
     ap.add_argument("--id-tag", default="", help="inserted in Video IDs (e.g. n3on -> SC-20261113-n3on-01) so runs never collide")
     ap.add_argument("--only", type=int, help="make only moment number N (1-based): one job per Short")
+    ap.add_argument("--setup-max", type=float, default=SETUP_MAX_S, help="most seconds of setup before the peak (0 = no cap)")
     a = ap.parse_args()
     a.page = a.vod_page or a.vod
     out = Path(a.out); out.mkdir(parents=True, exist_ok=True)
