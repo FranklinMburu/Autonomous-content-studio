@@ -1,0 +1,452 @@
+{
+ "script": {
+  "title": "Why Herschel Replaced the Salt",
+  "beats": [
+   {
+    "feel": "curiosity",
+    "lines": [
+     "An astronomer washed a silver picture in a clear liquid called hypo."
+    ]
+   },
+   {
+    "feel": "dread",
+    "lines": [
+     "Around 1800, Thomas Wedgwood captured shadows on paper wet with silver nitrate.",
+     "But he found no way to fix the images.",
+     "The famous scientist Humphry Davy had tried and failed too."
+    ]
+   },
+   {
+    "feel": "hope",
+    "lines": [
+     "Later inventors turned to common salt.",
+     "Henry Fox Talbot fixed his pictures with strong salt solutions.",
+     "Daguerre used hot salt water."
+    ]
+   },
+   {
+    "feel": "disappointment",
+    "lines": [
+     "But salt never gave a completely stable result.",
+     "In daylight, the palest tones grew a lavender fog.",
+     "That fog could wipe out the details of the image."
+    ]
+   },
+   {
+    "feel": "recognition",
+    "lines": [
+     "You see, it's like a stain you only cover up.",
+     "Sooner or later, it shows through."
+    ]
+   },
+   {
+    "feel": "determination",
+    "lines": [
+     "Back in 1819, Sir John Herschel had found that hyposulphite of soda dissolves silver salts.",
+     "In early 1839, he tried it on pictures.",
+     "Hypo completely dissolved the leftover silver chloride, the part light had not changed."
+    ]
+   },
+   {
+    "feel": "triumph",
+    "lines": [
+     "Herschel told Talbot and Daguerre.",
+     "Talbot later used it.",
+     "Daguerre swapped his hot salt water for it.",
+     "Now the pictures stayed permanent."
+    ]
+   },
+   {
+    "feel": "surprise",
+    "lines": [
+     "That same year, Herschel gave the new art its name.",
+     "He coined the word photography."
+    ]
+   }
+  ],
+  "key_words": [
+   "astronomer",
+   "hypo",
+   "Wedgwood",
+   "silver nitrate",
+   "fix",
+   "Davy",
+   "salt",
+   "Talbot",
+   "Daguerre",
+   "lavender",
+   "fog",
+   "stain",
+   "1819",
+   "hyposulphite",
+   "1839",
+   "permanent",
+   "photography"
+  ],
+  "claims": [
+   {
+    "claim": "Herschel was an astronomer; he discovered that 'hyposulphite of soda' ('hypo') could be used as a photographic fixer, to fix pictures and make them permanent, after experimentally applying it in early 1839.",
+    "url": "https://en.wikipedia.org/wiki/John_Herschel"
+   },
+   {
+    "claim": "Around 1800, Thomas Wedgwood captured shadows on paper moistened with a silver nitrate solution, but found no way to fix these images.",
+    "url": "https://en.wikipedia.org/wiki/History_of_photography"
+   },
+   {
+    "claim": "The highly acclaimed scientist Davy had already tried and failed to find a fixer.",
+    "url": "https://en.wikipedia.org/wiki/History_of_photography"
+   },
+   {
+    "claim": "Talbot fixed silver photographs by means of strong solutions of sodium chloride (common salt).",
+    "url": "https://doi.org/10.1080/03087298.2003.10443207"
+   },
+   {
+    "claim": "Daguerre adopted hypo as a more efficient alternative to his original hot salt water method.",
+    "url": "https://en.wikipedia.org/wiki/History_of_photography"
+   },
+   {
+    "claim": "Neither fixing treatment secured a completely stable result: in daylight, the palest tones of chloride-fixed images acquired a lavender-coloured fog, which could eventually obliterate details of the image.",
+    "url": "https://doi.org/10.1080/03087298.2003.10443207"
+   },
+   {
+    "claim": "In 1819 Herschel showed that hyposulfite of soda would dissolve silver salts.",
+    "url": "https://en.wikipedia.org/wiki/History_of_photography"
+   },
+   {
+    "claim": "Hypo is capable of completely dissolving the unreacted silver chloride.",
+    "url": "https://doi.org/10.1080/03087298.2003.10443207"
+   },
+   {
+    "claim": "Herschel informed Talbot and Daguerre; Talbot later used Herschel's method.",
+    "url": "https://doi.org/10.1373/clinchem.2011.168872"
+   },
+   {
+    "claim": "Herschel coined the term photography in 1839.",
+    "url": "https://en.wikipedia.org/wiki/John_Herschel"
+   }
+  ]
+ },
+ "film": {
+  "era": "1830s",
+  "cast": {
+   "herschel": "a 47 year old English astronomer, tall and slightly stooped, a long kindly face with large dark eyes and bushy dark eyebrows, thick unruly dark hair streaked with grey, clean shaven, wearing a bottle green frock coat over a black waistcoat with a high white collar and black stock, 1830s",
+   "talbot": "a 39 year old English gentleman scientist, slim and neat, a narrow pale face with a long straight nose, light brown hair brushed forward, short light brown side whiskers, wearing a fawn tailcoat over a cream silk waistcoat and a white cravat, 1830s",
+   "wedgwood": "a 29 year old English experimenter, thin and frail, a pale hollow cheeked face with tired grey eyes, curly fair hair, clean shaven, wearing a dove grey high collared coat with a loose white neckcloth, 1800",
+   "davy": "a 24 year old English chemist, lively and handsome, a smooth oval face with bright brown eyes, wavy chestnut brown hair, clean shaven, wearing a dark plum tailcoat with brass buttons and a white cravat, 1800",
+   "daguerre": "a 52 year old French artist, stocky and round shouldered, a round face with a thick dark curly moustache, dark curly hair, wearing a rust orange velvet jacket over a white shirt with a black bow tie, 1830s"
+  },
+  "music": "curious",
+  "key_words": [
+   "astronomer#1",
+   "hypo#1",
+   "wedgwood#1",
+   "nitrate#1",
+   "fix#1",
+   "davy#1",
+   "salt#1",
+   "talbot#1",
+   "daguerre#1",
+   "lavender#1",
+   "fog#1",
+   "stain#1",
+   "1819#1",
+   "hyposulphite#1",
+   "1839#1",
+   "permanent#1",
+   "photography#1"
+  ],
+  "shots": [
+   {
+    "name": "hook",
+    "at": 0,
+    "prompt": "medium close-up, a tall man rocking a shallow glass dish of clear liquid with a paper picture soaking in it, he is {herschel}, 1830s study, candle light",
+    "check": "Is a man rocking a glass dish?",
+    "clip": true,
+    "motion": "he gently rocks the dish, slow camera push in",
+    "who": "herschel"
+   },
+   {
+    "name": "soak",
+    "at": "in#1",
+    "prompt": "close-up of a paper picture of a tree soaking in a shallow dish of clear liquid, wooden table, candle light",
+    "check": "Is a paper soaking in a dish of clear liquid?",
+    "move": "push"
+   },
+   {
+    "name": "leaf",
+    "at": "around#1",
+    "prompt": "medium shot, a frail young man laying a fern leaf on a sheet of paper on a sunny windowsill, he is {wedgwood}, 1800 English country house, morning sun",
+    "check": "Is a man laying a leaf on paper?",
+    "clip": true,
+    "motion": "he presses the leaf flat, slow camera push in",
+    "who": "wedgwood",
+    "xfade": true
+   },
+   {
+    "name": "brush",
+    "at": "paper#1",
+    "prompt": "close-up, hands brushing clear liquid across a sheet of white paper with a wide brush, 1800 workroom, window light",
+    "check": "Are hands brushing liquid across paper?",
+    "clip": true,
+    "motion": "the brush sweeps across the paper, slow camera push in"
+   },
+   {
+    "name": "darken",
+    "at": "but#1",
+    "prompt": "close-up of a pale fern shape on a sheet of paper slowly turning dark grey, dim room, grey light",
+    "check": "Is there a fern shape on a sheet of paper?",
+    "move": "push"
+   },
+   {
+    "name": "black",
+    "at": "fix#1",
+    "prompt": "close-up, a hand lifting a sheet of paper that has turned completely black, dim room, grey light",
+    "check": "Is a hand lifting a black sheet of paper?",
+    "clip": true,
+    "motion": "the hand lifts the sheet slowly, slow camera push in",
+    "hit": "fix#1"
+   },
+   {
+    "name": "davy",
+    "at": "famous#1",
+    "prompt": "medium shot, a young chemist frowning and shaking his head over a dark sheet of paper at a laboratory bench, he is {davy}, 1800 laboratory, lamp light",
+    "check": "Is a man frowning over a sheet of paper?",
+    "clip": true,
+    "motion": "he shakes his head slowly, slow camera push in",
+    "who": "davy"
+   },
+   {
+    "name": "crumple",
+    "at": "tried#1",
+    "prompt": "close-up, a hand crumpling a dark sheet of paper into a ball over a laboratory bench, lamp light",
+    "check": "Is a hand crumpling a sheet of paper?",
+    "clip": true,
+    "motion": "the fingers crush the paper, slow camera push in"
+   },
+   {
+    "name": "bowl",
+    "at": "later#1",
+    "prompt": "close-up of white salt heaped in a wooden bowl on a laboratory table, soft daylight",
+    "check": "Is there white salt in a wooden bowl?",
+    "move": "push",
+    "xfade": true
+   },
+   {
+    "name": "salt",
+    "at": "henry#1",
+    "prompt": "medium shot, a slim gentleman pouring white salt from a jar into a glass bowl of water, he is {talbot}, 1830s country house laboratory, daylight",
+    "check": "Is a man pouring salt into a bowl?",
+    "clip": true,
+    "motion": "the salt pours into the water, slow camera push in",
+    "who": "talbot"
+   },
+   {
+    "name": "bath",
+    "at": "fixed#1",
+    "prompt": "close-up, two hands lowering a paper picture into a glass bowl of salty water, 1830s laboratory, daylight",
+    "check": "Are hands lowering a paper into a bowl of water?",
+    "clip": true,
+    "motion": "the paper sinks into the water, slow camera push in"
+   },
+   {
+    "name": "kettle",
+    "at": "daguerre#1",
+    "prompt": "medium shot, a stocky moustached man pouring steaming water from a copper kettle into a dish, he is {daguerre}, 1830s Paris studio, warm light",
+    "check": "Is a man pouring steaming water from a kettle?",
+    "clip": true,
+    "motion": "steam rises as he pours, slow camera push in",
+    "who": "daguerre"
+   },
+   {
+    "name": "faded",
+    "at": "salt#4",
+    "prompt": "close-up of a faded silver picture of a house on paper, its pale sky turning purplish grey, window light",
+    "check": "Is there a faded picture of a house?",
+    "move": "push",
+    "xfade": true
+   },
+   {
+    "name": "frown",
+    "at": "stable#1",
+    "prompt": "medium shot, a slim gentleman frowning at a faded paper picture held up to the light, he is {talbot}, 1830s country house, daylight",
+    "check": "Is a man frowning at a paper picture?",
+    "clip": true,
+    "motion": "he tilts the picture toward the light, slow camera push in",
+    "who": "talbot"
+   },
+   {
+    "name": "window",
+    "at": "daylight#1",
+    "prompt": "medium shot of a paper picture pinned to a sunlit window frame, dust floating in the sunbeam, 1830s room",
+    "check": "Is a paper picture pinned in a sunny window?",
+    "move": "right"
+   },
+   {
+    "name": "fog",
+    "at": "lavender#1",
+    "prompt": "extreme close-up of a lavender grey haze spreading across the pale part of a paper picture, soft daylight",
+    "check": "Is there a lavender haze on a paper picture?",
+    "move": "push",
+    "hit": "lavender#1"
+   },
+   {
+    "name": "blank",
+    "at": "wipe#1",
+    "prompt": "close-up, a hand holding up a blank washed out grey paper picture, dim workroom, grey light",
+    "check": "Is a hand holding up a grey blank paper?",
+    "clip": true,
+    "motion": "the hand lifts the paper slowly, slow camera push in"
+   },
+   {
+    "name": "wallstain",
+    "at": "you#1",
+    "prompt": "close-up of a dark brown stain on a white cottage wall, soft morning light",
+    "check": "Is there a dark stain on a white wall?",
+    "move": "push"
+   },
+   {
+    "name": "paint",
+    "at": "cover#1",
+    "prompt": "medium shot, a woman painting over a dark stain on a white cottage wall with a wide brush, morning light",
+    "check": "Is a woman painting a wall?",
+    "clip": true,
+    "motion": "she sweeps the brush over the stain, slow camera push in"
+   },
+   {
+    "name": "stain",
+    "at": "sooner#1",
+    "prompt": "close-up of a brown stain showing through fresh white paint on a wall, soft daylight",
+    "check": "Is a stain showing through white paint?",
+    "move": "push"
+   },
+   {
+    "name": "lab",
+    "at": "back#1",
+    "prompt": "wide shot of a quiet candlelit laboratory at night with shelves of glass jars and a long wooden bench, 1810s England",
+    "check": "Is this a candlelit laboratory with glass jars?",
+    "move": "left",
+    "xfade": true
+   },
+   {
+    "name": "crystals",
+    "at": "sir#1",
+    "prompt": "medium shot, a man pouring white crystals into a glass beaker of water at a laboratory bench, he is {herschel}, 1830s laboratory, window light",
+    "check": "Is a man pouring white crystals into a beaker?",
+    "clip": true,
+    "motion": "the crystals pour into the water, slow camera push in",
+    "who": "herschel"
+   },
+   {
+    "name": "dissolve",
+    "at": "hyposulphite#1",
+    "prompt": "extreme close-up of white crystals dissolving and swirling in a clear glass beaker of water, window light",
+    "check": "Are white crystals dissolving in a beaker?",
+    "clip": true,
+    "motion": "the crystals swirl and vanish, slow camera push in"
+   },
+   {
+    "name": "tongs",
+    "at": "early#1",
+    "prompt": "medium shot, a man lifting a paper picture with wooden tongs over a glass dish, he is {herschel}, 1830s laboratory, candle light",
+    "check": "Is a man lifting a paper with wooden tongs?",
+    "clip": true,
+    "motion": "he lifts the dripping paper, slow camera push in",
+    "who": "herschel"
+   },
+   {
+    "name": "clear",
+    "at": "hypo#2",
+    "prompt": "close-up, clear liquid washing over a sharp silver picture of a tree in a glass dish, candle light",
+    "check": "Is liquid washing over a picture in a dish?",
+    "clip": true,
+    "motion": "the liquid ripples over the picture, slow camera push in",
+    "hit": "hypo#2"
+   },
+   {
+    "name": "powder",
+    "at": "leftover#1",
+    "prompt": "extreme close-up, fine white powder rinsing off a paper picture into clear water, candle light",
+    "check": "Is white powder rinsing off a paper?",
+    "clip": true,
+    "motion": "the white powder clouds away, slow camera push in"
+   },
+   {
+    "name": "lift",
+    "at": "part#1",
+    "prompt": "close-up, a crisp silver picture of a tree lifted dripping from a glass dish, candle light",
+    "check": "Is a picture being lifted from a dish?",
+    "clip": true,
+    "motion": "water drips from the picture, slow camera push in"
+   },
+   {
+    "name": "letter",
+    "at": "herschel#2",
+    "prompt": "medium shot, a man writing a letter with a quill at a desk by candlelight, he is {herschel}, 1830s study",
+    "check": "Is a man writing with a quill?",
+    "clip": true,
+    "motion": "the quill moves across the paper, slow camera push in",
+    "who": "herschel"
+   },
+   {
+    "name": "talbot",
+    "at": "talbot#3",
+    "prompt": "medium shot, a slim gentleman smiling as he rinses a picture in a glass dish, he is {talbot}, 1830s country house, daylight",
+    "check": "Is a man rinsing a picture in a dish?",
+    "clip": true,
+    "motion": "he rocks the dish and smiles, slow camera push in",
+    "who": "talbot"
+   },
+   {
+    "name": "bottle",
+    "at": "daguerre#3",
+    "prompt": "medium shot, a stocky moustached man pouring clear liquid from a glass bottle into a dish, he is {daguerre}, 1830s Paris studio, warm light",
+    "check": "Is a man pouring liquid from a glass bottle?",
+    "clip": true,
+    "motion": "the liquid pours into the dish, slow camera push in",
+    "who": "daguerre"
+   },
+   {
+    "name": "kettle2",
+    "at": "salt#5",
+    "prompt": "close-up, a hand pushing a copper kettle aside on a cluttered workbench, 1830s Paris studio, warm light",
+    "check": "Is a hand pushing a copper kettle aside?",
+    "clip": true,
+    "motion": "the kettle slides aside, slow camera push in"
+   },
+   {
+    "name": "framed",
+    "at": "now#1",
+    "prompt": "close-up of a crisp sepia picture of a country house in a gilt frame on a wall, warm sunlight",
+    "check": "Is there a framed sepia picture?",
+    "move": "pull",
+    "xfade": true
+   },
+   {
+    "name": "stars",
+    "at": "that#3",
+    "prompt": "wide shot of a starry night sky above an English country house with a large telescope on the lawn, 1830s",
+    "check": "Is there a large telescope under a starry sky?",
+    "move": "up"
+   },
+   {
+    "name": "glass",
+    "at": "new#1",
+    "prompt": "medium shot, a man holding up a glass plate picture to a window, he is {herschel}, 1830s study, bright daylight",
+    "check": "Is a man holding up a glass plate?",
+    "clip": true,
+    "motion": "he turns the plate in the light, slow camera push in",
+    "who": "herschel"
+   },
+   {
+    "name": "coined",
+    "at": "coined#1",
+    "prompt": "close-up, a man dipping a quill into an inkpot and writing in an open notebook by lamplight, he is {herschel}, 1830s study",
+    "check": "Is a man writing in a notebook?",
+    "clip": true,
+    "motion": "the quill scratches across the page, slow camera push in",
+    "who": "herschel",
+    "hit": "photography#1"
+   }
+  ]
+ }
+}
