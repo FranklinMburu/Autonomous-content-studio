@@ -1,0 +1,87 @@
+{
+ "title": "Why Herschel Salted His Plates",
+ "channel": "Hidden Reasons",
+ "topic": "Why Sir John Herschel salted photographic plates (England, 1828) to increase their sensitivity to light",
+ "voice": "af_heart",
+ "speed": 1.15,
+ "pace": {
+  "gap_line": 0.22,
+  "gap_beat": 0.42,
+  "lead_in": 0.08,
+  "tail": 0.7,
+  "trim_tail": 0.06
+ },
+ "beats": [
+  {
+   "feel": "curiosity",
+   "lines": [
+    "Sir John Herschel flung a handful of salt onto a wet glass plate.",
+    "He did it in his cramped London laboratory, hoping for a miracle."
+   ]
+  },
+  {
+   "feel": "skepticism",
+   "lines": [
+    "His assistants scoffed, muttering that crystals would ruin the image.",
+    "They warned him that the plate would turn cloudy and useless."
+   ]
+  },
+  {
+   "feel": "tension",
+   "lines": [
+    "Undeterred, Herschel mixed silver nitrate with the salt.",
+    "He spread the gritty slurry across the glass.",
+    "The surface turned a faint gray as light struck it."
+   ]
+  },
+  {
+   "feel": "recognition",
+   "lines": [
+    "You see, it’s like sprinkling pepper on toast – more specks catch the heat."
+   ]
+  },
+  {
+   "feel": "awe",
+   "lines": [
+    "The real reason: extra sodium chloride reduces excess halide.",
+    "Less halide means silver ions react faster with light.",
+    "The emulsion becomes far more light‑sensitive and records images quickly."
+   ]
+  },
+  {
+   "feel": "surprise",
+   "lines": [
+    "Ironically, that same salt later helped Herschel create ‘hypo’,",
+    "a thiosulfate fixer that dissolves unreacted silver.",
+    "Without hypo, early pictures would fade to ghostly fog."
+   ]
+  },
+  {
+   "feel": "closure",
+   "lines": [
+    "So the simple act of salting a plate sparked both speed and stability,",
+    "propelling photography from slow experiments to practical art."
+   ]
+  }
+ ],
+ "claims": [
+  {
+   "claim": "Sir John Herschel discovered that excess halide suppresses sensitivity, so adding sodium chloride increases the light‑sensitivity of silver plates.",
+   "url": "https://doi.org/10.1080/03087298.2003.10443207"
+  },
+  {
+   "claim": "Herschel invented the hypo (sodium thiosulfate) fixer using his earlier chemical work.",
+   "url": "https://doi.org/10.1080/03087298.2003.10443207"
+  }
+ ],
+ "key_words": [
+  "salt",
+  "plate",
+  "light‑sensitive",
+  "silver",
+  "hypo",
+  "fixer",
+  "Herschel",
+  "sodium chloride"
+ ]
+}
