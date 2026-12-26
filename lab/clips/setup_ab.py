@@ -30,6 +30,7 @@ def main():
     out = Path(x.out)
     res = {"id": m["id"], "moment": m, "arms": {}}
     pA = S.one(dict(m), a, model, b, out / "A")
+    deadA = sorted(S.AI.DEAD)          # 26 Dec: a model switch between the two reviews would confound the comparison
     if not pA:
         print(f"[{m['id']}] editor said not usable or no answer: no A/B"); res["error"] = "no editor answer"
     else:
@@ -40,7 +41,17 @@ def main():
                 shutil.copy(dA / f, dB / f)
         a.setup_max = S.SETUP_MAX_S; a.keep_source = False
         pB = S.one(dict(m), a, model, b, out / "B")
-        (dA / "stream.mp4").unlink(missing_ok=True)
+        res["same_model"] = sorted(S.AI.DEAD) == deadA
+        res["models_dead"] = {"after_A": deadA, "after_B": sorted(S.AI.DEAD)}
+        src = dA / "stream.mp4"                     # 26 Dec: keep a small copy of the inputs so a vanished VOD can't void a re-test
+        if src.exists():
+            keep = out / "inputs" / m["id"]; keep.mkdir(parents=True, exist_ok=True)
+            S.sh("ffmpeg", "-v", "error", "-y", "-i", str(src), "-vf", "scale=-2:480", "-c:v", "libx264", "-crf", "28",
+                 "-preset", "veryfast", "-c:a", "aac", "-b:a", "96k", str(keep / "section_480p.mp4"))
+            for f in ("editor.json", "words.json"):
+                if (dA / f).exists():
+                    shutil.copy(dA / f, keep / f)
+        src.unlink(missing_ok=True)
         for arm, p in (("A", pA), ("B", pB)):
             if p:
                 res["arms"][arm] = {k: p.get(k) for k in ("duration_s", "scores", "viewer", "checks_passed", "fix", "reviewed", "source")}
