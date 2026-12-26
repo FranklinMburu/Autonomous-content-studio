@@ -1,0 +1,482 @@
+{
+ "script": {
+  "title": "How Perkin Made Purple by Mistake",
+  "beats": [
+   {
+    "feel": "curiosity",
+    "lines": [
+     "A young chemist rinsed a black solid from his flask, and saw purple."
+    ]
+   },
+   {
+    "feel": "ambition",
+    "lines": [
+     "It was 1856, and William Perkin was 18.",
+     "His professor, August Hofmann, challenged him to make quinine.",
+     "Quinine was an expensive treatment for malaria."
+    ]
+   },
+   {
+    "feel": "tension",
+    "lines": [
+     "Over Easter, Perkin worked in a crude lab at home.",
+     "He treated aniline with potassium dichromate.",
+     "The flask filled with a black solid.",
+     "The experiment looked like a failure."
+    ]
+   },
+   {
+    "feel": "surprise",
+    "lines": [
+     "But when Perkin cleaned the flask with alcohol, an intense purple appeared."
+    ]
+   },
+   {
+    "feel": "excitement",
+    "lines": [
+     "Hidden from Hofmann, he tested it in a garden hut with his brother.",
+     "The purple dyed silk, and stayed bright when washed or left in light."
+    ]
+   },
+   {
+    "feel": "envy",
+    "lines": [
+     "Back then, all cloth dyes were natural.",
+     "Purple was especially expensive, a mark of aristocracy."
+    ]
+   },
+   {
+    "feel": "recognition",
+    "lines": [
+     "You see, it's like a kitchen mistake that becomes your best dish."
+    ]
+   },
+   {
+    "feel": "pride",
+    "lines": [
+     "In August 1856, Perkin patented it.",
+     "His father paid, and his brothers helped build a factory."
+    ]
+   },
+   {
+    "feel": "delight",
+    "lines": [
+     "Queen Victoria wore a similar colour.",
+     "So did Empress Eugénie in France.",
+     "Perkin's mauve was cheaper, and so popular that humourists joked about mauve measles."
+    ]
+   },
+   {
+    "feel": "irony",
+    "lines": [
+     "Perkin never made quinine.",
+     "He got rich instead.",
+     "Local lore says the canal by his factory changed colour week to week."
+    ]
+   }
+  ],
+  "key_words": [
+   "flask",
+   "purple",
+   "1856",
+   "Hofmann",
+   "quinine",
+   "malaria",
+   "aniline",
+   "black",
+   "alcohol",
+   "hut",
+   "silk",
+   "aristocracy",
+   "patent",
+   "factory",
+   "Victoria",
+   "mauve",
+   "measles",
+   "canal"
+  ],
+  "claims": [
+   {
+    "claim": "Perkin was given a challenge by his professor, August Wilhelm von Hofmann, to synthesize quinine; in 1856 Perkin was age 18.",
+    "url": "https://en.wikipedia.org/wiki/Mauveine"
+   },
+   {
+    "claim": "Quinine was an expensive natural substance much in demand for the treatment of malaria.",
+    "url": "https://en.wikipedia.org/wiki/William_Henry_Perkin"
+   },
+   {
+    "claim": "During the Easter vacation in 1856, Perkin performed experiments in the crude laboratory in his home.",
+    "url": "https://en.wikipedia.org/wiki/William_Henry_Perkin"
+   },
+   {
+    "claim": "Perkin oxidized aniline using potassium dichromate, which yielded a black solid, suggesting a failed synthesis.",
+    "url": "https://en.wikipedia.org/wiki/Mauveine"
+   },
+   {
+    "claim": "Cleaning the flask with alcohol, Perkin noticed purple portions; the substance had an intense purple colour.",
+    "url": "https://en.wikipedia.org/wiki/Mauveine"
+   },
+   {
+    "claim": "Perkin carried out further trials with his brother Thomas in a hut in his garden to keep them secret from Hofmann.",
+    "url": "https://en.wikipedia.org/wiki/William_Henry_Perkin"
+   },
+   {
+    "claim": "It dyed silk in a way which was stable when washed or exposed to light.",
+    "url": "https://en.wikipedia.org/wiki/William_Henry_Perkin"
+   },
+   {
+    "claim": "At the time, all dyes used for colouring cloth were natural substances; the colour purple, a mark of aristocracy, was especially expensive.",
+    "url": "https://en.wikipedia.org/wiki/William_Henry_Perkin"
+   },
+   {
+    "claim": "Perkin filed for a patent in August 1856, when he was still only 18.",
+    "url": "https://en.wikipedia.org/wiki/William_Henry_Perkin"
+   },
+   {
+    "claim": "Suitable as a dye of silk and other textiles, it was patented by Perkin.",
+    "url": "https://en.wikipedia.org/wiki/Mauveine"
+   },
+   {
+    "claim": "He persuaded his father to put up the capital, and his brothers to partner with him to build a factory.",
+    "url": "https://en.wikipedia.org/wiki/William_Henry_Perkin"
+   },
+   {
+    "claim": "A similar colour was adopted by Queen Victoria and by Empress Eugénie in France; Perkin's mauve was cheaper and so popular that humourists joked about the 'mauve measles'.",
+    "url": "https://en.wikipedia.org/wiki/William_Henry_Perkin"
+   },
+   {
+    "claim": "He failed in trying to synthesise quinine, but Perkin became rich.",
+    "url": "https://en.wikipedia.org/wiki/William_Henry_Perkin"
+   },
+   {
+    "claim": "Local lore has it that the colour of the nearby Grand Union Canal changed from week to week depending on the activity at Perkin's dyeworks.",
+    "url": "https://en.wikipedia.org/wiki/William_Henry_Perkin"
+   }
+  ]
+ },
+ "film": {
+  "era": "1850s",
+  "cast": {
+   "perkin": "an 18 year old English chemistry student, slim and boyish, a pale oval face with rosy cheeks and bright green eyes, wavy chestnut red hair, clean shaven, wearing a sky blue cotton shirt with rolled sleeves under a charcoal grey wool waistcoat and a burgundy neckerchief, 1850s",
+   "hofmann": "a 38 year old German chemistry professor, broad and solid, a round pale face with small oval gold spectacles, short wavy light brown hair, a short neat light brown beard, wearing a charcoal frock coat over a tan checked waistcoat and a white wing collar, 1850s",
+   "thomas": "a 20 year old English young man, tall and lanky, a long thin face with a big nose, straight black hair falling over his forehead, clean shaven, wearing a faded red flannel shirt with brown braces, 1850s",
+   "queen": "a 37 year old British queen, short and plump, a round pale face with heavy eyelids, dark brown hair parted in the middle and pinned in a low bun, wearing a mauve silk gown with a white lace collar and a small diamond tiara, 1850s"
+  },
+  "music": "curious",
+  "key_words": [
+   "flask#1",
+   "purple#1",
+   "1856#1",
+   "hofmann#1",
+   "quinine#1",
+   "malaria#1",
+   "aniline#1",
+   "black#2",
+   "alcohol#1",
+   "hut#1",
+   "silk#1",
+   "aristocracy#1",
+   "patent#1",
+   "factory#1",
+   "victoria#1",
+   "mauve#1",
+   "measles#1",
+   "canal#1"
+  ],
+  "shots": [
+   {
+    "name": "hook",
+    "at": 0,
+    "prompt": "medium close-up, a young man rinsing a glass flask over a basin, he is {perkin}, cramped attic laboratory, warm oil lamp light",
+    "check": "Is a man rinsing a glass flask?",
+    "clip": true,
+    "motion": "he tilts the flask over the basin, slow camera push in",
+    "who": "perkin"
+   },
+   {
+    "name": "lumps",
+    "at": "solid#1",
+    "prompt": "close-up, clear liquid pouring into a glass flask caked with lumpy black solid, attic laboratory, warm lamp light",
+    "check": "Is liquid pouring into a flask with black solid?",
+    "clip": true,
+    "motion": "the liquid swirls over the black lumps, slow camera push in"
+   },
+   {
+    "name": "swirl",
+    "at": "saw#1",
+    "prompt": "extreme close-up of vivid purple liquid swirling inside a round glass flask, dark wooden bench, warm lamp light",
+    "check": "Is there purple liquid in a glass flask?",
+    "move": "push",
+    "hit": "purple#1"
+   },
+   {
+    "name": "street",
+    "at": "it#1",
+    "prompt": "wide shot of a narrow east London street of soot-stained brick houses with a horse cart, 1850s, grey morning light",
+    "check": "Is this a street of brick houses?",
+    "move": "right",
+    "xfade": true
+   },
+   {
+    "name": "student",
+    "at": "william#1",
+    "prompt": "medium shot, a young man lighting an oil lamp on a cluttered wooden laboratory bench, he is {perkin}, 1850s college laboratory, window light",
+    "check": "Is a man lighting an oil lamp?",
+    "clip": true,
+    "motion": "he lifts the glass chimney onto the lamp, slow camera push in",
+    "who": "perkin"
+   },
+   {
+    "name": "professor",
+    "at": "professor#1",
+    "prompt": "medium shot, a bearded professor pointing firmly at a glass flask on a lecture bench, he is {hofmann}, 1850s lecture hall with wooden benches, daylight",
+    "check": "Is a bearded man pointing at a glass flask?",
+    "clip": true,
+    "motion": "he taps the bench beside the flask, slow camera pull out",
+    "who": "hofmann"
+   },
+   {
+    "name": "vial",
+    "at": "quinine#1",
+    "prompt": "close-up, a hand holding up a small glass vial of white powder against a window, 1850s apothecary, soft daylight",
+    "check": "Is a hand holding a small glass vial of white powder?",
+    "move": "push"
+   },
+   {
+    "name": "malaria",
+    "at": "treatment#1",
+    "prompt": "medium shot, a pale sick man shivering under a grey blanket in an iron bed, 1850s hospital ward, dim light",
+    "check": "Is a sick man shivering in a bed?",
+    "clip": true,
+    "motion": "he pulls the blanket up to his chin, slow camera push in"
+   },
+   {
+    "name": "attic",
+    "at": "over#1",
+    "prompt": "wide shot of a small cramped attic room turned into a laboratory, shelves of glass bottles under a sloping roof, 1850s, morning light",
+    "check": "Is this an attic room with glass bottles?",
+    "move": "left",
+    "xfade": true
+   },
+   {
+    "name": "bench",
+    "at": "crude#1",
+    "prompt": "close-up, a small spirit burner flickering under a glass flask on a scratched wooden table, 1850s attic, warm light",
+    "check": "Is a small burner flickering under a flask?",
+    "clip": true,
+    "motion": "the flame flickers, slow camera push in"
+   },
+   {
+    "name": "pour",
+    "at": "treated#1",
+    "prompt": "close-up, a young man pouring bright orange crystals into a glass flask of oily liquid, he is {perkin}, attic laboratory, lamp light",
+    "check": "Is a man pouring orange crystals into a flask?",
+    "clip": true,
+    "motion": "the crystals pour into the flask, slow camera push in",
+    "who": "perkin"
+   },
+   {
+    "name": "black",
+    "at": "flask#2",
+    "prompt": "extreme close-up, a glass rod scraping thick black crust inside a flask, attic laboratory, cold grey light",
+    "check": "Is a glass rod scraping black crust?",
+    "move": "push",
+    "hit": "black#2"
+   },
+   {
+    "name": "slump",
+    "at": "experiment#1",
+    "prompt": "medium shot, a young man slumping and rubbing his forehead over a laboratory bench, he is {perkin}, attic laboratory, dim lamp light",
+    "check": "Is a man rubbing his forehead?",
+    "clip": true,
+    "motion": "he rubs his forehead and sighs, slow camera push in",
+    "who": "perkin"
+   },
+   {
+    "name": "rinse",
+    "at": "but#1",
+    "prompt": "close-up, two hands pouring clear alcohol into a black-stained glass flask over a basin, attic laboratory, lamp light",
+    "check": "Are hands pouring liquid into a flask?",
+    "clip": true,
+    "motion": "the liquid swirls in the flask, slow camera push in"
+   },
+   {
+    "name": "reveal",
+    "at": "alcohol#1",
+    "prompt": "extreme close-up, bright purple liquid pouring from a glass flask into a white porcelain dish, warm lamp light",
+    "check": "Is purple liquid pouring into a white dish?",
+    "clip": true,
+    "motion": "the purple stream flows into the dish, slow camera push in",
+    "hit": "purple#2"
+   },
+   {
+    "name": "trio",
+    "at": "hidden#1",
+    "prompt": "medium shot, two young men leaning over a glass flask by candlelight inside a wooden hut, one red haired, one tall with black hair, 1850s",
+    "check": "Are two young men leaning over a flask?",
+    "clip": true,
+    "motion": "they lean closer to the flask, slow camera push in",
+    "xfade": true
+   },
+   {
+    "name": "hut",
+    "at": "garden#1",
+    "prompt": "wide shot of a small wooden hut at the bottom of a London back garden at dusk, warm light glowing in its window, 1850s",
+    "check": "Is there a small wooden hut in a garden?",
+    "move": "push"
+   },
+   {
+    "name": "dip",
+    "at": "purple#3",
+    "prompt": "close-up, hands dipping white silk into a wooden bowl of purple dye, wooden hut, candle light",
+    "check": "Are hands dipping silk into purple dye?",
+    "clip": true,
+    "motion": "the silk sinks into the dye, slow camera push in"
+   },
+   {
+    "name": "wash",
+    "at": "stayed#1",
+    "prompt": "close-up, hands rinsing a purple silk ribbon in a wooden tub of clear water, garden hut, daylight",
+    "check": "Is purple silk being rinsed in water?",
+    "clip": true,
+    "motion": "the silk ripples in the water, slow camera push in"
+   },
+   {
+    "name": "window",
+    "at": "left#1",
+    "prompt": "medium shot of a purple silk scarf hanging bright in a sunny window, 1850s cottage, golden sunlight",
+    "check": "Is a purple scarf hanging in a window?",
+    "move": "up"
+   },
+   {
+    "name": "roots",
+    "at": "back#1",
+    "prompt": "close-up, hands crushing red plant roots in a stone mortar, 1850s dye workshop, warm light",
+    "check": "Are hands crushing roots in a mortar?",
+    "clip": true,
+    "motion": "the pestle grinds the roots, slow camera push in",
+    "xfade": true
+   },
+   {
+    "name": "noble",
+    "at": "purple#4",
+    "prompt": "medium shot, an aristocratic lady in a jewelled purple velvet gown raising a crystal glass in a gilded hall, candlelight",
+    "check": "Is a woman in a purple gown raising a glass?",
+    "clip": true,
+    "motion": "she raises the glass, slow camera pull out"
+   },
+   {
+    "name": "crown",
+    "at": "mark#1",
+    "prompt": "close-up of a jewelled gold crown resting on a purple velvet cushion in a palace, warm candlelight",
+    "check": "Is there a gold crown on a purple cushion?",
+    "move": "push"
+   },
+   {
+    "name": "spill",
+    "at": "you#1",
+    "prompt": "medium shot, a frowning cook spilling a bowl of batter across a farmhouse kitchen table, warm firelight",
+    "check": "Is a cook spilling a bowl of batter?",
+    "clip": true,
+    "motion": "the batter slops over the bowl edge, slow camera push in"
+   },
+   {
+    "name": "pie",
+    "at": "becomes#1",
+    "prompt": "medium shot, a smiling cook lifting a golden pie out of a brick oven in a farmhouse kitchen, warm firelight",
+    "check": "Is a cook lifting a pie from an oven?",
+    "clip": true,
+    "motion": "she lifts the pie out, slow camera push in"
+   },
+   {
+    "name": "patent",
+    "at": "august#2",
+    "prompt": "medium close-up, a young man signing a long paper document with a quill at a desk, he is {perkin}, 1850s office, window light",
+    "check": "Is a man signing a paper with a quill?",
+    "clip": true,
+    "motion": "the quill moves across the paper, slow camera push in",
+    "who": "perkin"
+   },
+   {
+    "name": "coins",
+    "at": "father#1",
+    "prompt": "close-up, an old man's hand counting gold coins into a young man's open palm, 1850s parlour, warm lamp light",
+    "check": "Are gold coins dropping into an open hand?",
+    "clip": true,
+    "motion": "a coin drops into the palm, slow camera push in"
+   },
+   {
+    "name": "factory",
+    "at": "brothers#1",
+    "prompt": "wide shot of workers raising timber beams beside a new brick factory with a tall chimney next to a canal, 1850s, morning light",
+    "check": "Is there a brick factory with a tall chimney?",
+    "move": "right"
+   },
+   {
+    "name": "queen",
+    "at": "queen#1",
+    "prompt": "medium shot, a plump queen smoothing the skirt of her mauve silk gown in a palace room, she is {queen}, 1850s, soft window light",
+    "check": "Is a woman in a mauve gown?",
+    "clip": true,
+    "motion": "she smooths the silk skirt, slow camera push in",
+    "who": "queen"
+   },
+   {
+    "name": "empress",
+    "at": "so#1",
+    "prompt": "medium shot, an elegant dark haired woman in a wide hooped mauve crinoline gown fanning herself in a French palace hall, 1850s, chandelier light",
+    "check": "Is a woman in a wide mauve gown fanning herself?",
+    "clip": true,
+    "motion": "she fans herself gently, slow camera pull out"
+   },
+   {
+    "name": "shop",
+    "at": "mauve#1",
+    "prompt": "close-up, a shopkeeper unrolling a bolt of mauve cloth on a wooden shop counter, 1850s draper's shop, daylight",
+    "check": "Is a man unrolling mauve cloth?",
+    "clip": true,
+    "motion": "the cloth unrolls across the counter, slow camera push in"
+   },
+   {
+    "name": "laugh",
+    "at": "joked#1",
+    "prompt": "medium shot, ladies in mauve crinoline dresses laughing together on a busy London pavement, 1850s, bright afternoon",
+    "check": "Are women in mauve dresses laughing?",
+    "clip": true,
+    "motion": "they laugh and lean together, slow camera pull out"
+   },
+   {
+    "name": "forgot",
+    "at": "never#1",
+    "prompt": "close-up of a dusty glass vial of white powder standing forgotten at the back of a shelf, dim cobwebbed laboratory",
+    "check": "Is there a dusty glass vial on a shelf?",
+    "move": "push",
+    "xfade": true
+   },
+   {
+    "name": "rich",
+    "at": "rich#1",
+    "prompt": "medium shot, a young man tipping his black top hat outside a busy brick dye factory, he is {perkin} in a fine black frock coat, 1850s, sunny day",
+    "check": "Is a man tipping his top hat?",
+    "clip": true,
+    "motion": "he tips his hat and smiles, slow camera push in",
+    "who": "perkin"
+   },
+   {
+    "name": "canal",
+    "at": "canal#1",
+    "prompt": "wide shot of a calm canal with purple tinted water beside a brick factory with a smoking chimney, 1850s, morning light",
+    "check": "Is there a canal with purple water?",
+    "move": "right"
+   },
+   {
+    "name": "green",
+    "at": "colour#2",
+    "prompt": "wide shot of a calm canal with bright green tinted water beside a brick factory wall, 1850s, afternoon light",
+    "check": "Is there a canal with green water?",
+    "move": "left",
+    "hit": "colour#2"
+   }
+  ]
+ }
+}
