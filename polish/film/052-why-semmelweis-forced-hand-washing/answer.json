@@ -1,0 +1,486 @@
+{
+ "script": {
+  "title": "Why Semmelweis Made Doctors Wash in Chlorine",
+  "beats": [
+   {
+    "feel": "curiosity",
+    "lines": [
+     "A doctor forced other doctors to wash their hands in chlorine."
+    ]
+   },
+   {
+    "feel": "dread",
+    "lines": [
+     "In 1846, Ignaz Semmelweis joined the First Clinic, a maternity ward in Vienna.",
+     "There, about 10% of mothers died of childbed fever.",
+     "In the Second Clinic, fewer than 4% died.",
+     "Women begged on their knees not to be sent to the First Clinic."
+    ]
+   },
+   {
+    "feel": "shock",
+    "lines": [
+     "Then, in 1847, his friend Jakob Kolletschka was poked by a student's scalpel during an autopsy.",
+     "Kolletschka died.",
+     "His body showed the same disease as the dying mothers."
+    ]
+   },
+   {
+    "feel": "realization",
+    "lines": [
+     "Semmelweis and his students went straight from the corpses to the mothers.",
+     "They carried cadaverous particles on their hands.",
+     "The midwives of the Second Clinic never touched corpses."
+    ]
+   },
+   {
+    "feel": "recognition",
+    "lines": [
+     "You see, it's like cutting raw chicken, then making a salad with the same hands."
+    ]
+   },
+   {
+    "feel": "relief",
+    "lines": [
+     "So Semmelweis ordered hand washing in chlorinated lime.",
+     "It worked best to remove the putrid smell of autopsy tissue.",
+     "The death rate fell from 18% to less than 2%."
+    ]
+   },
+   {
+    "feel": "anger",
+    "lines": [
+     "But some doctors were offended.",
+     "Gentlemen's hands, they felt, could not be unclean.",
+     "They mocked him.",
+     "Later, he was dismissed from the hospital for political reasons."
+    ]
+   },
+   {
+    "feel": "irony",
+    "lines": [
+     "In 1865, guards at an asylum beat him.",
+     "14 days later, he died from a gangrenous wound on his right hand."
+    ]
+   }
+  ],
+  "key_words": [
+   "chlorine",
+   "Semmelweis",
+   "Vienna",
+   "childbed",
+   "knees",
+   "Kolletschka",
+   "scalpel",
+   "corpses",
+   "midwives",
+   "chicken",
+   "lime",
+   "offended",
+   "asylum",
+   "wound"
+  ],
+  "claims": [
+   {
+    "claim": "Semmelweis was appointed assistant in the First Obstetrical Clinic of the Vienna General Hospital on 1 July 1846.",
+    "url": "https://en.wikipedia.org/wiki/Ignaz_Semmelweis"
+   },
+   {
+    "claim": "The First Clinic had an average maternal mortality rate of about 10% due to puerperal fever; the Second Clinic's rate averaged less than 4%.",
+    "url": "https://en.wikipedia.org/wiki/Ignaz_Semmelweis"
+   },
+   {
+    "claim": "Semmelweis described desperate women begging on their knees not to be admitted to the First Clinic.",
+    "url": "https://en.wikipedia.org/wiki/Ignaz_Semmelweis"
+   },
+   {
+    "claim": "In 1847 his good friend Jakob Kolletschka was accidentally poked with a student's scalpel while performing a post mortem examination and died; his autopsy showed a pathology similar to that of the women dying from puerperal fever.",
+    "url": "https://en.wikipedia.org/wiki/Ignaz_Semmelweis"
+   },
+   {
+    "claim": "Semmelweis proposed that he and the medical students carried cadaverous particles on their hands from the autopsy room to the patients; the student midwives of the Second Clinic had no contact with corpses.",
+    "url": "https://en.wikipedia.org/wiki/Ignaz_Semmelweis"
+   },
+   {
+    "claim": "He instituted hand washing with a solution of chlorinated lime between autopsy work and the examination of patients, because it worked best to remove the putrid smell of infected autopsy tissue.",
+    "url": "https://en.wikipedia.org/wiki/Ignaz_Semmelweis"
+   },
+   {
+    "claim": "The maternal mortality rate dropped from 18% to less than 2%.",
+    "url": "https://en.wikipedia.org/wiki/Ignaz_Semmelweis"
+   },
+   {
+    "claim": "Some doctors were offended at the suggestion that they should wash their hands, feeling that their social status as gentlemen was inconsistent with the idea that their hands could be unclean, and mocked him.",
+    "url": "https://en.wikipedia.org/wiki/Ignaz_Semmelweis"
+   },
+   {
+    "claim": "He was dismissed from the hospital for political reasons.",
+    "url": "https://en.wikipedia.org/wiki/Ignaz_Semmelweis"
+   },
+   {
+    "claim": "In 1865 he was committed to an asylum, where he was beaten by the guards; he died 14 days later from a gangrenous wound on his right hand.",
+    "url": "https://en.wikipedia.org/wiki/Ignaz_Semmelweis"
+   },
+   {
+    "claim": "In 1847 Semmelweis imposed a new rule mandating handwashing with chlorine for doctors.",
+    "url": "https://doi.org/10.15167/2421-4248/jpmh2021.62.3.2161"
+   }
+  ]
+ },
+ "film": {
+  "era": "1840s",
+  "cast": {
+   "semmelweis": "a 29 year old Hungarian doctor, stocky with a round boyish face, light brown hair receding at the temples, bushy light brown side whiskers and a small light brown moustache, wearing a dark burgundy frock coat over a dove grey waistcoat with a white shirt and a black bow tie, 1840s",
+   "kolletschka": "a 43 year old Austrian professor of medicine, very thin and tall, a long hollow-cheeked pale face, wavy jet black hair to his collar, clean shaven, wearing a loose white linen work smock over a black waistcoat, 1840s",
+   "mother": "a 23 year old Austrian woman, slim, a pale freckled oval face with green eyes, long copper red hair in a loose side braid, wearing a plain white linen nightgown, 1840s",
+   "critic": "a 61 year old Austrian professor of obstetrics, heavy and round bellied, a bald shiny head, bushy white mutton chop whiskers with a shaved chin, small gold rimmed spectacles, wearing a black tailcoat with a red silk cravat, 1840s"
+  },
+  "key_words": [
+   "chlorine",
+   "Semmelweis",
+   "Vienna",
+   "childbed",
+   "knees",
+   "Kolletschka",
+   "scalpel",
+   "corpses",
+   "midwives",
+   "chicken",
+   "lime",
+   "offended",
+   "asylum",
+   "wound"
+  ],
+  "music": "tense",
+  "shots": [
+   {
+    "name": "hook",
+    "at": 0,
+    "prompt": "close-up, a doctor pouring cloudy chlorine water from a tin jug over another doctor's hands at a stone basin, he is {semmelweis}, 1840s hospital, cold morning light",
+    "check": "Is a man pouring water from a jug?",
+    "who": "semmelweis",
+    "clip": true,
+    "motion": "he tips the jug and water splashes over the hands, slow camera push in"
+   },
+   {
+    "name": "scrub",
+    "at": "wash#1",
+    "prompt": "extreme close-up, two hands scrubbing hard in a white basin of cloudy water, red raw knuckles, 1840s hospital, grey window light",
+    "check": "Are two hands scrubbing in a basin?",
+    "clip": true,
+    "motion": "the hands rub together hard and water ripples, slow camera push in"
+   },
+   {
+    "name": "vienna",
+    "at": "1846#1",
+    "prompt": "wide shot, a huge pale yellow stone hospital with rows of tall windows in old Vienna, snow on the roofs, horse carriages in the street, winter dusk",
+    "check": "Is this a large stone building?",
+    "move": "push",
+    "xfade": true
+   },
+   {
+    "name": "ward",
+    "at": "maternity#1",
+    "prompt": "wide shot, a long vaulted hospital ward with two rows of iron beds and women lying in them, tall arched windows, grey daylight, 1840s",
+    "check": "Is this a long room with rows of beds?",
+    "move": "left"
+   },
+   {
+    "name": "nurse",
+    "at": "there#1",
+    "prompt": "medium shot, a nurse in a grey dress carrying an oil lamp between beds of sick women, dark hospital ward at night",
+    "check": "Is a woman carrying an oil lamp?",
+    "clip": true,
+    "motion": "she lifts the lamp higher, slow camera push in"
+   },
+   {
+    "name": "fever",
+    "at": "mothers#1",
+    "prompt": "close-up, a young mother lying sick with fever in an iron hospital bed, sweat on her brow, she is {mother}, dim grey light",
+    "check": "Is a woman lying sick in bed?",
+    "who": "mother",
+    "clip": true,
+    "motion": "she turns her head weakly on the pillow, slow camera push in"
+   },
+   {
+    "name": "second",
+    "at": "second#1",
+    "prompt": "medium shot, an older midwife in a white apron handing a swaddled baby to a smiling mother sitting up in bed, bright clean ward, warm sunlight",
+    "check": "Is a woman handing over a baby?",
+    "clip": true,
+    "motion": "the midwife lowers the baby into the mother's arms, slow camera pull back"
+   },
+   {
+    "name": "crowd",
+    "at": "women#1",
+    "prompt": "medium shot, three pregnant women in shawls pleading with clasped hands at a tall hospital door, stone entrance hall, cold blue light, 1840s",
+    "check": "Are women pleading at a door?",
+    "clip": true,
+    "motion": "the women shake their clasped hands, slow camera push in",
+    "hit": "begged#1"
+   },
+   {
+    "name": "knees",
+    "at": "knees#1",
+    "prompt": "close-up, a pregnant woman in a brown shawl kneeling on a stone floor and clutching the hem of a doctor's coat, tears on her cheeks, dim hall light",
+    "check": "Is a woman kneeling on a stone floor?",
+    "clip": true,
+    "motion": "she pulls at the coat hem and sobs, slow camera push in"
+   },
+   {
+    "name": "door",
+    "at": "first#2",
+    "prompt": "wide shot, a gloomy hospital corridor leading to a dark open doorway, flickering oil lamps on the walls, 1840s",
+    "check": "Is there a dark doorway at the end of a corridor?",
+    "move": "push"
+   },
+   {
+    "name": "morgue",
+    "at": "1847#1",
+    "prompt": "wide shot, a cold stone autopsy room with long tables under white sheets, a high skylight, grey light, 1840s",
+    "check": "Is this a stone room with sheet-covered tables?",
+    "move": "push",
+    "xfade": true
+   },
+   {
+    "name": "autopsy",
+    "at": "kolletschka#1",
+    "prompt": "medium shot, a thin professor bending over a sheet-covered body on a stone table, holding a scalpel, he is {kolletschka}, cold autopsy room, pale skylight",
+    "check": "Is a man bending over a covered body?",
+    "who": "kolletschka",
+    "clip": true,
+    "motion": "he leans closer with the scalpel, slow camera push in"
+   },
+   {
+    "name": "cut",
+    "at": "scalpel#1",
+    "prompt": "extreme close-up, a steel scalpel nicking a fingertip, one bright red drop of blood welling up, stone table, cold light",
+    "check": "Is a scalpel touching a fingertip?",
+    "clip": true,
+    "motion": "the blood drop swells slowly, slow camera push in"
+   },
+   {
+    "name": "dead",
+    "at": "kolletschka#2",
+    "prompt": "medium shot, a pale thin man lying still in a narrow bed with his eyes closed, a single candle burning beside him, dark room",
+    "check": "Is a man lying still in a bed?",
+    "who": "kolletschka",
+    "move": "down",
+    "hit": "died#3"
+   },
+   {
+    "name": "shock",
+    "at": "body#1",
+    "prompt": "close-up, a doctor leaning over a stone autopsy table with his mouth open in shock, he is {semmelweis}, cold pale skylight",
+    "check": "Is a man leaning over a table in shock?",
+    "who": "semmelweis",
+    "clip": true,
+    "motion": "his eyes widen and he straightens slowly, slow camera push in"
+   },
+   {
+    "name": "dying",
+    "at": "dying#1",
+    "prompt": "close-up, a feverish young mother tossing in a sweat-soaked bed, a wet cloth on her forehead, she is {mother}, dim candle light",
+    "check": "Is a woman lying in bed with a cloth on her forehead?",
+    "who": "mother",
+    "clip": true,
+    "motion": "she tosses her head on the pillow, slow camera pull back"
+   },
+   {
+    "name": "realize",
+    "at": "semmelweis#2",
+    "prompt": "medium close-up, a doctor staring down at his own open hands, wide-eyed, he is {semmelweis}, dark hospital corridor, a shaft of window light",
+    "check": "Is a man staring at his open hands?",
+    "who": "semmelweis",
+    "clip": true,
+    "motion": "he turns his palms slowly, slow camera push in",
+    "xfade": true
+   },
+   {
+    "name": "corridor",
+    "at": "corpses#1",
+    "prompt": "medium shot, four young medical students in dark coats hurrying down a stone hospital corridor, wiping their hands on their coats, dim lamp light",
+    "check": "Are young men hurrying down a corridor?",
+    "clip": true,
+    "motion": "the students wipe their hands as they walk, slow camera pull back"
+   },
+   {
+    "name": "touch",
+    "at": "they#1",
+    "prompt": "medium shot, a young student in a grey coat leaning over a sick mother's bed and touching her wrist, dim hospital ward, lamp light",
+    "check": "Is a young man leaning over a bed?",
+    "clip": true,
+    "motion": "he presses her wrist gently, slow camera push in"
+   },
+   {
+    "name": "dirty",
+    "at": "particles#1",
+    "prompt": "extreme close-up, a young man's unwashed hands with dark grime under the fingernails, held over a hospital blanket, dim light",
+    "check": "Are there dirty hands?",
+    "move": "push"
+   },
+   {
+    "name": "midwives",
+    "at": "midwives#1",
+    "prompt": "medium shot, two young midwives in white aprons bathing a newborn baby in a copper tub, bright clean ward, warm window light",
+    "check": "Are women bathing a baby in a tub?",
+    "clip": true,
+    "motion": "they lift water over the baby gently, slow camera push in"
+   },
+   {
+    "name": "linen",
+    "at": "never#1",
+    "prompt": "close-up, a midwife's clean pink hands folding a crisp white linen sheet, warm window light",
+    "check": "Are hands folding a white sheet?",
+    "clip": true,
+    "motion": "the hands smooth the sheet flat, slow camera push in"
+   },
+   {
+    "name": "chicken",
+    "at": "cutting#1",
+    "prompt": "close-up, hands slicing raw pink chicken on a wooden board in a home kitchen, a knife, warm light",
+    "check": "Are hands cutting raw chicken?",
+    "clip": true,
+    "motion": "the knife slides through the chicken, slow camera push in"
+   },
+   {
+    "name": "salad",
+    "at": "salad#1",
+    "prompt": "close-up, the same hands tossing green salad leaves in a white bowl on a kitchen table, warm light",
+    "check": "Are hands tossing salad in a bowl?",
+    "move": "down"
+   },
+   {
+    "name": "order",
+    "at": "so#1",
+    "prompt": "medium shot, a doctor pointing firmly at a stone basin of milky water while students line up, he is {semmelweis}, hospital ward entrance, morning light",
+    "check": "Is a man pointing at a basin?",
+    "who": "semmelweis",
+    "clip": true,
+    "motion": "he jabs his finger at the basin, slow camera push in",
+    "xfade": true
+   },
+   {
+    "name": "plunge",
+    "at": "chlorinated#1",
+    "prompt": "extreme close-up, two hands plunging into a stone basin of milky white water, splashing, cold morning light",
+    "check": "Are hands plunging into milky water?",
+    "clip": true,
+    "motion": "the hands dip in and water splashes, slow camera push in"
+   },
+   {
+    "name": "sniff",
+    "at": "best#1",
+    "prompt": "close-up, a young student lifting his wet hands to his nose and sniffing, surprised, hospital ward, morning light",
+    "check": "Is a young man sniffing his hands?",
+    "clip": true,
+    "motion": "he sniffs and raises his eyebrows, slow camera push in"
+   },
+   {
+    "name": "rinse",
+    "at": "autopsy#2",
+    "prompt": "close-up, a doctor's hands rinsing a steel scalpel in a basin of milky water, cold morning light",
+    "check": "Are hands rinsing a scalpel in a basin?",
+    "clip": true,
+    "motion": "the scalpel swishes through the water, slow camera push in"
+   },
+   {
+    "name": "baby",
+    "at": "death#1",
+    "prompt": "medium shot, a young mother sitting up in bed smiling and cradling her newborn baby, she is {mother}, bright sunny ward",
+    "check": "Is a woman holding a baby?",
+    "who": "mother",
+    "clip": true,
+    "motion": "she rocks the baby gently, slow camera push in"
+   },
+   {
+    "name": "newborn",
+    "at": "from#2",
+    "prompt": "extreme close-up, a newborn baby's tiny hand gripping a woman's finger, soft white blanket, warm sunlight",
+    "check": "Is a baby's hand gripping a finger?",
+    "clip": true,
+    "motion": "the tiny fingers squeeze, slow camera push in"
+   },
+   {
+    "name": "offended",
+    "at": "but#1",
+    "prompt": "medium shot, an old professor scowling and folding his arms, he is {critic}, wood-panelled lecture hall, warm lamp light",
+    "check": "Is a man folding his arms?",
+    "who": "critic",
+    "clip": true,
+    "motion": "he scowls and shakes his head slowly, slow camera push in",
+    "hit": "offended#1"
+   },
+   {
+    "name": "gentleman",
+    "at": "hands#4",
+    "prompt": "close-up, a gentleman doctor in a black tailcoat holding up his hands and admiring them proudly, wood-panelled room, lamp light",
+    "check": "Is a man holding up his hands?",
+    "clip": true,
+    "motion": "he turns his hands proudly, slow camera push in"
+   },
+   {
+    "name": "mock",
+    "at": "they#3",
+    "prompt": "medium shot, three bearded doctors in black frock coats laughing and pointing, smoky gentlemen's club, warm lamp light",
+    "check": "Are three men laughing and pointing?",
+    "clip": true,
+    "motion": "they laugh and point, slow camera pull back"
+   },
+   {
+    "name": "lost",
+    "at": "later#1",
+    "prompt": "medium shot, a doctor standing on wet hospital steps in the rain holding a small leather bag, head bowed, he is {semmelweis}, grey dusk",
+    "check": "Is a man standing on steps in the rain?",
+    "who": "semmelweis",
+    "clip": true,
+    "motion": "rain falls and he lowers his head, slow camera pull back"
+   },
+   {
+    "name": "gates",
+    "at": "political#1",
+    "prompt": "close-up, tall iron hospital gates swinging shut in the rain, wet cobblestones, grey dusk",
+    "check": "Are there iron gates in the rain?",
+    "move": "push"
+   },
+   {
+    "name": "asylum",
+    "at": "1865#1",
+    "prompt": "wide shot, a grim grey stone asylum building behind tall iron gates, bare trees, stormy dusk sky",
+    "check": "Is there a stone building behind iron gates?",
+    "move": "push",
+    "xfade": true
+   },
+   {
+    "name": "guards",
+    "at": "beat#1",
+    "prompt": "medium shot, two burly guards in grey uniforms raising wooden clubs in a dark stone corridor, lantern light",
+    "check": "Are two men raising clubs?",
+    "clip": true,
+    "motion": "they raise the clubs higher, slow camera push in",
+    "hit": "beat#1"
+   },
+   {
+    "name": "cell",
+    "at": "days#1",
+    "prompt": "wide shot, a bare stone cell with a narrow cot and a man lying under a rough blanket, a barred window, cold blue moonlight",
+    "check": "Is a man lying on a cot in a cell?",
+    "move": "push"
+   },
+   {
+    "name": "hand",
+    "at": "gangrenous#1",
+    "prompt": "extreme close-up, a man's right hand lying limp on a rough grey blanket, wrapped in a dirty stained bandage, cold blue light",
+    "check": "Is a bandaged hand lying on a blanket?",
+    "move": "push"
+   },
+   {
+    "name": "last",
+    "at": "right#1",
+    "prompt": "extreme close-up, limp fingers of a bandaged right hand going still on a grey blanket, cold blue moonlight",
+    "check": "Are limp fingers lying on a blanket?",
+    "move": "push"
+   }
+  ]
+ }
+}

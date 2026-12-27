@@ -1,0 +1,375 @@
+{
+ "script": {
+  "title": "Why Ship Bottoms Are Still Painted Red",
+  "beats": [
+   {
+    "feel": "curiosity",
+    "lines": [
+     "Shipbuilders nailed thin sheets of copper over a ship's wooden hull."
+    ]
+   },
+   {
+    "feel": "frustration",
+    "lines": [
+     "In the Age of Sail, barnacles and weeds grew on the hull.",
+     "Sailing ships suffered severely from this fouling.",
+     "A fouled ship's top speed dropped.",
+     "It struggled to sail into the wind.",
+     "Shipworms bored into the hull and caused severe damage."
+    ]
+   },
+   {
+    "feel": "hope",
+    "lines": [
+     "So, starting in the mid-1700s, thin sheets of copper were nailed onto hulls.",
+     "Later came yellow metal and zinc."
+    ]
+   },
+   {
+    "feel": "dread",
+    "lines": [
+     "Then iron ships joined the British navy.",
+     "In 1847, the Admiralty considered a proposal to sell all its iron ships.",
+     "The reason was the growth on their hulls."
+    ]
+   },
+   {
+    "feel": "recognition",
+    "lines": [
+     "You see, it's like running in muddy boots.",
+     "Every step drags you back."
+    ]
+   },
+   {
+    "feel": "relief",
+    "lines": [
+     "Then an anti-fouling paint with very fair results was found.",
+     "The iron ships were kept, and more were built.",
+     "Early paints used copper, like copper sulphate.",
+     "Today, some copper paints slowly wear off, releasing a copper-based poison into the water.",
+     "Barnacles and algae struggle to grow."
+    ]
+   },
+   {
+    "feel": "surprise",
+    "lines": [
+     "And those old copper paints were red.",
+     "That's why ship bottoms are still painted red today."
+    ]
+   }
+  ],
+  "key_words": [
+   "copper",
+   "hull",
+   "barnacles",
+   "fouling",
+   "speed",
+   "shipworms",
+   "yellow metal",
+   "iron ships",
+   "Admiralty",
+   "muddy boots",
+   "paint",
+   "poison",
+   "red"
+  ],
+  "claims": [
+   {
+    "claim": "In the Age of Sail, sailing vessels suffered severely from the growth of barnacles and weeds on the hull, called fouling.",
+    "url": "https://en.wikipedia.org/wiki/Anti-fouling_paint"
+   },
+   {
+    "claim": "The maximum speed of a ship decreases as its hull becomes fouled; fouling hampers a ship's ability to sail upwind; shipworms would bore into the hull causing severe damage.",
+    "url": "https://en.wikipedia.org/wiki/Anti-fouling_paint"
+   },
+   {
+    "claim": "Starting in the mid-1700s thin sheets of copper were nailed onto the hull in an attempt to prevent marine growth.",
+    "url": "https://en.wikipedia.org/wiki/Anti-fouling_paint"
+   },
+   {
+    "claim": "Sheathing wood gave way to copper, then to yellow metal and, to a lesser extent, zinc.",
+    "url": "https://doi.org/10.1080/17581206.2024.2349064"
+   },
+   {
+    "claim": "The British Admiralty considered a proposal in 1847 to limit the number of iron ships, only recently introduced into naval service, and even to consider the sale of all iron ships, due to significant problems with biofouling.",
+    "url": "https://en.wikipedia.org/wiki/Anti-fouling_paint"
+   },
+   {
+    "claim": "Once an antifouling paint with very fair results was found, the iron ships were instead retained and continued to be built.",
+    "url": "https://en.wikipedia.org/wiki/Anti-fouling_paint"
+   },
+   {
+    "claim": "One of the first successful commercial patents was a metallic soap compound with copper sulphate.",
+    "url": "https://en.wikipedia.org/wiki/Anti-fouling_paint"
+   },
+   {
+    "claim": "Ablative bottom paints slowly slough off in the water, releasing a copper or zinc based biocide; copper biocides impede growth of barnacles and algae.",
+    "url": "https://en.wikipedia.org/wiki/Anti-fouling_paint"
+   },
+   {
+    "claim": "Historically, copper paints were red, leading to ship bottoms still being painted red today.",
+    "url": "https://en.wikipedia.org/wiki/Anti-fouling_paint"
+   }
+  ]
+ },
+ "film": {
+  "era": "1840s",
+  "cast": {
+   "shipwright": "a 44 year old English shipwright, barrel chested and strong, a broad red-cheeked face, a shaved head and a thick ginger beard, wearing a sweat-stained cream linen shirt with rolled sleeves and a heavy tan canvas apron, 1780s",
+   "captain": "a 50 year old English sea captain, wiry and weathered, a hawk-nosed tanned face with deep crow's feet, long white hair tied back in a queue, clean shaven, wearing a faded sky blue wool coat with brass buttons and a black tricorn hat, 1780s",
+   "admiral": "a 63 year old British admiral, tall and stooped, a long gaunt pale face with a sharp chin, thin swept white hair, bushy grey eyebrows, clean shaven, wearing a black naval tailcoat with heavy gold epaulettes and gold braid cuffs, 1840s",
+   "workman": "a 27 year old Scottish dockyard painter, short and wiry, a freckled narrow face, curly orange hair under a flat grey cap, a thin stubble, wearing paint-splattered white overalls over a brown wool shirt, 1890s"
+  },
+  "key_words": [
+   "copper",
+   "hull",
+   "barnacles",
+   "fouling",
+   "speed",
+   "shipworms",
+   "yellow metal",
+   "iron ships",
+   "Admiralty",
+   "muddy boots",
+   "paint",
+   "poison",
+   "red"
+  ],
+  "music": "curious",
+  "shots": [
+   {
+    "name": "hook",
+    "at": 0,
+    "prompt": "medium shot, a shipbuilder hammering a thin shiny copper sheet onto the wooden hull of a ship in a dry dock, he is {shipwright}, bright morning sun",
+    "check": "Is a man hammering a copper sheet onto a hull?",
+    "who": "shipwright",
+    "clip": true,
+    "motion": "he swings the hammer down, slow camera push in"
+   },
+   {
+    "name": "nail",
+    "at": "copper#1",
+    "prompt": "extreme close-up, a hammer driving a nail into a shiny copper sheet on dark wood, sparks of sunlight on the metal",
+    "check": "Is a hammer hitting a nail in copper?",
+    "clip": true,
+    "motion": "the hammer strikes the nail, slow camera push in"
+   },
+   {
+    "name": "sail",
+    "at": "in#1",
+    "prompt": "wide shot, a tall three-masted wooden warship sailing across a grey choppy sea, white sails full, stormy light, 1700s",
+    "check": "Is a tall sailing ship at sea?",
+    "move": "right",
+    "xfade": true
+   },
+   {
+    "name": "barnacles",
+    "at": "barnacles#1",
+    "prompt": "extreme close-up, barnacles and long green weeds clinging to a wooden ship hull underwater, murky green water",
+    "check": "Are there barnacles on a wooden hull?",
+    "clip": true,
+    "motion": "the weeds sway in the current, slow camera push in"
+   },
+   {
+    "name": "scrape",
+    "at": "sailing#1",
+    "prompt": "medium shot, sailors scraping weeds and barnacles off the hull of a beached wooden ship with long iron scrapers, low tide, grey sky",
+    "check": "Are sailors scraping a ship's hull?",
+    "clip": true,
+    "motion": "they drag the scrapers down the hull, slow camera pull back"
+   },
+   {
+    "name": "slow",
+    "at": "a#2",
+    "prompt": "wide shot, a heavy wooden sailing ship wallowing low in calm water with slack sails, hazy afternoon",
+    "check": "Is a sailing ship on calm water?",
+    "clip": true,
+    "motion": "the slack sails flap gently, slow camera move left"
+   },
+   {
+    "name": "wheel",
+    "at": "it#1",
+    "prompt": "medium shot, a sea captain gripping a ship's wheel and straining against a strong wind, spray flying, he is {captain}, stormy deck",
+    "check": "Is a man gripping a ship's wheel?",
+    "who": "captain",
+    "clip": true,
+    "motion": "he hauls the wheel against the wind, slow camera push in"
+   },
+   {
+    "name": "worms",
+    "at": "shipworms#1",
+    "prompt": "extreme close-up, a wooden plank riddled with round holes and tunnels, crumbling at the edges, dim light",
+    "check": "Is there a wooden plank full of holes?",
+    "move": "push",
+    "hit": "bored#1"
+   },
+   {
+    "name": "rotten",
+    "at": "hull#3",
+    "prompt": "medium shot, a ship carpenter holding up a rotten crumbling plank full of holes and frowning, shipyard, grey light",
+    "check": "Is a man holding up a rotten plank?",
+    "clip": true,
+    "motion": "he turns the crumbling plank in his hands, slow camera push in"
+   },
+   {
+    "name": "lift",
+    "at": "so#1",
+    "prompt": "medium shot, three shipbuilders lifting a big shiny copper sheet against a wooden ship hull in a dry dock, sunny morning, 1700s",
+    "check": "Are men lifting a copper sheet?",
+    "clip": true,
+    "motion": "they press the sheet against the hull, slow camera push in",
+    "xfade": true
+   },
+   {
+    "name": "gleam",
+    "at": "copper#2",
+    "prompt": "wide shot, a wooden ship hull gleaming fully covered in copper sheets in a stone dry dock, bright sun",
+    "check": "Is there a ship hull covered in copper?",
+    "move": "up"
+   },
+   {
+    "name": "yellow",
+    "at": "later#1",
+    "prompt": "medium shot, a workman hammering dull yellow metal sheets onto a ship hull from a wooden scaffold, shipyard, warm light",
+    "check": "Is a man hammering metal sheets onto a hull?",
+    "clip": true,
+    "motion": "he taps the hammer on the sheet, slow camera pull back"
+   },
+   {
+    "name": "iron",
+    "at": "then#1",
+    "prompt": "wide shot, a black iron steam warship with tall funnels and masts anchored in a busy harbour, grey sky, 1840s",
+    "check": "Is there an iron steamship in a harbour?",
+    "move": "push",
+    "xfade": true
+   },
+   {
+    "name": "admiral",
+    "at": "in#3",
+    "prompt": "medium shot, an old admiral frowning and tapping a model iron ship on a long polished table, he is {admiral}, wood-panelled room, window light",
+    "check": "Is a man tapping a model ship on a table?",
+    "who": "admiral",
+    "clip": true,
+    "motion": "he taps the model ship and frowns, slow camera push in"
+   },
+   {
+    "name": "push",
+    "at": "sell#1",
+    "prompt": "close-up, a hand pushing a small model iron ship away across a polished wooden table, window light",
+    "check": "Is a hand pushing a model ship?",
+    "clip": true,
+    "motion": "the hand slides the model ship away, slow camera push in",
+    "hit": "sell#1"
+   },
+   {
+    "name": "crust",
+    "at": "reason#1",
+    "prompt": "extreme close-up, thick green weed and white barnacles crusted on a rusty iron hull below the waterline, murky water",
+    "check": "Are there barnacles on an iron hull?",
+    "clip": true,
+    "motion": "the weeds sway slowly in the water, slow camera push in"
+   },
+   {
+    "name": "run",
+    "at": "you#1",
+    "prompt": "medium shot, a boy running hard along a muddy country lane, mud splashing, grey drizzle",
+    "check": "Is a boy running on a muddy lane?",
+    "clip": true,
+    "motion": "his legs pump and mud splashes, slow camera pull back"
+   },
+   {
+    "name": "boots",
+    "at": "boots#1",
+    "prompt": "extreme close-up, a heavy leather boot pulling up out of thick brown mud, drizzle",
+    "check": "Is a boot pulling out of mud?",
+    "clip": true,
+    "motion": "the boot lifts slowly with sticky mud, slow camera push in"
+   },
+   {
+    "name": "found",
+    "at": "then#2",
+    "prompt": "medium shot, dockyard workers brushing thick dark paint onto the lower iron hull of a warship in a dry dock, grey morning, 1840s",
+    "check": "Are workers painting an iron hull?",
+    "clip": true,
+    "motion": "they sweep long brushes along the hull, slow camera pull back",
+    "xfade": true
+   },
+   {
+    "name": "brush",
+    "at": "paint#1",
+    "prompt": "close-up, a wide brush spreading thick glossy paint across a riveted iron plate, morning light",
+    "check": "Is a brush spreading paint on iron?",
+    "clip": true,
+    "motion": "the brush sweeps across the plate, slow camera push in"
+   },
+   {
+    "name": "fleet",
+    "at": "the#10",
+    "prompt": "wide shot, a row of iron warships at anchor in a harbour, smoke drifting from their funnels, golden evening light",
+    "check": "Is there a row of iron warships?",
+    "move": "left"
+   },
+   {
+    "name": "slipway",
+    "at": "more#1",
+    "prompt": "wide shot, a new iron ship hull rising on a slipway with workers on scaffolds around it, shipyard, hazy light",
+    "check": "Is there a ship hull on a slipway?",
+    "move": "up"
+   },
+   {
+    "name": "crystals",
+    "at": "early#1",
+    "prompt": "close-up, a hand pouring bright blue crystals into a bubbling iron pot of paint, workshop, warm firelight",
+    "check": "Is a hand pouring blue crystals into a pot?",
+    "clip": true,
+    "motion": "the crystals pour and the pot bubbles, slow camera push in"
+   },
+   {
+    "name": "flakes",
+    "at": "today#1",
+    "prompt": "close-up, a painted ship bottom underwater with tiny paint flakes slowly drifting off, blue green water, light rays",
+    "check": "Is there a painted ship hull underwater?",
+    "move": "down"
+   },
+   {
+    "name": "cloud",
+    "at": "releasing#1",
+    "prompt": "close-up, a faint pale cloud spreading from a painted ship hull into clear green water, sunlight rays",
+    "check": "Is there a ship hull underwater?",
+    "move": "push"
+   },
+   {
+    "name": "clean",
+    "at": "barnacles#2",
+    "prompt": "extreme close-up, a clean smooth red painted ship hull underwater, a few small barnacles sliding off, sunlight rays",
+    "check": "Is there a smooth red hull underwater?",
+    "move": "push"
+   },
+   {
+    "name": "redpaint",
+    "at": "those#1",
+    "prompt": "medium shot, a dockyard painter rolling bright red paint onto a ship bottom in a dry dock, he is {workman}, sunny morning",
+    "check": "Is a man painting a hull red?",
+    "who": "workman",
+    "clip": true,
+    "motion": "he rolls the red paint upward, slow camera push in",
+    "xfade": true,
+    "hit": "red#1"
+   },
+   {
+    "name": "drydock",
+    "at": "why#1",
+    "prompt": "wide shot, a huge ship in a stone dry dock showing its bright red bottom, workers on the dock floor, clear blue sky",
+    "check": "Is there a big ship with a red bottom?",
+    "move": "up"
+   },
+   {
+    "name": "last",
+    "at": "still#1",
+    "prompt": "low angle close-up of a towering bright red ship hull curving overhead, blue sky",
+    "check": "Is there a red ship hull?",
+    "move": "up"
+   }
+  ]
+ }
+}
