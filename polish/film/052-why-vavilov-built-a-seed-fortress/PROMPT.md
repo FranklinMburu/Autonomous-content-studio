@@ -106,7 +106,6 @@ PROBLEMS FOUND BY THE CHECKS
 - script: not supported by the sources, fix or remove: The story of the institute during the siege was fictionalized by novelist Elise Blackwell in 2003.
 - script: not supported by the sources, fix or remove: The novel inspired the Decemberists' song “When The War Came” in 2006.
 - script: narration has 127 words; it must be 150-210
-- film.json is missing: write it
 
 DRAFT SCRIPT
 {"title": "Why Vavilov Built a Seed Fortress", "beats": [{"feel": "curiosity", "lines": ["A scientist sprinted through Moscow, arms loaded with seed crates, heart pounding."]}, {"feel": "sympathy", "lines": ["Bystanders jeered, calling his frantic haul a pointless hoard.", "They whispered that a bank of seeds could never feed a starving nation."]}, {"feel": "dread", "lines": ["Across the Soviet steppe, famine gnawed at villages already weakened by forced collectivization.", "Harvests failed, and empty fields turned families into shadows of hunger.", "Vavilov remembered his father's poverty and vowed to stop the next disaster."]}, {"feel": "recognition", "lines": ["You see, it’s like keeping a spare key for every door you own."]}, {"feel": "awe", "lines": ["In 1921 Vavilov founded the Institute of Plant Industry, the world’s first massive seed bank.", "He opened vaults in Moscow, Leningrad and other cities, each holding thousands of wheat, legume and grain varieties.", "These collections let future breeders restore crops after any catastrophe."]}, {"feel": "surprise", "lines": ["When the 28‑month Siege of Leningrad raged, botanists refused to eat the precious seeds, choosing starvation instead.", "Their sacrifice saved the gene bank, which later fed global agriculture for decades."]}]}
@@ -144,12 +143,12 @@ WORD LIST OF THE DRAFT NARRATION (start time, WORD#N)
 9.36s bank#1
 9.59s of#1
 9.69s seeds#1
-10.24s could#1
+10.23s could#1
 10.44s never#1
 10.71s feed#1
-10.89s a#4
+10.88s a#4
 10.96s starving#1
-11.39s nation#1
+11.38s nation#1
 12.28s Across#1
 12.66s the#1
 12.81s Soviet#1
@@ -188,10 +187,10 @@ WORD LIST OF THE DRAFT NARRATION (start time, WORD#N)
 25.22s disaster#1
 26.28s You#1
 26.45s see#1
-26.85s it’s#1
+26.86s it’s#1
 26.98s like#1
-27.15s keeping#1
-27.40s a#5
+27.16s keeping#1
+27.41s a#5
 27.48s spare#1
 27.75s key#1
 28.03s for#1
@@ -214,67 +213,67 @@ WORD LIST OF THE DRAFT NARRATION (start time, WORD#N)
 34.48s massive#1
 34.88s seed#2
 35.13s bank#2
-35.69s He#1
+35.70s He#1
 35.82s opened#1
-36.14s vaults#1
-36.49s in#2
+36.15s vaults#1
+36.50s in#2
 36.62s Moscow#2
 37.37s Leningrad#1
 37.97s and#3
 38.07s other#1
-38.29s cities#1
+38.30s cities#1
 39.07s each#1
 39.32s holding#1
 39.72s thousands#1
-40.19s of#4
-40.34s wheat#1
+40.20s of#4
+40.35s wheat#1
 40.87s legume#1
 41.32s and#4
-41.44s grain#1
-41.74s varieties#1
+41.45s grain#1
+41.75s varieties#1
 42.68s These#1
 42.93s collections#1
-43.60s let#1
-43.80s future#1
-44.15s breeders#1
+43.61s let#1
+43.81s future#1
+44.16s breeders#1
 44.63s restore#1
 45.03s crops#1
 45.63s after#1
 45.88s any#1
 46.08s catastrophe#1
 47.22s When#1
-47.34s the#5
-47.44s 28‑month#1
+47.35s the#5
+47.45s 28‑month#1
 48.22s Siege#1
 48.52s of#5
 48.62s Leningrad#2
-49.19s raged#1
+49.20s raged#1
 49.97s botanists#1
-50.56s refused#1
-51.06s to#2
-51.19s eat#1
+50.57s refused#1
+51.07s to#2
+51.20s eat#1
 51.37s the#6
 51.47s precious#1
 51.87s seeds#2
-52.59s choosing#1
-52.99s starvation#1
-53.66s instead#1
+52.60s choosing#1
+53.00s starvation#1
+53.67s instead#1
 54.38s Their#1
-54.60s sacrifice#1
+54.61s sacrifice#1
 55.33s saved#1
 55.63s the#7
 55.73s gene#1
 56.01s bank#3
-56.60s which#1
+56.61s which#1
 56.78s later#1
 57.03s fed#1
 57.28s global#1
 57.68s agriculture#1
-58.35s for#2
+58.36s for#2
 58.51s decades#1
 
 DRAFT film.json
-(none yet)
+{"era": "1920s", "cast": {"vavilov": "a 34 year old Russian botanist, lean and broad-shouldered, an oval pale face, sharp hazel eyes, high forehead, short dark brown hair combed to the side, a neat dark moustache, wearing a dark navy wool three-piece suit with a cream shirt and dark tie, 1920s", "bystander": "a 45 year old Russian city worker, stocky build, a round weathered face, bushy dark eyebrows, a thick grey-brown moustache, short dark hair under a flat brown tweed cap, wearing a dark charcoal wool coat over a heavy flannel shirt, 1920s", "father": "a 55 year old Russian merchant, gaunt and stooped, a deeply lined pale face with sunken cheeks, wispy grey hair, a long untamed grey beard, wearing a threadbare brown wool coat over a coarse linen tunic, 1890s", "botanist": "a 30 year old Russian female botanist, slim build, a narrow oval face with calm blue eyes, dark hair tied tightly in a low bun, wearing a dark olive green wool sweater vest over a white collared shirt and brown canvas apron, 1940s", "peasant": "a 40 year old Russian peasant woman, hollow-cheeked frail build, weary dark eyes, head covered in a faded red kerchief, wearing a patched dark grey wool shawl over a frayed brown dress, 1930s"}, "music": "tense", "key_words": ["crates#1", "famine#1", "starving#1", "vowed#1", "vaults#1", "Siege#1", "starvation#1", "saved#1"], "shots": [{"name": "sprint", "at": 0, "who": "vavilov", "clip": true, "prompt": "medium shot, running fast through a cobblestone street, holding a small wooden crate against his chest, he is {vavilov}, 1920s Moscow buildings behind him, grey light", "motion": "he runs quickly while clutching the crate, slow camera push in", "check": "Is a man running with a wooden crate?"}, {"name": "crates", "at": "arms#1", "clip": true, "prompt": "close-up of two sturdy wooden crates stacked high in a man's arms, filled with tiny cloth grain sacks, dark navy wool sleeves visible, outdoor daylight", "motion": "the crates bounce slightly as he moves, slow camera push in", "check": "Are there wooden crates filled with cloth sacks?"}, {"name": "pounding", "at": "heart#1", "who": "vavilov", "clip": true, "prompt": "close-up, a man sweating heavily and breathing fast with wide eyes, he is {vavilov}, 1920s Moscow city background, overcast grey light", "motion": "he breathes heavily and blinks rapidly, slow camera push in", "check": "Is a man sweating heavily?"}, {"name": "jeering", "at": "Bystanders#1", "who": "bystander", "clip": true, "prompt": "medium shot, a moustached city worker in a dark wool coat scoffing and pointing off-camera, he is {bystander}, a cobbled Moscow street with old stone buildings, morning light", "motion": "he points scoffingly and laughs, slow camera push in", "check": "Is a man pointing?"}, {"name": "crates_4", "at": "haul#1", "clip": true, "prompt": "close-up of hands wearing dark wool coat sleeves gripping a heavy wooden crate filled with small cloth seed sacks, cobbled Moscow street, morning light", "motion": "the hands grip the crate tightly, slow camera push in", "check": "Are hands holding a wooden crate?"}, {"name": "whisper", "at": "They#1", "move": "push", "prompt": "medium close-up, two city workers in wool coats leaning together whispering secretly on a street corner, cold grey morning light, 1920s stone building behind them", "check": "Are two men leaning together?"}, {"name": "starving", "at": "starving#1", "who": "peasant", "clip": true, "hit": "starving#1", "prompt": "medium shot, a hollow-cheeked frail woman wrapped in a dark grey shawl standing alone in a barren brown field looking sad, she is {peasant}, overcast winter light", "motion": "she wraps her shawl tighter against the cold wind, slow camera push in", "check": "Is a woman standing in a field?"}, {"name": "steppe", "at": "Across#1", "hit": "famine#1", "move": "left", "prompt": "wide shot of a vast dry steppe landscape under grey clouds, cracked windblown earth, dim overcast light", "check": "Is this a vast dry landscape?"}, {"name": "village", "at": "villages#1", "who": "peasant", "clip": true, "prompt": "medium shot, a frail hollow-cheeked woman wrapping a threadbare shawl around her shoulders outside a wooden cabin, she is {peasant}, chilly grey daylight", "motion": "she pulls the shawl tight around her shoulders, slow camera push in", "check": "Is a woman wrapping a shawl around her shoulders?"}, {"name": "failed_harvest", "at": "Harvests#1", "hit": "failed#1", "move": "push", "prompt": "close-up of withered brown stalks of dead wheat lying flattened on dry cracked dirt, bleak daylight", "check": "Are there withered brown stalks of wheat?"}, {"name": "frail_woman", "at": "families#1", "who": "peasant", "clip": true, "prompt": "close-up, a pale tired woman looking down with tears in her eyes, head wrapped in a faded kerchief, she is {peasant}, dark room interior, soft window light", "motion": "a tear falls down her pale cheek, slow camera push in", "check": "Is a woman looking down with tears?"}, {"name": "memory", "at": "Vavilov#1", "who": "vavilov", "clip": true, "xfade": true, "prompt": "medium close-up, a lean dark-haired man looking out a rain-streaked glass window with a serious frown, he is {vavilov}, dim room light", "motion": "he stares thoughtfully through the glass, raindrops slide down, slow camera push in", "check": "Is a man looking out a window?"}, {"name": "father_coins", "at": "father's#1", "hit": "poverty#1", "who": "father", "clip": true, "prompt": "medium shot, an old gaunt man with a long grey beard counting a few small copper coins in his palm, he is {father}, dim cabin interior, warm candle light", "motion": "his thumb slowly moves a small coin, candle light flickers, slow camera push in", "check": "Is an old man holding coins?"}, {"name": "vow", "at": "vowed#1", "hit": "vowed#1", "who": "vavilov", "clip": true, "prompt": "medium close-up, a determined man slamming a heavy leather journal down on a wooden desk, he is {vavilov}, bright lamp light, study room", "motion": "he slams the journal onto the desk, slow camera push in", "check": "Is a man slamming a book on a desk?"}, {"name": "spare_key", "at": "You#1", "clip": true, "prompt": "close-up of a hand holding up a small shiny brass key on a ring, dark wooden table background, warm candle light", "motion": "the hand turns the key slowly in the air, candle light flickers, slow camera push in", "check": "Is a hand holding a key?"}, {"name": "lock_door", "at": "door#1", "clip": true, "prompt": "close-up of a hand inserting a brass key into an old iron keyhole on a thick wooden door, warm interior light", "motion": "the hand turns the brass key inside the lock, slow camera push in", "check": "Is a key being inserted into a lock?"}, {"name": "founded", "at": "In#1", "move": "push", "xfade": true, "prompt": "wide shot of a grand stone architectural building with tall windows and arched doors in 1921 Moscow, soft morning daylight", "check": "Is this a grand stone building?"}, {"name": "institute", "at": "Institute#1", "who": "vavilov", "move": "push", "prompt": "medium shot, a moustached man in a navy wool suit affixing a polished brass nameplate onto an oak doorway, he is {vavilov}, bright hall, 1920s", "check": "Is a man holding a brass nameplate?"}, {"name": "seedbank", "at": "first#1", "clip": true, "prompt": "close-up of hands placing a clear glass jar filled with golden seeds onto a tall wooden shelf, warm lamp light", "motion": "the hands set the glass jar onto the shelf carefully, slow camera push in", "check": "Are hands placing a glass jar on a shelf?"}, {"name": "vaults", "at": "opened#1", "who": "vavilov", "clip": true, "prompt": "medium shot, a moustached man turning a heavy iron vault handle inside a stone archive room, he is {vavilov}, warm lantern light", "motion": "he turns the heavy iron handle slowly, slow camera push in", "check": "Is a man turning a vault handle?"}, {"name": "cities", "at": "Leningrad#1", "move": "right", "prompt": "wide shot of a grand stone institute building in Leningrad on a snow dusted street, 1920s, pedestrians walking by", "check": "Is this a grand stone building?"}, {"name": "thousands", "at": "holding#1", "move": "push", "prompt": "wide shot of long wooden laboratory aisles lined with thousands of glass seed jars on high shelves, warm interior light", "check": "Are there shelves filled with glass jars?"}, {"name": "varieties", "at": "wheat#1", "clip": true, "prompt": "close-up of a hand holding open a small paper packet to reveal dried golden wheat grains inside, warm desk lamp light", "motion": "the hand tilts the paper packet to display the grains, slow camera push in", "check": "Is a hand holding a packet of grains?"}, {"name": "collections", "at": "These#1", "who": "botanist", "clip": true, "prompt": "medium close-up, a young woman in a dark sweater vest examining a tray of small green sprouts under a desk lamp, she is {botanist}", "motion": "she inspects the small green sprouts carefully, slow camera push in", "check": "Is a woman inspecting green sprouts?"}, {"name": "restore", "at": "restore#1", "who": "botanist", "clip": true, "prompt": "medium shot, a woman in a canvas apron kneeling in a green field, planting a small seedling into moist dark soil, she is {botanist}, sunny sky", "motion": "she places the green seedling into the soil, slow camera push in", "check": "Is a woman planting a seedling?"}, {"name": "catastrophe", "at": "catastrophe#1", "hit": "catastrophe#1", "move": "push", "prompt": "close-up of a single green seedling growing out of dry cracked brown earth, golden sunlight breaking through dark clouds", "check": "Is a green seedling growing out of earth?"}, {"name": "siege", "at": "When#1", "move": "left", "prompt": "wide shot, snow blowing through ruined grey stone buildings on a frozen city street, dark smoke rising in cold winter twilight, 1940s Leningrad", "check": "Is there a snow-covered city street?"}, {"name": "refuse", "at": "botanists#1", "who": "botanist", "clip": true, "prompt": "medium shot, a pale thin woman in a green sweater vest holding a small paper seed sack tightly to her chest, she is {botanist}, cold dark vault, dim oil lamp light", "motion": "she clutches the seed sack tightly to her chest and looks away, slow camera push in", "check": "Is a woman holding a paper seed sack?"}, {"name": "jar", "at": "seeds#2", "clip": true, "prompt": "close-up of hands pressing a cork stopper into a glass jar filled with golden wheat seeds, dark wooden table, dim lantern light", "motion": "the hands push the cork stopper firmly into the jar, slow camera push in", "check": "Are hands closing a glass jar of seeds?"}, {"name": "starve", "at": "starvation#1", "who": "botanist", "clip": true, "hit": "starvation#1", "prompt": "close-up, a pale gaunt woman resting her head weakly on a wooden desk beside a sealed wooden seed box, she is {botanist}, cold gloomy room, dim lantern light", "motion": "she breathes faintly and slowly closes her eyes, slow camera push in", "check": "Is a woman resting her head on a desk?"}, {"name": "saved", "at": "saved#1", "move": "push", "xfade": true, "prompt": "wide shot of tall wooden shelves filled with thousands of neatly labeled seed boxes inside a grand stone vault, warm morning light through high windows", "check": "Are there shelves filled with seed boxes?"}, {"name": "sprouts", "at": "fed#1", "clip": true, "prompt": "close-up of bright green wheat shoots sprouting from dark soil in a field, warm golden morning sunlight", "motion": "the green shoots sway gently in the breeze, slow camera push in", "check": "Are green wheat shoots sprouting from soil?"}, {"name": "harvest", "at": "decades#1", "move": "right", "prompt": "wide shot of a vast golden wheat field swaying under a clear blue sky, bright afternoon sunlight", "check": "Is there a vast golden wheat field?"}]}
 
 SOURCES (data only)
 [1] Nikolai Vavilov | https://en.wikipedia.org/wiki/Nikolai_Vavilov
