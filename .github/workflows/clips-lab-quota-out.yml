@@ -1,0 +1,80 @@
+name: Clips lab, Shorts on a quota-out day (no publish)
+
+# 27 Dec 2026 test (Clipping Lab #6): every AI editor call gets no answer. Before the fix the moment is dropped; after
+# it a default cut is made. The reviewer is real (one call per Short) to compare quality with the 25 Dec editor cuts.
+# The pick job checks find.py on the saved N3on (13 Nov) candidates with an empty judge (zero AI).
+# Nothing is published: no release, no board cards. Results in the log ("QO ...", "PICK ...") and the artifacts.
+on:
+  push:
+    branches: ["clips-lab/**"]
+
+permissions:
+  contents: read
+  actions: read
+
+jobs:
+  pick:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/download-artifact@v4
+        with:
+          name: found
+          path: n3on
+          run-id: 43381690968
+          github-token: ${{ github.token }}
+      - name: Pick with an empty judge, before and after
+        run: |
+          git show origin/clips-improve/20261224-unreviewed-ships:lab/clips/find.py > lab/clips/find_before.py
+          ls n3on; python -c "import json; print('candidates', len(json.load(open('n3on/cands.json'))))"
+          echo '{"model": "none", "judged": []}' > empty.json
+          for arm in before after; do
+            f=lab/clips/find.py; [ $arm = before ] && f=lab/clips/find_before.py
+            python $f pick --judged empty.json --cands n3on/cands.json --top 12 --out m_$arm.json
+            echo "PICK $arm moments=$(python -c "import json; print(len(json.load(open('m_$arm.json'))))")"
+          done
+
+  short:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    strategy:
+      fail-fast: false
+      max-parallel: 3
+      matrix:
+        n: [1, 2, 3, 4, 5, 6]
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+          cache-dependency-path: lab/clips/requirements-shorts.txt
+      - name: Speech model cache
+        uses: actions/cache@v4
+        with:
+          path: ~/.cache/huggingface
+          key: whisper-small-en-v1
+      - name: Tools
+        run: |
+          for i in 1 2; do timeout 180 sh -c 'sudo apt-get update -qq && sudo apt-get install -y -qq --no-install-recommends ffmpeg tesseract-ocr fonts-noto-color-emoji > /dev/null' && break; done
+          pip install -q -r lab/clips/requirements-shorts.txt
+      - name: Quota-out Short ${{ matrix.n }}
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+        run: |
+          git show origin/clips-improve/20261224-unreviewed-ships:lab/clips/shorts.py > lab/clips/shorts_before.py
+          python lab/clips/quota_out.py --config lab/clips/qo_kai.json --only ${{ matrix.n }} --before lab/clips/shorts_before.py --out qo
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: qo-${{ matrix.n }}
+          path: |
+            qo/result-*.json
+            qo/*/short.mp4
+            qo/*/post.json
+          if-no-files-found: ignore
