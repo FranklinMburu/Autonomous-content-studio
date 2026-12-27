@@ -193,11 +193,12 @@ def one(m, a, model, b, out):
         log("editor: not usable:", ed.get("why"))
         return None
     if not ed:
+        fb_title = f"{a.streamer} live at {int(t) // 3600}:{int(t) % 3600 // 60:02d}:{int(t) % 60:02d}"   # unique: board cards match by title
         # 27 Dec (Clipping Lab #6): no answer (free quota spent, 429s) used to drop the moment, so a quota-dead day made
         # no Shorts at all. A quota failure should cost quality, never recall: cut around the chosen second instead
         # (10 s of setup, 6 s after, then snapped to whole sentences below), keep the finder's title, and say so.
-        ed = {"start": t - a0 - FALLBACK_SETUP, "peak": t - a0, "end": t - a0 + FALLBACK_AFTER, "title": m.get("title") or f"{a.streamer} live",
-              "hook": m.get("title") or f"{a.streamer} live", "why": "no editor answer (free quota spent?): default cut around the chosen second",
+        ed = {"start": t - a0 - FALLBACK_SETUP, "peak": t - a0, "end": t - a0 + FALLBACK_AFTER, "title": m.get("title") or fb_title,
+              "hook": m.get("title") or fb_title, "why": "no editor answer (free quota spent?): default cut around the chosen second",
               "kind": "other", "fallback": True}
         log("editor: NO ANSWER (free quota spent?): default cut around the chosen second")
     start, peak, end = (float(ed.get(k, v)) for k, v in (("start", t - a0 - 20), ("peak", t - a0), ("end", t - a0 + 10)))

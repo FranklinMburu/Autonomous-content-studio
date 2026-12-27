@@ -338,6 +338,12 @@ def test_quota_out_editor_still_cuts():
                           + (f" ({p['duration_s']} s, {p['source']})" if p else " (no Short)"))
                 else:
                     check(p is None, "an editor that watched and said 'not usable' still drops the moment")
+            if want:   # no finder title either (judge out too): each Short still gets its own title (board cards match by title)
+                with tempfile.TemporaryDirectory() as tmp:
+                    out = Path(tmp)
+                    fixture(out / "SC-TEST-02")
+                    p2 = SH.one({"id": "SC-TEST-02", "t": 61, "title": ""}, a, "m", bar(), out)
+                    check(bool(p2) and p2["title"] == "Test live at 0:01:01", f"fallback title is unique per moment ({p2 and p2['title']!r})")
     finally:
         AI.call = real
 
