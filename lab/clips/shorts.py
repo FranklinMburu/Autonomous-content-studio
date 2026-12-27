@@ -31,6 +31,7 @@ from studio.clips.render import render  # noqa: E402
 
 MIN_S = 15            # the measured winners run 11-38 s; under 15 s the setup or the reaction is missing
 PRE, POST = 60, 90   # 13 Nov run 1: 45 s after the moment cut off payoffs and aftermaths; 90 s keeps them
+FALLBACK_SETUP, FALLBACK_AFTER = 10, 6   # 27 Dec: the cut when the editor gives no answer (Franklin kept 11.5-14 s setups)
 
 EDITOR = """You are the editor of a top streamer-clip Shorts channel (@Kick_Clippers / Clipatra style). Below is a
 {dur:.0f} s piece of {streamer}'s live stream "{stream}" (low quality, with sound). The moment we want is around
@@ -186,9 +187,19 @@ def one(m, a, model, b, out):
                                                 hint=m.get("title", ""))}, video_part(low)]) or {}
     if isinstance(ed, list):
         ed = ed[0] if ed else {}
-    if not ed or not ed.get("usable", True):
-        log("editor: not usable:", ed.get("why") if ed else "no answer")
+    if not isinstance(ed, dict):
+        ed = {}
+    if ed and not ed.get("usable", True):                       # the editor watched it and said no: honour it
+        log("editor: not usable:", ed.get("why"))
         return None
+    if not ed:
+        # 27 Dec (Clipping Lab #6): no answer (free quota spent, 429s) used to drop the moment, so a quota-dead day made
+        # no Shorts at all. A quota failure should cost quality, never recall: cut around the chosen second instead
+        # (10 s of setup, 6 s after, then snapped to whole sentences below), keep the finder's title, and say so.
+        ed = {"start": t - a0 - FALLBACK_SETUP, "peak": t - a0, "end": t - a0 + FALLBACK_AFTER, "title": m.get("title") or f"{a.streamer} live",
+              "hook": m.get("title") or f"{a.streamer} live", "why": "no editor answer (free quota spent?): default cut around the chosen second",
+              "kind": "other", "fallback": True}
+        log("editor: NO ANSWER (free quota spent?): default cut around the chosen second")
     start, peak, end = (float(ed.get(k, v)) for k, v in (("start", t - a0 - 20), ("peak", t - a0), ("end", t - a0 + 10)))
     peak = min(max(peak, 2.0), dur - 2.0)                       # the editor's peak can fall outside the piece (13 Nov)
     if end <= start or end <= peak:                             # an end before the start/peak = a bad answer: rebuild it
@@ -279,7 +290,8 @@ def one(m, a, model, b, out):
                             "clipping program or campaign, and its rules, before posting. The predicted views are the "
                             "reviewer's guess, not a measurement. " + ("Checks failed: " + ", ".join(k for k in CHECKS if k not in passed) + ". " if len(passed) < len(CHECKS) else "")
                             + ("Gates failed: " + ", ".join(failed) + "." if failed else "")
-                            + ("" if reviewed else " NOT REVIEWED by the AI (its free quota ran out): judge it yourself.")),
+                            + ("" if reviewed else " NOT REVIEWED by the AI (its free quota ran out): judge it yourself.")
+                            + (" NO AI EDITOR (its free quota ran out): a default cut around the chosen second; check the start, end and title." if ed.get("fallback") else "")),
         "source": {"vod": a.page, "start": round(a0 + start, 1), "peak": round(a0 + peak, 1), "end": round(a0 + end, 1)},
         "editor": ed,
     }

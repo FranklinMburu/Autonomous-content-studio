@@ -297,6 +297,51 @@ def test_unreviewed_short_still_ships():
         check(not hits, f"{f.name}: no raw score format that crashes on None {hits or ''}")
 
 
+def test_quota_out_still_picks():
+    """27 Dec: a day when the judge gets no answer at all (every model out of quota) used to choose 0 moments."""
+    import argparse
+    sys.path.insert(0, str(ROOT / "lab" / "clips"))
+    import find as F
+    with tempfile.TemporaryDirectory() as tmp:
+        tmp = Path(tmp)
+        (tmp / "judged.json").write_text(json.dumps({"model": "x", "judged": []}))
+        (tmp / "cands.json").write_text(json.dumps([{"t": t} for t in (900, 120, 4000, 130, 2500)]))
+        a = argparse.Namespace(judged=str(tmp / "judged.json"), cands=str(tmp / "cands.json"), out=str(tmp / "m.json"),
+                               top=3, gap=60, min_score=0, fill_pct=25)
+        F.pick(a)
+        ms = json.loads((tmp / "m.json").read_text())
+        check([m["t"] for m in ms] == [900, 120, 4000] and all(m.get("unjudged") for m in ms),
+              f"judge answered nothing: the signals' candidates are kept in their order, tagged unjudged ({[m['t'] for m in ms]})")
+
+
+def test_quota_out_editor_still_cuts():
+    """27 Dec: an editor call with no answer (quota) used to drop the moment; it now cuts around the chosen second.
+    An editor that watched and said 'not usable' is still honoured."""
+    import argparse
+    sys.path.insert(0, str(ROOT / "lab" / "clips"))
+    import ai_pass as AI
+    import shorts as SH
+    real = AI.call
+    try:
+        for answer, want in ((None, True), ({"usable": False, "why": "nothing visible"}, False)):
+            AI.call = lambda *x, **k: answer  # noqa: E731
+            with tempfile.TemporaryDirectory() as tmp:
+                out = Path(tmp)
+                fixture(out / "SC-TEST-01")
+                a = argparse.Namespace(streamer="Test", stream_title="test stream", fmt="b", vod="none", page="none", style="reference")
+                p = SH.one({"id": "SC-TEST-01", "t": 60, "title": "Test pressed the button after forty minutes"}, a, "m", bar(), out)
+                if want:
+                    ok = bool(p) and (out / "SC-TEST-01/short.mp4").exists() and p["editor"].get("fallback") is True
+                    check(ok and 15 <= p["duration_s"] <= 25 and p["source"]["start"] <= 60 <= p["source"]["end"] and not p["reviewed"]
+                          and "NO AI EDITOR" in p["before_you_post"] and p["title"].startswith("Test pressed"),
+                          "editor gave no answer: a Short is still cut around the chosen second, flagged NO AI EDITOR, unreviewed"
+                          + (f" ({p['duration_s']} s, {p['source']})" if p else " (no Short)"))
+                else:
+                    check(p is None, "an editor that watched and said 'not usable' still drops the moment")
+    finally:
+        AI.call = real
+
+
 if __name__ == "__main__":
     for name, fn in list(globals().items()):
         if name.startswith("test_") and callable(fn):
