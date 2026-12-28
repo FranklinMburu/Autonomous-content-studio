@@ -109,18 +109,23 @@ def chat_rank(pool, ts, lag=CHAT_LAG, seed=None, gap=30, width=10, order=None):
     return out
 
 
-def fallback_rank(pool, ts=None, fused=None, watch=75):
+def fallback_rank(pool, ts=None, fused=None, watch=75, n=None):
     """28 Dec 2026 (Clipping Lab #6): the order a quota-out day uses when the judge answers nothing. The pool is an even
     grid in time order (11 Dec), so 'keep the file order' picked the stream's opening minutes. Rank instead by the chat
-    burst when there is chat (chat_rank, zero AI; no saturation gate, because the gate's other branch is the judge, and
-    it is out), else by the fused signals' best second within +-watch s, else by time. Returns one dict per pool point,
-    best first: {"t": pool point, "rank": 0.., "pick": the second to cut around, "by": "chat" | "signals" | "time"}."""
+    burst when the chat isn't saturated (chat_rank + the 16 Dec gate, zero AI), else by the fused signals' best second
+    within +-watch s, else by the (saturated) chat, else by time. 28 Dec test: chat burst on saturated chat (Kai's party)
+    fell below time order, so saturated chat goes to the signals, as the gate already does on normal days. Returns one
+    dict per pool point, best first: {"t": pool point, "rank": 0.., "pick": the second to cut around, "by": "chat" |
+    "signals" | "time"}."""
     pool = [int(t) for t in pool]
-    if ts:
-        kept = chat_rank(pool, sorted(ts))
+    ts = sorted(ts or [])
+    has_fused = fused is not None and len(fused) > 0
+    n = n or (len(fused) if has_fused else (max(pool) + watch if pool else 0))
+    if ts and (not has_fused or not chat_saturation(ts, n)[0]):
+        kept = chat_rank(pool, ts)
         seen = {t for _, _, t in kept}
         rows = [(pk, t, "chat") for pk, _, t in kept] + [(t, t, "chat") for t in sorted(pool) if t not in seen]
-    elif fused is not None and len(fused):
+    elif has_fused:
         f, scored = np.asarray(fused, float), []
         for t in pool:
             lo, hi = max(0, t - watch), min(len(f), t + watch + 1)
@@ -280,7 +285,7 @@ def main():
     if a.cands_out:
         cands = make_pool()
         # 28 Dec: each candidate also carries its quota-out rank (find.py pick uses it only if the judge answers nothing)
-        fr = {c["t"]: c for c in fallback_rank(cands, [t for t, _, _ in chat], fams["ALL TOGETHER"])}
+        fr = {c["t"]: c for c in fallback_rank(cands, [t for t, _, _ in chat], fams["ALL TOGETHER"], n=n)}
         Path(a.cands_out).write_text(json.dumps([{"t": t, **{k: v for k, v in fr[int(t)].items() if k != "t"}} for t in cands]))
         print(f"quota-out fallback order: by {fr[int(cands[0])]['by'] if cands else '-'}")
         print(f"candidates for the AI judge: {len(cands)} " + (f"(an even grid, one every {n / max(1, len(cands)):.0f} s)" if POOL_FILL <= 0 else f"({POOL_FILL:.0%} from the signals, the rest fill the largest gaps)"))
