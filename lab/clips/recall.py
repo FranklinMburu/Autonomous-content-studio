@@ -109,6 +109,9 @@ def chat_rank(pool, ts, lag=CHAT_LAG, seed=None, gap=30, width=10, order=None):
     return out
 
 
+CHAT_MIN_BURST = 10   # 28 Dec (reviewer): a chat whose busiest 10 s never reaches 10 messages is too thin to rank by
+
+
 def fallback_rank(pool, ts=None, fused=None, watch=75, n=None):
     """28 Dec 2026 (Clipping Lab #6): the order a quota-out day uses when the judge answers nothing. The pool is an even
     grid in time order (11 Dec), so 'keep the file order' picked the stream's opening minutes. Rank instead by the chat
@@ -121,10 +124,11 @@ def fallback_rank(pool, ts=None, fused=None, watch=75, n=None):
     ts = sorted(ts or [])
     has_fused = fused is not None and len(fused) > 0
     n = n or (len(fused) if has_fused else (max(pool) + watch if pool else 0))
-    if ts and (not has_fused or not chat_saturation(ts, n)[0]):
+    sat, _, _, mx, _ = chat_saturation(ts, n) if ts else (True, 0, 0, 0, 0)
+    if ts and mx >= CHAT_MIN_BURST and (not has_fused or not sat):
         kept = chat_rank(pool, ts)
         seen = {t for _, _, t in kept}
-        rows = [(pk, t, "chat") for pk, _, t in kept] + [(t, t, "chat") for t in sorted(pool) if t not in seen]
+        rows = [(max(0, pk), t, "chat") for pk, _, t in kept] + [(t, t, "chat") for t in sorted(pool) if t not in seen]
     elif has_fused:
         f, scored = np.asarray(fused, float), []
         for t in pool:
