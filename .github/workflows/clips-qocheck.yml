@@ -1,5 +1,6 @@
 name: Clips quota-out ranking check (28 Dec, zero AI)
 
+# Run 2 (28 Dec): the gated rule (saturated chat -> fused signals); words/eyes optional (tim, drlupo saved none).
 # 28 Dec 2026 (Clipping Lab #6): what a day with no judge answers picks. Arm A = today's #366 (the even grid in time
 # order through find.py pick), arm B = recall.fallback_rank (chat burst), both from the saved key and chat of the five
 # streams already tested (no media, no AI). The media job re-runs the real recall.py --cands-out where the VOD still
@@ -85,7 +86,8 @@ jobs:
           s0=$(date +%s); timeout 900 yt-dlp -q -N 16 -f "160p/worst" -o m/low.mp4 "$v" || echo "no 160p: picture family left out"; echo "160p $(( $(date +%s)-s0 )) s"
           k=$(find prev -name twitch.json | head -1); c=$(find prev -name chat.json | head -1)
           w=$(find prev -name words.json | head -1); e=$(find prev -name eyes.json | head -1)
-          A="--key $k --audio m/audio.m4a --words $w --eyes $e --top 20"; [ -s m/low.mp4 ] && A="$A --video m/low.mp4"
+          A="--key $k --audio m/audio.m4a --top 20"; [ -s m/low.mp4 ] && A="$A --video m/low.mp4"
+          [ -n "$w" ] && A="$A --words $w"; [ -n "$e" ] && A="$A --eyes $e"; echo "inputs: $A"
           python lab/clips/recall.py $A --cands-out m/cands_nochat.json --out m/r1.json > m/log1.txt 2>&1 || tail -20 m/log1.txt
           python lab/clips/recall.py $A --chat "$c" --cands-out m/cands_chat.json --out m/r2.json > m/log2.txt 2>&1 || tail -20 m/log2.txt
           grep -h "candidates for the AI judge\|quota-out fallback" m/log1.txt m/log2.txt
