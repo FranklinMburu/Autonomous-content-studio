@@ -16,6 +16,7 @@ permissions:
 
 jobs:
   saved:
+    if: false   # run 3: done in runs 1-2
     runs-on: ubuntu-latest
     timeout-minutes: 10
     strategy:
@@ -50,11 +51,8 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        include:
+        include:   # run 3: the two streams whose runner had no ffmpeg in run 2
           - {stream: party, run: "49270119440", size: 73}
-          - {stream: japan, run: "49270119438", size: 83}
-          - {stream: tim, run: "49270118852", size: 68}
-          - {stream: sypherpk, run: "49270118346", size: 84}
           - {stream: drlupo, run: "49780014371", size: 53}
     steps:
       - uses: actions/checkout@v4
@@ -81,6 +79,9 @@ jobs:
         run: |
           for i in 1 2; do timeout 180 sh -c 'sudo apt-get update -qq && sudo apt-get install -y -qq --no-install-recommends ffmpeg > /dev/null' && break; done
           pip install -q -r lab/clips/requirements-shorts.txt
+          # run 2: apt failed on two runners (no ffmpeg); fall back to the static ffmpeg from imageio-ffmpeg
+          if ! command -v ffmpeg > /dev/null; then pip install -q imageio-ffmpeg && sudo ln -sf "$(python -c 'import imageio_ffmpeg; print(imageio_ffmpeg.get_ffmpeg_exe())')" /usr/local/bin/ffmpeg; fi
+          ffmpeg -version | head -1
           mkdir -p m; v="${{ steps.vod.outputs.url }}"
           s0=$(date +%s); timeout 900 yt-dlp -q -N 8 -f "Audio_Only" -o m/audio.m4a "$v"; echo "audio $(( $(date +%s)-s0 )) s"
           s0=$(date +%s); timeout 900 yt-dlp -q -N 16 -f "160p/worst" -o m/low.mp4 "$v" || echo "no 160p: picture family left out"; echo "160p $(( $(date +%s)-s0 )) s"
