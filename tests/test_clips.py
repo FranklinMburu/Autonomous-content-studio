@@ -397,6 +397,8 @@ def test_quota_out_follows_rank():
     long_f = np.zeros(12000); long_f[300] = 9
     lr = r.fallback_rank(r.even_grid(80, 12000), long_ts, long_f)
     check(lr[0]["by"] == "chat" and abs(lr[0]["pick"] - (6104 - r.CHAT_LAG)) <= 2, f"chat that isn't saturated beats the signals ({lr[0]})")
+    check(r.fallback_rank(r.even_grid(80, 12000), [100.0, 4000.0, 9000.0], long_f)[0]["by"] == "signals", "a chat of 3 messages is too thin: the signals rank")
+    check(all(c["pick"] >= 0 for c in r.fallback_rank(r.even_grid(80, 12000), sorted(long_ts + [1.0 + i * 0.05 for i in range(60)]))), "no pick second before the stream starts")
     with tempfile.TemporaryDirectory() as tmp:
         tmp = Path(tmp)
         (tmp / "judged.json").write_text(json.dumps({"model": "x", "judged": []}))
