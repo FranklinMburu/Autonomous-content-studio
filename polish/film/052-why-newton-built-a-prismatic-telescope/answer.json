@@ -1,0 +1,438 @@
+{
+ "script": {
+  "title": "Why Newton Built a Telescope With No Lens",
+  "beats": [
+   {
+    "feel": "curiosity",
+    "lines": [
+     "Isaac Newton ground his own telescope mirror out of shiny metal."
+    ]
+   },
+   {
+    "feel": "wonder",
+    "lines": [
+     "It started in 1666, with a glass prism.",
+     "Newton sent a round beam of light into the prism.",
+     "Out came a long band of colours.",
+     "The prism bent each colour by a different angle."
+    ]
+   },
+   {
+    "feel": "frustration",
+    "lines": [
+     "Every telescope lens had the same trouble.",
+     "The glass split light into colours too.",
+     "Each colour focused at a different distance, leaving coloured fringes.",
+     "To shrink the blur, astronomers built extremely long telescopes.",
+     "Newton decided the colour problem could not be cured."
+    ]
+   },
+   {
+    "feel": "recognition",
+    "lines": [
+     "You see, your bathroom mirror never puts rainbow edges on your face.",
+     "A mirror has no colour fringes at all."
+    ]
+   },
+   {
+    "feel": "determination",
+    "lines": [
+     "So Newton built a telescope with a mirror instead of a lens.",
+     "He made the mirror from his own mix of highly reflective metal.",
+     "He judged its quality with rings of light, now called Newton's rings."
+    ]
+   },
+   {
+    "feel": "awe",
+    "lines": [
+     "In late 1668, it was ready, about eight inches long.",
+     "It gave a clearer and larger image.",
+     "Newton saw the four moons of Jupiter, and Venus as a crescent."
+    ]
+   },
+   {
+    "feel": "surprise",
+    "lines": [
+     "But Newton was wrong about glass.",
+     "Later, John Dollond combined lenses made of different kinds of glass.",
+     "Still, modern telescopes use mirrors, just like Newton's."
+    ]
+   }
+  ],
+  "key_words": [
+   "Newton",
+   "mirror",
+   "prism",
+   "colours",
+   "fringes",
+   "cured",
+   "rainbow",
+   "metal",
+   "rings",
+   "eight",
+   "Jupiter",
+   "wrong",
+   "Dollond",
+   "mirrors"
+  ],
+  "claims": [
+   {
+    "claim": "In 1666, Newton observed that the spectrum of colours exiting a prism is oblong, even when the light ray entering the prism is circular; the prism refracts different colours by different angles.",
+    "url": "https://en.wikipedia.org/wiki/Isaac_Newton"
+   },
+   {
+    "claim": "He concluded that the lens of any refracting telescope would suffer from the dispersion of light into colours (chromatic aberration).",
+    "url": "https://en.wikipedia.org/wiki/Isaac_Newton"
+   },
+   {
+    "claim": "Different colours of light are brought to focus at different distances from the lens; chromatic aberration shows as fringes of color.",
+    "url": "https://en.wikipedia.org/wiki/Chromatic_aberration"
+   },
+   {
+    "claim": "In the earliest uses of lenses, chromatic aberration was reduced by increasing the focal length, resulting in extremely long telescopes.",
+    "url": "https://en.wikipedia.org/wiki/Chromatic_aberration"
+   },
+   {
+    "claim": "Newton found the chromatic effect incurable, which redirected him from refractive telescope designs toward a reflective one.",
+    "url": "https://doi.org/10.13025/16353"
+   },
+   {
+    "claim": "Mirrors have no chromatic aberration.",
+    "url": "https://en.wikipedia.org/wiki/Chromatic_aberration"
+   },
+   {
+    "claim": "Newton constructed a telescope using reflective mirrors instead of lenses; he ground his own mirrors out of a custom composition of highly reflective speculum metal, using Newton's rings to judge the quality of the optics.",
+    "url": "https://en.wikipedia.org/wiki/Isaac_Newton"
+   },
+   {
+    "claim": "In late 1668 he produced this first reflecting telescope. It was about eight inches long and gave a clearer and larger image; Newton reported he could see the four Galilean moons of Jupiter and the crescent phase of Venus.",
+    "url": "https://en.wikipedia.org/wiki/Isaac_Newton"
+   },
+   {
+    "claim": "Newton's claim that a high-quality refracting telescope would not be possible was later proven incorrect when John Dollond developed telescopes by combining lenses made of different kinds of glass.",
+    "url": "https://en.wikipedia.org/wiki/Isaac_Newton"
+   },
+   {
+    "claim": "Modern telescopes continue to use mirrors, which have no chromatic aberration.",
+    "url": "https://en.wikipedia.org/wiki/Chromatic_aberration"
+   }
+  ]
+ },
+ "film": {
+  "era": "1660s",
+  "cast": {
+   "newton": "a 25 year old English scholar, slim and pale, an oval face with sharp grey eyes and a long straight nose, long straight light brown hair to the shoulders parted in the middle, clean shaven, wearing a plain black wool scholar's gown over a white linen shirt with a wide flat white collar, 1660s",
+   "astronomer": "a 50 year old Dutch astronomer, broad and heavy, a ruddy round face with a big hooked nose, a long curly black wig, a thin black moustache, wearing a mustard yellow coat with silver buttons and a red silk sash, 1660s",
+   "girl": "a 10 year old English girl, small, a round freckled face with green eyes, red curly hair tied with a green ribbon, wearing a pale lavender linen dress with a white apron, 1660s",
+   "dollond": "a 50 year old English optician, tall and bony, a narrow weathered face with bushy grey eyebrows, short grey hair under a small brown cap, clean shaven, wearing a dark green wool coat over a buff waistcoat and a brown leather apron, 1700s"
+  },
+  "key_words": [
+   "Newton#1",
+   "mirror#1",
+   "prism#1",
+   "colours#1",
+   "fringes#1",
+   "cured#1",
+   "rainbow#1",
+   "metal#2",
+   "rings#2",
+   "eight#1",
+   "Jupiter#1",
+   "wrong#1",
+   "Dollond#1",
+   "mirrors#1"
+  ],
+  "music": "curious",
+  "shots": [
+   {
+    "name": "hook",
+    "at": 0,
+    "who": "newton",
+    "prompt": "close-up, a young long-haired scholar grinding a round shiny metal disc on a flat stone with both hands, he is {newton}, cluttered wooden workbench, warm candle light",
+    "check": "Is a man grinding a round metal disc?",
+    "clip": true,
+    "motion": "his hands push the disc in slow circles, slow camera push in"
+   },
+   {
+    "name": "disc",
+    "at": "mirror#1",
+    "prompt": "extreme close-up of a round polished metal disc gleaming on a wooden bench, a candle flame reflected in it, warm candle light",
+    "check": "Is there a round shiny metal disc?",
+    "move": "push"
+   },
+   {
+    "name": "house",
+    "at": "It#1",
+    "prompt": "wide shot of a small grey stone English farmhouse in green fields on a bright summer morning, 1660s",
+    "check": "Is there a stone farmhouse in fields?",
+    "move": "right"
+   },
+   {
+    "name": "prism_up",
+    "at": "glass#1",
+    "who": "newton",
+    "prompt": "medium shot, a young scholar holding up a triangular glass prism into a sunbeam in a dark room, he is {newton}, dark wooden study, one bright shaft of sunlight",
+    "check": "Is a man holding up a glass prism?",
+    "clip": true,
+    "motion": "he turns the prism slightly in the light, slow camera push in"
+   },
+   {
+    "name": "beam",
+    "at": "round#1",
+    "prompt": "close-up, a round white beam of sunlight shining from a hole in a dark window shutter onto a glass prism, dust in the air, dark room",
+    "check": "Is a beam of light hitting a glass prism?",
+    "clip": true,
+    "motion": "dust drifts through the beam, slow camera pan right"
+   },
+   {
+    "name": "stare",
+    "at": "Out#2",
+    "who": "newton",
+    "prompt": "medium shot, a young scholar stepping back and staring at a wall lit with rainbow colours, he is {newton}, dark wooden study, colourful light on his face",
+    "check": "Is a man staring at a wall of colours?",
+    "clip": true,
+    "motion": "he leans in slowly with wide eyes, slow camera push in"
+   },
+   {
+    "name": "band",
+    "at": "colours#1",
+    "hit": "colours#1",
+    "prompt": "extreme close-up, a long band of rainbow colours spread across the open pages of an old book on a desk, dark room",
+    "check": "Is there a band of rainbow colours?",
+    "clip": true,
+    "motion": "the colours shimmer softly on the page, slow camera pan left"
+   },
+   {
+    "name": "fan",
+    "at": "each#1",
+    "prompt": "close-up, a glass prism on a stone window sill splitting sunlight into a fan of colours, a garden blurred outside",
+    "check": "Is a glass prism splitting light into colours?",
+    "clip": true,
+    "motion": "the colours shimmer gently, slow camera push in"
+   },
+   {
+    "name": "lens",
+    "at": "Every#1",
+    "xfade": true,
+    "prompt": "close-up of the big round glass lens at the end of an old brass telescope tube on a wooden stand, a dim study, warm candle light",
+    "check": "Is there a glass lens on a telescope?",
+    "move": "push"
+   },
+   {
+    "name": "glow",
+    "at": "The#4",
+    "prompt": "extreme close-up, a round glass lens held up to a candle with a thin red and blue rainbow glow around its edge, dark background",
+    "check": "Is there a glass lens with a coloured edge?",
+    "clip": true,
+    "motion": "the coloured edge flickers with the candle, slow camera push in"
+   },
+   {
+    "name": "squint",
+    "at": "Each#2",
+    "who": "astronomer",
+    "prompt": "medium shot, a heavy astronomer squinting into the eyepiece of a long brass telescope and frowning, he is {astronomer}, rooftop at night, moonlight",
+    "check": "Is a man looking into a telescope?",
+    "clip": true,
+    "motion": "he squints and pulls back slightly, slow camera pull back"
+   },
+   {
+    "name": "fringe",
+    "at": "coloured#1",
+    "prompt": "close-up of a blurry white star with red and blue coloured rings around it in a black night sky",
+    "check": "Is there a blurry star with coloured rings?",
+    "move": "push"
+   },
+   {
+    "name": "aerial",
+    "at": "astronomers#1",
+    "prompt": "wide shot, an extremely long thin telescope tube hanging from a tall wooden pole in a dark field at night, a tiny man at the far end, starry sky",
+    "check": "Is there a very long telescope on a pole?",
+    "move": "up"
+   },
+   {
+    "name": "doubt",
+    "at": "Newton#3",
+    "who": "newton",
+    "prompt": "medium shot, a young long-haired scholar frowning and shaking his head at a glass lens in his hand, he is {newton}, desk piled with papers, warm candle light",
+    "check": "Is a man frowning at a lens in his hand?",
+    "clip": true,
+    "motion": "he slowly shakes his head, slow camera push in"
+   },
+   {
+    "name": "set_down",
+    "at": "could#1",
+    "hit": "cured#1",
+    "prompt": "close-up, a hand setting a round glass lens face down on a dark wooden desk beside a quill, warm candle light",
+    "check": "Is a hand putting down a glass lens?",
+    "clip": true,
+    "motion": "the hand lets go of the lens, slow camera push in"
+   },
+   {
+    "name": "mirror_girl",
+    "at": "You#1",
+    "xfade": true,
+    "who": "girl",
+    "prompt": "close-up, a little girl smiling at her face in a round hand mirror, she is {girl}, sunny bedroom window, soft morning light",
+    "check": "Is a girl looking into a hand mirror?",
+    "clip": true,
+    "motion": "she tilts the mirror slightly and smiles, slow camera push in"
+   },
+   {
+    "name": "rainbow_face",
+    "at": "rainbow#1",
+    "prompt": "close-up, a small glass prism held beside a girl's freckled cheek, casting a little rainbow onto her skin, sunny window light",
+    "check": "Is there a rainbow on a girl's cheek?",
+    "clip": true,
+    "motion": "the rainbow slides slowly across her cheek, slow camera push in"
+   },
+   {
+    "name": "flat_mirror",
+    "at": "mirror#3",
+    "prompt": "close-up, a candle flame reflected sharp and clear in a flat polished metal mirror, dark wooden table",
+    "check": "Is a candle flame reflected in a metal mirror?",
+    "move": "push"
+   },
+   {
+    "name": "bounce",
+    "at": "fringes#2",
+    "prompt": "extreme close-up, a sunbeam bouncing straight off a polished round metal disc on a stone sill",
+    "check": "Is light bouncing off a shiny metal disc?",
+    "clip": true,
+    "motion": "the light glints across the disc, slow camera pan left"
+   },
+   {
+    "name": "build",
+    "at": "So#1",
+    "xfade": true,
+    "who": "newton",
+    "prompt": "medium shot, a young scholar fitting a short wooden tube together on a workbench, he is {newton}, workshop full of tools, warm afternoon window light",
+    "check": "Is a man fitting a wooden tube together?",
+    "clip": true,
+    "motion": "he slides the tube pieces together, slow camera push in"
+   },
+   {
+    "name": "inside",
+    "at": "mirror#4",
+    "prompt": "close-up looking into the open end of a short wooden tube with a round shiny metal mirror at the bottom",
+    "check": "Is there a round shiny mirror inside a tube?",
+    "move": "push"
+   },
+   {
+    "name": "furnace",
+    "at": "He#1",
+    "who": "newton",
+    "prompt": "medium shot, a young scholar stirring a small glowing crucible over a brick furnace with iron tongs, he is {newton}, dark workshop, orange fire light",
+    "check": "Is a man stirring a glowing crucible?",
+    "clip": true,
+    "motion": "he stirs slowly as sparks rise, slow camera push in"
+   },
+   {
+    "name": "pour",
+    "at": "mix#1",
+    "prompt": "close-up, glowing molten silver metal pouring from a small crucible into a round iron mould, orange fire light",
+    "check": "Is molten metal pouring into a round mould?",
+    "clip": true,
+    "motion": "the molten metal flows into the mould, slow camera push in"
+   },
+   {
+    "name": "inspect",
+    "at": "He#2",
+    "who": "newton",
+    "prompt": "medium close-up, a young scholar bending low over a shiny metal disc with a magnifying glass, he is {newton}, desk by a window, cool grey daylight",
+    "check": "Is a man looking through a magnifying glass at a disc?",
+    "clip": true,
+    "motion": "he leans closer to the disc, slow camera push in"
+   },
+   {
+    "name": "rings",
+    "at": "rings#1",
+    "hit": "rings#2",
+    "prompt": "extreme close-up of rings of rainbow coloured light circling the centre of a polished glass surface, dark background",
+    "check": "Are there coloured rings of light?",
+    "move": "push"
+   },
+   {
+    "name": "ready",
+    "at": "In#2",
+    "xfade": true,
+    "who": "newton",
+    "prompt": "medium shot, a young long-haired scholar proudly holding up a short wooden telescope by an open window, he is {newton}, study at dusk, warm candle light",
+    "check": "Is a man holding up a short telescope?",
+    "clip": true,
+    "motion": "he lifts the telescope a little higher, slow camera push in"
+   },
+   {
+    "name": "small",
+    "at": "eight#1",
+    "prompt": "close-up of a short wooden telescope lying on a desk beside a tall candle and a quill, warm candle light",
+    "check": "Is there a short telescope on a desk?",
+    "move": "left"
+   },
+   {
+    "name": "look",
+    "at": "It#3",
+    "who": "newton",
+    "prompt": "medium shot, a young scholar looking through a short wooden telescope out of an open window at night, he is {newton}, moonlight on his face",
+    "check": "Is a man looking through a telescope at night?",
+    "clip": true,
+    "motion": "he adjusts the telescope gently, slow camera push in"
+   },
+   {
+    "name": "jupiter",
+    "at": "Newton#5",
+    "prompt": "close-up of a bright planet with four tiny bright dots in a line beside it, black starry sky",
+    "check": "Is there a bright planet in a black sky?",
+    "move": "push"
+   },
+   {
+    "name": "venus",
+    "at": "Venus#1",
+    "prompt": "close-up of a thin glowing white crescent of a planet against a deep blue night sky",
+    "check": "Is there a glowing crescent in the sky?",
+    "move": "pull"
+   },
+   {
+    "name": "wrong",
+    "at": "But#1",
+    "xfade": true,
+    "hit": "wrong#1",
+    "prompt": "close-up, a pile of round glass lenses tipping over on a dusty wooden shelf, warm candle light",
+    "check": "Are there round glass lenses on a shelf?",
+    "move": "down"
+   },
+   {
+    "name": "dollond",
+    "at": "Later#1",
+    "who": "dollond",
+    "prompt": "medium shot, a tall grey-haired optician holding up two round glass lenses side by side to the light, he is {dollond}, busy optician's workshop, bright window light",
+    "check": "Is a man holding up two glass lenses?",
+    "clip": true,
+    "motion": "he brings the two lenses together, slow camera push in"
+   },
+   {
+    "name": "doublet",
+    "at": "different#3",
+    "prompt": "close-up, two round glass lenses, one clear and one faintly green, pressed together inside a brass ring on a workbench",
+    "check": "Are two glass lenses pressed together?",
+    "clip": true,
+    "motion": "the lenses catch the light, slow camera orbit"
+   },
+   {
+    "name": "big_mirror",
+    "at": "Still#1",
+    "prompt": "close-up of a huge round mirror reflecting a starry night sky",
+    "check": "Is there a big round mirror reflecting stars?",
+    "move": "pull"
+   },
+   {
+    "name": "end",
+    "at": "just#1",
+    "who": "newton",
+    "prompt": "close-up, a young long-haired scholar smiling and holding up a small round metal mirror, he is {newton}, warm candle light",
+    "check": "Is a man holding up a small round mirror?",
+    "clip": true,
+    "motion": "he tilts the mirror so it glints, slow camera push in"
+   }
+  ]
+ }
+}
