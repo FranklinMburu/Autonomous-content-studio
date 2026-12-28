@@ -390,6 +390,13 @@ def test_quota_out_follows_rank():
     fs = r.fallback_rank(grid, [], fused)
     check(fs[0]["by"] == "signals" and fs[0]["pick"] == 2700 and fs[1]["pick"] == 400, f"no chat: ranked by the fused signals' best second ({[(c['t'], c['pick']) for c in fs[:2]]})")
     check([c["t"] for c in r.fallback_rank(grid)] == sorted(grid), "no chat and no signals: time order")
+    flat = sorted(float(s + i / 13) for s in range(0, 3000) for i in range(13))        # saturated chat (Kai's ceiling)
+    check(r.fallback_rank(grid, flat, fused)[0]["by"] == "signals", "saturated chat with signals: ranked by the signals (the 16 Dec gate)")
+    check(r.fallback_rank(grid, flat)[0]["by"] == "chat", "saturated chat and no signals: the chat is still better than time order")
+    long_ts = sorted([float(t) for t in range(0, 12000, 7)] + [6100 + i * 0.1 for i in range(80)])   # 3.3 h, quiet + one burst
+    long_f = np.zeros(12000); long_f[300] = 9
+    lr = r.fallback_rank(r.even_grid(80, 12000), long_ts, long_f)
+    check(lr[0]["by"] == "chat" and abs(lr[0]["pick"] - (6104 - r.CHAT_LAG)) <= 2, f"chat that isn't saturated beats the signals ({lr[0]})")
     with tempfile.TemporaryDirectory() as tmp:
         tmp = Path(tmp)
         (tmp / "judged.json").write_text(json.dumps({"model": "x", "judged": []}))
