@@ -160,6 +160,15 @@ def pick(a):
         print(f"judge answered {len(given) - len(lost)} of {len(given)} candidates; {len(lost)} unanswered kept at {fill:.2f}")
         ok += [(fill - 1e-6, float(t), {"t": t, "title": "", "kind": "unjudged", "why": "no judge answer; strong signal", "unjudged": True})
                for t in lost]
+    elif getattr(a, "cands", None) and Path(a.cands).exists():
+        # 27 Dec (Clipping Lab #6): the judge answered NOTHING (every model out of quota). The p25 fill above needs at
+        # least one answer, so this day used to choose 0 moments and make no Shorts. Keep the candidates in the
+        # signals' own order instead (the order recall.py wrote them: fused first), all tagged unjudged.
+        given = [int(float(c["t"])) for c in json.loads(Path(a.cands).read_text())]
+        print(f"judge answered 0 of {len(given)} candidates: keeping them in the signals' order (unjudged)")
+        n = max(1, len(given))
+        ok += [(round(5 * (1 - i / n), 4), float(t), {"t": t, "title": "", "kind": "unjudged", "why": "no judge answer; signal order", "unjudged": True})
+               for i, t in enumerate(given)]
     ok.sort(key=lambda x: (-x[0], x[1]))
     keep = []
     for sc, t, m in ok:

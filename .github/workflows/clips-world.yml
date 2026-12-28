@@ -186,10 +186,11 @@ jobs:
         run: |
           python - <<'PY'
           import json, os, subprocess
+          from studio.clips.fmt import score
           posts = json.load(open("shorts/posts.json")); tag = os.environ["TAG"]; repo = os.environ["GITHUB_REPOSITORY"]
           for p in posts:
               s = p["scores"]; ok = p.get("reviewed", True) and s.get("overall") is not None
-              why = (f"Reviewer: overall {s['overall']:g}/10, checks {p['checks_passed']}. Fix next: {p['fix']}") if ok else "Not reviewed by the AI (its free quota ran out). Watch it and decide."
+              why = (f"Reviewer: overall {score(s['overall'])}/10, checks {p['checks_passed']}. Fix next: {p['fix']}") if ok else "Not reviewed by the AI (its free quota ran out). Watch it and decide."
               subprocess.run(["python", "-m", "studio.clips.board", "add", "--lane", "WC", "--title", p["title"], "--stage", "Review" if (not ok or s["overall"] >= 6) else "Skipped",
                               "--video-id", p["id"], "--who", "World Clips", "--why", why[:1900],
                               "--source", p["source"]["vod"], "--clip-file", f"https://github.com/{repo}/releases/download/{tag}/{p['id']}.mp4",

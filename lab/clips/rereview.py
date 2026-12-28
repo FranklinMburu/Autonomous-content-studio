@@ -47,6 +47,8 @@ def main():
         sc = {k: float((rv.get("scores") or {}).get(k, 0) or 0) for k in S.SCORES}
         note = p.get("before_you_post", "").split(" NOT REVIEWED")[0]
         note = note.split("Checks failed:")[0].rstrip() + (" Checks failed: " + ", ".join(k for k in S.CHECKS if k not in passed) + "." if len(passed) < len(S.CHECKS) else "")
+        if (p.get("editor") or {}).get("fallback"):   # 27 Dec: keep the warning that the cut is a default one
+            note += " NO AI EDITOR (its free quota ran out): a default cut around the chosen second; check the start, end and title."
         vp = S.viewer_panel(rv)
         p.update({"viewer": vp, "angle": vp["angle"] or p.get("angle", ""), "checks": rv.get("checks", []), "checks_passed": f"{len(passed)}/{len(S.CHECKS)}", "scores": sc, "reviewed": True,
                   "fix": rv.get("fix", ""), "predicted_views": S.band(sc["overall"]), "before_you_post": note, "rereviewed": True})
