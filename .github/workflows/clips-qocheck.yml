@@ -1,0 +1,93 @@
+name: Clips quota-out ranking check (28 Dec, zero AI)
+
+# 28 Dec 2026 (Clipping Lab #6): what a day with no judge answers picks. Arm A = today's #366 (the even grid in time
+# order through find.py pick), arm B = recall.fallback_rank (chat burst), both from the saved key and chat of the five
+# streams already tested (no media, no AI). The media job re-runs the real recall.py --cands-out where the VOD still
+# downloads: once without chat (the fused-signals fallback, what Twitch gets in production today) and once with chat.
+# Bar fixed before the run (Clipping Improvement Log, 28 Dec). No AI key is given to any step.
+on:
+  push:
+    branches: ["clips-qocheck/**"]
+
+permissions:
+  contents: read
+  actions: read
+
+jobs:
+  saved:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - {stream: party, run: "49270119440", size: 73}
+          - {stream: japan, run: "49270119438", size: 83}
+          - {stream: tim, run: "49270118852", size: 68}
+          - {stream: sypherpk, run: "49270118346", size: 84}
+          - {stream: drlupo, run: "49780014371", size: 53}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - uses: actions/download-artifact@v4
+        with:
+          name: recall-key
+          path: prev
+          run-id: ${{ matrix.run }}
+          github-token: ${{ secrets.GITHUB_TOKEN }}
+      - name: Check
+        run: |
+          pip install -q "numpy>=1.26" "scipy>=1.11"
+          c=$(find prev -name chat.json | head -1); k=$(find prev -name twitch.json | head -1)
+          python lab/clips/qo_rank_check.py --key "$k" --chat "$c" --size ${{ matrix.size }} --name ${{ matrix.stream }} 2>&1 | grep -E "QOCHECK|Error|Traceback"
+
+  media:
+    runs-on: ubuntu-latest
+    timeout-minutes: 35
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - {stream: party, run: "49270119440", size: 73}
+          - {stream: japan, run: "49270119438", size: 83}
+          - {stream: tim, run: "49270118852", size: 68}
+          - {stream: sypherpk, run: "49270118346", size: 84}
+          - {stream: drlupo, run: "49780014371", size: 53}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+          cache-dependency-path: lab/clips/requirements-shorts.txt
+      - uses: actions/download-artifact@v4
+        with:
+          name: recall-key
+          path: prev
+          run-id: ${{ matrix.run }}
+          github-token: ${{ secrets.GITHUB_TOKEN }}
+      - name: Does the VOD still download?
+        id: vod
+        run: |
+          pip install -q yt-dlp
+          k=$(find prev -name twitch.json | head -1); v=$(python -c "import json; print(json.load(open('$k'))['vod']['url'])")
+          echo "url=$v" >> $GITHUB_OUTPUT
+          if timeout 120 yt-dlp -q --simulate -f "Audio_Only" "$v"; then echo "ok=1" >> $GITHUB_OUTPUT; echo "VOD available"; else echo "ok=0" >> $GITHUB_OUTPUT; echo "QOMEDIA ${{ matrix.stream }} VOID: the VOD no longer downloads"; fi
+      - name: Media and the real recall.py --cands-out (no AI)
+        if: steps.vod.outputs.ok == '1'
+        run: |
+          for i in 1 2; do timeout 180 sh -c 'sudo apt-get update -qq && sudo apt-get install -y -qq --no-install-recommends ffmpeg > /dev/null' && break; done
+          pip install -q -r lab/clips/requirements-shorts.txt
+          mkdir -p m; v="${{ steps.vod.outputs.url }}"
+          s0=$(date +%s); timeout 900 yt-dlp -q -N 8 -f "Audio_Only" -o m/audio.m4a "$v"; echo "audio $(( $(date +%s)-s0 )) s"
+          s0=$(date +%s); timeout 900 yt-dlp -q -N 16 -f "160p/worst" -o m/low.mp4 "$v" || echo "no 160p: picture family left out"; echo "160p $(( $(date +%s)-s0 )) s"
+          k=$(find prev -name twitch.json | head -1); c=$(find prev -name chat.json | head -1)
+          w=$(find prev -name words.json | head -1); e=$(find prev -name eyes.json | head -1)
+          A="--key $k --audio m/audio.m4a --words $w --eyes $e --top 20"; [ -s m/low.mp4 ] && A="$A --video m/low.mp4"
+          python lab/clips/recall.py $A --cands-out m/cands_nochat.json --out m/r1.json > m/log1.txt 2>&1 || tail -20 m/log1.txt
+          python lab/clips/recall.py $A --chat "$c" --cands-out m/cands_chat.json --out m/r2.json > m/log2.txt 2>&1 || tail -20 m/log2.txt
+          grep -h "candidates for the AI judge\|quota-out fallback" m/log1.txt m/log2.txt
+          n1=$(python -c "import json; print(len(json.load(open('m/cands_nochat.json'))))" 2>/dev/null || echo ${{ matrix.size }})
+          python lab/clips/qo_rank_check.py --key "$k" --chat "$c" --size "$n1" --cands m/cands_nochat.json --cands m/cands_chat.json --name ${{ matrix.stream }}-media 2>&1 | grep -E "QOCHECK|Error|Traceback" | sed 's/^QOCHECK/QOMEDIA/'
