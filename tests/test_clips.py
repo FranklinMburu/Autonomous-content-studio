@@ -372,6 +372,45 @@ def test_quota_out_still_picks():
               f"judge answered nothing: the signals' candidates are kept in their order, tagged unjudged ({[m['t'] for m in ms]})")
 
 
+def test_quota_out_follows_rank():
+    """28 Dec: the cands file is an even grid in time order; an empty judge must follow the quota-out rank, not the file."""
+    import argparse
+    import numpy as np
+    from lab.clips import recall as r
+    sys.path.insert(0, str(ROOT / "lab" / "clips"))
+    import find as F
+    grid = r.even_grid(20, 3000)                                   # 75, 225, ..., 2925 (windows touch)
+    # chat: a quiet stream with big bursts near 2100 and 1200 (2100 bigger)
+    ts = sorted([float(t) for t in range(0, 3000, 7)] + [2100 + i * 0.1 for i in range(80)] + [1200 + i * 0.2 for i in range(40)])
+    fr = r.fallback_rank(grid, ts)
+    check(fr[0]["by"] == "chat" and abs(fr[0]["pick"] - (2104 - r.CHAT_LAG)) <= 2 and abs(fr[1]["pick"] - (1204 - r.CHAT_LAG)) <= 2,
+          f"fallback_rank orders the grid by chat burst and names the burst's second ({[(c['t'], c['pick']) for c in fr[:3]]})")
+    check(sorted(c["t"] for c in fr) == sorted(grid) and [c["rank"] for c in fr] == list(range(len(grid))), "every grid point gets one rank")
+    fused = np.zeros(3000); fused[2700] = 9; fused[400] = 5
+    fs = r.fallback_rank(grid, [], fused)
+    check(fs[0]["by"] == "signals" and fs[0]["pick"] == 2700 and fs[1]["pick"] == 400, f"no chat: ranked by the fused signals' best second ({[(c['t'], c['pick']) for c in fs[:2]]})")
+    check([c["t"] for c in r.fallback_rank(grid)] == sorted(grid), "no chat and no signals: time order")
+    with tempfile.TemporaryDirectory() as tmp:
+        tmp = Path(tmp)
+        (tmp / "judged.json").write_text(json.dumps({"model": "x", "judged": []}))
+        (tmp / "cands.json").write_text(json.dumps([{"t": c["t"], "rank": c["rank"], "pick": c["pick"], "by": c["by"]}
+                                                    for c in sorted(fr, key=lambda c: c["t"])]))
+        a = argparse.Namespace(judged=str(tmp / "judged.json"), cands=str(tmp / "cands.json"), out=str(tmp / "m.json"),
+                               top=2, gap=60, min_score=0, fill_pct=25)
+        F.pick(a)
+        ms = json.loads((tmp / "m.json").read_text())
+        check([m["t"] for m in ms] == [fr[0]["pick"], fr[1]["pick"]] and all(m.get("unjudged") for m in ms),
+              f"empty judge: pick follows the rank and its pick second, not the file's time order ({[m['t'] for m in ms]})")
+        # a judge that answered once: the cands' new fields change nothing (same output as a cands file without them)
+        (tmp / "judged.json").write_text(json.dumps({"model": "x", "judged": [{"t": 1350, "score": 7, "title": "A big one"}]}))
+        a.top = 5
+        F.pick(a)
+        with_rank = (tmp / "m.json").read_bytes()
+        (tmp / "cands.json").write_text(json.dumps([{"t": c["t"]} for c in sorted(fr, key=lambda c: c["t"])]))
+        F.pick(a)
+        check(with_rank == (tmp / "m.json").read_bytes(), "a judge that answered: moments.json is byte-identical with or without the rank fields")
+
+
 def test_quota_out_editor_still_cuts():
     """27 Dec: an editor call with no answer (quota) used to drop the moment; it now cuts around the chosen second.
     An editor that watched and said 'not usable' is still honoured."""

@@ -109,6 +109,32 @@ def chat_rank(pool, ts, lag=CHAT_LAG, seed=None, gap=30, width=10, order=None):
     return out
 
 
+def fallback_rank(pool, ts=None, fused=None, watch=75):
+    """28 Dec 2026 (Clipping Lab #6): the order a quota-out day uses when the judge answers nothing. The pool is an even
+    grid in time order (11 Dec), so 'keep the file order' picked the stream's opening minutes. Rank instead by the chat
+    burst when there is chat (chat_rank, zero AI; no saturation gate, because the gate's other branch is the judge, and
+    it is out), else by the fused signals' best second within +-watch s, else by time. Returns one dict per pool point,
+    best first: {"t": pool point, "rank": 0.., "pick": the second to cut around, "by": "chat" | "signals" | "time"}."""
+    pool = [int(t) for t in pool]
+    if ts:
+        kept = chat_rank(pool, sorted(ts))
+        seen = {t for _, _, t in kept}
+        rows = [(pk, t, "chat") for pk, _, t in kept] + [(t, t, "chat") for t in sorted(pool) if t not in seen]
+    elif fused is not None and len(fused):
+        f, scored = np.asarray(fused, float), []
+        for t in pool:
+            lo, hi = max(0, t - watch), min(len(f), t + watch + 1)
+            i = lo + int(np.argmax(f[lo:hi])) if hi > lo else t
+            scored.append((-(float(f[i]) if hi > lo else -1e9), t, i))
+        rows, dup = [], []
+        for _, t, i in sorted(scored):      # neighbouring points can share one best second: keep it once, like chat_rank
+            (rows if all(abs(i - q[0]) >= 30 for q in rows) else dup).append((i, t, "signals"))
+        rows += [(t, t, "signals") for _, t, _ in sorted(dup, key=lambda d: d[1])]
+    else:
+        rows = [(t, t, "time") for t in sorted(pool)]
+    return [{"t": t, "rank": r, "pick": int(pk), "by": by} for r, (pk, t, by) in enumerate(rows)]
+
+
 SAT_MEDIAN, SAT_P95 = 0.6, 0.9   # 16 Dec: fixed with the mentor before any holdout was downloaded
 
 
@@ -253,7 +279,10 @@ def main():
 
     if a.cands_out:
         cands = make_pool()
-        Path(a.cands_out).write_text(json.dumps([{"t": t} for t in cands]))
+        # 28 Dec: each candidate also carries its quota-out rank (find.py pick uses it only if the judge answers nothing)
+        fr = {c["t"]: c for c in fallback_rank(cands, [t for t, _, _ in chat], fams["ALL TOGETHER"])}
+        Path(a.cands_out).write_text(json.dumps([{"t": t, **{k: v for k, v in fr[int(t)].items() if k != "t"}} for t in cands]))
+        print(f"quota-out fallback order: by {fr[int(cands[0])]['by'] if cands else '-'}")
         print(f"candidates for the AI judge: {len(cands)} " + (f"(an even grid, one every {n / max(1, len(cands)):.0f} s)" if POOL_FILL <= 0 else f"({POOL_FILL:.0%} from the signals, the rest fill the largest gaps)"))
     judged = json.loads(Path(a.judged).read_text())["judged"] if a.judged and Path(a.judged).exists() else []
     # 16 Nov: when the judge says where the payoff really is ("peak"), the pick goes there, not to the candidate's t
