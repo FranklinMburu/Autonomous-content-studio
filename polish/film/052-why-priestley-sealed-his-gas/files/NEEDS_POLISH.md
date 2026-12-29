@@ -9,4 +9,4 @@ Problems left by the free models (the copy-paste polish fixes them):
 - script: not supported by the sources, fix or remove: All without the invisible mix of oxygen and nitrogen.
 - script: not supported by the sources, fix or remove: The sealed flask proved a “new air” could exist on its own.
 - script: narration has 122 words; it must be 150-210
-- the free models could not write the cast
+- the free models could not write the shots for part 3
