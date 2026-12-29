@@ -2,7 +2,7 @@ name: Clips production find check (29 Dec, zero AI)
 
 # 29 Dec 2026 (Clipping Lab #6): runs the find steps of clips-stream.yml as written (lab/clips/prod_find_check.py) on a
 # saved Twitch stream with a fan-clip key: with the new Twitch chat step vs without chat, then a forced bad VOD id.
-# No AI key is given to any step. Bar fixed before the run (Clipping Improvement Log, 29 Dec).
+# Run 2: plus the chat saved on 19 Dec as a diagnostic arm (today's chat arm got 3/12, the lab 8/12). No AI key is given to any step. Bar fixed before the run (Clipping Improvement Log, 29 Dec).
 on:
   push:
     branches: ["clips-prodcheck/**"]
@@ -43,7 +43,8 @@ jobs:
           GH_TOKEN: ${{ github.token }}
         run: |
           k=$(find prev -name twitch.json | head -1)
-          python lab/clips/prod_find_check.py --key "$k" --name ${{ matrix.stream }}
+          c=$(find prev -name chat.json | head -1)
+          python lab/clips/prod_find_check.py --key "$k" --name ${{ matrix.stream }} --saved-chat "$c"
       - uses: actions/upload-artifact@v4
         if: always()
         with:

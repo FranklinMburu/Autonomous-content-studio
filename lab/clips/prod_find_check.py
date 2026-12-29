@@ -42,6 +42,7 @@ def reach(key, pool, w=75):
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--key", required=True); ap.add_argument("--name", required=True); ap.add_argument("--top", type=int, default=12)
+    ap.add_argument("--saved-chat", help="diagnostic arm: the chat saved by the original lab run, in place of today's download")
     a = ap.parse_args()
     K = json.loads(Path(a.key).read_text())
     key = [c for c in K["key"] if c.get("views")]
@@ -60,7 +61,19 @@ def main():
         if rc:
             sys.exit(f"PRODCHECK {a.name} VOID: step '{nm}' failed")
     arms = {}
-    for arm in ("chat", "nochat"):
+    def stats(p):
+        if not Path(p).exists():
+            return None
+        d = json.loads(Path(p).read_text()); c = d if isinstance(d, list) else d.get("comments", [])
+        ts = sorted(float(m.get("content_offset_seconds", m.get("time_in_seconds", 0))) for m in c)
+        return {"msgs": len(ts), "first": ts[0] if ts else None, "last": ts[-1] if ts else None}
+    res["chat_today"], res["chat_saved"] = stats("f/chat.json"), (stats(a.saved_chat) if a.saved_chat else None)
+    print("CHATSTATS", res["chat_today"], res["chat_saved"])
+    for arm in ("chat", "savedchat", "nochat"):
+        if arm == "savedchat":
+            if not a.saved_chat:
+                continue
+            Path("f/chat.json").rename("f/chat.json.today"); shutil.copy(a.saved_chat, "f/chat.json")
         if arm == "nochat":
             for f in ("f/chat.json", "f/chat_twitch.json"):
                 Path(f).exists() and Path(f).rename(f + ".off")
