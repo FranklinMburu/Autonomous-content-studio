@@ -13,6 +13,7 @@ permissions:
 
 jobs:
   check:
+    if: false   # run 3: done in runs 1-2 (52505683348, 52506214309)
     runs-on: ubuntu-latest
     timeout-minutes: 90
     strategy:
@@ -52,3 +53,41 @@ jobs:
           path: |
             f/*.json
             f/chat.log
+
+  sweep:
+    # run 3 (diagnostic): drlupo's chat rank got 8/12 with a 53-point grid (28 Dec) and 3/12 with 56 points (today).
+    # How much does strict top 10 move with the grid size alone? Saved key + chat, zero AI, no media.
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - {stream: drlupo, run: "49780014371"}
+          - {stream: tim, run: "49270118852"}
+          - {stream: sypherpk, run: "49270118346"}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - uses: actions/download-artifact@v4
+        with:
+          name: recall-key
+          path: prev
+          run-id: ${{ matrix.run }}
+          github-token: ${{ secrets.GITHUB_TOKEN }}
+      - name: Grid-size sweep
+        run: |
+          pip install -q "numpy>=1.26" "scipy>=1.11"
+          k=$(find prev -name twitch.json | head -1); c=$(find prev -name chat.json | head -1)
+          cd lab/clips && python - "../../$k" "../../$c" ${{ matrix.stream }} <<'PY'
+          import sys, json, numpy as np
+          import recall as R
+          k, c, name = sys.argv[1:4]
+          rows = {s: R.chat_check(k, c, s, seeds=0) for s in range(36, 81)}
+          f = {s: r["fixed"][0] for s, r in rows.items()}
+          v = list(f.values())
+          print("SWEEP", json.dumps({"stream": name, "strict10_by_size": f, "min": min(v), "median": float(np.median(v)), "max": max(v),
+                                     "mean": round(float(np.mean(v)), 2), "saturated": rows[50]["saturated"], "key": rows[50]["key"]}))
+          PY
