@@ -104,13 +104,13 @@ jobs:
               --duration "$(jq -r .vod.duration f/stream.json)" --out f/chat.json > f/chat.log 2>&1 &
           else
             # 29 Dec (Clipping Lab #6): Twitch streams had no chat in production, so the chat ranking (#322, #373) never
-            # reached them. Same open-source tool as clips-recall.yml (TwitchDownloaderCLI, approved 13 Nov). Fails soft:
+            # reached them (yt-dlp gives the id as v<number>; the tool wants the number). Same open-source tool as clips-recall.yml (TwitchDownloaderCLI, approved 13 Nov). Fails soft:
             # no chat just means the fused signals rank, as before.
             ( mkdir -p tdl && timeout 120 gh release download -R lay295/TwitchDownloader -p "TwitchDownloaderCLI-*-Linux-x64.zip" -D tdl \
               && cd tdl && unzip -q -o ./*.zip && chmod +x TwitchDownloaderCLI ) > f/chat.log 2>&1 || echo "Twitch chat tool not downloaded"
             if [ -x tdl/TwitchDownloaderCLI ]; then
               nohup timeout 2400 sh -c 's0=$(date +%s); ./tdl/TwitchDownloaderCLI chatdownload --id "$1" -o f/chat_twitch.json --collision Overwrite \
-                && mv f/chat_twitch.json f/chat.json; echo "twitch chat exit $? after $(( $(date +%s)-s0 )) s"' sh "$(jq -r .vod.id f/stream.json)" >> f/chat.log 2>&1 &
+                && mv f/chat_twitch.json f/chat.json; echo "twitch chat exit $? after $(( $(date +%s)-s0 )) s"' sh "$(jq -r '.vod.id | tostring | ltrimstr("v")' f/stream.json)" >> f/chat.log 2>&1 &
             fi
           fi
       - name: Media (160p with sound, whole stream) and audio
@@ -152,7 +152,7 @@ jobs:
           for i in $(seq 1 60); do pgrep -f "kick_chat.py|TwitchDownloaderCLI" > /dev/null || break; sleep 20; done
           cat f/chat.log 2>/dev/null | tail -3
           # a chat file that doesn't parse (a killed download) is dropped, so the signals rank instead of the run failing
-          if [ -f f/chat.json ] && ! python -c "import json; json.load(open('f/chat.json'))" 2>/dev/null; then echo "chat.json unreadable: ranking without chat"; rm -f f/chat.json; fi
+          if [ -f f/chat.json ] && ! python -c "import json, sys; sys.exit(not isinstance(json.load(open('f/chat.json')), (list, dict)))" 2>/dev/null; then echo "chat.json unreadable: ranking without chat"; rm -f f/chat.json; fi
           if [ -f f/chat.json ]; then python -c "import json; d=json.load(open('f/chat.json')); c=d if isinstance(d, list) else d.get('comments', d.get('messages', [])); print('chat messages', len(c))"; fi
           A="--key f/stream.json --audio f/audio.m4a --video f/low.mp4 --words f/words.json --chat f/chat.json --eyes f/eyes.json --top 20"
           python lab/clips/recall.py $A --cands-out f/cands.json --out f/signals.json
