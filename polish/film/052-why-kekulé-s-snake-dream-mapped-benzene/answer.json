@@ -1,0 +1,408 @@
+{
+ "script": {
+  "title": "Why Kekulé's Snake Dream Mapped Benzene",
+  "beats": [
+   {
+    "feel": "wonder",
+    "lines": [
+     "A chemist daydreamed of a snake biting its own tail."
+    ]
+   },
+   {
+    "feel": "confusion",
+    "lines": [
+     "His name was August Kekulé, and benzene was his puzzle.",
+     "Its formula had just one hydrogen atom for each carbon atom.",
+     "Other chemists suggested possible structures.",
+     "But too little evidence was available to choose."
+    ]
+   },
+   {
+    "feel": "curiosity",
+    "lines": [
+     "Kekulé already knew carbon atoms could bond to up to four other atoms.",
+     "Then he studied benzene's family.",
+     "Replace one hydrogen, and only one version was ever found.",
+     "Replace two, and exactly three versions always appeared."
+    ]
+   },
+   {
+    "feel": "awe",
+    "lines": [
+     "In 1865, Kekulé published his answer.",
+     "A ring of six carbon atoms, with alternating single and double bonds."
+    ]
+   },
+   {
+    "feel": "recognition",
+    "lines": [
+     "You see, it's like six friends holding hands in a circle.",
+     "Nobody stands at the end, so every spot is the same."
+    ]
+   },
+   {
+    "feel": "relief",
+    "lines": [
+     "That symmetrical ring explained the strange counts.",
+     "All six carbons were equal, so one swap gave one product.",
+     "No other proposed structure could do that."
+    ]
+   },
+   {
+    "feel": "surprise",
+    "lines": [
+     "But Kekulé only told the snake story in 1890, at a celebration in his honour.",
+     "In 1886, a joke journal had drawn six monkeys seizing each other in a circle.",
+     "Some historians think his snake was a mere invention."
+    ]
+   }
+  ],
+  "key_words": [
+   "Kekulé",
+   "benzene",
+   "snake",
+   "ring",
+   "six carbon atoms",
+   "isomers"
+  ],
+  "claims": [
+   {
+    "claim": "Kekulé said he had discovered the ring shape of the benzene molecule after a reverie or day-dream of a snake seizing its own tail.",
+    "url": "https://en.wikipedia.org/wiki/August_Kekul%C3%A9"
+   },
+   {
+    "claim": "Benzene's structure, with just one hydrogen atom for each carbon atom, was challenging to determine; Couper and Loschmidt suggested possible structures, but too little evidence was available.",
+    "url": "https://en.wikipedia.org/wiki/Benzene"
+   },
+   {
+    "claim": "Kekulé had discovered how carbon atoms could bond to up to four other atoms at the same time.",
+    "url": "https://en.wikipedia.org/wiki/Benzene"
+   },
+   {
+    "claim": "For every monoderivative of benzene only one isomer was ever found; for diderivatives three isomers were always observed.",
+    "url": "https://en.wikipedia.org/wiki/August_Kekul%C3%A9"
+   },
+   {
+    "claim": "In 1865 Kekulé published a paper suggesting a six-membered ring of carbon atoms with alternating single and double bonds.",
+    "url": "https://en.wikipedia.org/wiki/August_Kekul%C3%A9"
+   },
+   {
+    "claim": "Kekulé's symmetrical ring could explain these curious facts; no other proposed structure could account for this finding.",
+    "url": "https://en.wikipedia.org/wiki/Benzene"
+   },
+   {
+    "claim": "Kekulé told the snake anecdote in an 1890 speech at a celebration in his honour.",
+    "url": "https://en.wikipedia.org/wiki/August_Kekul%C3%A9"
+   },
+   {
+    "claim": "In 1886 a parody journal showed six monkeys seizing each other in a circle; some have speculated Kekulé's story was a mere invention.",
+    "url": "https://en.wikipedia.org/wiki/August_Kekul%C3%A9"
+   }
+  ]
+ },
+ "film": {
+  "era": "1860s",
+  "cast": {
+   "kekule": "a 35 year old German chemist, broad shouldered, a wide pale face with light grey eyes, thick wavy chestnut hair combed back, a short boxed chestnut beard, wearing a deep wine red wool frock coat with black velvet lapels over a dove grey waistcoat, white shirt and black bow tie, 1860s",
+   "kekule_old": "a 60 year old German professor, heavy set, a wide pale face with light grey eyes, thick wavy white hair combed back, a short boxed white beard, wearing a black evening tailcoat over a white waistcoat, white shirt and white bow tie, 1890"
+  },
+  "key_words": [
+   "snake",
+   "ring",
+   "benzene",
+   "carbon",
+   "circle",
+   "monkeys"
+  ],
+  "music": "mysterious",
+  "shots": [
+   {
+    "name": "hook",
+    "at": 0,
+    "prompt": "close-up, a chemist dozing in a leather armchair by a glowing fireplace, eyes half closed, he is {kekule}, cosy 1860s parlour, warm firelight",
+    "check": "Is a man dozing in an armchair?",
+    "clip": true,
+    "motion": "his eyelids flutter as his head tilts, slow camera push in",
+    "who": "kekule"
+   },
+   {
+    "name": "snake",
+    "at": "snake#1",
+    "prompt": "close-up, a long green snake curled into a perfect ring biting its own tail, floating in dark smoky air lit by orange firelight",
+    "check": "Is a snake curled in a ring?",
+    "move": "push",
+    "hit": "snake#1"
+   },
+   {
+    "name": "bench",
+    "at": "His#1",
+    "prompt": "medium shot, a chemist frowning and leaning over a cluttered wooden laboratory bench full of glass flasks, he is {kekule}, 1860s laboratory, grey window light",
+    "check": "Is a man leaning over a laboratory bench?",
+    "clip": true,
+    "motion": "he rubs his chin while frowning, slow camera push in",
+    "who": "kekule"
+   },
+   {
+    "name": "flask",
+    "at": "benzene#1",
+    "prompt": "close-up, a hand slowly swirling a round glass flask of clear liquid beside a tall window, soft daylight",
+    "check": "Is a hand swirling a glass flask?",
+    "clip": true,
+    "motion": "the clear liquid swirls inside the flask, slow camera pull back"
+   },
+   {
+    "name": "sketch",
+    "at": "Its#2",
+    "prompt": "close-up, a hand sketching small circles with a pencil in an open notebook on a wooden desk, warm lamp light",
+    "check": "Is a hand sketching with a pencil?",
+    "clip": true,
+    "motion": "the pencil moves in small loops, slow camera push in"
+   },
+   {
+    "name": "balls",
+    "at": "one#1",
+    "prompt": "close-up, a hand setting one small white wooden ball beside one black wooden ball on a polished desk in a quiet study, lamp light",
+    "check": "Is a hand setting down a wooden ball?",
+    "clip": true,
+    "motion": "the hand slides the white ball next to the black one, slow camera push in"
+   },
+   {
+    "name": "argue",
+    "at": "Other#1",
+    "prompt": "medium shot, two bearded chemists in dark coats arguing over sheets of paper at a long table in a lecture room, oil lamp light, 1860s",
+    "check": "Are two men arguing at a table?",
+    "clip": true,
+    "motion": "one man jabs a finger at the papers, slow camera move left"
+   },
+   {
+    "name": "crumple",
+    "at": "But#1",
+    "prompt": "close-up, a hand crumpling a sheet of paper covered in pencil sketches of circles beside a fireplace, warm light",
+    "check": "Is a hand crumpling paper?",
+    "clip": true,
+    "motion": "the fingers squeeze the paper into a ball, slow camera push in"
+   },
+   {
+    "name": "shelf",
+    "at": "evidence#1",
+    "prompt": "close-up, a dusty wooden library shelf with only a few small glass bottles and large empty gaps, dim afternoon light",
+    "check": "Is there a wooden shelf with gaps?",
+    "move": "right"
+   },
+   {
+    "name": "carbon",
+    "at": "Kekulé#2",
+    "prompt": "medium close-up, a chemist holding up a black wooden ball with four short sticks poking out, he is {kekule}, 1860s study, lamp light",
+    "check": "Is a man holding up a black ball?",
+    "clip": true,
+    "motion": "he turns the ball slowly in his fingers, slow camera push in",
+    "who": "kekule"
+   },
+   {
+    "name": "four",
+    "at": "bond#1",
+    "prompt": "extreme close-up, a black wooden ball with four short wooden sticks poking out in different directions on green felt",
+    "check": "Is there a black ball with sticks?",
+    "move": "up"
+   },
+   {
+    "name": "family",
+    "at": "Then#1",
+    "prompt": "medium shot, a chemist pouring clear liquid from one glass flask into another at a stone laboratory sink, he is {kekule}, 1860s, cool window light",
+    "check": "Is a man pouring liquid between flasks?",
+    "clip": true,
+    "motion": "the liquid streams from flask to flask, slow camera move right",
+    "who": "kekule"
+   },
+   {
+    "name": "drops",
+    "at": "Replace#1",
+    "prompt": "close-up, a glass dropper letting a single drop fall into a small flask of clear liquid, dark wooden bench, candle light",
+    "check": "Is a drop falling into a flask?",
+    "clip": true,
+    "motion": "one drop falls and ripples the liquid, slow camera push in"
+   },
+   {
+    "name": "onevial",
+    "at": "only#1",
+    "prompt": "close-up, one small glass vial of white crystals standing alone on a bare wooden bench, a single beam of window light",
+    "check": "Is there one glass vial?",
+    "move": "push"
+   },
+   {
+    "name": "stir",
+    "at": "Replace#2",
+    "prompt": "close-up, a hand stirring a glass beaker of cloudy liquid with a thin glass rod, brass burner behind, warm light",
+    "check": "Is a hand stirring a glass beaker?",
+    "clip": true,
+    "motion": "the rod circles slowly in the liquid, slow camera move left"
+   },
+   {
+    "name": "threevials",
+    "at": "three#1",
+    "prompt": "close-up, three small glass vials of white crystals standing in a row in a wooden rack, soft side light",
+    "check": "Are there three glass vials?",
+    "move": "right",
+    "hit": "three#1"
+   },
+   {
+    "name": "ghent",
+    "at": "In#1",
+    "prompt": "wide shot, an old Belgian canal lined with tall gabled brick houses and small boats, misty morning light, 1860s",
+    "check": "Is there a canal with old houses?",
+    "move": "push",
+    "xfade": true
+   },
+   {
+    "name": "draws",
+    "at": "published#1",
+    "prompt": "medium close-up, a chemist dipping a steel pen in ink and drawing a ring of six circles on paper at a desk, he is {kekule}, candle light",
+    "check": "Is a man drawing with a pen?",
+    "clip": true,
+    "motion": "his pen hand moves in a slow circle, slow camera push in",
+    "who": "kekule"
+   },
+   {
+    "name": "ring",
+    "at": "ring#1",
+    "prompt": "close-up, six black wooden balls joined into a flat ring by short sticks, resting on a dark wooden desk, warm lamp light",
+    "check": "Are wooden balls joined in a ring?",
+    "move": "push",
+    "hit": "ring#1"
+   },
+   {
+    "name": "bonds",
+    "at": "alternating#1",
+    "prompt": "extreme close-up, a finger tracing around a flat ring of black wooden balls joined by single and double sticks, lamp light",
+    "check": "Is a finger touching a ring of balls?",
+    "clip": true,
+    "motion": "the finger slides along the sticks, slow camera move right"
+   },
+   {
+    "name": "friends",
+    "at": "You#1",
+    "prompt": "medium shot, six children in 1860s clothes holding hands in a circle on a sunny village green, laughing",
+    "check": "Are children holding hands in a circle?",
+    "clip": true,
+    "motion": "the children sway gently in their circle, slow camera push in",
+    "xfade": true
+   },
+   {
+    "name": "hands",
+    "at": "holding#1",
+    "prompt": "close-up, two small children's hands clasped tightly together in a ring of hands, green grass below, bright sun",
+    "check": "Are two hands clasped together?",
+    "clip": true,
+    "motion": "the clasped hands swing gently, slow camera move right"
+   },
+   {
+    "name": "circletop",
+    "at": "Nobody#1",
+    "prompt": "high angle wide shot, a ring of children holding hands on green grass, all spaced evenly, bright afternoon sun",
+    "check": "Are children standing in a ring?",
+    "clip": true,
+    "motion": "the ring of children turns slowly, slow camera move up"
+   },
+   {
+    "name": "smile",
+    "at": "every#1",
+    "prompt": "close-up, a laughing girl in a blue 1860s dress holding hands with children on either side, sunny village green",
+    "check": "Is a girl laughing?",
+    "clip": true,
+    "motion": "she laughs and sways side to side, slow camera push in"
+   },
+   {
+    "name": "explains",
+    "at": "That#1",
+    "prompt": "medium shot, a chemist smiling and pointing at a flat ring of black wooden balls on his desk, he is {kekule}, 1860s study, morning light",
+    "check": "Is a man pointing at a ring of balls?",
+    "clip": true,
+    "motion": "he taps the ring and smiles, slow camera push in",
+    "who": "kekule"
+   },
+   {
+    "name": "turn",
+    "at": "All#1",
+    "prompt": "close-up, two hands slowly turning a flat ring of six black wooden balls on green felt, warm lamp light",
+    "check": "Are hands turning a ring of balls?",
+    "clip": true,
+    "motion": "the hands rotate the ring a little, slow camera push in"
+   },
+   {
+    "name": "vial",
+    "at": "one#4",
+    "prompt": "close-up, a hand holding up one small glass vial of white crystals against a bright window",
+    "check": "Is a hand holding up a glass vial?",
+    "clip": true,
+    "motion": "the hand tilts the vial in the light, slow camera pull back"
+   },
+   {
+    "name": "rivals",
+    "at": "No#1",
+    "prompt": "medium shot, four chemists in dark coats leaning over a table to stare at a ring of wooden balls, gas lamp light, 1860s",
+    "check": "Are men leaning over a table?",
+    "clip": true,
+    "motion": "one man slowly shakes his head, slow camera move left"
+   },
+   {
+    "name": "hall",
+    "at": "But#2",
+    "prompt": "wide shot, a grand hall with chandeliers and a crowd in black evening dress applauding at long tables, 1890, golden light",
+    "check": "Is a crowd applauding in a hall?",
+    "clip": true,
+    "motion": "the crowd claps, slow camera push in",
+    "xfade": true,
+    "hit": "1890#1"
+   },
+   {
+    "name": "speech",
+    "at": "snake#2",
+    "prompt": "medium shot, an old professor at a wooden lectern raising one hand as he speaks, he is {kekule_old}, grand hall, golden light",
+    "check": "Is an old man standing at a lectern?",
+    "clip": true,
+    "motion": "he raises his hand slowly while speaking, slow camera push in",
+    "who": "kekule_old"
+   },
+   {
+    "name": "toast",
+    "at": "celebration#1",
+    "prompt": "close-up, many hands raising crystal glasses of wine in a toast over a long white tablecloth, candle light",
+    "check": "Are glasses raised in a toast?",
+    "clip": true,
+    "motion": "the glasses lift and touch, slow camera move up"
+   },
+   {
+    "name": "pamphlet",
+    "at": "In#5",
+    "prompt": "medium shot, a young man in a grey suit laughing while reading a thin paper pamphlet in a beer hall, 1880s, lamp light",
+    "check": "Is a man laughing at a pamphlet?",
+    "clip": true,
+    "motion": "he laughs and slaps the table, slow camera push in",
+    "xfade": true
+   },
+   {
+    "name": "monkeys",
+    "at": "monkeys#1",
+    "prompt": "close-up, an ink drawing on old yellowed paper of six monkeys holding each other's tails in a circle",
+    "check": "Are there monkeys in a circle?",
+    "move": "push"
+   },
+   {
+    "name": "historian",
+    "at": "Some#1",
+    "prompt": "medium close-up, a grey haired scholar peering through a magnifying glass at old papers on a desk, green lamp light",
+    "check": "Is a man holding a magnifying glass?",
+    "clip": true,
+    "motion": "he lowers the glass and frowns, slow camera push in"
+   },
+   {
+    "name": "end",
+    "at": "was#5",
+    "prompt": "close-up, a green snake curled in a ring biting its own tail, fading into curling grey smoke in the dark",
+    "check": "Is a snake curled in a ring?",
+    "move": "pull",
+    "hit": "invention#1"
+   }
+  ]
+ }
+}
