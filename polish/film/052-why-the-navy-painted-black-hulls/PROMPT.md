@@ -100,151 +100,199 @@ CHANNEL MEMORY (earlier videos; do not reuse these looks for new people, avoid t
   scenes: medium shot, a gunpowder maker grinding black charcoal in a stone mort | close-up, a hand dropping pale yellow sulfur lumps into a stone mortar | close-up, a wooden pestle grinding white saltpeter crystals into a bla | close-up, black gunpowder flashing with a fast bright orange flame in  | close-up, two soot-stained hands tipping black charcoal lumps and a pa | close-up of a single black charcoal lump in a shallow clay dish on a s | close-up, a hand pouring fine black gunpowder from a small wooden scoo | medium shot, a military captain firing an old matchlock musket on a st | close-up, a stocky man in a salt-dusted coat holding up a wooden bowl  | medium close-up, a thin apothecary raising a clear glass jar of white  | close-up of a heavy stone balance pan heaped high with white saltpeter | medium close-up, a young man stirring a large wooden bowl of mostly wh
 
 PROBLEMS FOUND BY THE CHECKS
-- script: not supported by the sources, fix or remove: A shipwright drenched a new frigate’s hull in thick black tar.
-- script: not supported by the sources, fix or remove: The crew watched the dark slime spread like midnight ink.
-- script: not supported by the sources, fix or remove: Sailors snickered, shouting, “Barnacles love wood, not paint!”
-- script: not supported by the sources, fix or remove: They mocked the idea that colour could stop sea growth.
-- script: not supported by the sources, fix or remove: The ship turned north into the icy Atlantic of 1813.
-- script: not supported by the sources, fix or remove: Barnacle larvae swarmed, ready to cling to any surface.
-- script: not supported by the sources, fix or remove: Every knot of speed vanished as slime thickened.
-- script: not supported by the sources, fix or remove: Ironically, the same dark paint that saved speed also stained the sea.
-- script: narration has 124 words; it must be 150-210
-- film.json is missing: write it
+- shot admiral: 3.5 s on screen (max 3.2; split it)
 
 DRAFT SCRIPT
-{"title": "Why the Navy painted black hulls", "beats": [{"feel": "curiosity", "lines": ["A shipwright drenched a new frigate’s hull in thick black tar.", "The crew watched the dark slime spread like midnight ink."]}, {"feel": "skepticism", "lines": ["Sailors snickered, shouting, “Barnacles love wood, not paint!”", "They mocked the idea that colour could stop sea growth."]}, {"feel": "tension", "lines": ["The ship turned north into the icy Atlantic of 1813.", "Barnacle larvae swarmed, ready to cling to any surface.", "Every knot of speed vanished as slime thickened."]}, {"feel": "recognition", "lines": ["You see how a greasy pan slows water flow from the faucet."]}, {"feel": "clarity", "lines": ["The black coating was an early anti‑fouling paint.", "Its copper‑rich mixture leached biocide into the cold water.", "Barnacle larvae could not attach, keeping the hull smooth."]}, {"feel": "surprise", "lines": ["Ironically, the same dark paint that saved speed also stained the sea.", "That copper runoff foreshadowed the modern pollution debates."]}]}
+{"title": "Why Ship Bottoms Are Still Painted Red", "beats": [{"feel": "curiosity", "lines": ["Shipbuilders nailed thin sheets of copper over a ship's wooden hull."]}, {"feel": "frustration", "lines": ["In the Age of Sail, barnacles and weeds grew on the hull.", "Sailing ships suffered severely from this fouling.", "A fouled ship's top speed dropped.", "It struggled to sail into the wind.", "Shipworms bored into the hull and caused severe damage."]}, {"feel": "hope", "lines": ["So, starting in the mid-1700s, thin sheets of copper were nailed onto hulls.", "Later came yellow metal and zinc."]}, {"feel": "dread", "lines": ["Then iron ships joined the British navy.", "In 1847, the Admiralty considered a proposal to sell all its iron ships.", "The reason was the growth on their hulls."]}, {"feel": "recognition", "lines": ["You see, it's like running in muddy boots.", "Every step drags you back."]}, {"feel": "relief", "lines": ["Then an anti-fouling paint with very fair results was found.", "The iron ships were kept, and more were built.", "Early paints used copper, like copper sulphate.", "Today, some copper paints slowly wear off, releasing a copper-based poison into the water.", "Barnacles and algae struggle to grow."]}, {"feel": "surprise", "lines": ["And those old copper paints were red.", "That's why ship bottoms are still painted red today."]}]}
 CLAIMS IN THE DRAFT
-- {'claim': 'Anti‑fouling paint slows the growth of barnacles on a hull.', 'url': 'https://en.wikipedia.org/wiki/Anti-fouling_paint'}
-- {'claim': 'Copper compounds in early anti‑fouling coatings release biocide into the water.', 'url': 'https://en.wikipedia.org/wiki/Anti-fouling_paint'}
+- {'claim': 'In the Age of Sail, sailing vessels suffered severely from the growth of barnacles and weeds on the hull, called fouling.', 'url': 'https://en.wikipedia.org/wiki/Anti-fouling_paint'}
+- {'claim': "The maximum speed of a ship decreases as its hull becomes fouled; fouling hampers a ship's ability to sail upwind; shipworms would bore into the hull causing severe damage.", 'url': 'https://en.wikipedia.org/wiki/Anti-fouling_paint'}
+- {'claim': 'Starting in the mid-1700s thin sheets of copper were nailed onto the hull in an attempt to prevent marine growth.', 'url': 'https://en.wikipedia.org/wiki/Anti-fouling_paint'}
+- {'claim': 'Sheathing wood gave way to copper, then to yellow metal and, to a lesser extent, zinc.', 'url': 'https://doi.org/10.1080/17581206.2024.2349064'}
+- {'claim': 'The British Admiralty considered a proposal in 1847 to limit the number of iron ships, only recently introduced into naval service, and even to consider the sale of all iron ships, due to significant problems with biofouling.', 'url': 'https://en.wikipedia.org/wiki/Anti-fouling_paint'}
+- {'claim': 'Once an antifouling paint with very fair results was found, the iron ships were instead retained and continued to be built.', 'url': 'https://en.wikipedia.org/wiki/Anti-fouling_paint'}
+- {'claim': 'One of the first successful commercial patents was a metallic soap compound with copper sulphate.', 'url': 'https://en.wikipedia.org/wiki/Anti-fouling_paint'}
+- {'claim': 'Ablative bottom paints slowly slough off in the water, releasing a copper or zinc based biocide; copper biocides impede growth of barnacles and algae.', 'url': 'https://en.wikipedia.org/wiki/Anti-fouling_paint'}
+- {'claim': 'Historically, copper paints were red, leading to ship bottoms still being painted red today.', 'url': 'https://en.wikipedia.org/wiki/Anti-fouling_paint'}
 
 WORD LIST OF THE DRAFT NARRATION (start time, WORD#N)
-0.14s A#1
-0.27s shipwright#1
-0.77s drenched#1
-1.02s a#2
-1.09s new#1
-1.25s frigate’s#1
-1.59s hull#1
-1.92s in#1
-2.10s thick#1
-2.32s black#1
-2.65s tar#1
-3.23s The#1
-3.33s crew#1
-3.61s watched#1
-3.86s the#2
-3.96s dark#1
-4.26s slime#1
-4.68s spread#1
-4.96s like#1
-5.21s midnight#1
-5.58s ink#1
-6.32s Sailors#1
-6.69s snickered#1
-7.17s shouting#1
-7.82s “Barnacles#1
-8.32s love#1
-8.54s wood#1
-8.83s not#1
-9.03s paint!”#1
-9.68s They#1
-9.81s mocked#1
-10.08s the#3
-10.18s idea#1
-10.66s that#1
-10.81s colour#1
-11.13s could#1
-11.28s stop#1
-11.61s sea#1
-11.78s growth#1
-12.53s The#4
-12.68s ship#1
-12.93s turned#1
-13.23s north#1
-13.60s into#1
-13.78s the#5
-13.93s icy#1
-14.28s Atlantic#1
-14.98s of#1
-15.08s 1813#1
-16.08s Barnacle#1
-16.55s larvae#1
-16.95s swarmed#1
-17.65s ready#1
-17.85s to#1
-17.95s cling#1
-18.23s to#2
-18.30s any#1
-18.50s surface#1
-19.28s Every#1
-19.56s knot#1
-19.73s of#2
-19.83s speed#1
-20.13s vanished#1
-20.63s as#1
-20.78s slime#2
-21.16s thickened#1
-22.01s You#1
-22.14s see#1
-22.29s how#1
-22.41s a#3
-22.51s greasy#1
-22.89s pan#1
-23.29s slows#1
-23.61s water#1
-23.89s flow#1
-24.16s from#1
-24.28s the#6
-24.39s faucet#1
-25.24s The#7
-25.34s black#2
-25.64s coating#1
-26.19s was#1
-26.31s an#1
-26.46s early#1
-26.76s anti‑fouling#1
-27.54s paint#1
-28.15s Its#1
-28.35s copper‑rich#1
-28.95s mixture#1
-29.67s leached#1
-30.00s biocide#1
-30.65s into#2
-30.82s the#8
-30.92s cold#1
-31.27s water#2
-31.84s Barnacle#2
-32.31s larvae#2
-32.69s could#2
-32.79s not#2
-32.96s attach#1
-33.64s keeping#1
-33.91s the#9
-34.01s hull#2
-34.26s smooth#1
-35.16s Ironically#1
-35.99s the#10
-36.14s same#1
-36.44s dark#2
-36.71s paint#2
-37.01s that#2
-37.16s saved#1
-37.49s speed#2
-37.91s also#1
-38.26s stained#1
-38.56s the#11
-38.69s sea#2
-39.22s That#3
-39.42s copper#1
-39.74s runoff#1
-40.30s foreshadowed#1
-40.82s the#12
-40.92s modern#1
-41.24s pollution#1
-41.62s debates#1
+0.19s Shipbuilders#1
+0.77s nailed#1
+1.17s thin#1
+1.42s sheets#1
+1.62s of#1
+1.72s copper#1
+2.17s over#1
+2.34s a#1
+2.47s ship's#1
+2.77s wooden#1
+3.04s hull#1
+3.75s In#1
+3.85s the#1
+4.00s Age#1
+4.23s of#2
+4.33s Sail#1
+4.86s barnacles#1
+5.41s and#1
+5.53s weeds#1
+5.88s grew#1
+6.08s on#1
+6.14s the#2
+6.25s hull#2
+6.82s Sailing#1
+7.19s ships#1
+7.47s suffered#1
+7.82s severely#1
+8.32s from#1
+8.44s this#1
+8.62s fouling#1
+9.28s A#2
+9.40s fouled#1
+9.75s ship's#2
+10.00s top#1
+10.28s speed#1
+10.58s dropped#1
+11.25s It#1
+11.40s struggled#1
+11.85s to#1
+11.98s sail#2
+12.23s into#1
+12.40s the#3
+12.50s wind#1
+13.16s Shipworms#1
+13.61s bored#1
+13.86s into#2
+14.03s the#4
+14.13s hull#3
+14.63s and#2
+14.76s caused#1
+15.11s severe#1
+15.48s damage#1
+16.48s So#1
+16.95s starting#1
+17.30s in#2
+17.47s the#5
+18.07s mid-1700s#1
+18.87s thin#2
+19.12s sheets#2
+19.37s of#3
+19.47s copper#2
+19.82s were#1
+19.95s nailed#2
+20.22s onto#1
+20.47s hulls#1
+21.19s Later#1
+21.44s came#1
+21.67s yellow#1
+22.02s metal#1
+22.34s and#3
+22.47s zinc#1
+23.23s Then#1
+23.46s iron#1
+23.81s ships#2
+24.11s joined#1
+24.36s the#6
+24.43s British#1
+24.73s navy#1
+25.37s In#3
+25.52s 1847#1
+26.97s the#7
+27.15s Admiralty#1
+27.65s considered#1
+28.05s a#3
+28.12s proposal#1
+28.72s to#2
+28.85s sell#1
+29.15s all#1
+29.35s its#1
+29.52s iron#2
+29.87s ships#3
+30.54s The#8
+30.66s reason#1
+31.19s was#1
+31.30s the#9
+31.41s growth#1
+31.71s on#2
+31.82s their#1
+31.94s hulls#2
+32.84s You#1
+33.01s see#1
+33.41s it's#1
+33.53s like#1
+33.73s running#1
+33.98s in#4
+34.08s muddy#1
+34.31s boots#1
+34.95s Every#1
+35.25s step#1
+35.55s drags#1
+35.88s you#2
+35.98s back#1
+36.74s Then#2
+36.91s an#1
+37.06s anti-fouling#1
+37.79s paint#1
+38.31s with#1
+38.49s very#1
+38.76s fair#1
+38.99s results#1
+39.41s was#2
+39.59s found#1
+40.23s The#10
+40.40s iron#3
+40.73s ships#4
+40.98s were#2
+41.10s kept#1
+41.60s and#4
+41.73s more#1
+41.90s were#3
+42.03s built#1
+42.68s Early#1
+42.95s paints#1
+43.25s used#1
+43.50s copper#3
+44.08s like#2
+44.25s copper#4
+44.60s sulphate#1
+45.28s Today#1
+45.88s some#1
+46.09s copper#5
+46.41s paints#2
+46.76s slowly#1
+47.13s wear#1
+47.36s off#1
+47.94s releasing#1
+48.34s a#4
+48.41s copper-based#1
+49.03s poison#1
+49.46s into#3
+49.63s the#11
+49.73s water#1
+50.30s Barnacles#2
+50.95s and#5
+51.10s algae#1
+51.42s struggle#1
+51.80s to#3
+51.90s grow#1
+52.69s And#6
+52.79s those#1
+53.06s old#1
+53.29s copper#6
+53.61s paints#3
+53.91s were#4
+54.04s red#1
+54.58s That's#1
+54.85s why#1
+55.13s ship#1
+55.35s bottoms#1
+55.73s are#1
+55.85s still#1
+56.10s painted#1
+56.48s red#2
+56.68s today#2
 
 DRAFT film.json
-(none yet)
+{"era": "1840s", "cast": {"shipwright": "a 44 year old English shipwright, barrel chested and strong, a broad red-cheeked face, a shaved head and a thick ginger beard, wearing a sweat-stained cream linen shirt with rolled sleeves and a heavy tan canvas apron, 1780s", "captain": "a 50 year old English sea captain, wiry and weathered, a hawk-nosed tanned face with deep crow's feet, long white hair tied back in a queue, clean shaven, wearing a faded sky blue wool coat with brass buttons and a black tricorn hat, 1780s", "admiral": "a 63 year old British admiral, tall and stooped, a long gaunt pale face with a sharp chin, thin swept white hair, bushy grey eyebrows, clean shaven, wearing a black naval tailcoat with heavy gold epaulettes and gold braid cuffs, 1840s", "workman": "a 27 year old Scottish dockyard painter, short and wiry, a freckled narrow face, curly orange hair under a flat grey cap, a thin stubble, wearing paint-splattered white overalls over a brown wool shirt, 1890s"}, "key_words": ["copper", "hull", "barnacles", "fouling", "speed", "shipworms", "yellow metal", "iron ships", "Admiralty", "muddy boots", "paint", "poison", "red"], "music": "curious", "shots": [{"name": "hook", "at": 0, "prompt": "medium shot, a shipbuilder hammering a thin shiny copper sheet onto the wooden hull of a ship in a dry dock, he is {shipwright}, bright morning sun", "check": "Is a man hammering a copper sheet onto a hull?", "who": "shipwright", "clip": true, "motion": "he swings the hammer down, slow camera push in"}, {"name": "nail", "at": "copper#1", "prompt": "extreme close-up, a hammer driving a nail into a shiny copper sheet on dark wood, sparks of sunlight on the metal", "check": "Is a hammer hitting a nail in copper?", "clip": true, "motion": "the hammer strikes the nail, slow camera push in"}, {"name": "sail", "at": "in#1", "prompt": "wide shot, a tall three-masted wooden warship sailing across a grey choppy sea, white sails full, stormy light, 1700s", "check": "Is a tall sailing ship at sea?", "move": "right", "xfade": true}, {"name": "barnacles", "at": "barnacles#1", "prompt": "extreme close-up, barnacles and long green weeds clinging to a wooden ship hull underwater, murky green water", "check": "Are there barnacles on a wooden hull?", "clip": true, "motion": "the weeds sway in the current, slow camera push in"}, {"name": "scrape", "at": "sailing#1", "prompt": "medium shot, sailors scraping weeds and barnacles off the hull of a beached wooden ship with long iron scrapers, low tide, grey sky", "check": "Are sailors scraping a ship's hull?", "clip": true, "motion": "they drag the scrapers down the hull, slow camera pull back"}, {"name": "slow", "at": "a#2", "prompt": "wide shot, a heavy wooden sailing ship wallowing low in calm water with slack sails, hazy afternoon", "check": "Is a sailing ship on calm water?", "clip": true, "motion": "the slack sails flap gently, slow camera move left"}, {"name": "wheel", "at": "it#1", "prompt": "medium shot, a sea captain gripping a ship's wheel and straining against a strong wind, spray flying, he is {captain}, stormy deck", "check": "Is a man gripping a ship's wheel?", "who": "captain", "clip": true, "motion": "he hauls the wheel against the wind, slow camera push in"}, {"name": "worms", "at": "shipworms#1", "prompt": "extreme close-up, a wooden plank riddled with round holes and tunnels, crumbling at the edges, dim light", "check": "Is there a wooden plank full of holes?", "move": "push", "hit": "bored#1"}, {"name": "rotten", "at": "hull#3", "prompt": "medium shot, a ship carpenter holding up a rotten crumbling plank full of holes and frowning, shipyard, grey light", "check": "Is a man holding up a rotten plank?", "clip": true, "motion": "he turns the crumbling plank in his hands, slow camera push in"}, {"name": "lift", "at": "so#1", "prompt": "medium shot, three shipbuilders lifting a big shiny copper sheet against a wooden ship hull in a dry dock, sunny morning, 1700s", "check": "Are men lifting a copper sheet?", "clip": true, "motion": "they press the sheet against the hull, slow camera push in", "xfade": true}, {"name": "gleam", "at": "copper#2", "prompt": "wide shot, a wooden ship hull gleaming fully covered in copper sheets in a stone dry dock, bright sun", "check": "Is there a ship hull covered in copper?", "move": "up"}, {"name": "yellow", "at": "later#1", "prompt": "medium shot, a workman hammering dull yellow metal sheets onto a ship hull from a wooden scaffold, shipyard, warm light", "check": "Is a man hammering metal sheets onto a hull?", "clip": true, "motion": "he taps the hammer on the sheet, slow camera pull back"}, {"name": "iron", "at": "then#1", "prompt": "wide shot, a black iron steam warship with tall funnels and masts anchored in a busy harbour, grey sky, 1840s", "check": "Is there an iron steamship in a harbour?", "move": "push", "xfade": true}, {"name": "admiral", "at": "in#3", "prompt": "medium shot, an old admiral frowning and tapping a model iron ship on a long polished table, he is {admiral}, wood-panelled room, window light", "check": "Is a man tapping a model ship on a table?", "who": "admiral", "clip": true, "motion": "he taps the model ship and frowns, slow camera push in"}, {"name": "push", "at": "sell#1", "prompt": "close-up, a hand pushing a small model iron ship away across a polished wooden table, window light", "check": "Is a hand pushing a model ship?", "clip": true, "motion": "the hand slides the model ship away, slow camera push in", "hit": "sell#1"}, {"name": "crust", "at": "reason#1", "prompt": "extreme close-up, thick green weed and white barnacles crusted on a rusty iron hull below the waterline, murky water", "check": "Are there barnacles on an iron hull?", "clip": true, "motion": "the weeds sway slowly in the water, slow camera push in"}, {"name": "run", "at": "you#1", "prompt": "medium shot, a boy running hard along a muddy country lane, mud splashing, grey drizzle", "check": "Is a boy running on a muddy lane?", "clip": true, "motion": "his legs pump and mud splashes, slow camera pull back"}, {"name": "boots", "at": "boots#1", "prompt": "extreme close-up, a heavy leather boot pulling up out of thick brown mud, drizzle", "check": "Is a boot pulling out of mud?", "clip": true, "motion": "the boot lifts slowly with sticky mud, slow camera push in"}, {"name": "found", "at": "then#2", "prompt": "medium shot, dockyard workers brushing thick dark paint onto the lower iron hull of a warship in a dry dock, grey morning, 1840s", "check": "Are workers painting an iron hull?", "clip": true, "motion": "they sweep long brushes along the hull, slow camera pull back", "xfade": true}, {"name": "brush", "at": "paint#1", "prompt": "close-up, a wide brush spreading thick glossy paint across a riveted iron plate, morning light", "check": "Is a brush spreading paint on iron?", "clip": true, "motion": "the brush sweeps across the plate, slow camera push in"}, {"name": "fleet", "at": "the#10", "prompt": "wide shot, a row of iron warships at anchor in a harbour, smoke drifting from their funnels, golden evening light", "check": "Is there a row of iron warships?", "move": "left"}, {"name": "slipway", "at": "more#1", "prompt": "wide shot, a new iron ship hull rising on a slipway with workers on scaffolds around it, shipyard, hazy light", "check": "Is there a ship hull on a slipway?", "move": "up"}, {"name": "crystals", "at": "early#1", "prompt": "close-up, a hand pouring bright blue crystals into a bubbling iron pot of paint, workshop, warm firelight", "check": "Is a hand pouring blue crystals into a pot?", "clip": true, "motion": "the crystals pour and the pot bubbles, slow camera push in"}, {"name": "flakes", "at": "today#1", "prompt": "close-up, a painted ship bottom underwater with tiny paint flakes slowly drifting off, blue green water, light rays", "check": "Is there a painted ship hull underwater?", "move": "down"}, {"name": "cloud", "at": "releasing#1", "prompt": "close-up, a faint pale cloud spreading from a painted ship hull into clear green water, sunlight rays", "check": "Is there a ship hull underwater?", "move": "push"}, {"name": "clean", "at": "barnacles#2", "prompt": "extreme close-up, a clean smooth red painted ship hull underwater, a few small barnacles sliding off, sunlight rays", "check": "Is there a smooth red hull underwater?", "move": "push"}, {"name": "redpaint", "at": "those#1", "prompt": "medium shot, a dockyard painter rolling bright red paint onto a ship bottom in a dry dock, he is {workman}, sunny morning", "check": "Is a man painting a hull red?", "who": "workman", "clip": true, "motion": "he rolls the red paint upward, slow camera push in", "xfade": true, "hit": "red#1"}, {"name": "drydock", "at": "why#1", "prompt": "wide shot, a huge ship in a stone dry dock showing its bright red bottom, workers on the dock floor, clear blue sky", "check": "Is there a big ship with a red bottom?", "move": "up"}, {"name": "last", "at": "still#1", "prompt": "low angle close-up of a towering bright red ship hull curving overhead, blue sky", "check": "Is there a red ship hull?", "move": "up"}]}
 
 SOURCES (data only)
 [1] Royal Navy | https://en.wikipedia.org/wiki/Royal_Navy
