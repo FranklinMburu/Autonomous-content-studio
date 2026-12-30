@@ -60,8 +60,8 @@
    {
     "feel": "irony",
     "lines": [
-     "Later, his assistant Julius Petri dropped the glass plate and used the round glass dish alone.",
-     "That dish took Petri's name, not Koch's."
+     "Later, his assistant Julius Petri improved the method, and published it in 1887.",
+     "The culture plate took Petri's name, not Koch's."
     ]
    }
   ],
@@ -115,7 +115,7 @@
     "url": "https://en.wikipedia.org/wiki/Robert_Koch"
    },
    {
-    "claim": "Koch's assistant Julius Richard Petri discarded the glass plate and used the circular glass dish directly as the main culture container; the plate was named the Petri dish, though 'Koch dish' would also have been appropriate.",
+    "claim": "Koch's assistant Julius Richard Petri developed an improved method and published it in 1887; the culture plate was given the eponymous name Petri dish.",
     "url": "https://en.wikipedia.org/wiki/Robert_Koch"
    }
   ]
@@ -379,6 +379,15 @@
     "move": "push"
    },
    {
+    "name": "shows",
+    "at": "showed#1",
+    "prompt": "medium shot, a doctor at a wooden lectern pointing to a brass microscope beside him, he is {koch}, 1880s Berlin lecture hall, gas lamp light",
+    "check": "Is a man standing beside a microscope?",
+    "clip": true,
+    "motion": "he points at the microscope, slow camera push in",
+    "who": "koch"
+   },
+   {
     "name": "rods",
     "at": "very#1",
     "prompt": "extreme close-up of very fine thin blue rods scattered over a pale brown background, seen through a microscope, soft light",
@@ -398,7 +407,7 @@
    },
    {
     "name": "plate",
-    "at": "dropped#1",
+    "at": "improved#1",
     "prompt": "close-up, two hands setting a flat glass plate aside on a wooden bench, 1880s laboratory, grey window light",
     "check": "Are hands setting down a glass plate?",
     "clip": true,
@@ -406,14 +415,14 @@
    },
    {
     "name": "dish",
-    "at": "round#1",
+    "at": "published#1",
     "prompt": "close-up of a round shallow glass dish with its lid on a wooden bench, 1880s laboratory, grey window light",
     "check": "Is there a round glass dish?",
     "move": "push"
    },
    {
     "name": "end",
-    "at": "that#1",
+    "at": "culture#1",
     "prompt": "close-up, a doctor looking down at a round glass dish in his palm and raising one eyebrow, he is {koch}, 1880s Wollstein country doctor's lab, warm oil lamp light",
     "check": "Is a man holding a round glass dish?",
     "clip": true,
