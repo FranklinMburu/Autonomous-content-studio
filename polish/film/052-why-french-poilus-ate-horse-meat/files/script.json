@@ -1,0 +1,87 @@
+{
+ "title": "Why French Poilus Ate Horse Meat",
+ "channel": "Hidden Reasons",
+ "topic": "Why the French army’s 1915 \"Poilu\" soldiers ate raw horse meat (Western Front, WWI) – to prevent scurvy and supplement protein when rations ran low",
+ "voice": "af_heart",
+ "speed": 1.15,
+ "pace": {
+  "gap_line": 0.22,
+  "gap_beat": 0.42,
+  "lead_in": 0.08,
+  "tail": 0.7,
+  "trim_tail": 0.06
+ },
+ "beats": [
+  {
+   "feel": "curiosity",
+   "lines": [
+    "A French soldier tears raw horse meat from a trench sack.",
+    "He swallows it before the cold settles in."
+   ]
+  },
+  {
+   "feel": "skepticism",
+   "lines": [
+    "His mates whisper that fresh meat should be cooked.",
+    "They wonder why he would risk eating it raw."
+   ]
+  },
+  {
+   "feel": "dread",
+   "lines": [
+    "Winter rations grow thin, the biscuits hard, the wine sour.",
+    "Gums bleed, teeth ache – the first signs of scurvy appear."
+   ]
+  },
+  {
+   "feel": "recognition",
+   "lines": [
+    "You see it like skipping your daily orange and feeling your throat itch."
+   ]
+  },
+  {
+   "feel": "clarity",
+   "lines": [
+    "Uncooked fresh meat, especially organ meat, contains enough vitamin C to stop scurvy.",
+    "Horse meat also supplies high‑quality protein, a rare calorie source when supplies run low."
+   ]
+  },
+  {
+   "feel": "surprise",
+   "lines": [
+    "The French army already knew this: in 1801 surgeon‑in‑chief Larrey fed cooked horse meat to curb scurvy.",
+    "Raw meat keeps the heat‑sensitive vitamin C intact, giving the poilus a lifesaving edge in 1915."
+   ]
+  },
+  {
+   "feel": "irony",
+   "lines": [
+    "The animal once prized for its strength became the very food that kept the soldiers alive."
+   ]
+  }
+ ],
+ "claims": [
+  {
+   "claim": "Uncooked fresh meat, notably organ meat, contains enough vitamin C to prevent scurvy.",
+   "url": "https://en.wikipedia.org/wiki/Scurvy"
+  },
+  {
+   "claim": "Horse meat is high in protein of high biological value and low in fat.",
+   "url": "https://doi.org/10.21521/mw.6203"
+  },
+  {
+   "claim": "Baron Dominique‑Jean Larrey used cooked horse meat to curb an epidemic of scurvy during the Siege of Alexandria in 1801.",
+   "url": "https://en.wikipedia.org/wiki/Scurvy"
+  }
+ ],
+ "key_words": [
+  "raw",
+  "horse",
+  "meat",
+  "scurvy",
+  "protein",
+  "poilu",
+  "Western Front",
+  "vitamin C"
+ ]
+}

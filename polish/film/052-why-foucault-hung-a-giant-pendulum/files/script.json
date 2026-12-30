@@ -1,0 +1,86 @@
+{
+ "title": "Why Foucault Hung a Giant Pendulum",
+ "channel": "Hidden Reasons",
+ "topic": "Why the French physicist Léon Foucault suspended a 2‑meter‑long pendulum in the Pantheon to demonstrate Earth’s rotation (Paris, 1851)",
+ "voice": "af_heart",
+ "speed": 1.15,
+ "pace": {
+  "gap_line": 0.22,
+  "gap_beat": 0.42,
+  "lead_in": 0.08,
+  "tail": 0.7,
+  "trim_tail": 0.06
+ },
+ "beats": [
+  {
+   "feel": "curiosity",
+   "lines": [
+    "Léon Foucault hoisted a massive bob into the Pantheon’s dome.",
+    "He wanted to prove a planet‑wide secret."
+   ]
+  },
+  {
+   "feel": "skepticism",
+   "lines": [
+    "Parisians laughed, calling the swinging weight a circus trick.",
+    "They doubted a simple swing could move science.",
+    "Scientists whispered that the experiment could silence the skeptics."
+   ]
+  },
+  {
+   "feel": "escalation",
+   "lines": [
+    "He fastened a 28‑kilogram brass‑coated lead sphere.",
+    "The sphere hung from a 67‑metre wire beneath the dome.",
+    "The bob swings, its plane staying fixed while the building turns.",
+    "Each swing lasts about sixteen seconds, barely moving the air."
+   ]
+  },
+  {
+   "feel": "recognition",
+   "lines": [
+    "You see, it’s like watching a carousel from a parked car.",
+    "The floor stays still, while the sky seems to spin."
+   ]
+  },
+  {
+   "feel": "awe",
+   "lines": [
+    "Earth rotates beneath the pendulum, so the swing appears to turn.",
+    "At Paris’s 48° latitude the plane shifts about 11.3° each hour.",
+    "The effect proves inertia: the swing keeps its direction in space."
+   ]
+  },
+  {
+   "feel": "surprise",
+   "lines": [
+    "The Church complained, and officials removed the pendulum that December.",
+    "Ironically, the same dome now hosts a replica for tourists."
+   ]
+  }
+ ],
+ "claims": [
+  {
+   "claim": "Foucault suspended a 28‑kilogram brass‑coated lead bob with a 67‑metre wire from the Pantheon dome in 1851.",
+   "url": "https://en.wikipedia.org/wiki/Foucault_pendulum"
+  },
+  {
+   "claim": "The pendulum’s swing plane appears to rotate because Earth turns beneath it, about 11.3° per hour at Paris’s latitude.",
+   "url": "https://en.wikipedia.org/wiki/Foucault_pendulum"
+  },
+  {
+   "claim": "The demonstration was removed in December 1851 after complaints from the Church.",
+   "url": "https://en.wikipedia.org/wiki/Panth%C3%A9on"
+  }
+ ],
+ "key_words": [
+  "pendulum",
+  "Pantheon",
+  "Foucault",
+  "Earth's rotation",
+  "67‑metre wire",
+  "28‑kilogram bob",
+  "Paris latitude",
+  "Church complaint"
+ ]
+}

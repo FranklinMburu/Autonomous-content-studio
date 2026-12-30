@@ -1,0 +1,63 @@
+{
+ "title": "Why Chanute Built Wooden Dams",
+ "channel": "Hidden Reasons",
+ "topic": "Why the American civil engineer Octave Chanute built a series of wooden “barrage” dams to control Mississippi River flooding (USA, 1881)",
+ "voice": "af_heart",
+ "speed": 1.15,
+ "pace": {
+  "gap_line": 0.22,
+  "gap_beat": 0.42,
+  "lead_in": 0.08,
+  "tail": 0.7,
+  "trim_tail": 0.06
+ },
+ "beats": [
+  {
+   "lines": [
+    "Octave Chanute hauled massive timber logs onto a riverbank."
+   ],
+   "feel": "curiosity"
+  },
+  {
+   "lines": [
+    "Colleagues laughed, saying a civil engineer shouldn’t waste wood on rivers."
+   ],
+   "feel": "sympathy"
+  },
+  {
+   "lines": [
+    "He orders the logs to be stacked into a series of low wooden barriers."
+   ],
+   "feel": "dread"
+  },
+  {
+   "lines": [
+    "You see, it’s like building a sandcastle to stop a tide from washing it away."
+   ],
+   "feel": "recognition"
+  },
+  {
+   "lines": [
+    "Chanute’s real goal is to slow flood waters, letting sediment settle and protecting riverbanks."
+   ],
+   "feel": "awe"
+  },
+  {
+   "lines": [
+    "Ironically, those same wooden barriers later inspired his later work on wing‑bracing trusses."
+   ],
+   "feel": "surprise"
+  }
+ ],
+ "claims": [],
+ "key_words": [
+  "Octave Chantte",
+  "wooden",
+  "barrage",
+  "flood",
+  "river",
+  "sediment",
+  "barriers",
+  "engineer"
+ ]
+}
