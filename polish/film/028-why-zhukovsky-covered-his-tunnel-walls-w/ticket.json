@@ -3,5 +3,8 @@
  "draft": "draft-028-why-zhukovsky-covered-his-tunnel-walls-w-run171",
  "episode": "episodes/hidden_reasons/028-why-zhukovsky-covered-his-tunnel-walls-w",
  "opened": "2026-12-06T10:25:41+00:00",
- "status": "waiting"
+ "status": "accepted",
+ "checked": "2026-12-30T09:47:28+00:00",
+ "last_answer_by": "pull request #268 by FranklinMburu",
+ "tries": 0
 }
