@@ -340,7 +340,7 @@
    },
    {
     "name": "cut",
-    "at": "cut#1",
+    "at": "Brunel#4",
     "prompt": "close-up, a frowning engineer drawing a line across a big map with a pencil, he is {brunel}, lamp light, 1840s office",
     "check": "Is a man drawing on a map with a pencil?",
     "clip": true,
@@ -361,6 +361,13 @@
     "check": "Is a crowd waving hats?",
     "clip": true,
     "motion": "people wave their hats in the air, slow camera pan right"
+   },
+   {
+    "name": "arrive",
+    "at": "13#1",
+    "prompt": "wide shot of a train of carriages with no locomotive gliding into a small seaside station, 1840s, bright sun",
+    "check": "Is a train arriving at a station?",
+    "move": "left"
    },
    {
     "name": "station",
@@ -452,8 +459,15 @@
     "motion": "the loose strip flaps in the wind, slow camera pull back"
    },
    {
-    "name": "coins",
+    "name": "idle",
     "at": "replacing#1",
+    "prompt": "wide shot of a long silent iron pipe beside an empty railway track along a seaside cliff at dusk, no train",
+    "check": "Is there a long iron pipe beside a railway track?",
+    "move": "pull"
+   },
+   {
+    "name": "coins",
+    "at": "cost#1",
     "prompt": "medium shot, an engineer counting a small pile of gold coins at a desk with a grim face, he is {brunel}, lamp light, 1840s office",
     "check": "Is a man counting coins?",
     "clip": true,

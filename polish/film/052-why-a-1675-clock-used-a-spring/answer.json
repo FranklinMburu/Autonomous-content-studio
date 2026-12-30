@@ -5,7 +5,7 @@
    {
     "feel": "curiosity",
     "lines": [
-     "A scientist coiled a tiny spiral spring inside a pocket watch."
+     "A scientist designed a spiral spring and patented a pocket watch."
     ]
    },
    {
@@ -147,7 +147,7 @@
    {
     "name": "hook",
     "at": 0,
-    "prompt": "close-up, a man coiling a tiny spiral spring into an open pocket watch with tweezers, he is {huygens}, 1670s study, warm candle light",
+    "prompt": "close-up, a man peering at a tiny spiral spring inside an open pocket watch, he is {huygens}, 1670s study, warm candle light",
     "check": "Is a man holding an open pocket watch?",
     "clip": true,
     "motion": "his fingers press the spring into place, slow camera push in",
@@ -261,14 +261,6 @@
     "xfade": true
    },
    {
-    "name": "cabinclock",
-    "at": "pendulum#2",
-    "prompt": "medium shot of a wooden pendulum clock fixed to the wall of a tilted ship's cabin, its pendulum swinging crooked, lantern light",
-    "check": "Is there a pendulum clock on a cabin wall?",
-    "clip": true,
-    "motion": "the pendulum lurches sideways, slow camera push in"
-   },
-   {
     "name": "lantern",
     "at": "rocking#1",
     "prompt": "close-up of an iron lantern swinging hard from a beam in a ship's cabin, dark shadows",
@@ -363,7 +355,7 @@
    },
    {
     "name": "seal",
-    "at": "patented#1",
+    "at": "patented#2",
     "prompt": "medium shot, a man pressing a red wax seal onto a folded document, he is {huygens}, 1670s Paris office, window light",
     "check": "Is a man pressing a wax seal?",
     "clip": true,
