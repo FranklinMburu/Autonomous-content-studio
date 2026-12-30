@@ -1,0 +1,452 @@
+{
+ "script": {
+  "title": "Why Seki Invented the Determinant",
+  "beats": [
+   {
+    "feel": "curiosity",
+    "lines": [
+     "A samurai printed answers to 15 hard problems, without showing his working."
+    ]
+   },
+   {
+    "feel": "intrigue",
+    "lines": [
+     "In 1671, an Osaka mathematician named Sawaguchi Kazuyuki published a book.",
+     "At the end, Sawaguchi challenged other mathematicians with 15 new problems.",
+     "They required equations with many unknowns."
+    ]
+   },
+   {
+    "feel": "tension",
+    "lines": [
+     "In 1674, Seki Takakazu published solutions to all 15.",
+     "But Seki gave no account of the process at all.",
+     "His first edition also had a few errors."
+    ]
+   },
+   {
+    "feel": "scorn",
+    "lines": [
+     "A mathematician from Hashimoto's school said only three out of 15 are correct."
+    ]
+   },
+   {
+    "feel": "recognition",
+    "lines": [
+     "You see, it's like a math test where you write only the final answers.",
+     "One wrong answer, and the teacher doubts them all."
+    ]
+   },
+   {
+    "feel": "determination",
+    "lines": [
+     "In 1683, Seki pushed ahead with elimination theory.",
+     "Elimination means removing unknowns until one single equation is left.",
+     "To express it, Seki developed the notion of the determinant.",
+     "A determinant is one number worked out from a square grid of numbers.",
+     "In 1685, his pupil Takebe Katahiro published notes showing the process in detail."
+    ]
+   },
+   {
+    "feel": "awe",
+    "lines": [
+     "Seki's first manuscript was as early as Leibniz's first work on the subject.",
+     "In the West, the idea was forgotten until Gabriel Cramer in 1750."
+    ]
+   },
+   {
+    "feel": "surprise",
+    "lines": [
+     "Yet in Seki's own manuscript, the 5×5 formula was wrong.",
+     "It always gave zero."
+    ]
+   }
+  ],
+  "key_words": [
+   "samurai",
+   "15 problems",
+   "Sawaguchi",
+   "Hatsubi Sanpo",
+   "three out of 15",
+   "elimination",
+   "determinant",
+   "square grid",
+   "Takebe",
+   "Leibniz",
+   "Cramer",
+   "zero"
+  ],
+  "claims": [
+   {
+    "claim": "In 1671 Sawaguchi Kazuyuki, of Osaka, published Kokon Sanpo Ki and at the end challenged other mathematicians with 15 new problems requiring multi-variable algebraic equations.",
+    "url": "https://en.wikipedia.org/wiki/Seki_Takakazu"
+   },
+   {
+    "claim": "In 1674 Seki published Hatsubi Sanpo, giving solutions to all the 15 problems, but no account of the process; there were a few errors in the first edition.",
+    "url": "https://en.wikipedia.org/wiki/Seki_Takakazu"
+   },
+   {
+    "claim": "A mathematician in Hashimoto's school criticized the work, saying only three out of 15 are correct.",
+    "url": "https://en.wikipedia.org/wiki/Seki_Takakazu"
+   },
+   {
+    "claim": "In 1683 Seki pushed ahead with elimination theory, and to express the resultant he developed the notion of the determinant.",
+    "url": "https://en.wikipedia.org/wiki/Seki_Takakazu"
+   },
+   {
+    "claim": "After the elimination is complete, one is left with a single-variable equation.",
+    "url": "https://en.wikipedia.org/wiki/Seki_Takakazu"
+   },
+   {
+    "claim": "The determinant is a scalar-valued function of the entries of a square matrix.",
+    "url": "https://en.wikipedia.org/wiki/Determinant"
+   },
+   {
+    "claim": "In 1685 Seki's pupil Takebe Katahiro published notes showing in detail the process of elimination.",
+    "url": "https://en.wikipedia.org/wiki/Seki_Takakazu"
+   },
+   {
+    "claim": "Seki's first manuscript was as early as Leibniz's first commentary on the subject; the subject was forgotten in the West until Gabriel Cramer in 1750.",
+    "url": "https://en.wikipedia.org/wiki/Seki_Takakazu"
+   },
+   {
+    "claim": "In his manuscript the formula for 5x5 matrices is obviously wrong, being always 0.",
+    "url": "https://en.wikipedia.org/wiki/Seki_Takakazu"
+   }
+  ]
+ },
+ "film": {
+  "era": "1670s",
+  "cast": {
+   "seki": "a 32 year old Japanese samurai mathematician, slim and upright, a narrow calm face with sharp dark eyes and thin eyebrows, black hair in a shaved-pate topknot, clean shaven, wearing a deep indigo kimono with a grey hakama and two swords at his sash, 1670s",
+   "sawaguchi": "a 45 year old Japanese mathematician from Osaka, plump and round shouldered, a round smiling face with heavy cheeks, greying hair in a topknot, wearing a mustard yellow kimono under a brown haori jacket, 1670s",
+   "critic": "a 50 year old Japanese scholar, gaunt and bony, a long sour face with hollow cheeks and a thin wispy grey beard, grey hair in a topknot, wearing a dark green kimono under a black haori, 1670s",
+   "takebe": "a 21 year old Japanese student, short and lively, a youthful oval face with bright eyes and full cheeks, black hair in a neat topknot, wearing a pale sky blue kimono with a white collar and a navy hakama, 1680s",
+   "leibniz": "a 37 year old German philosopher, medium build, a long pale face with a large nose and dark eyes, a huge curly dark brown periwig falling past his shoulders, clean shaven, wearing a brown velvet coat with gold buttons and a white lace cravat, 1680s",
+   "cramer": "a 46 year old Swiss mathematician, tall and thin, a pale long face with arched eyebrows, a short powdered white wig with side curls, clean shaven, wearing a pale grey silk coat over a rose pink waistcoat, 1750s"
+  },
+  "key_words": [
+   "samurai",
+   "15 problems",
+   "counting rods",
+   "determinant",
+   "Leibniz",
+   "zero"
+  ],
+  "music": "mysterious",
+  "shots": [
+   {
+    "name": "hook",
+    "at": 0,
+    "prompt": "medium shot, a samurai kneeling and holding up a thin paper bound book with both hands, he is {seki}, Edo period room with paper screens, soft daylight",
+    "check": "Is a samurai holding up a book?",
+    "clip": true,
+    "motion": "he lifts the book slightly, slow camera push in",
+    "who": "seki"
+   },
+   {
+    "name": "books",
+    "at": "15#1",
+    "prompt": "close-up of a stack of thin paper bound books tied with string on a low wooden desk, soft daylight",
+    "check": "Is there a stack of tied books?",
+    "move": "push"
+   },
+   {
+    "name": "hide",
+    "at": "without#1",
+    "prompt": "close-up, a hand turning a sheet of rice paper face down on a low wooden desk, soft daylight",
+    "check": "Is a hand turning over a sheet of paper?",
+    "clip": true,
+    "motion": "the hand flips the sheet over, slow camera push in"
+   },
+   {
+    "name": "osaka",
+    "at": "in#1",
+    "prompt": "wide shot, a busy Osaka street of wooden shops beside a canal with small boats, 1670s Japan, morning light",
+    "check": "Is there a street of wooden shops by a canal?",
+    "move": "right",
+    "xfade": true
+   },
+   {
+    "name": "sawaguchi",
+    "at": "sawaguchi#1",
+    "prompt": "medium shot, a plump scholar holding up a freshly bound book in a woodblock print shop, he is {sawaguchi}, warm daylight",
+    "check": "Is a man holding up a book?",
+    "clip": true,
+    "motion": "he raises the book proudly, slow camera push in",
+    "who": "sawaguchi"
+   },
+   {
+    "name": "lastpage",
+    "at": "at#1",
+    "prompt": "close-up, hands flipping a paper book open to its last page on a wooden table, warm daylight",
+    "check": "Are hands opening a book?",
+    "clip": true,
+    "motion": "the pages flip and settle, slow camera push in"
+   },
+   {
+    "name": "challenge",
+    "at": "challenged#1",
+    "prompt": "medium shot, a plump scholar pointing a folded fan at a room of kneeling scholars, Osaka hall, warm lamp light",
+    "check": "Is a man pointing a folded fan?",
+    "clip": true,
+    "motion": "he jabs the fan forward, slow camera push in"
+   },
+   {
+    "name": "abacus",
+    "at": "they#1",
+    "prompt": "close-up, fingers pushing wooden beads quickly on an abacus, low desk, lamp light",
+    "check": "Are fingers moving abacus beads?",
+    "clip": true,
+    "motion": "the fingers flick the beads, slow camera push in"
+   },
+   {
+    "name": "ink",
+    "at": "1674#1",
+    "prompt": "medium shot, a samurai kneeling at a low desk dipping a brush into an ink stone, he is {seki}, Kofu house, morning light",
+    "check": "Is a samurai dipping a brush in ink?",
+    "clip": true,
+    "motion": "he dips the brush and lifts it, slow camera push in",
+    "who": "seki",
+    "xfade": true
+   },
+   {
+    "name": "sheets",
+    "at": "solutions#1",
+    "prompt": "close-up of many thin paper sheets fanned out across a tatami floor, soft morning light",
+    "check": "Are paper sheets spread on a floor?",
+    "move": "left"
+   },
+   {
+    "name": "screen",
+    "at": "but#1",
+    "prompt": "medium shot, a samurai sliding a folding paper screen shut in front of his desk, he is {seki}, dim lamp light",
+    "check": "Is a man sliding a paper screen?",
+    "clip": true,
+    "motion": "he slides the screen closed, slow camera push in",
+    "who": "seki"
+   },
+   {
+    "name": "box",
+    "at": "process#1",
+    "prompt": "close-up of a closed black lacquer box tied with a purple silk cord on a low desk, lamp light",
+    "check": "Is there a box tied with a cord?",
+    "move": "push"
+   },
+   {
+    "name": "press",
+    "at": "his#2",
+    "prompt": "close-up, a printer's hands pressing paper onto a carved woodblock, print shop, warm daylight",
+    "check": "Are hands pressing paper onto a woodblock?",
+    "clip": true,
+    "motion": "the hands rub the paper flat, slow camera push in"
+   },
+   {
+    "name": "smudge",
+    "at": "errors#1",
+    "prompt": "extreme close-up of a dark ink blot spreading on a white paper sheet, warm daylight",
+    "check": "Is there an ink blot on paper?",
+    "move": "push"
+   },
+   {
+    "name": "critic",
+    "at": "mathematician#2",
+    "prompt": "medium shot, a gaunt scholar jabbing a finger at an open book, he is {critic}, Kyoto study, cold grey light",
+    "check": "Is a man jabbing a finger at a book?",
+    "clip": true,
+    "motion": "he taps the page hard, slow camera push in",
+    "who": "critic"
+   },
+   {
+    "name": "three",
+    "at": "three#1",
+    "prompt": "close-up, a bony hand held up showing three fingers, Kyoto study, cold grey light",
+    "check": "Is a hand showing three fingers?",
+    "clip": true,
+    "motion": "the hand shakes the three fingers, slow camera push in",
+    "hit": "three#1"
+   },
+   {
+    "name": "pupil",
+    "at": "you#1",
+    "prompt": "medium shot, a young boy kneeling at a low desk holding a brush in a temple school, morning light",
+    "check": "Is a boy kneeling at a desk with a brush?",
+    "clip": true,
+    "motion": "he lifts the brush carefully, slow camera push in",
+    "xfade": true
+   },
+   {
+    "name": "stroke",
+    "at": "test#1",
+    "prompt": "close-up, a small hand making one quick brush stroke at the bottom of a blank sheet, temple school, morning light",
+    "check": "Is a hand making a brush stroke?",
+    "clip": true,
+    "motion": "the brush sweeps once, slow camera push in"
+   },
+   {
+    "name": "redmark",
+    "at": "answers#2",
+    "prompt": "close-up, a teacher's hand drawing a red brush stroke across a pupil's paper, temple school, morning light",
+    "check": "Is a hand drawing a red stroke?",
+    "clip": true,
+    "motion": "the red brush slashes across, slow camera push in"
+   },
+   {
+    "name": "teacher",
+    "at": "teacher#1",
+    "prompt": "medium shot, an old teacher frowning and shaking his head over a sheet of paper, temple school, morning light",
+    "check": "Is an old man shaking his head?",
+    "clip": true,
+    "motion": "he shakes his head slowly, slow camera push in"
+   },
+   {
+    "name": "night",
+    "at": "1683#1",
+    "prompt": "medium shot, a samurai kneeling over papers beside an oil lamp at night, he is {seki}, dark room with paper screens",
+    "check": "Is a samurai kneeling beside an oil lamp?",
+    "clip": true,
+    "motion": "the lamp flickers as he leans in, slow camera push in",
+    "who": "seki",
+    "xfade": true
+   },
+   {
+    "name": "rods",
+    "at": "elimination#1",
+    "prompt": "close-up of many bamboo counting rods laid out on a red cloth grid on a desk, lamp light",
+    "check": "Are bamboo rods laid on a red cloth?",
+    "move": "push"
+   },
+   {
+    "name": "remove",
+    "at": "removing#1",
+    "prompt": "close-up, a hand lifting bamboo counting rods off a red cloth one by one, lamp light",
+    "check": "Is a hand lifting bamboo rods?",
+    "clip": true,
+    "motion": "the hand picks up a rod, slow camera push in"
+   },
+   {
+    "name": "single",
+    "at": "single#1",
+    "prompt": "extreme close-up of a single bamboo counting rod lying alone on a red cloth, lamp light",
+    "check": "Is there one bamboo rod on a red cloth?",
+    "move": "down"
+   },
+   {
+    "name": "think",
+    "at": "to#3",
+    "prompt": "close-up, a samurai narrowing his eyes in thought by lamp light, he is {seki}, night",
+    "check": "Is a man narrowing his eyes?",
+    "clip": true,
+    "motion": "his eyes narrow slowly, slow camera push in",
+    "who": "seki"
+   },
+   {
+    "name": "arrange",
+    "at": "developed#1",
+    "prompt": "medium shot, a samurai arranging bamboo rods into a neat square on a red cloth, he is {seki}, lamp light",
+    "check": "Is a man arranging rods into a square?",
+    "clip": true,
+    "motion": "he sets one rod into place, slow camera push in",
+    "who": "seki",
+    "hit": "determinant#1"
+   },
+   {
+    "name": "grid",
+    "at": "a#6",
+    "prompt": "extreme close-up, a square grid of bamboo counting rods on a red cloth, warm lamp light",
+    "check": "Is there a square grid of rods?",
+    "move": "push"
+   },
+   {
+    "name": "center",
+    "at": "worked#1",
+    "prompt": "close-up, a finger pushing one bamboo rod into the middle of a square grid of rods, lamp light",
+    "check": "Is a finger pushing a rod?",
+    "clip": true,
+    "motion": "the finger slides the rod, slow camera push in"
+   },
+   {
+    "name": "floor",
+    "at": "grid#1",
+    "prompt": "high angle shot of a large square grid of bamboo rods covering a tatami floor, lamp light",
+    "check": "Is there a large grid of rods on a floor?",
+    "move": "up"
+   },
+   {
+    "name": "takebe",
+    "at": "in#4",
+    "prompt": "medium shot, a young student bowing and offering a bound book with both hands, he is {takebe}, bright Edo room",
+    "check": "Is a young man bowing with a book?",
+    "clip": true,
+    "motion": "he bows lower, slow camera push in",
+    "who": "takebe"
+   },
+   {
+    "name": "stack",
+    "at": "published#3",
+    "prompt": "close-up, hands squaring a tall stack of freshly printed pages on a wooden bench, print shop, daylight",
+    "check": "Are hands squaring a stack of pages?",
+    "clip": true,
+    "motion": "the hands tap the stack straight, slow camera push in"
+   },
+   {
+    "name": "manuscript",
+    "at": "seki's#1",
+    "prompt": "close-up of an old hand sewn paper manuscript lying open beside an oil lamp on a low desk, night",
+    "check": "Is there an open old manuscript?",
+    "move": "push",
+    "xfade": true
+   },
+   {
+    "name": "leibniz",
+    "at": "leibniz's#1",
+    "prompt": "medium shot, a man in a curly periwig dipping a quill and leaning over a desk, he is {leibniz}, 1680s German study, candle light",
+    "check": "Is a man in a curly wig dipping a quill?",
+    "clip": true,
+    "motion": "he dips the quill and leans in, slow camera push in",
+    "who": "leibniz"
+   },
+   {
+    "name": "library",
+    "at": "in#6",
+    "prompt": "wide shot of a dusty old library with tall wooden shelves and cobwebs, shafts of grey light",
+    "check": "Is there a dusty library?",
+    "move": "left"
+   },
+   {
+    "name": "cramer",
+    "at": "forgotten#1",
+    "prompt": "medium shot, a man in a powdered wig blowing dust off an old book, he is {cramer}, 1750s Geneva study, window light",
+    "check": "Is a man blowing dust off a book?",
+    "clip": true,
+    "motion": "he blows and dust drifts, slow camera push in",
+    "who": "cramer",
+    "hit": "cramer#1"
+   },
+   {
+    "name": "trace",
+    "at": "yet#1",
+    "prompt": "close-up, a finger tracing down the page of an old open manuscript under lamp light, night",
+    "check": "Is a finger tracing a page?",
+    "clip": true,
+    "motion": "the finger slides down slowly, slow camera push in"
+   },
+   {
+    "name": "big",
+    "at": "formula#1",
+    "prompt": "high angle close-up of a large square of bamboo counting rods on a red cloth, five rows deep, lamp light",
+    "check": "Is there a large square of rods?",
+    "move": "pull"
+   },
+   {
+    "name": "sweep",
+    "at": "it#2",
+    "prompt": "close-up, a hand sweeping all the bamboo rods off a red cloth, leaving it empty, lamp light",
+    "check": "Is a hand sweeping rods off a cloth?",
+    "clip": true,
+    "motion": "the hand sweeps the rods away, slow camera push in",
+    "hit": "zero#1"
+   }
+  ]
+ }
+}
