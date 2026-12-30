@@ -3,5 +3,8 @@
  "draft": "draft-028-why-bunsen-hid-his-flame-run177",
  "episode": "episodes/hidden_reasons/028-why-bunsen-hid-his-flame",
  "opened": "2026-12-07T18:09:21+00:00",
- "status": "waiting"
+ "status": "accepted",
+ "checked": "2026-12-30T08:51:04+00:00",
+ "last_answer_by": "pull request #273 by FranklinMburu",
+ "tries": 0
 }

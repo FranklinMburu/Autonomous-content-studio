@@ -74,235 +74,236 @@ Return JSON only: {"era": "...", "cast": {...}, "key_words": [...], "music": "<o
            {"name": ..., "at": ..., "prompt": ..., "check": "Is ...?", "move": "push"}, ...]}
 
 CHANNEL MEMORY (earlier videos; do not reuse these looks for new people, avoid these exact scenes):
-- 023-why-lusitania-got-more-lifeboats-after-t: cast sailor = a 23 year old Irish sailor, stocky build, a freckled square face, short straw blond hair, clean shaven, wearing a cream cable-knit wool jumper, a navy peaked cap and dark canvas trousers, 1910s; inspector = a 55 year old British government inspector, short and round, a pink clean-shaven face, small silver pince-nez glasses, slicked silver hair, wearing a black morning coat with a lilac silk cravat, 1900s; owner = a 50 year old Scottish shipping line owner, tall and broad, a trimmed full auburn beard, wavy auburn hair, wearing a pale dove grey frock coat over a sky blue waistcoat and a gold watch chain, 1900s; carpenter = a 41 year old English boat carpenter, wiry build, a weathered olive face, a bald head, a short black goatee, wearing a blue and white striped shirt with rolled sleeves under a rust brown leather apron, 1910s; host = a 45 year old English hostess, plump, a rosy round face, grey curls pinned up under a wide straw hat with silk flowers, wearing a lavender summer dress with a white lace collar, 1910s; officer = a 35 year old British ship officer, slim, a long tanned face, a thin black pencil moustache, black hair parted in the middle, wearing a white uniform jacket with gold buttons and a white peaked cap, 1910s
-  scenes: medium shot, sailors hauling hard on the ropes of a wooden lifeboat th | close-up of a wooden lifeboat jammed against the riveted black hull of | wide shot of a massive four-funnel ocean liner with a black hull and r | wide shot, a cheering crowd in hats waving handkerchiefs on a stone qu | medium shot, passengers in long coats and hats climbing a steep wooden | wide shot, stewards carrying luggage along a long polished wooden corr | medium shot, sweating ship stokers shovelling coal into glowing furnac | close-up, an inspector pressing a heavy brass stamp onto a sheet of pa | medium shot, an inspector pointing along a row of white wooden lifeboa | high angle wide shot of a long liner deck with a short row of white wo | medium shot, a shipping owner leaning back in a leather chair and smil | wide shot of a busy ocean shipping lane crowded with steamships and sm
-- 023-why-farnsworth-removed-every-moving-part: cast farnsworth = a 21 year old American inventor, slim and boyish, a narrow pale face with large intense blue eyes, wavy light brown hair swept back, clean shaven, wearing a cream knit sweater vest over a pale blue shirt with rolled sleeves and brown trousers, 1920s; boy = a 14 year old American farm boy, skinny, a freckled narrow face with big blue eyes, messy light brown hair, wearing faded blue denim overalls over a mustard yellow cotton shirt, 1920s; backer = a 48 year old American philanthropist, tall and thin, a long tanned face, short sandy hair parted on the side, round gold spectacles, clean shaven, wearing a camel brown three-piece suit with a green bow tie, 1920s; pem = a 21 year old American woman, slender, a heart-shaped face with hazel eyes, dark brown bobbed hair in finger waves, wearing a coral pink drop-waist dress with a white collar, 1920s; older = a 51 year old American inventor, thin, a lined pale face, receding grey-brown hair, a neat thin grey moustache, wearing a dark brown tweed suit with a white shirt and a burgundy striped tie, 1950s; host = a 40 year old American television host, short, a round cheerful face, a black crew cut, black horn-rimmed glasses, wearing a light blue suit with a skinny black tie, 1950s
-  scenes: medium shot, a young inventor aiming a blinding white arc lamp at a sm | extreme close-up of a blinding white arc lamp crackling with light in  | close-up of a small glass slide glowing in harsh white light, held in  | medium shot, a farm boy lying on his back in tall golden grass gazing  | close-up, a boy's hand drawing circles and arrows with white chalk on  | close-up of a large round metal disk with a spiral of small holes spin | close-up of a small round mirror spinning fast on a brass spindle in a | medium shot, a young man frowning and shaking his head at a clunky woo | close-up of a glass vacuum tube glowing soft blue on a wooden workbenc | close-up, a young woman reading a thick book under a warm reading lamp | extreme close-up of a woman's eyes glancing from left to right, warm l | close-up of a thick open book lying on a polished wooden table, warm l
-- 024-why-hertz-fired-sparks-between-two-wires: cast hertz = a 30 year old German physicist, lean build, a narrow pale face with sharp cheekbones, short dark brown hair parted to one side, a neat dark moustache, wearing a charcoal grey three-piece suit with a white shirt and a black bow tie, 1880s; maxwell = a 33 year old Scottish physicist, tall and slender, a long oval face with a high forehead, long wavy auburn hair to his shoulders, a full bushy auburn beard, wearing a deep green velvet frock coat over a grey waistcoat, 1860s; mentor = a 61 year old German physicist, tall and upright, a lined pale face with heavy brows, short silver white hair and a neat white goatee, wearing a black academic robe with grey velvet trim, 1880s; assistant = a 24 year old German laboratory assistant, sturdy build, a round freckled face, short sandy blond hair, clean shaven, wearing a rust brown waistcoat over a white rolled-sleeve shirt, 1880s; modern = a 34 year old modern radio engineer, slim, a friendly round face with short curly dark hair and thin metal glasses, wearing a slate blue lab coat over a grey t-shirt, today
-  scenes: medium close-up, a bright electric spark jumping between two brass wir | medium shot, a tall bearded man writing equations with a quill at a wo | medium close-up, a physicist leaning forward and staring at a small co | extreme close-up, a tiny blue white spark jumping across a small gap i | medium shot, a physicist writing with a quill at a wooden desk covered | extreme close-up of a hand drawing a smooth wave curve on cream paper  | wide shot, a busy 1860s London street with horse-drawn carts, gas lamp | medium shot, several Victorian physicists in dark frock coats sitting  | wide shot, an empty Victorian physics laboratory with dusty wooden ben | close-up, a dusty gold prize medal sitting on a velvet cushion beside  | extreme close-up of a glass Leyden jar with brass rods and a foil coat | close-up of a glass Leyden jar glowing with a faint blue charge across
-- 025-why-roebling-needed-a-temporary-web-of-w: cast roebling = a 56 year old German-American engineer, stocky and broad-shouldered, a square ruddy face with a broad flat nose and deep-set hazel eyes, short iron-grey hair combed back, a thick grey walrus moustache and a clean-shaven chin, wearing a dark forest green frock coat over a plum waistcoat with a white shirt and black stock tie, 1860s; washington = a 38 year old American engineer, compact and sturdy, a broad square-jawed face, dark brown hair parted on the side, a thick dark moustache with a short chin beard, wearing a charcoal grey three-piece suit with a white shirt and a dark green tie, 1870s; emily = a 42 year old American woman, slender, a determined oval face with dark eyes, dark brown hair in a neat bun with loose strands, wearing a deep plum wool dress with a high cream lace collar, 1870s; worker = a 27 year old American bridge laborer, lean and wiry, a sharp tan face with a long jaw, straight black hair under a battered brown felt hat, a short black moustache, wearing a dusty rose striped shirt with rolled sleeves and a dark brown canvas apron, 1870s; doctor = a 50 year old American doctor, portly, a soft round face with a full brown beard and small wire spectacles, thinning grey hair, wearing a dark brown frock coat over a cream waistcoat, 1860s; rival = a 48 year old American civil engineer, short and stout, a round ruddy face with heavy dark eyebrows and a clean-shaven chin, short black hair with a receding hairline, wearing a deep teal double-breasted frock coat over a slate grey waistcoat with a white shirt and grey tie, 1860s
-  scenes: low angle close-up, a bridge laborer stepping carefully along a narrow | wide shot, a thin wire footbridge spanning high above the wide grey Ea | medium shot, a bridge laborer walking along a narrow wire catwalk carr | medium shot, a huge wooden spinning wheel turning as a thick steel cab | medium shot, {roebling} pointing up at a tall stone bridge tower on th | low angle wide shot, a huge suspension bridge with two towering stone  | medium shot, {rival} standing at a long table unrolling a large bridge | extreme close-up of a hand pointing at heavy iron chain links drawn on | wide shot of two bare stone bridge piers standing alone in a grey rive | wide shot, a crowded river packed with sailing ships, barges and a ste | low angle wide shot, a massive stone bridge tower rising high into a c | medium close-up, a terrified man in a dusty rose striped shirt clingin
-- 026-why-faraday-s-motor-spun-around-a-magnet: cast faraday = a 30 year old English natural philosopher, slim build, a lean pale face with intense brown eyes, messy dark curly hair, clean shaven, wearing a dark navy wool frock coat over a slate grey waistcoat and a crisp white cravat, 1820s; davy = a 43 year old English chemist, portly build, a broad ruddy face with heavy dark eyebrows, greying brown hair swept back, clean shaven, wearing a deep burgundy tailcoat over a mustard yellow waistcoat and a white cravat, 1820s; wollaston = a 55 year old English scientist, tall and slender, a long thin face, small silver rimless spectacles, receding silver white hair, clean shaven, wearing a black double-breasted frock coat over a cream silk waistcoat and a white cravat, 1820s
-  scenes: medium close-up, a man lowering a thin copper wire into a shallow dish | close-up of a copper wire rotating in a circle around a vertical dark  | medium shot, a slim man tightening a brass clamp on an electrical appa | close-up of a small brass wheel spinning fast on a polished wooden sta | medium shot, two scientists standing over a workbench looking at coppe | close-up, a portly man in a burgundy tailcoat adjusting a copper wire  | close-up of a still coiled copper wire mounted on a polished wooden ba | medium close-up, a portly man frowning and shaking his head in disappo | medium shot, a young scientist writing with a feather quill on a notep | close-up of a young man's hands tightening a brass thumb nut on a smal | close-up of two small brass and wooden devices standing side by side o | wide shot of a dark stone basement laboratory with arched brick ceilin
-- 024-why-hubble-needed-corrective-optics-in-o: cast astronaut = a 48 year old American astronaut, lean and wiry, a lined tanned face with pale grey eyes, a shaved bald head, clean shaven, wearing a light blue cotton flight shirt with a white collar and khaki trousers, 1990s; engineer = a 33 year old American optics engineer, slim, a round face with dark brown skin, short black braids tied back, small gold hoop earrings, wearing a white hooded cleanroom coverall with the hood down and white cotton gloves, 1990s; pellerin = a 47 year old American NASA science director, medium build, a long oval face with light olive skin, short wavy salt-and-pepper hair, a thick dark brown moustache, wearing a light grey suit with a navy striped tie, 1990s; senator = a 62 year old American senator, heavy build, a pink square face with jowls, thick swept-back snow white hair, clean shaven, wearing a dark charcoal suit with a bright red tie and a small flag pin, 1990s; visitor = a 70 year old museum visitor, a woman with a kind wrinkled face, short silver pixie haircut, red framed glasses, wearing a forest green fleece jacket over a cream turtleneck, today
-  scenes: medium shot, an astronaut in a white spacesuit holding a long silver b | wide shot, a white space shuttle flying upside down above the blue cur | close-up of a small curved gold-rimmed mirror gleaming in bright sunli | wide shot, a white space shuttle lifting off on a pillar of orange fir | wide shot of a huge silver cylinder telescope floating out of an open  | medium shot, a young engineer pointing at a sharp image of stars on a  | low angle, a large ground telescope tilting up inside an open metal do | close-up, a man squinting hard at a blurry glowing star on a computer  | extreme close-up of fuzzy blurred stars with soft wide glowing halos o | wide shot, a huge round silver telescope mirror standing upright in a  | close-up, a large round polishing pad sweeping across the shiny surfac | extreme close-up of the curved outer rim of a giant silver mirror catc
-- 024-why-los-alamos-tested-a-dummy-pit: cast oppenheimer = a 40 year old American physicist, very thin, a gaunt narrow face with bright blue eyes and hollow cheeks, short cropped dark curly hair, clean shaven, wearing a grey flannel suit jacket over a light blue shirt and a brown porkpie hat, 1940s; engineer = a 45 year old American explosives engineer, heavyset, a broad pink face, a shaved head, round horn-rimmed glasses, clean shaven, wearing a khaki work shirt with rolled sleeves under a brown leather vest, 1940s; technician = a 26 year old American woman technician, tall, a long freckled face, straight platinum blonde hair in a low ponytail, wearing faded denim coveralls over a white shirt and a red neck scarf, 1940s; chemist = a 50 year old American chemist, small and wiry, a lined olive face, white hair combed flat, a short white goatee, wearing a white lab coat over a burgundy sweater vest, 1940s
-  scenes: medium shot, a thin physicist pressing a grey block into a ring of gre | close-up, two hands fitting grey explosive blocks tightly around a rou | extreme close-up of a dull silver metal ball resting on a folded white | medium shot, a thin man in a porkpie hat lighting a pipe outside a woo | wide shot of rows of plain wooden lab buildings on a flat pine mesa be | medium shot, a heavyset man pointing along a long steel gun barrel lyi | wide shot of a big army cannon firing a puff of grey smoke on a desert | close-up, a hand pushing a thick paper folder to the far edge of a clu | medium shot, a bald man scratching his head over a bench crowded with  | close-up, a thin man frowning as he reads a sheet of paper, he is {opp | wide shot of a huge concrete reactor building beside a wide grey river | extreme close-up of a dull grey metal lump on a steel tray, a faint sh
-- 027-why-jussieu-rearranged-the-royal-garden-: cast bernard = a 60 year old French botanist, lean build, a gentle oval face with small round spectacles, short powdered white hair tied with a black ribbon, clean shaven, wearing a forest green velvet coat over a cream waistcoat and a white cravat, 1750s; antoine = a 30 year old French botanist, slim build, a sharp intense face with dark brown eyes, dark hair tied back in a brown leather ribbon, clean shaven, wearing a navy blue wool frock coat over a mustard yellow waistcoat and a white cravat, 1770s; linnaeus = a 50 year old Swedish botanist, plump build, a round rosy face with a bulbous nose, long curling grey wig, wearing a deep burgundy velvet frock coat over a gold-embroidered cream waistcoat, 1750s; cuvier = a 35 year old French naturalist, broad build, a square pale face with a high forehead, messy dark brown hair swept back, clean shaven, wearing a slate grey wool coat with a high collar over a white shirt, 1790s
-  scenes: medium close-up, a botanist holding a small potted plant in a terracot | medium shot, a botanist kneeling on gravel, placing small potted plant | close-up of hands arranging dried green leaves into organized columns  | wide shot of a grand 18th century French stone palace wing with symmet | low angle wide shot of long neat rows of botanical garden beds filled  | medium shot, a botanist holding up a clear glass jar of pond water to  | close-up of a magnifying glass held over a shallow glass dish of pond  | medium close-up, a botanist pointing with his finger at a sketch of ti | close-up of an open heavy leather-bound book displaying detailed drawi | close-up of hands placing a dried red seaweed specimen onto a sheet of | medium shot, a botanist carrying a small wooden travel chest while ste | medium shot, a man standing on a rocky beach looking down at sea kelp 
-- 028-why-the-thames-tunnel-needed-pumps-not-p: cast isambard = a 21 year old English engineer, slim and athletic build, a lean sun-tanned oval face with strong dark eyebrows, thick dark curly hair, long dark sideburns, clean shaven chin, wearing a dark navy blue tailcoat over a buff waistcoat with a white shirt and black cravat, 1820s; marc = a 58 year old English engineer, portly and broad shouldered, a round ruddy face with heavy brows and a bulbous nose, short grey hair, clean shaven, wearing a dark brown frock coat over a plum waistcoat with a white cravat, 1820s; critic = a 45 year old English company engineer, tall and thin, a long pointed pale face with a sharp nose, black hair swept back with thick mutton chop sideburns, wearing a black double-breasted coat over a dark green waistcoat and grey trousers, 1820s; assistant = a 33 year old English assistant engineer, wiry build, a narrow weathered face with dark eyes, straight black hair under a battered brown cap, a short black beard, wearing a brown waistcoat over a white rolled-sleeve shirt and dark trousers, 1820s; worker = a 28 year old English tunnel worker, stocky and muscular, a soot blackened round face with stubble, shaggy dark brown hair, wearing a rust red wool shirt with rolled sleeves and a brown leather apron, 1820s; modern = a 34 year old modern museum guide, average build, a friendly round face with short curly dark hair and light stubble, wearing a dark teal polo shirt and khaki trousers, today
-  scenes: medium close-up, a young man in a dark navy tailcoat diving headfirst  | medium shot, a young engineer swimming forward underwater toward a dar | close-up, muddy brown river water gushing hard through a round brick t | medium shot, a soot-blackened worker wading through deep brown flood w | wide shot, a crowded 1820s London boardroom with many engineers in dar | medium close-up, a thin man in a black double-breasted coat standing a | wide shot, a flooded brick tunnel beneath the river with black water s | medium shot, a portly man raising one hand and shaking his head firmly | close-up, a portly grey-haired man setting his jaw and staring firmly  | medium shot, a portly man unrolling a large drainage plan on a wooden  | close-up, hands in black coat sleeves sweeping a rolled drawing off a  | close-up, hands counting a small pile of gold coins on a wooden table 
-- 029-why-sedov-s-ship-couldn-t-break-arctic-i: cast sedov = a 35 year old Russian polar explorer and naval officer, lean and wiry, a narrow sun-bitten face with deep-set hazel eyes and high cheekbones, short dark brown hair, a full dark brown beard and moustache, wearing a dark navy double-breasted naval greatcoat over a black high-collared tunic with brass buttons and a peaked navy cap, 1912s; captain = a 43 year old Russian sea captain, stocky and broad shouldered, a round ruddy face with a bulbous nose and small blue eyes, short greying brown hair, a thick sandy moustache, wearing a heavy brown wool pea coat over a navy blue sweater and a black sailor cap, 1912s; official = a 58 year old Russian government official, tall and thin, a long pale face with heavy dark eyebrows and a tight mouth, short grey hair, a neat grey moustache with a clean-shaven chin, wearing a black formal frock coat over a dark green waistcoat and a stiff white shirt, 1912s; backer = a 50 year old Russian merchant, portly, a round ruddy face with a smooth bald head and a short grey goatee, wearing a rich dark green velvet coat with a purple silk cravat and a gold watch chain, 1912s; sailor = a 26 year old Russian sailor, sturdy and thick limbed, a broad freckled face with a thick black moustache, shaggy dark hair under a grey wool knit cap, wearing a rust red wool sweater with rolled sleeves and a brown canvas apron, 1912s; doctor = a 44 year old Russian ship doctor, short and solid, a round ruddy face with a bushy dark brown beard, small wire spectacles, thinning black hair, wearing a black suit jacket over a white shirt with a high collar, 1912s
-  scenes: medium shot, a man gripping the rail of a small steamship as the bow n | medium shot, a sailor swinging an axe down onto thick white sea ice th | medium shot, a bearded man in a dark navy naval greatcoat standing at  | medium close-up, a stern official raising his open palm in refusal beh | medium shot, a portly bald merchant holding up a heavy leather purse o | medium shot, a lean bearded man in a dark navy naval greatcoat and pea | wide shot, a small black steam sailing ship with a furled white sail a | wide shot, a wooden Russian harbour in Arkhangelsk with sailing ships, | wide shot, a small ship completely boxed in by towering white ice humm | medium shot, a stocky sea captain in a heavy brown pea coat standing o | wide shot, a small black steamship surrounded by broken white pack ice | medium shot, a man on a steamship deck pointing up at a towering white
-- 030-why-virchow-s-autopsies-tracked-clots-to: cast virchow = a 27 year old German doctor, slender build, intense dark eyes, short neatly parted dark brown hair, clean shaven, wearing a navy blue frock coat over a grey double-breasted waistcoat and white cravat, 1850s; froriep = a 44 year old German medical professor, stout build, round face with thick grey mutton-chop whiskers, receding silver hair, wearing a black wool frock coat over a dark green waistcoat and white cravat, 1840s; cruveilhier = a 55 year old French pathologist, tall and lean, sharp lined face, slicked back grey hair, a short trimmed white goatee, wearing a burgundy velvet tailcoat over a cream silk waistcoat, 1840s; assistant = a 23 year old German laboratory assistant, stocky build, square jaw, messy sandy blond hair, clean shaven, wearing a brown canvas apron over a coarse beige cotton shirt with rolled sleeves, 1850s
-  scenes: medium close-up, carefully holding silver tweezers with a dark red clo | close-up, a doctor's hand sliding a tiny dark red tissue fragment into | medium shot, writing furious notes with a feather quill on paper, a yo | close-up, hands unrolling an anatomical paper drawing of human lungs o | medium shot, two doctors in dark 1840s coats examining a patient's red | close-up of a doctor's hand pressing a clean white cloth onto a swolle | medium close-up, a stout medical professor with grey mutton-chop whisk | medium shot, a tall lean French pathologist with a white goatee standi | wide shot, an 1850s lecture hall with rows of dark wooden benches fill | medium close-up, a young slender doctor in a navy frock coat clutching | medium shot, a young doctor writing briskly in a thick ledger at a tal | wide shot of a quiet 1850s autopsy room with stone arches, a wooden di
-- 031-why-lawrence-s-cyclotron-needed-two-dees: cast lawrence = a 29 year old American physicist, slim and boyish, a narrow pale face with bright blue eyes, dark brown hair swept back, clean shaven, wearing a white shirt with rolled sleeves under a brown tweed jacket, 1930s; student = a 26 year old American graduate student, wiry and lean, a freckled round face with curly dark hair, clean shaven, wearing a rumpled pale blue shirt with rolled sleeves and grey trousers, 1930s; chadwick = a 41 year old British physicist, tall and lean, a long angular pale face with a high forehead and deep-set grey eyes, straight black hair combed flat and parted, clean shaven, wearing a navy blue double-breasted suit with a grey waistcoat and a white shirt, 1930s; machinist = a 48 year old American machinist, stocky and broad, a weathered square face with a thick grey moustache, thinning brown hair under a flat cap, wearing a rust brown leather apron over a blue work shirt, 1930s; modern = a 36 year old modern particle physicist, a woman of average build, a round face with short dark curly hair, wearing a deep teal polo shirt and khaki trousers, today; child = a 9 year old American boy with short blond hair and freckles, wearing a red striped cotton shirt and blue shorts, 1930s
-  scenes: medium close-up, a physicist pulling a crumpled paper napkin toward hi | close-up, a physicist sketching a round machine with a pencil on a pap | extreme close-up of a paper napkin with a pencil sketch of a round cha | wide shot of a 1930s university physics laboratory building with tall  | medium shot, a graduate student leaning over a workbench pressing a br | medium shot, a physicist standing beside a small brass and wire machin | close-up of a small brass machine with two round half-plates and a fai | medium shot, a young physicist leaning over a workbench assembling a s | close-up of a thick copper wire coil wrapped around a round brass cham | medium shot, a young physicist smiling as he watches a bright blue-whi | medium close-up, a graduate student holding up a blank glass photograp | medium close-up, a tall lean British physicist in a navy double-breast
+- 040-why-bell-s-first-clear-call-used-water: cast bell = a 30 year old Scottish American inventor, tall and thin, a long angular pale face with a high forehead and deep set dark eyes, dark curly hair swept back, clean shaven cheeks with a short pointed dark goatee, wearing a dark plum velvet frock coat over a cream waistcoat with a white shirt and black cravat, 1870s; mother = a 52 year old American woman, plump and soft shouldered, a round ruddy face with kind brown eyes and a small double chin, auburn hair with silver streaks braided and pinned under a deep blue bonnet, wearing a deep blue wool day dress with a white lace collar and a cream knitted shawl, 1860s; watson = a 29 year old American mechanic, lean and wiry, a narrow olive skinned face with a strong square jaw and dark brown eyes, curly black hair, clean shaven, wearing a dark green flannel shirt with rolled sleeves and a black leather apron, 1870s; gray = a 41 year old American electrical engineer, tall and broad shouldered, a square face with heavy brows, straight black hair parted in the middle, a long full black beard, wearing a dark navy blue frock coat over a grey waistcoat with a gold watch chain, 1870s; critic = a 58 year old American patent examiner, stocky and broad shouldered, a round ruddy face with a bulbous nose and heavy jowls, curly grey hair swept back, a full bushy white beard, wearing a dark brown wool sack coat over a mustard yellow waistcoat with a white shirt, 1870s
+  scenes: medium close-up, a man with a short dark goatee pressing his lips to a | close-up, a plump woman with auburn hair braided under a deep blue bon | close-up, a woman raising one hand to her cheek and smiling brightly,  | wide shot, an 1876 Boston street at dusk with horse-drawn carriages, g | medium shot, a tall thin man with a short dark goatee in a dark plum f | close-up of a rolled parchment tied with a red ribbon and a red wax se | wide shot, a Boston harbour with tall masted sailing ships and a busy  | medium shot, a tall broad shouldered man with a long full black beard  | medium shot, two bearded men in dark 1870s frock coats facing each oth | medium shot, three men in dark 1870s frock coats pointing accusingly a | medium close-up, a thin man with a short dark goatee in a dark plum fr | medium shot, a man drawing a diagram with a pencil on large paper at a
+- 041-why-bosch-needed-steel-that-would-not-cr: cast bosch = a 47 year old German chemist, tall and lean, a long angular pale face with a strong square jaw, deep-set grey-blue eyes, a high forehead with thinning light brown hair combed flat, clean shaven with no moustache, wearing a dark olive green double-breasted frock coat over a slate grey waistcoat with a stiff white shirt and dark tie, 1910s; haber = a 41 year old German chemist, stocky and broad shouldered, a round ruddy face with small blue eyes, curly dark brown hair, a full bushy dark brown beard, wearing a dark brown waistcoat over a white rolled-sleeve shirt, 1909; director = a 55 year old German chemical company director, heavy and broad, a puffy round face with a bulbous nose, bald head with grey hair at the sides, a thick grey walrus moustache, wearing a dark navy pinstripe three-piece suit with a gold watch chain, 1909; engineer = a 38 year old German mechanical engineer, lean and wiry, a square jaw with heavy brows, short dark hair under a flat cap, wearing a rust brown leather apron over a blue work shirt with rolled sleeves, 1910s; officer = a 44 year old German artillery officer, tall and square shouldered, a hard pale face with a straight nose, short dark hair, a trimmed dark moustache, wearing a field grey military tunic with a high collar and a peaked cap, 1910s; farben = a 52 year old German chemical executive, tall and thin, a long pale face with narrow cold eyes, slicked back sandy blond hair, clean shaven, wearing a black double-breasted suit with a stiff white shirt and dark tie, 1930s
+  scenes: medium close-up, a lean man in a dark olive green frock coat tightenin | close-up, a thick steel pressure tube splitting along a jagged seam wi | medium shot, a heavy company director pointing at a large unfolded fac | close-up, a small tabletop laboratory machine with glass tubes and a t | medium shot, a tall lean clean-shaven chemist in a dark olive green fr | medium shot, a stocky bearded chemist leaning over a small glass react | close-up, a tiny glass tube in a tabletop apparatus with a faint wisp  | extreme close-up, a single amber drop swelling at the tip of a thin gl | close-up, a tall lean chemist holding up a tiny glass vial holding onl | wide shot, a huge empty industrial factory hall with tall riveted stee | medium close-up, a heavy dark steel cylinder splitting with a deep jag | close-up, a man holding a brass magnifying glass over a damaged dark s
+- 042-why-hutton-saw-deep-time-in-tilted-rocks: cast hutton = a 54 year old Scottish physician and geologist, lean and wiry, a weathered lined face with a high forehead and deep-set grey eyes, thinning sandy grey hair, bushy grey eyebrows, clean shaven, wearing a dark brown wool frock coat over a cream waistcoat and white cravat, 1780s; playfair = a 40 year old Scottish physician and mathematician, tall and upright, a long oval pale face with thin lips, thinning dark brown hair combed forward, small round wire spectacles, clean shaven, wearing a dark navy blue wool coat over a buff waistcoat and white cravat, 1788; hall = a 38 year old Scottish baronet, sturdy and broad shouldered, a square ruddy face with a firm jaw, short dark curly hair, long dark sideburns, clean shaven, wearing a plum coloured wool coat with silver buttons over a cream waistcoat, 1788; geikie = a 45 year old Scottish geologist, broad build, a round ruddy face with a full dark brown beard and moustache, short thinning brown hair, wearing a dark brown tweed suit with a white shirt and dark tie, 1870s; neptunist = a 56 year old German geologist professor, short and slight, a narrow pale face with a long pointed nose and thin lips, thin grey hair combed flat, a small neat grey moustache, wearing a deep teal blue frock coat with brass buttons over a mustard yellow waistcoat and white cravat, 1790s; miner = a 38 year old Scottish coal miner, stocky and muscular, a soot blackened square face with a scruffy black beard, short matted black hair under a brown cloth cap, wearing a faded blue wool shirt with rolled sleeves and a brown canvas waistcoat, 1780s
+  scenes: medium shot, a man rowing a small wooden boat along a towering grey se | medium close-up, a man holding up a dark grey rock chunk above a reddi | medium shot, a man crouching at the edge of a deep stone quarry pit, b | close-up, a soot blackened miner holding a lump of black coal in both  | medium shot, a slight professor raising one hand and pointing at a blo | close-up, a massive grey granite cliff face of huge crystalline blocks | wide shot, a shallow sea pulling back from a rocky shore and exposing  | medium shot, a lean physician crouching at a rock face and pressing hi | close-up, a hand holding a reddish granite rock with pink crystals up  | medium shot, a broad bearded geologist reading a thick open book at a  | close-up, a bearded geologist squinting with a puzzled frown over the  | medium shot, two groups of 19th century academic men in dark coats arg
+- 043-the-flywheel-truth-behind-otto-s-1864-en: cast otto = a 32 year old German inventor, lean build, an oval face with clear blue eyes, short dark brown hair, a neat trimmed moustache, wearing a dark grey frock coat over a white shirt and dark tie, 1860s; brother = a 34 year old German merchant, stocky build, a round ruddy face, messy brown hair, a thick brown beard, wearing a dark navy wool jacket and brown waistcoat, 1860s; mertens = a 45 year old German merchant, portly build, a broad pale face, slicked grey hair with sideburns, wearing a brown frock coat with gold watch chain, 1860s; langen = a 31 year old German industrialist, tall and broad, a sharp jaw, slicked back black hair, clean-shaven, wearing a black double-breasted suit with a white cravat, 1860s
+  scenes: medium shot, a man kneeling on a workshop floor repairing a cracked ir | medium shot, a bearded man shrugging with both hands spread and turnin | medium shot, a lean moustached inventor leaning over a small iron gas  | close-up, a heavy iron piston sliding down inside a brass lined cylind | medium shot, a small iron gas engine running on a wooden bench with a  | medium shot, a stocky bearded merchant shrugging with both hands raise | medium shot, {otto} turning from a broken engine and looking toward th | close-up, a man's hands holding only a few small silver coins in his o | medium shot, {otto} working at a workbench assembling a small iron gas | medium shot, a portly grey-haired merchant pointing at a small iron ga | medium shot, a lean man in a dark grey frock coat walking along a busy | medium shot, a man in a dark grey frock coat knocking at a merchant's 
+- 044-why-dancing-helps-when-the-brain-loses-d: cast parkinson = a 62 year old English doctor, tall and slender, a long pale face with thin lips and thoughtful hazel eyes, neat silver-grey hair combed back, full white side whiskers with a clean chin, wearing a dark teal double-breasted frock coat over a rust-red waistcoat with a white cravat, 1810s; patient = a 67 year old English man, frail build, a deeply lined pale face with stooped posture, wispy white hair, wearing a faded brown wool jacket over a grey flannel shirt, 1810s; dancer = a 64 year old Irish woman, stout build, a round rosy face with warm blue eyes, short curly salt-and-pepper hair, wearing a mustard-yellow cardigan over a dark floral dress, modern; doctor = a 42 year old French neurologist, broad build, a square jawed pale face with dark brown eyes, sleek black hair parted in the middle, a thick dark brown beard, wearing a charcoal pinstripe coat over a slate grey waistcoat, 1860s
+  scenes: medium shot, an old man trembling while shaking hands with a neighbor, | wide shot, pedestrians walking along a cobbled street of Georgian bric | medium shot, an elderly doctor standing on a pavement watching people  | close-up, an elderly doctor writing with a quill pen in an open notebo | medium shot, holding an open notebook and reading it, a tall silver-ha | wide shot, sitting in a row on wooden chairs, six elderly patients in  | medium shot, kneeling and holding a seated old man's wrist, a silver-h | medium shot, shuffling slowly along a brick wall, three elderly men in | medium shot, taking short shuffling steps with hands trembling at his  | close-up of elderly feet in worn brown leather shoes taking slow shuff | medium close-up, writing with a quill in an open notebook at a desk, a | medium shot, a doctor writing with a quill at a desk piled with papers
+- 045-why-mendeleev-left-a-blank-for-eka-silic: cast mendeleev = a 35 year old Russian chemist, tall and lean, wild shoulder-length dark brown hair, a long untamed dark beard, piercing blue eyes, wearing a dark blue double-breasted wool frock coat over a mustard waistcoat and white cravat, 1869; winkler = a 42 year old German chemist, sturdy build, a round pale face with small round wire spectacles, slicked-back dark hair, a neat trimmed dark moustache, wearing a dark navy wool suit with a grey waistcoat and dark tie, 1886; assistant = a 24 year old German lab assistant, slim, a freckled round face, short curly sandy brown hair, clean shaven, wearing a light brown wool vest over a white shirt with rolled sleeves and a brown leather apron, 1880s
+  scenes: medium close-up, a man writing with a quill on a sheet of paper at a w | close-up, a grid of blank pale cards arranged on a long wooden table w | medium shot, a bearded chemist raising a quill over a blank card and p | close-up, a hand placing a small dark metal weight onto the pan of a b | medium shot, a tall bearded man in a dark blue frock coat turning a gl | close-up, empty gaps on a wooden laboratory shelf between rows of glas | medium shot, a bearded man in a dark blue frock coat pointing at a lar | close-up, a hand setting a small silvery tin ingot down on a wooden ta | close-up, a hand holding a dark grey chunk of graphite above a wooden  | medium close-up, a bearded man in a dark blue frock coat tracing a ver | close-up, a vertical column of four glass jars holding similar silvery | close-up, a hand holding a pencil hovering over a blank empty square c
+- 046-why-the-white-flag-failed-to-stop-dutch-: cast tasman = a 39 year old Dutch navigator, tall and lean, a long angular pale face with a high forehead and deep-set grey eyes, dark brown hair swept back, a thin pointed brown moustache, wearing a deep indigo wool coat over a cream linen waistcoat with a white shirt and a black neck scarf, 1642; maori_man = a 40 year old Maori man, tall and powerfully built, a broad weathered tan face with strong cheekbones, a full black beard, long black hair tied back with a flax cord, traditional spiral facial tattoos on his chin and cheek, wearing a tan and cream woven flax cloak over a bare chest, 1642 New Zealand; maori_chief = a 52 year old Maori chief, stocky and broad shouldered, a weathered round face with a grey-streaked black beard and a bone nose pin, short black hair, wearing a dark red flax cloak with black feathers and a greenstone pendant, 1642 New Zealand; gunner = a 27 year old Dutch gunner, stocky and muscular, a broad sun-browned freckled face, short black hair, a dark stubble beard, wearing a faded brown leather jerkin over a grey linen shirt with rolled sleeves, 1642; voc_official = a 55 year old Dutch East India Company official, heavy and broad, a puffy round ruddy face with jowls, thinning grey hair, a thick grey moustache, wearing a black silk robe with a gold chain and a stiff white ruff collar, 1642 Batavia; han_general = a 45 year old Chinese Han dynasty general, broad and sturdy, a round tan face with a long black beard, long black hair in a topknot under a black lacquered crown, wearing a deep crimson Han dynasty robe with wide sleeves and a dark jade belt, 100s AD
+  scenes: medium shot, a Maori man raising a white flag on a long pole above his | medium shot, a Maori man clutching his chest and sinking to one knee a | medium shot, a stocky Dutch gunner pulling a thick rope on the deck of | medium shot, a heavy man in a black robe pointing down at an unrolled  | medium shot, a heavy official in a black robe with a gold chain handin | medium shot, a tall lean navigator leaning over a wooden table and poi | close-up, a hand pointing at an unrolled parchment coastline chart bes | wide shot, a busy 1642 Batavia harbour with two tall masted Dutch sail | wide shot, two tall masted Dutch sailing ships sailing out of a harbou | wide shot, a wooden Dutch sailing ship pitching in driving snow and ha | medium shot, {tasman} pointing at an unrolled sea chart with drawn lin | high angle wide shot of a rugged green forested coastline with dark mo
+- 047-why-champagne-bottles-needed-corks-to-su: cast perignon = a 38 year old French Benedictine monk, lean and upright, a long oval pale face with deep-set brown eyes and a thin straight nose, short dark brown hair with a shaved tonsure, clean shaven, wearing a black wool Benedictine habit with a white collar and a white rope belt, 1660s; superior = a 58 year old French abbey superior, heavy and broad shouldered, a puffy round ruddy face with jowls and small dark eyes, grey stubble on his chin, wearing a dark brown wool habit with a black shoulder cape and a silver pectoral cross, 1660s; cellarer = a 34 year old French cellar worker, stocky and muscular, a broad sun-browned face with a thick black moustache, short black hair, wearing a rust red wool shirt, a brown leather apron and a heavy padded iron face mask with round eye holes, 1660s; englishmaker = a 44 year old English glass-maker, sturdy and broad, a square weathered face with a bulbous nose and sandy sideburns, short sandy brown hair, wearing a dark green wool jacket over a buff leather apron with rolled sleeves, 1700s; frenchmaker = a 36 year old French glass-maker, thin and wiry, a narrow pale freckled face with a sharp chin, short curly black hair, wearing a faded grey linen shirt with a stained brown canvas apron, 1660s; jaquesson = a 41 year old French inventor, tall and slim, a long pale face with a high forehead and a neat trimmed dark moustache, short dark hair, wearing a black frock coat over a dark green waistcoat with a white shirt and a black cravat, 1844
+  scenes: medium close-up, a monk pressing a cork down hard into the neck of a g | close-up, a green glass bottle bursting on a stone cellar floor, white | medium shot, a lean monk in a black habit lifting a dark green glass b | wide shot, the large stone Abbey of Hautvillers on a green hillside ab | medium shot, a heavy abbey superior in a dark brown habit raising one  | extreme close-up, hands pressing a cork into the neck of a dark green  | medium close-up, a heavy abbey superior holding a fizzing dark green b | close-up, a dark green glass bottle bulging on a damp stone cellar she | medium close-up, a dark green glass bottle bursting on a wet stone cel | medium shot, a cellar worker crouching among wooden bottle racks weari | extreme close-up, a cellar worker gripping the straps of a heavy padde | medium shot, a green glass bottle exploding on a wooden cellar rack, a
+- 048-why-crookes-needed-a-magnet-and-a-vacuum: cast crookes = a 38 year old English chemist, lean and wiry, a long angular pale face with a high forehead and deep set hazel eyes, short dark brown hair parted sharply to one side, a neat trimmed brown moustache, wearing a deep teal blue frock coat with a black velvet collar over a cream waistcoat and white shirt with a black cravat, 1870s; varley = a 44 year old English electrical engineer, stocky and broad shouldered, a round ruddy face with a bulbous nose and heavy brows, curly dark brown hair greying at the temples, thick mutton chop side whiskers, wearing a rust brown waistcoat over a white rolled sleeve shirt and a dark olive jacket, 1870s; german = a 38 year old German physicist, thin and angular, a sharp pale face with a long pointed nose and narrow eyes, straight black hair, a small pointed black moustache, wearing a charcoal grey academic gown over a black frock coat, 1870s; thomson = a 40 year old English physicist, tall and broad, a round pale face with small dark eyes behind round wire spectacles, dark curly hair, a thick dark moustache, wearing a black academic gown over a slate grey suit and white shirt, 1890s; roentgen = a 50 year old German physicist, lean, a long weathered face with deep set blue eyes, thinning light brown hair, a full greying brown beard, wearing a dark brown frock coat with a high collar and a white shirt, 1890s; assistant = a 22 year old English laboratory assistant, slim and freckled, a round youthful face with short curly brown hair, wearing a brown canvas apron over a cream shirt with rolled sleeves and dark trousers, 1870s
+  scenes: medium shot, a lean chemist holding a horseshoe magnet across the narr | close-up, a horseshoe magnet held across the narrow neck of a clear gl | close-up of a clear glass tube in darkness, only a faint green glow at | extreme close-up, the end of a glass tube glowing bright green where a | medium shot, a teal-coated chemist and a stocky engineer arguing acros | medium close-up, a chemist pointing firmly at a bright green glow on a | extreme close-up, a bright green glowing patch on the curved glass wal | medium close-up, a thin physicist holding a brass tuning fork beside a | close-up, a glass vacuum tube on a wooden laboratory bench flickering  | medium shot, a young assistant pumping the handle of a brass air pump  | medium shot, a chemist turning the crank of a brass air pump on a wood | close-up, a glass vacuum tube with a dim green glow inside slowly fadi
+- 049-why-seal-blubber-could-save-franklin-s-c: cast franklin = a 59 year old British Royal Navy officer, tall and gaunt with a long narrow weathered face, deep-set blue eyes and a thin straight nose, straight grey hair swept back, long grey sideburns with a clean-shaven chin, wearing a dark navy blue frock coat with gold buttons over a white shirt and black cravat, 1845; lieutenant = a 34 year old British naval lieutenant and search officer, sturdy and square shouldered, a firm square jaw, short dark brown hair, a neat thin moustache, wearing a dark teal double-breasted frock coat with brass buttons over a buff waistcoat and white shirt, 1848; hunter = a 36 year old Inuit hunter, lean and wiry, a broad weathered tan face with high cheekbones and dark eyes, short black hair, dark stubble beard, wearing a dark grey sealskin parka with a thick brown fur hood and fur mittens, 1840s Arctic; surgeon = a 44 year old British ship surgeon, short and stocky, a broad ruddy face with a bulbous nose and heavy jowls, thinning sandy brown hair, a thick sandy moustache with long sandy side whiskers, wearing a black frock coat over a slate grey waistcoat and white shirt, 1845; inuit_woman = a 32 year old Inuit woman, a round warm brown face with dark eyes, straight black hair in a long braid, wearing a bright red modern parka with a cream fur-trimmed hood, modern Nunavut Canada; doctor = a 55 year old Canadian medical researcher, tall and lean, a long lined face with heavy grey eyebrows and a neat grey moustache, short grey hair, wearing a white lab coat over a pale blue shirt and dark tie, 1970s
+  scenes: medium close-up, a British sailor in a rust red wool shirt swinging a  | medium shot, a sailor in a dark blue wool jacket carrying a heavy sack | wide shot, two wooden three-masted sailing ships moored side by side i | wide shot, a wooden three-masted sailing ship with furled sails moving | medium shot, a tall gaunt officer in a dark navy frock coat standing o | wide shot, two wooden sailing ships locked fast in a field of white pa | wide shot, a low rocky snow covered island across still grey Arctic wa | medium shot, a stocky ship surgeon in a black frock coat kneeling in t | extreme close-up of a sailor's cracked lips and swollen bleeding gums  | close-up of a hand holding up a dented tin can with a bead of grey sol | medium shot, a sailor lying stiff and still in the snow with frost in  | medium shot, a naval officer digging through hard frozen snow with a s
+- 050-why-the-pantheon-s-dome-has-a-hole: cast architect = a 45 year old Roman architect, lean and upright, a long sun-tanned face with deep-set dark eyes and a sharp nose, short black hair, clean shaven, wearing a white linen tunic under a white toga with a broad purple border and a brown leather belt, 120s AD; emperor = a 55 year old Roman emperor, tall and broad shouldered, a square olive-skinned face with a firm jaw and heavy brows, short greying black hair, a neatly trimmed black beard, wearing a gold embroidered tunic beneath a purple bordered white toga fastened with a jeweled brooch, 120s AD; builder = a 35 year old Roman stoneworker, stocky and muscular, a sun-browned square face with a flattened nose, curly black hair, a scruffy black beard, wearing a rust red wool tunic with a brown leather apron and bare forearms, 120s AD; priest = a 50 year old Roman augur, thin and upright, a narrow pale face with a long straight nose, short grey hair, clean shaven, wearing a deep purple wool mantle over a white tunic with a gold ring, 120s AD
+  scenes: low angle medium shot, {architect} standing at the base of the dome ra | low angle wide shot looking straight up at the uncovered round oculus  | low angle wide shot of the vast interior of a Roman concrete dome with | high angle close-up of the crown of a huge concrete dome, a thin ring  | medium shot, a stocky builder standing on wooden scaffolding high insi | close-up, a builder's hands pressing a pale porous pumice stone block  | medium close-up, a builder holding up a pale porous pumice block in bo | medium shot, a Roman architect standing on a marble floor pointing upw | low angle wide shot, a stoneworker pointing up at a vast smooth grey c | extreme close-up, a hand sliding along the plain grey concrete ring of | medium shot, an emperor raising one hand toward the towering concrete  | extreme close-up of a smooth grey concrete dome surface with no metal 
+- 051-why-gunpowder-needed-so-much-saltpeter: cast maker = a 46 year old English gunpowder maker, lean and wiry with a soot-blackened weathered face, deep-set brown eyes and a long straight nose, short iron-grey hair, a stubbly grey beard, wearing a soot-stained brown leather apron over a dark olive green wool shirt with rolled sleeves, 1600s; apprentice = a 19 year old English apprentice, slight and pale with a freckled round face, messy blond hair, clean shaven, wearing a faded mustard yellow linen shirt under a brown leather jerkin with dark trousers, 1600s; captain = a 38 year old English military captain, tall and broad shouldered with a square jaw and a thin brown moustache, short dark brown hair, wearing a crimson red wool doublet with buff leather breeches and a polished steel gorget, 1600s; chemist = a 57 year old English apothecary, tall and thin with a long pale lined face, a high forehead, thinning grey hair and a neat pointed grey beard, wearing a dark blue wool gown over a cream linen shirt with a white collar, 1600s; saltmaker = a 34 year old English saltpeter maker, stocky and muscular with a broad sun-browned face, curly black hair and a full black beard, wearing a dark brown coat dusted white with salt crystals over a leather apron, 1600s
+  scenes: medium shot, a gunpowder maker grinding black charcoal in a stone mort | close-up, a hand dropping pale yellow sulfur lumps into a stone mortar | close-up, a wooden pestle grinding white saltpeter crystals into a bla | close-up, black gunpowder flashing with a fast bright orange flame in  | close-up, two soot-stained hands tipping black charcoal lumps and a pa | close-up of a single black charcoal lump in a shallow clay dish on a s | close-up, a hand pouring fine black gunpowder from a small wooden scoo | medium shot, a military captain firing an old matchlock musket on a st | close-up, a stocky man in a salt-dusted coat holding up a wooden bowl  | medium close-up, a thin apothecary raising a clear glass jar of white  | close-up of a heavy stone balance pan heaped high with white saltpeter | medium close-up, a young man stirring a large wooden bowl of mostly wh
 
 PROBLEMS FOUND BY THE CHECKS
-- script: not supported by the sources, fix or remove: Mogi turned a volcano's swelling into a mathematical shape.
-- script: not supported by the sources, fix or remove: Volcanic eruptions are dangerous and destructive.
-- script: not supported by the sources, fix or remove: Mogi wanted to read the pressure building inside a mountain.
-- script: not supported by the sources, fix or remove: Mogi tested whether it could explain a changing volcano.
-- script: not supported by the sources, fix or remove: The answer had to hold up against data from several sources.
-- script: not supported by the sources, fix or remove: Measuring that shape change helps scientists monitor and predict eruptions.
+- shot map: 3.7 s on screen (max 3.2; split it)
 
 DRAFT SCRIPT
-{"title": "Why Mogi Turned Volcano Swelling Into Math", "beats": [{"feel": "curiosity", "lines": ["Mogi turned a volcano's swelling into a mathematical shape.", "Volcanic eruptions are dangerous and destructive.", "Mogi wanted to read the pressure building inside a mountain."]}, {"feel": "doubt", "lines": ["In 1955, Yamakawa developed a mathematical solution.", "Mogi tested whether it could explain a changing volcano.", "The answer had to hold up against data from several sources."]}, {"feel": "escalation", "lines": ["In 1958, Mogi showed the solution worked for volcanoes.", "That became the Mogi model.", "It was the first widely used way to calculate volcano changes.", "Volcanologists could now calculate how magma pressure reshapes a volcano."]}, {"feel": "recognition", "lines": ["You see, it's like feeling your chest rise before a deep breath."]}, {"feel": "awe", "lines": ["The real reason: pressure changes in the underground magma chamber deform the volcano.", "Measuring that shape change helps scientists monitor and predict eruptions.", "Seismometers record tiny ground movements. The best mountings may be deep boreholes.", "A good foundation is critical for any seismic station."]}, {"feel": "surprise", "lines": ["The Mogi model is still widely used today.", "Later, Mogi called for Japan's Hamaoka nuclear plant to close.", "Hamaoka stood near the quake zone Mogi predicted in 1969.", "Mogi quit in 1996 after officials would not allow for uncertainty."]}]}
+{"title": "Why Mogi Turned Volcano Swelling Into Math", "beats": [{"feel": "curiosity", "lines": ["A young scientist used one math solution to model a whole volcano."]}, {"feel": "wonder", "lines": ["Kiyoo Mogi was born in Japan in 1929.", "In 1955, Yamakawa developed a mathematical solution.", "In 1958, Mogi studied data from several sources."]}, {"feel": "tension", "lines": ["Mogi concluded that Yamakawa's solution could model a volcano changing shape.", "The cause was pressure changes in the magma chamber below it."]}, {"feel": "recognition", "lines": ["You see, it's like blowing up a balloon.", "More air inside, and the whole skin bulges outward."]}, {"feel": "awe", "lines": ["That idea became the Mogi model.", "It was the first math method that volcano scientists commonly used.", "And it is still widely used today."]}, {"feel": "dread", "lines": ["In 1969, Mogi predicted a possible shallow magnitude 8.0 earthquake in Japan's Tokai region."]}, {"feel": "frustration", "lines": ["In 1978, Mogi was appointed to a new committee.", "Its job was to warn the government if the Tokai quake was imminent.", "Then, in 1996, Mogi resigned.", "He had failed to persuade the government to take uncertainty into account in its warnings."]}, {"feel": "alarm", "lines": ["In 2007, an earthquake damaged a nuclear power plant.", "Mogi called for the immediate closure of another plant, Hamaoka.", "Hamaoka was built close to the centre of the quake he predicted in 1969."]}]}
 CLAIMS IN THE DRAFT
-- {'claim': 'In 1958, Kiyoo Mogi concluded that a mathematical solution developed by Yamakawa in 1955 could be used to model the deformation of a volcano caused by pressure changes in its magma chamber.', 'url': 'https://en.wikipedia.org/wiki/Kiyoo_Mogi'}
+- {'claim': 'Kiyoo Mogi was born in 1929 in Yamagata Prefecture, Japan, and was a prominent seismologist.', 'url': 'https://en.wikipedia.org/wiki/Kiyoo_Mogi'}
+- {'claim': 'In 1958, after studying data from several sources, Mogi concluded that a mathematical solution developed by Yamakawa in 1955 could be used to model the deformation of a volcano caused by pressure changes in its magma chamber.', 'url': 'https://en.wikipedia.org/wiki/Kiyoo_Mogi'}
 - {'claim': 'The Mogi model became the first commonly used quantitative method in volcanology and is still widely used today.', 'url': 'https://en.wikipedia.org/wiki/Kiyoo_Mogi'}
-- {'claim': 'A seismometer responds to ground displacement and shaking caused by quakes, volcanic eruptions, and explosions.', 'url': 'https://en.wikipedia.org/wiki/Seismometer'}
-- {'claim': 'The foundation of a seismic station is critical, and the best mountings for seismometers may be in deep boreholes.', 'url': 'https://en.wikipedia.org/wiki/Seismometer'}
-- {'claim': 'Deformation measurements are used in the monitoring and prediction of volcanic eruptions, which are dangerous and destructive.', 'url': 'https://doi.org/10.47191/ijmra/v6-i12-81'}
-- {'claim': 'Mogi called for the immediate closure of the Hamaoka Nuclear Power Plant, built close to the centre of the expected Tokai earthquake despite his 1969 prediction, and resigned in 1996 after failing to persuade the government to take uncertainty into account when issuing warnings.', 'url': 'https://en.wikipedia.org/wiki/Kiyoo_Mogi'}
+- {'claim': 'In 1969, Mogi predicted the possibility of a shallow magnitude 8.0 earthquake in the Tokai region of Japan.', 'url': 'https://en.wikipedia.org/wiki/Kiyoo_Mogi'}
+- {'claim': 'In 1978 Mogi was appointed to the newly created Earthquake Assessment Committee, charged with warning the government if the Tokai earthquake was imminent.', 'url': 'https://en.wikipedia.org/wiki/Kiyoo_Mogi'}
+- {'claim': 'Mogi resigned in 1996 after failing to persuade the government of the need to take uncertainty into account when issuing warnings.', 'url': 'https://en.wikipedia.org/wiki/Kiyoo_Mogi'}
+- {'claim': 'After damage at the Kashiwazaki-Kariwa Nuclear Power Plant in the 2007 Chuetsu offshore earthquake, Mogi called for the immediate closure of the Hamaoka Nuclear Power Plant, built close to the centre of the expected Tokai earthquake despite his 1969 prediction.', 'url': 'https://en.wikipedia.org/wiki/Kiyoo_Mogi'}
 
 WORD LIST OF THE DRAFT NARRATION (start time, WORD#N)
-0.15s Mogi#1
-0.55s turned#1
-0.75s a#1
-0.80s volcano's#1
-1.80s swelling#1
-2.17s into#1
-2.37s a#2
-2.47s mathematical#1
-3.22s shape#1
-3.83s Volcanic#1
-4.40s eruptions#1
-5.13s are#1
-5.30s dangerous#1
-5.98s and#1
-6.08s destructive#1
-6.95s Mogi#2
-7.35s wanted#1
-7.60s to#1
-7.73s read#1
-7.90s the#1
-8.00s pressure#1
-8.60s building#1
-8.98s inside#1
-9.35s a#3
-9.43s mountain#1
-10.33s In#1
-10.45s 1955#1
-11.83s Yamakawa#1
-12.43s developed#1
-12.88s a#4
-13.00s mathematical#2
-13.75s solution#1
-14.50s Mogi#3
-14.90s tested#1
-15.55s whether#1
-15.78s it#1
-15.88s could#1
-15.98s explain#1
-16.45s a#5
-16.53s changing#1
-17.00s volcano#1
-17.84s The#2
-18.02s answer#1
-18.44s had#1
-18.57s to#2
-18.74s hold#1
-18.99s up#1
-19.12s against#1
-19.47s data#1
-19.97s from#1
-20.17s several#1
-20.54s sources#1
-21.50s In#2
-21.63s 1958#1
-22.95s Mogi#4
-23.30s showed#1
-23.45s the#3
-23.55s solution#2
-24.03s worked#1
-24.30s for#1
-24.43s volcanoes#1
-25.47s That#1
-25.67s became#1
-26.05s the#4
-26.15s Mogi#5
-26.47s model#1
-27.09s It#2
-27.19s was#1
-27.31s the#5
-27.49s first#1
-28.02s widely#1
-28.44s used#1
-28.72s way#1
-29.04s to#3
-29.17s calculate#1
-29.64s volcano#2
-30.09s changes#1
-30.93s Volcanologists#1
-31.93s could#2
-32.05s now#1
-32.28s calculate#2
-32.98s how#1
-33.13s magma#1
-33.50s pressure#2
-34.08s reshapes#1
-34.53s a#6
-34.58s volcano#3
-35.63s You#1
-35.81s see#1
-36.21s it's#1
-36.34s like#1
-36.51s feeling#1
-36.78s your#1
-36.91s chest#1
-37.23s rise#1
-37.63s before#1
-37.91s a#7
-37.98s deep#1
-38.23s breath#1
-38.95s The#6
-39.10s real#1
-39.45s reason:#1
-40.26s pressure#3
-40.60s changes#2
-41.16s in#3
-41.26s the#7
-41.41s underground#1
-41.98s magma#2
-42.35s chamber#1
-42.93s deform#1
-43.35s the#8
-43.43s volcano#4
-44.32s Measuring#1
-44.72s that#2
-44.92s shape#2
-45.19s change#1
-45.77s helps#1
-46.02s scientists#1
-46.62s monitor#1
-47.09s and#2
-47.22s predict#1
-47.57s eruptions#2
-48.45s Seismometers#1
-49.17s record#1
-49.62s tiny#1
-50.02s ground#1
-50.32s movements#1
-51.20s The#9
-51.30s best#1
-51.60s mountings#1
-52.12s may#1
-52.25s be#1
-52.42s deep#2
-52.67s boreholes#1
-53.54s A#8
-53.64s good#1
-53.87s foundation#1
-54.49s is#1
-54.64s critical#1
-55.24s for#2
-55.39s any#1
-55.62s seismic#1
-56.04s station#1
-56.99s The#10
-57.09s Mogi#6
-57.39s model#2
-57.89s is#2
-58.02s still#1
-58.31s widely#2
-58.72s used#2
-58.97s today#1
-59.56s Later#1
-60.11s Mogi#7
-60.41s called#1
-60.71s for#3
-60.84s Japan's#1
-61.29s Hamaoka#1
-61.74s nuclear#1
-62.09s plant#1
-62.36s to#4
-62.46s close#1
-63.16s Hamaoka#2
-63.74s stood#1
-63.94s near#1
-64.14s the#11
-64.24s quake#1
-64.51s zone#1
-64.81s Mogi#8
-65.31s predicted#1
-65.84s in#4
-65.96s 1969#1
-67.27s Mogi#9
-67.67s quit#1
-68.05s in#5
-68.17s 1996#1
-69.47s after#1
-69.72s officials#1
-70.22s would#1
-70.37s not#1
-70.57s allow#1
-70.95s for#4
-71.10s uncertainty#1
+0.12s A#1
+0.22s young#1
+0.50s scientist#1
+1.25s used#1
+1.55s one#1
+1.77s math#1
+2.02s solution#1
+2.75s to#1
+2.87s model#1
+3.22s a#2
+3.30s whole#1
+3.57s volcano#1
+4.68s Kiyoo#1
+4.93s Mogi#1
+5.43s was#1
+5.63s born#1
+5.88s in#1
+5.95s Japan#1
+6.55s in#2
+6.68s 1929#1
+7.88s In#3
+8.00s 1955#1
+9.38s Yamakawa#1
+9.98s developed#1
+10.43s a#3
+10.55s mathematical#1
+11.30s solution#2
+12.05s In#4
+12.17s 1958#1
+13.45s Mogi#2
+13.80s studied#1
+14.12s data#1
+14.47s from#1
+14.70s several#1
+15.05s sources#1
+16.02s Mogi#3
+16.39s concluded#1
+16.94s that#1
+17.11s Yamakawa's#1
+17.71s solution#3
+18.49s could#1
+18.69s model#2
+19.16s a#4
+19.24s volcano#2
+19.84s changing#1
+20.27s shape#1
+20.84s The#1
+20.94s cause#1
+21.32s was#2
+21.49s pressure#1
+21.84s changes#1
+22.57s in#5
+22.64s the#2
+22.77s magma#1
+23.14s chamber#1
+23.49s below#1
+23.84s it#1
+24.41s You#1
+24.61s see#1
+25.00s it's#1
+25.12s like#1
+25.32s blowing#1
+25.62s up#1
+25.73s a#5
+25.77s balloon#1
+26.51s More#1
+26.74s air#1
+26.89s inside#1
+27.59s and#1
+27.69s the#3
+27.79s whole#2
+28.01s skin#1
+28.31s bulges#1
+28.74s outward#1
+29.67s That#2
+29.87s idea#1
+30.40s became#1
+30.77s the#4
+30.87s Mogi#4
+31.20s model#3
+31.78s It#2
+31.88s was#3
+32.00s the#5
+32.16s first#1
+32.46s math#2
+32.71s method#1
+33.28s that#3
+33.41s volcano#3
+33.88s scientists#1
+34.53s commonly#1
+34.98s used#2
+35.70s And#2
+35.80s it#3
+35.87s is#1
+35.97s still#1
+36.32s widely#1
+36.72s used#3
+36.95s today#1
+37.73s In#6
+37.85s 1969#1
+39.28s Mogi#5
+39.63s predicted#1
+40.03s a#6
+40.10s possible#1
+40.66s shallow#1
+41.38s magnitude#1
+42.05s 8.0#1
+43.01s earthquake#1
+43.76s in#7
+43.85s Japan's#1
+44.33s Tokai#1
+44.73s region#1
+45.60s In#8
+45.73s 1978#1
+47.13s Mogi#6
+47.48s was#4
+47.60s appointed#1
+48.05s to#2
+48.15s a#7
+48.23s new#1
+48.40s committee#1
+49.10s Its#1
+49.30s job#1
+49.70s was#5
+49.87s to#3
+50.02s warn#1
+50.25s the#6
+50.35s government#1
+51.07s if#1
+51.17s the#7
+51.27s Tokai#2
+51.70s quake#1
+52.00s was#6
+52.17s imminent#1
+52.85s Then#1
+53.18s in#9
+53.30s 1996#1
+54.45s Mogi#7
+54.75s resigned#1
+55.51s He#1
+55.61s had#1
+55.76s failed#1
+56.06s to#4
+56.16s persuade#1
+56.59s the#8
+56.69s government#2
+57.44s to#5
+57.56s take#1
+57.84s uncertainty#1
+58.49s into#1
+58.74s account#1
+59.29s in#10
+59.36s its#2
+59.49s warnings#1
+60.49s In#11
+60.64s 2007#1
+61.79s an#1
+61.94s earthquake#2
+62.46s damaged#1
+62.89s a#8
+63.01s nuclear#1
+63.39s power#1
+63.71s plant#1
+64.32s Mogi#8
+64.69s called#1
+65.02s for#1
+65.27s the#9
+65.35s immediate#1
+65.72s closure#1
+66.17s of#1
+66.25s another#1
+66.52s plant#2
+67.05s Hamaoka#1
+67.82s Hamaoka#2
+68.42s was#7
+68.59s built#1
+68.87s close#1
+69.19s to#6
+69.27s the#10
+69.39s centre#1
+69.69s of#2
+69.75s the#11
+69.87s quake#2
+70.22s he#2
+70.34s predicted#2
+71.14s in#12
+71.27s 1969#2
 
 DRAFT film.json
-{"era": "1950s", "cast": {"mogi": "a 30 year old Japanese geophysicist, slender, a narrow oval face with dark eyes, neat short black hair parted on the side, wire-rimmed glasses, clean shaven, wearing a charcoal grey suit over a crisp white shirt and dark blue tie, 1950s", "yamakawa": "a 42 year old Japanese mathematician, slim, a pale rectangular face with heavy dark eyebrows, short black hair, clean shaven, wearing a dark brown wool blazer over a cream knit vest and white shirt, 1950s", "official": "a 58 year old Japanese government official, stout build, a broad ruddy face, short greying black hair swept back, gold-rimmed glasses, clean shaven, wearing a navy blue business suit with a red silk tie, 1990s", "researcher": "a 27 year old Japanese field technician, lean build, a sun-tanned square face, short cropped black hair, wearing a light blue work shirt with rolled sleeves and dark trousers, 1970s"}, "music": "curious", "key_words": ["Mogi#1", "swelling#1", "mathematical#1", "eruptions#1", "1955#1", "Yamakawa#1", "1958#1", "model#1", "magma#1", "chest#1", "boreholes#1", "Hamaoka#1", "predicted#1", "quit#1"], "shots": [{"name": "sketch", "at": 0, "who": "mogi", "clip": true, "prompt": "medium close-up, a man with glasses drawing a smooth curved arch on a topographic mountain chart with a pencil, he is {mogi}, 1950s office, warm lamp light", "motion": "he carefully draws a smooth line on the paper chart, slow camera push in", "check": "Is a man drawing on a paper chart?"}, {"name": "swelling", "at": "swelling#1", "clip": true, "prompt": "close-up of hands holding silver calipers to measure the rounded peak of a grey clay mountain model, dark wooden table, warm light", "motion": "the metal calipers gently touch the top of the clay model, slow camera push in", "check": "Are hands holding silver calipers near a mountain model?"}, {"name": "eruption", "at": "Volcanic#1", "move": "up", "prompt": "wide shot of a massive volcanic ash cloud erupting into a dark sky with glowing red lava streaming down black rocky slopes", "check": "Is there a volcanic eruption?"}, {"name": "desolation", "at": "destructive#1", "move": "right", "prompt": "wide shot of a desolate rocky field covered in grey volcanic ash with burnt tree trunks under a hazy smoky sky", "check": "Is there an ash-covered field?"}, {"name": "measure", "at": "pressure#1", "who": "mogi", "clip": true, "prompt": "medium shot, a man kneeling on rocky ground adjusting a brass instrument on a tripod, he is {mogi}, a smoking volcanic ridge behind him, daylight", "motion": "he turns a small knob on the brass instrument, slow camera push in", "hit": "pressure#1", "check": "Is a man kneeling near a brass instrument on a tripod?"}, {"name": "yamakawa_math", "at": "In#1", "who": "yamakawa", "clip": true, "xfade": true, "prompt": "medium shot, a mathematician writing equations with chalk on a large blackboard, he is {yamakawa}, a 1950s Japanese university office with a wooden desk, soft daylight from tall windows", "motion": "he writes a line of equations and pauses, slow camera push in", "check": "Is a man writing on a blackboard?"}, {"name": "cone_drawn", "at": "Yamakawa#1", "who": "yamakawa", "clip": true, "prompt": "medium close-up, a mathematician drawing a tall cone outline and a smooth curve on large paper with a pencil, he is {yamakawa}, a 1950s university office, warm daylight", "motion": "his pencil traces the cone outline, slow camera push in", "check": "Is a man drawing a cone on paper?"}, {"name": "mogi_measuring", "at": "Mogi#3", "who": "mogi", "clip": true, "prompt": "medium shot, a man adjusting a surveying instrument on a tripod on a grey volcanic slope, he is {mogi}, a steaming volcano cone behind him, clear daylight", "motion": "he turns the instrument knob and leans toward the eyepiece, slow camera push in", "check": "Is a man adjusting an instrument on a tripod?"}, {"name": "swelling_8", "at": "changing#1", "move": "pull", "hit": "changing#1", "prompt": "wide shot, a grey volcano cone with one flank visibly bulged and tilted, thin steam drifting from its crater, bare ash slopes, clear daylight", "check": "Is there a volcano with a tilted bulging flank?"}, {"name": "curve", "at": "hold#1", "move": "push", "prompt": "extreme close-up, a smooth rising curve drawn in pencil across squared graph paper covered in plotted dots, a wooden desk, warm lamp light", "check": "Is there a curve drawn on graph paper?"}, {"name": "sources", "at": "sources#1", "who": "researcher", "clip": true, "hit": "sources#1", "prompt": "medium shot, a field technician writing readings in a field notebook beside a white measuring pipe set in grey volcanic ground, he is {researcher}, a volcano slope in daylight", "motion": "he writes a reading and looks up at the slope, slow camera push in", "check": "Is a man writing in a notebook beside a white pipe?"}, {"name": "solution", "at": "In#2", "who": "mogi", "clip": true, "prompt": "medium shot, a geophysicist pointing at a large paper drawing of a volcano profile on a wooden desk, he is {mogi}, a 1950s university office, warm window light", "motion": "he traces the curve on the drawing with one finger, slow camera push in", "check": "Is a man pointing at a drawing of a volcano?"}, {"name": "field", "at": "the#3", "who": "researcher", "clip": true, "prompt": "medium shot, a field technician kneeling on grey volcanic ash, pressing a small brass measuring instrument into the slope, he is {researcher}, a barren volcano cone behind him, overcast daylight", "motion": "he presses the instrument into the ash and holds it steady, slow camera push in", "check": "Is a man kneeling on a volcano slope?"}, {"name": "model", "at": "That#1", "who": "mogi", "clip": true, "prompt": "medium close-up, a geophysicist lifting a small plaster model of a volcano cone in both hands, he is {mogi}, a 1950s university laboratory with instrument shelves, warm lamp light", "motion": "he lifts the model and turns it slowly, slow camera push in", "check": "Is a man holding a model of a volcano?"}, {"name": "first", "at": "first#1", "move": "right", "hit": "first#1", "prompt": "wide shot, a 1950s university calculation room with many researchers working at long wooden tables covered with papers and mechanical calculators, tall windows, cool daylight", "check": "Are there researchers working at long tables?"}, {"name": "calculate", "at": "volcano#2", "clip": true, "hit": "volcano#2", "prompt": "close-up of hands sliding a brass slide rule across a paper drawing of a volcano profile, a wooden desk at night, warm lamp light", "motion": "the hands slide the rule along the drawing, slow camera push in", "check": "Is this a close-up of hands with a slide rule?"}, {"name": "observatory", "at": "now#1", "who": "mogi", "clip": true, "prompt": "medium shot, a geophysicist pointing at a large wall map of a volcano marked with concentric rings, he is {mogi}, a 1950s volcano observatory, daylight through tall windows", "motion": "he taps the rings on the map, slow camera push in", "check": "Is a man pointing at a large map?"}, {"name": "reshape", "at": "reshapes#1", "move": "push", "hit": "reshapes#1", "prompt": "close-up of a cut-away plaster model of a volcano with a glowing red magma chamber swelling beneath a bulged flank, on a wooden table, warm light", "check": "Is there a cut-away model of a volcano?"}, {"name": "breath_analogy", "at": "You#1", "who": "mogi", "clip": true, "xfade": true, "prompt": "medium close-up, a slim man in a charcoal grey suit placing his hand on his chest and inhaling deeply with eyes closed, he is {mogi}, a quiet 1950s Japanese office, soft daylight through a window", "motion": "he breathes in slowly and his hand presses gently on his chest, slow camera push in", "check": "Is a man placing his hand on his chest?"}, {"name": "chest_rise", "at": "rise#1", "clip": true, "prompt": "extreme close-up of a man's chest rising under a crisp white shirt and dark blue tie as he takes a deep breath, soft window light, blurred 1950s office background", "motion": "his chest rises slowly with a deep inhale, slow camera push in", "check": "Is a chest rising under a shirt?"}, {"name": "chamber", "at": "The#6", "clip": true, "prompt": "wide shot, a cutaway view of a grey volcano cone with a glowing orange magma chamber deep underground, dark rock layers, dramatic light", "motion": "the magma glows and churns slowly, slow camera push in", "check": "Is there a glowing magma chamber under a volcano?"}, {"name": "pressure", "at": "pressure#3", "clip": true, "prompt": "close-up, a rounded grey rock surface bulging upward with hairline cracks and wisps of steam, dim underground light", "motion": "the rock bulges slightly and steam wisps drift, slow camera push in", "check": "Is a rock surface bulging with cracks?"}, {"name": "magma", "at": "chamber#1", "move": "pull", "prompt": "wide shot, a huge glowing orange magma chamber churning between black rock walls in a dark cavern", "check": "Is there a glowing magma chamber in dark rock?"}, {"name": "measure_23", "at": "Measuring#1", "who": "researcher", "clip": true, "prompt": "medium shot, a technician kneeling on a grassy volcano slope pressing a long silver measuring rod into the ground, he is {researcher}, overcast daylight", "motion": "he pushes the rod deeper into the soil, slow camera push in", "check": "Is a man kneeling and pushing a rod into the ground?"}, {"name": "predict", "at": "predict#1", "who": "mogi", "clip": true, "hit": "predict#1", "prompt": "medium shot, a geophysicist pointing at concentric rings drawn on a large blank paper chart on a wooden desk, he is {mogi}, 1950s university office, warm lamp light", "motion": "he taps the rings with one finger, slow camera push in", "check": "Is a man pointing at rings on a chart?"}, {"name": "seismometer", "at": "Seismometers#1", "move": "push", "hit": "Seismometers#1", "prompt": "close-up, a heavy metal seismometer bolted to a concrete pier on bare grey rock, overcast daylight", "check": "Is there a seismometer on a concrete pier?"}, {"name": "movements", "at": "movements#1", "clip": true, "prompt": "close-up of a seismometer needle vibrating slightly as it draws a wiggly ink line on a revolving paper drum, warm laboratory light", "motion": "the needle vibrates and draws a line, slow camera push in", "check": "Is a needle drawing a line on a paper drum?"}, {"name": "borehole", "at": "deep#2", "move": "down", "prompt": "low angle close-up, a cylindrical metal instrument lowered on a cable into a deep steel-cased borehole set in a concrete floor, dim light", "check": "Is a metal instrument lowered into a deep hole?"}, {"name": "foundation", "at": "critical#1", "who": "researcher", "clip": true, "hit": "critical#1", "prompt": "medium shot, a technician tightening bolts on a steel plate set into a concrete pier on bare bedrock, he is {researcher}, mountain ridge, overcast daylight", "motion": "he tightens a bolt with a wrench, slow camera push in", "check": "Is a man bolting a plate to a concrete pier?"}, {"name": "model_today", "at": "The#10", "clip": true, "xfade": true, "prompt": "close-up, a hand pointing at a smooth white cone-shaped volcano model on a wooden table, bright modern laboratory light, plain grey background", "motion": "the finger taps the model's slope, slow camera push in", "check": "Is a hand pointing at a white cone-shaped model?"}, {"name": "call_close", "at": "Later#1", "who": "mogi", "clip": true, "xfade": true, "prompt": "medium shot, a man in a charcoal grey suit standing at a table with microphones raising one hand firmly, he is {mogi}, 1990s conference room, cool fluorescent light", "motion": "he raises his hand and speaks firmly, slow camera push in", "check": "Is a man raising his hand at a table with microphones?"}, {"name": "plant", "at": "Hamaoka#1", "move": "pull", "hit": "nuclear#1", "prompt": "wide shot, a coastal nuclear power plant with a tall white cooling tower and a domed reactor building beside a blue sea, clear daylight", "check": "Is there a nuclear power plant by the sea?"}, {"name": "closed", "at": "close#1", "move": "push", "hit": "close#1", "prompt": "wide shot, an idle nuclear plant with a tall white cooling tower behind a closed chain-link gate under a grey overcast sky", "check": "Is there a cooling tower behind a closed gate?"}, {"name": "quake_zone", "at": "Hamaoka#2", "move": "down", "prompt": "high angle wide shot, a coastal power plant with grey domed buildings squeezed between a blue bay and a steep forested mountain ridge, clear daylight", "check": "Is there a power plant below a steep mountain?"}, {"name": "prediction", "at": "predicted#1", "who": "mogi", "clip": true, "hit": "predicted#1", "prompt": "medium shot, a man pointing at a plain folded map on a wooden table in a 1960s office, he is {mogi}, warm lamp light", "motion": "he taps the map and leans over it, slow camera push in", "check": "Is a man pointing at a map?"}, {"name": "quits", "at": "Mogi#9", "who": "mogi", "clip": true, "prompt": "medium shot, a man in a charcoal grey suit lifting a cardboard box onto a chair and turning toward the door, he is {mogi}, 1990s office, daylight", "motion": "he lifts the box onto the chair, slow camera push in", "hit": "quit#1", "check": "Is a man lifting a cardboard box?"}, {"name": "refusal", "at": "officials#1", "who": "official", "clip": true, "prompt": "medium shot, a stout man in a navy blue suit raising his open palm in refusal across a meeting table, he is {official}, 1990s government office, fluorescent light", "motion": "he raises his palm and shakes his head, slow camera push in", "hit": "uncertainty#1", "check": "Is a man raising his hand in refusal?"}]}
+{"era": "1950s", "cast": {"mogi": "a 29 year old Japanese seismologist, slim, a youthful oval face with a high forehead, thick black hair cut short and brushed straight back, round tortoiseshell glasses, clean shaven, wearing a white lab coat over a light grey shirt and a thin black tie, 1950s", "yamakawa": "a 45 year old Japanese mathematician, heavyset, a broad round face, a shaved head, a short black moustache, wearing a dark brown wool jacket over a cream knit sweater, 1950s", "oldmogi": "a 70 year old Japanese seismologist, small and wiry, a deeply lined long face, thick white hair combed to one side, bushy grey eyebrows, square black-framed glasses, wearing a dark green wool cardigan over a pale yellow shirt, 1990s", "official": "a 60 year old Japanese government minister, stout, a broad flat face, grey hair cut very short, rimless glasses, wearing a navy blue double-breasted suit with a maroon tie, 1990s"}, "key_words": ["volcano#1", "Yamakawa#1", "1958#1", "magma#1", "balloon#1", "model#3", "1969#1", "resigned#1", "nuclear#1", "Hamaoka#1"], "music": "mysterious", "shots": [{"name": "hook", "at": 0, "who": "mogi", "prompt": "medium close-up, a young scientist tracing a smooth curved pencil line over a drawing of a volcano on a big paper sheet, he is {mogi}, 1950s office, warm desk lamp light", "check": "Is a man drawing on paper?", "clip": true, "motion": "he draws the curve slowly with the pencil, slow camera push in"}, {"name": "volcano", "at": "to#1", "prompt": "wide shot of a tall snow-capped Japanese volcano with a thin plume of white steam rising from its top, clear morning sky", "check": "Is there a volcano?", "move": "push"}, {"name": "born", "at": "kiyoo#1", "prompt": "close-up, a young mother in a plain blue cotton kimono rocking a newborn baby in her arms, a wooden Japanese farmhouse room, soft window light", "check": "Is a woman holding a baby?", "clip": true, "motion": "she rocks the baby gently, slow camera push in", "xfade": true}, {"name": "village", "at": "japan#1", "prompt": "wide shot of a 1920s Japanese village of wooden houses with grey tiled roofs below green mountains, misty morning", "check": "Is there a village?", "move": "right"}, {"name": "yamakawa", "at": "in#3", "who": "yamakawa", "prompt": "medium shot, a heavyset man drawing long curved chalk lines on a large blackboard, he is {yamakawa}, a 1950s university classroom, grey daylight", "check": "Is a man drawing on a blackboard?", "clip": true, "motion": "his chalk hand sweeps along the board, slow camera push in"}, {"name": "chalk", "at": "mathematical#1", "prompt": "extreme close-up of a hand holding white chalk drawing a smooth arch on a dark blackboard, chalk dust falling, 1950s classroom", "check": "Is a hand holding chalk?", "clip": true, "motion": "the chalk moves along the curve, slow camera push in"}, {"name": "charts", "at": "in#4", "who": "mogi", "prompt": "medium shot, a young scientist spreading big paper charts of mountain slopes across a long wooden table, he is {mogi}, a cluttered 1950s laboratory, warm lamp light", "check": "Is a man spreading paper charts?", "clip": true, "motion": "he smooths a chart flat with both hands, slow camera pull back"}, {"name": "data", "at": "data#1", "prompt": "close-up of a hand flipping through a thick stack of paper graphs with dotted curves on a wooden desk, 1950s laboratory, warm lamp light", "check": "Is there a stack of paper?", "clip": true, "motion": "the hand flips the pages, slow camera push in"}, {"name": "concluded", "at": "mogi#3", "who": "mogi", "prompt": "close-up, a young scientist lifting his glasses and nodding slowly at a chart, he is {mogi}, a 1950s laboratory at night, desk lamp light", "check": "Is a man wearing glasses?", "clip": true, "motion": "he nods slowly, slow camera push in", "hit": "concluded#1"}, {"name": "bulge", "at": "volcano#2", "prompt": "wide shot of a volcano at dusk with its upper slope swollen into a low rounded bulge, steam drifting from cracks", "check": "Is there a volcano?", "move": "push"}, {"name": "magma", "at": "cause#1", "prompt": "cutaway view of a big pocket of glowing orange magma deep underground inside dark rock beneath a mountain", "check": "Is there glowing orange magma?", "move": "up", "xfade": true}, {"name": "pressure", "at": "magma#1", "prompt": "extreme close-up of thick glowing orange magma bubbling and swelling inside dark cracked rock, red glow", "check": "Is there glowing orange magma?", "clip": true, "motion": "the magma bubbles and swells, slow camera push in", "hit": "pressure#1"}, {"name": "balloon", "at": "you#1", "prompt": "close-up, a small boy with puffed cheeks blowing up a red balloon, a 1950s Japanese living room, warm afternoon light", "check": "Is a boy blowing up a balloon?", "clip": true, "motion": "he blows and the balloon grows, slow camera push in", "xfade": true}, {"name": "swell", "at": "balloon#1", "prompt": "extreme close-up of a red balloon swelling bigger, its shiny skin stretching tight, soft window light", "check": "Is there a red balloon?", "clip": true, "motion": "the balloon slowly swells larger, slow camera push in"}, {"name": "bulges", "at": "skin#1", "prompt": "extreme close-up of a red balloon's shiny skin bulging outward between two fingers, soft window light", "check": "Is there a red balloon?", "clip": true, "motion": "the skin bulges outward, slow camera push in"}, {"name": "model", "at": "that#2", "who": "mogi", "prompt": "medium shot, a young scientist pinning a large paper drawing of a volcano cross-section onto a wooden wall, he is {mogi}, 1950s laboratory, warm lamp light", "check": "Is a man pinning paper to a wall?", "clip": true, "motion": "he presses the pin into the wall, slow camera push in"}, {"name": "group", "at": "it#2", "prompt": "medium shot, five scientists in white coats leaning over a table and pointing at a paper volcano drawing, a 1960s laboratory, bright window light", "check": "Are scientists leaning over a table?", "clip": true, "motion": "they point and lean closer, slow camera push in"}, {"name": "level", "at": "volcano#3", "prompt": "close-up, a scientist in a khaki field jacket peering through a brass surveying level on a tripod on a rocky volcano slope, 1960s, bright daylight", "check": "Is a man looking through an instrument?", "clip": true, "motion": "he turns the focus knob, slow camera push in"}, {"name": "today", "at": "and#2", "prompt": "wide shot, scientists in orange jackets setting up a tripod instrument on the rocky slope of a steaming volcano, clear daylight", "check": "Is there a tripod on a volcano?", "clip": true, "motion": "a scientist adjusts the tripod, slow camera pull back"}, {"name": "map", "at": "in#6", "prompt": "close-up of a hand drawing a big circle with a red pencil on a paper map of a coastline, 1960s office desk, lamp light", "check": "Is a hand drawing on a map?", "clip": true, "motion": "the red pencil circles the map, slow camera push in", "xfade": true, "hit": "predicted#1"}, {"name": "tokai", "at": "magnitude#1", "prompt": "wide shot of a Japanese coastal plain with tiled-roof towns and green fields beside a wide bay under dark heavy clouds", "check": "Is there a coastal town?", "move": "push"}, {"name": "ground", "at": "tokai#1", "prompt": "wide shot of a long sandy coast with wooden fishing boats pulled up on the beach, grey sky", "check": "Is there a beach with boats?", "move": "left"}, {"name": "seal", "at": "in#8", "prompt": "close-up of a hand pressing a red ink seal stamp onto a paper document on a wooden desk, a 1970s office, warm light", "check": "Is a hand pressing a stamp?", "clip": true, "motion": "the hand presses the stamp down, slow camera push in", "xfade": true}, {"name": "committee", "at": "appointed#1", "prompt": "medium shot, men in dark suits taking their seats around a long wooden meeting table, a 1970s government room, cold overhead light", "check": "Are men sitting at a long table?", "clip": true, "motion": "they pull out chairs and sit, slow camera push in"}, {"name": "phone", "at": "its#1", "prompt": "close-up, a man in a grey suit lifting a heavy black telephone to his ear, a 1970s office, cold light", "check": "Is a man holding a telephone?", "clip": true, "motion": "he lifts the receiver to his ear, slow camera push in"}, {"name": "ministry", "at": "government#1", "prompt": "wide shot of a grand grey stone government building in Tokyo with wide steps, overcast sky, 1970s", "check": "Is there a stone building?", "move": "push"}, {"name": "needle", "at": "tokai#2", "prompt": "extreme close-up of a seismograph pen scratching a jagged ink line on a turning paper drum, dim room", "check": "Is there a pen on a paper drum?", "clip": true, "motion": "the pen shakes and draws a jagged line, slow camera push in"}, {"name": "resign", "at": "then#1", "who": "oldmogi", "prompt": "medium shot, an old scientist laying a folded letter on a desk and standing up to leave, he is {oldmogi}, a 1990s government office, grey daylight", "check": "Is a man putting a letter on a desk?", "clip": true, "motion": "he sets the letter down and stands, slow camera push in", "hit": "resigned#1"}, {"name": "refuse", "at": "failed#1", "who": "official", "prompt": "medium close-up, a stout official in a navy suit shaking his head firmly behind a big desk, he is {official}, a 1990s ministry office, cold light", "check": "Is a man shaking his head?", "clip": true, "motion": "he shakes his head slowly, slow camera push in"}, {"name": "tired", "at": "uncertainty#1", "who": "oldmogi", "prompt": "close-up, an old scientist rubbing his forehead with one hand, eyes closed, he is {oldmogi}, a dim 1990s study with bookshelves, lamp light", "check": "Is a man rubbing his forehead?", "clip": true, "motion": "he rubs his forehead slowly, slow camera push in"}, {"name": "shake", "at": "in#11", "prompt": "medium shot, books tumbling from tall wooden shelves and a hanging lamp swinging hard in an empty office during an earthquake, dim light", "check": "Are books falling from shelves?", "clip": true, "motion": "the lamp swings and books fall, slow camera push in", "xfade": true, "hit": "earthquake#2"}, {"name": "plant", "at": "damaged#1", "prompt": "wide shot of a coastal power plant with grey concrete buildings and a cracked buckled road in front, smoke rising", "check": "Is there a power plant?", "move": "push"}, {"name": "call", "at": "mogi#8", "who": "oldmogi", "prompt": "medium shot, an old scientist pointing firmly forward while speaking at a crowded meeting, he is {oldmogi}, a 2000s conference hall, bright light", "check": "Is a man pointing?", "clip": true, "motion": "he jabs his finger forward as he speaks, slow camera push in"}, {"name": "hamaoka", "at": "another#1", "prompt": "wide shot of a large nuclear power plant with grey domed reactor buildings on a sandy shore beside the sea, cloudy day", "check": "Is there a power plant by the sea?", "move": "right"}, {"name": "coast", "at": "built#1", "prompt": "high angle aerial view of a long sandy coastline with a power plant on the shore and green hills behind, hazy light", "check": "Is there a coastline?", "move": "down"}, {"name": "waves", "at": "centre#1", "prompt": "close-up of grey sea waves crashing against a concrete sea wall below a power plant, stormy light", "check": "Are waves hitting a wall?", "clip": true, "motion": "the waves crash and spray, slow camera pull back"}, {"name": "window", "at": "predicted#2", "who": "oldmogi", "prompt": "close-up, an old scientist staring silently out of a rain-streaked window at the grey sea, he is {oldmogi}, a 2000s room, dim grey light", "check": "Is a man looking out of a window?", "clip": true, "motion": "he blinks slowly, slow camera push in"}]}
 
 SOURCES (data only)
 [1] Kiyoo Mogi | https://en.wikipedia.org/wiki/Kiyoo_Mogi
