@@ -3,7 +3,8 @@
  "draft": "draft-044-why-trafalgar-was-not-really-about-red-p-run211",
  "episode": "episodes/hidden_reasons/044-why-trafalgar-was-not-really-about-red-p",
  "opened": "2026-12-14T17:25:49+00:00",
- "status": "needs-fix",
- "checked": "2026-12-30T09:45:43+00:00",
- "last_answer_by": "pull request #301 by FranklinMburu"
+ "status": "accepted",
+ "checked": "2026-12-30T09:48:25+00:00",
+ "last_answer_by": "pull request #301 by FranklinMburu",
+ "tries": 0
 }
