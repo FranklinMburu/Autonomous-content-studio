@@ -1,0 +1,64 @@
+{
+ "src": "/home/claude/build/lacy1src.mp4",
+ "out": "/home/claude/build/lacy-plan.mp4",
+ "segments": [
+  {
+   "a": 42.15,
+   "b": 43.6,
+   "cx": 900,
+   "cy": 80,
+   "h": 1000,
+   "w": 1000
+  },
+  {
+   "a": 4.9,
+   "b": 9.0,
+   "cx": 900,
+   "cy": 80,
+   "h": 1000,
+   "w": 1000
+  },
+  {
+   "a": 15.2,
+   "b": 16.9,
+   "cx": 900,
+   "cy": 80,
+   "h": 1000,
+   "w": 1000
+  },
+  {
+   "a": 30.2,
+   "b": 31.5,
+   "cx": 900,
+   "cy": 80,
+   "h": 1000,
+   "w": 1000
+  },
+  {
+   "a": 36.3,
+   "b": 51.5,
+   "cx": 900,
+   "cy": 80,
+   "h": 1000,
+   "w": 1000
+  }
+ ],
+ "label": {
+  "text": "Lacy's plan to make Ron FAIL \ud83d\udc80",
+  "at": 0,
+  "dur": 40,
+  "y": 250,
+  "size": 60
+ },
+ "cap_y": 1640,
+ "keywords": {
+  "72": "&H0000D6FF&",
+  "70.": "&H006D4DFF&",
+  "fail": "&H006D4DFF&",
+  "dropped": "&H0000D6FF&",
+  "two": "&H0000D6FF&",
+  "hours": "&H0000D6FF&",
+  "troll": "&H0000D6FF&",
+  "2": "&H0000D6FF&"
+ }
+}

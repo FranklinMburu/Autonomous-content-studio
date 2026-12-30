@@ -1,0 +1,56 @@
+{
+ "src": "/home/claude/build/ron1src.mp4",
+ "out": "/home/claude/build/ron-bottle.mp4",
+ "segments": [
+  {
+   "a": 8.5,
+   "b": 11.5,
+   "cx": 900,
+   "cy": 70,
+   "h": 880,
+   "w": 880,
+   "vf": "eq=saturation=1.08:contrast=1.04"
+  },
+  {
+   "a": 13.9,
+   "b": 18.0,
+   "cx": 900,
+   "cy": 70,
+   "h": 880,
+   "w": 880,
+   "vf": "eq=saturation=1.08:contrast=1.04"
+  }
+ ],
+ "label": {
+  "text": "Ron is talking to his water bottle \ud83d\ude2d",
+  "at": 0,
+  "dur": 30,
+  "y": 250,
+  "size": 62
+ },
+ "chips": [
+  {
+   "text": "60:24:41 LEFT",
+   "at": 0,
+   "dur": 30,
+   "y": 365,
+   "size": 44,
+   "bg": [
+    255,
+    214,
+    10,
+    235
+   ],
+   "fg": [
+    0,
+    0,
+    0
+   ]
+  }
+ ],
+ "cap_y": 1640,
+ "keywords": {
+  "mutt?": "&H0000D6FF&",
+  "mutt": "&H0000D6FF&"
+ }
+}

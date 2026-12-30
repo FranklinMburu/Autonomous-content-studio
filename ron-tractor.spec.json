@@ -1,0 +1,48 @@
+{
+ "src": "/home/claude/build/ron2src.mp4",
+ "out": "/home/claude/build/ron-tractor.mp4",
+ "segments": [
+  {
+   "a": 0.8,
+   "b": 8.0,
+   "cx": 950,
+   "cy": 170,
+   "h": 770,
+   "w": 770,
+   "vf": "eq=saturation=1.08:contrast=1.04"
+  }
+ ],
+ "label": {
+  "text": "Ron thinks he's a tractor \ud83d\ude2d",
+  "at": 0,
+  "dur": 30,
+  "y": 250,
+  "size": 60
+ },
+ "chips": [
+  {
+   "text": "19 MINUTES INTO 72 HOURS",
+   "at": 0,
+   "dur": 30,
+   "y": 365,
+   "size": 44,
+   "bg": [
+    255,
+    214,
+    10,
+    235
+   ],
+   "fg": [
+    0,
+    0,
+    0
+   ]
+  }
+ ],
+ "cap_y": 1640,
+ "keywords": {
+  "tractor": "&H0000D6FF&",
+  "farm": "&H0000D6FF&",
+  "simulator?": "&H0000D6FF&"
+ }
+}
