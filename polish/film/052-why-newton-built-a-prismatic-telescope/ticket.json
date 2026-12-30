@@ -3,8 +3,9 @@
  "draft": "draft-052-why-newton-built-a-prismatic-telescope-run277",
  "episode": "episodes/hidden_reasons/052-why-newton-built-a-prismatic-telescope",
  "opened": "2026-12-27T22:04:51+00:00",
- "status": "accepted",
- "checked": "2026-12-30T09:29:13+00:00",
+ "status": "making",
+ "checked": "2026-12-30T19:22:30+00:00",
  "last_answer_by": "pull request #371 by FranklinMburu",
- "tries": 0
+ "tries": 1,
+ "started": "2026-12-30T19:22:30+00:00"
 }
