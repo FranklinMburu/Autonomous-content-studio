@@ -187,6 +187,84 @@ def chat_check(key_path, chat_path, size, seeds=20):
             "random_strict10": round(float(np.mean([strict(x, 10) for x in rnd])), 2) if rnd else None}
 
 
+PEAK_SEP, PEAK_EDGE = 150, 120   # 30 Dec: fixed with the mentor before the run (150 s = the judge's +-75 s window)
+
+
+def chat_peaks(ts, n, k=10, sep=PEAK_SEP, edge=PEAK_EDGE, width=10, step=2, lag=CHAT_LAG, users=None):
+    """30 Dec 2026 (Clipping Lab #2): the busiest chat bursts of the WHOLE stream, no grid. 29 Dec showed chat_rank on
+    the even grid only searches +-75 s around points 220-330 s apart, so its strict top 10 swings with the grid size
+    alone (drlupo 2-9). Here a `width` s window slides over the whole stream in `step` s; bursts are taken greedily,
+    best first, at least `sep` s apart, none in the first or last `edge` s. Pick second = the burst's median message
+    minus the chat lag (as chat_rank). Ties: the busier 30 s around the burst, then stream time. `users` (optional,
+    parallel to ts): count unique chatters per window instead of messages. Returns [(pick second, count)] best first."""
+    import bisect
+    ts = list(ts)
+    if not ts:
+        return []
+    rows = []
+    for s in range(int(edge), int(max(edge, n - edge - width)) + 1, step):
+        a, b = bisect.bisect_left(ts, s), bisect.bisect_left(ts, s + width)
+        c = len(set(users[a:b])) if users is not None else b - a
+        if not c:
+            continue
+        lo = s + width / 2 - TIE_WIDE / 2
+        wide = bisect.bisect_left(ts, lo + TIE_WIDE) - bisect.bisect_left(ts, lo)
+        rows.append((c, wide, s, a, b))
+    rows.sort(key=lambda r: (-r[0], -r[1], r[2]))
+    out = []
+    for c, _, s, a, b in rows:
+        pk = int(round(ts[a + (b - a) // 2] - lag))
+        if all(abs(pk - q[0]) >= sep for q in out):
+            out.append((max(0, pk), c))
+            if len(out) >= k:
+                break
+    return out
+
+
+def peaks_check(key_path, chat_path, seps=(60, 100, 150, 200, 300), seeds=200):
+    """30 Dec 2026: strict top 10 of chat_peaks over several separations, raw messages and the spam-filtered arm
+    (no '!' commands, unique chatters), against random picks (same edge guard and separation). Zero AI, no media."""
+    K = json.loads(Path(key_path).read_text())
+    key = [k for k in K["key"] if k.get("views")]
+    n = int(np.ceil(K["vod"]["duration"] or 0))
+    d = json.loads(Path(chat_path).read_text())
+    msgs = []
+    for m in d if isinstance(d, list) else d.get("comments", []):
+        t = m.get("time_in_seconds", m.get("content_offset_seconds"))
+        if t is None:
+            continue
+        body = m.get("message")
+        body = body.get("body", "") if isinstance(body, dict) else str(body or "")
+        who = (m.get("commenter") or {}).get("name") or (m.get("author") or {}).get("name") or ""
+        msgs.append((float(t), body, who))
+    msgs.sort(key=lambda x: x[0])
+    ts = [t for t, _, _ in msgs]
+    flt = [(t, w) for t, b, w in msgs if not b.lstrip().startswith("!")]
+    named = sum(1 for _, _, w in msgs if w)
+
+    def strict(pk):
+        return sum(1 for k in key if any(k["offset"] - 10 <= p <= k["offset"] + (k.get("duration") or 30) + 10 for p in pk[:10]))
+    raw = {s: strict([p for p, _ in chat_peaks(ts, n, sep=s)]) for s in seps}
+    spam = ({s: strict([p for p, _ in chat_peaks([t for t, _ in flt], n, sep=s, users=[w for _, w in flt])]) for s in seps}
+            if named > 0.9 * len(msgs) else None)
+    rnd = {}
+    for s in seps:
+        vals = []
+        for sd in range(seeds):
+            g = np.random.default_rng(5000 + sd)
+            pk = []
+            for t in g.uniform(PEAK_EDGE, n - PEAK_EDGE, 400):
+                if all(abs(t - q) >= s for q in pk):
+                    pk.append(t)
+                if len(pk) == 10:
+                    break
+            vals.append(strict(pk))
+        rnd[s] = round(float(np.mean(vals)), 2)
+    sat = chat_saturation(ts, n)
+    return {"key": len(key), "n": n, "chat": len(ts), "named": named, "saturated": bool(sat[0]),
+            "raw": raw, "spam_filtered": spam, "random": rnd}
+
+
 def zz(x):
     return S.z(np.asarray(x, float))
 

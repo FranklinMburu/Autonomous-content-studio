@@ -1,0 +1,47 @@
+name: Clips chat peaks check (30 Dec, zero AI)
+
+# 30 Dec 2026 (Clipping Lab #2): strict top 10 of chat peaks over the whole stream (no grid) on the three saved gaming
+# streams, raw and spam-filtered, over separations 60-300, against random picks. Saved key + chat only; no AI, no media.
+# Bar fixed before the run (Clipping Improvement Log, 30 Dec).
+on:
+  push:
+    branches: ["clips-lab/20261230-chat-peaks"]
+
+permissions:
+  contents: read
+  actions: read
+
+jobs:
+  peaks:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - {stream: drlupo, run: "49780014371"}
+          - {stream: tim, run: "49270118852"}
+          - {stream: sypherpk, run: "49270118346"}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - uses: actions/download-artifact@v4
+        with:
+          name: recall-key
+          path: prev
+          run-id: ${{ matrix.run }}
+          github-token: ${{ secrets.GITHUB_TOKEN }}
+      - name: Chat peaks
+        run: |
+          pip install -q "numpy>=1.26" "scipy>=1.11"
+          k=$(find prev -name twitch.json | head -1); c=$(find prev -name chat.json | head -1)
+          cd lab/clips && python - "../../$k" "../../$c" ${{ matrix.stream }} <<'PY'
+          import sys, json
+          import recall as R
+          k, c, name = sys.argv[1:4]
+          r = R.peaks_check(k, c)
+          r["stream"] = name
+          print("PEAKS", json.dumps(r))
+          PY
