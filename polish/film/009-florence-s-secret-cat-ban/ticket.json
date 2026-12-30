@@ -3,7 +3,8 @@
  "draft": "draft-009-florence-s-secret-cat-ban-run80",
  "episode": "episodes/hidden_reasons/009-florence-s-secret-cat-ban",
  "opened": "2026-11-18T00:25:21+00:00",
- "status": "needs-fix",
- "checked": "2026-12-30T09:44:13+00:00",
- "last_answer_by": "pull request #268 by FranklinMburu"
+ "status": "accepted",
+ "checked": "2026-12-30T09:49:57+00:00",
+ "last_answer_by": "pull request #268 by FranklinMburu",
+ "tries": 0
 }
