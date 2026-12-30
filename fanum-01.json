@@ -1,0 +1,29 @@
+{
+ "off": 1798544919,
+ "a": 1798544919,
+ "b": 1798544933,
+ "views": 17,
+ "fan_titles": [
+  "17: Davis sprints out of the party and runs straight through the Grinch 😭"
+ ],
+ "fan_clip": "https://www.twitch.tv/fanum/clip/AffluentArbitraryCarrotMau5-kI-EzBrye15Rb3i-",
+ "file": "fanum-01.mp4",
+ "section_start_in_vod": 1798544919,
+ "section_end_in_vod": 1798544933,
+ "fan_moment_in_section": 0,
+ "vod_page": "https://www.twitch.tv/fanum/clips",
+ "stream_title": "fan clips",
+ "streamer_channel": "fanum",
+ "words": [
+  {
+   "w": "Welcome",
+   "s": 0.0,
+   "e": 0.44
+  },
+  {
+   "w": "back!",
+   "s": 0.44,
+   "e": 1.0
+  }
+ ]
+}
