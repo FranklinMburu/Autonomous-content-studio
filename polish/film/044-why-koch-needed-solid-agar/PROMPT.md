@@ -74,22 +74,6 @@ Return JSON only: {"era": "...", "cast": {...}, "key_words": [...], "music": "<o
            {"name": ..., "at": ..., "prompt": ..., "check": "Is ...?", "move": "push"}, ...]}
 
 CHANNEL MEMORY (earlier videos; do not reuse these looks for new people, avoid these exact scenes):
-- 032-why-lely-built-two-walls-against-the-sea: cast lely = a 54 year old Dutch engineer, tall and stately, sharp jaw, neat greying hair, a thick iron-grey moustache, wearing a dark navy double-breasted frock coat over a slate grey waistcoat with a white collared shirt and black silk cravat, 1910s; fisher = a 35 year old Dutch fisherman, stocky build, a weathered bronze face, shaggy dark brown hair under a black wool cap, clean shaven, wearing a heavy navy wool sweater and dark canvas trousers with wooden clogs, 1910s; critic = a 48 year old Dutch politician, thin and frail, a pale long face, round wire-rimmed spectacles, slicked black hair, wearing a charcoal black morning suit over a gold-embroidered cream waistcoat with a dark tie, 1910s; farmer = a 42 year old Dutch farmer, rugged build, a broad sun-tanned face with warm brown eyes, short brown hair, a short scruffy brown beard, wearing a rust-brown canvas work jacket over a faded indigo denim shirt, 1910s
-  scenes: medium shot, {lely} drawing a long straight dam line across a large se | wide shot, a long grey earthen dam stretching across a choppy open sea | close-up, {lely} drawing a smooth circle on a large parchment map with | medium shot, a team of Dutch engineers in dark coats holding a long me | wide shot, a long earthen dam closing off a wide grey sea with calm wa | medium shot, {fisher} raising his open palm and protesting on a wooden | close-up, grey seawater swelling up over a low muddy bank and swallowi | medium close-up, {fisher} kneeling on a wet wooden quay lifting a limp | medium shot, {critic} shrugging and turning away from a table with a s | wide shot, a low crude earth dam with rough wooden planks and stakes s | medium shot, {farmer} straining to push down the long iron handle of a | medium shot, {fisher} standing on a snow-dusted earth dike looking out
-- 033-why-mantegazza-called-cocaine-a-miracle-: cast mantegazza = a 28 year old Italian surgeon, lean build, a sharp pale oval face with piercing dark brown eyes, short curly black hair, a neat dark moustache, wearing a charcoal grey double-breasted frock coat over a slate grey waistcoat and a white cravat, 1850s; indigenous_guide = a 35 year old Quechua man, sturdy build, a weathered bronze face with strong jawline, straight jet-black hair tied back, wearing a vibrant woven red and brown pattern poncho over dark linen trousers, 1850s; critic = a 52 year old Italian medical professor, stout build, a broad pale face with heavy jowls, bushy dark eyebrows, grey hair parted on the side, a thick grey beard, gold spectacles, wearing a dark navy wool frock coat with a black cravat, 1850s; patient = a 40 year old Italian hospital patient, pale thin face with hollow cheeks, messy dark brown hair, wearing a simple beige linen hospital tunic, 1850s
-  scenes: close-up, a surgeon chewing fresh green coca leaves, his jaw working a | extreme close-up, bare hands rubbing crushed green coca leaves onto a  | medium shot, a surgeon holding up a single green coca leaf and smiling | medium shot, a young surgeon stepping down a wooden ship gangplank ont | wide shot of an Italian city square in 1858 with a domed basilica, hor | wide shot of a large pale stone hospital building in Milan with an ope | medium shot, a stout grey-bearded professor in a dark navy frock coat  | medium shot, a surgeon in a stained leather apron leaning over a drape | medium close-up, a surgeon holding a small pile of glossy green coca l | close-up, a surgeon placing a green coca leaf into his mouth and chewi | wide shot of a high Andean mountain valley with terraced green fields, | medium shot, an indigenous man chewing coca leaves while holding a wov
-- 034-why-carver-urged-southern-farmers-to-pla: cast carver = a 50 year old African American botanist, medium build, deep brown skin, a broad gentle face with high cheekbones, short black hair greying at the temples, a neat short black moustache, wearing a dark brown three-piece suit with a white shirt and a dark bow tie, 1890s-1920s; congressman = a 58 year old white Southern congressman, heavy build, a broad ruddy face with heavy jowls, swept-back silver hair, a thick white moustache, wearing a dark charcoal pinstripe suit with a white shirt and a pale tie, 1920s; chairman = a 65 year old white congressional committee chairman, tall and thin, a long pale lined face, thinning white hair, small wire spectacles, wearing a black three-piece suit with a grey tie, 1921; farmer = a 46 year old white Southern farmer, stocky, a deeply weathered tanned face, short brown hair under a straw hat, a scruffy brown beard, wearing faded denim overalls over a dusty blue work shirt, 1900s; student = a 22 year old African American student, slim, a youthful oval face, short curly black hair, wearing a light blue work shirt with rolled sleeves and dark trousers, 1890s; cook = a 38 year old African American woman, sturdy, a round warm face, black hair in a neat bun under a white headwrap, wearing a deep red dress with a white apron, 1920s
-  scenes: medium shot, a man lifting a burlap sack of peanuts from an open woode | close-up of a hand lifting a handful of brown peanuts from a white pla | medium shot, several white congressmen in dark suits laughing and poin | medium shot, a farmer crouching in a dusty field and pulling at a thin | close-up of two weathered hands cupping cracked grey soil that crumble | medium shot, a man lifting a bunch of green peanut plants with pods in | close-up, a wooden bowl heaped with freshly shelled peanuts on a rough | medium shot, a man raising one hand firmly while speaking to farmers s | close-up, two weathered hands lifting a large orange sweet potato from | medium shot, a man pointing at alternating rows of cotton and peanut p | wide shot, a red brick Tuskegee Institute building with long green cro | medium shot, a man standing on a wooden farmhouse porch pointing out t
-- 035-why-a-hot-frying-pan-changed-rubber: cast goodyear = a 39 year old American inventor, lean and wiry, a long angular face with a prominent hooked nose and deep-set dark eyes, dark brown hair swept back, clean-shaven chin with long dark sideburns, wearing a dark brown wool frock coat over a mustard yellow waistcoat with a white shirt and black cravat, 1830s; creditor = a 56 year old American creditor, heavy and broad, a puffy pink face with jowls and small pale eyes, receding grey hair, a thick grey moustache, wearing a dark plum frock coat over a slate grey waistcoat with a white shirt and black cravat, 1830s; investor = a 46 year old American merchant, tall and thin, a long pale lined face with a sharp nose, dark brown hair greying at the temples, clean-shaven, wearing a dark olive green tailcoat over a cream waistcoat with a white shirt and a plum silk cravat, 1830s; millman = a 31 year old American mill worker, wiry and lean, a freckled round face, curly blond hair, a short sandy moustache, wearing a faded olive green wool shirt with rolled sleeves and a dark brown leather apron, 1830s; jailer = a 40 year old American jailer, stocky, a square weathered face, short brown hair, dark stubble beard, wearing a brown leather vest over a grey shirt with a heavy iron key ring, 1830s; founder = a 51 year old American tyre manufacturer, tall and broad-shouldered, a long oval face with a high forehead and deep-set blue eyes, thinning light brown hair swept back, clean-shaven with short grey sideburns, wearing a dark plum double-breasted frock coat over a cream waistcoat with a white shirt and a black bow tie, 1890s
-  scenes: close-up, a hand dropping a pale lump of rubber into a hot black fryin | extreme close-up, a pale lump of rubber sizzling and smoking in a hot  | medium shot, a lean man in a dark brown frock coat leaning over a work | close-up, hands sprinkling yellow sulfur powder onto a dark sticky lum | wide shot, a horse-drawn carriage with big pale rubber tyres rolling o | medium shot, a man in a faded olive green wool shirt pressing a hot so | close-up, a sticky rubber carriage tyre with a thick crust of mud, sto | medium shot, a lean man holding up a dark rubber sheet with both hands | close-up, a stiff black rubber sheet cracking and crumbling into britt | medium close-up, a lean man turning a crumbling grey-brown rotten rubb | wide shot, a crowded 1837 New York street with dozens of men in dark f | medium close-up, a thin man sitting on a dusty wooden attic floor turn
-- 036-why-tesla-chased-wireless-power-in-color: cast tesla = a 46 year old Serbian American inventor, tall and very thin, a long angular face with high cheekbones and deep set dark eyes, dark brown hair combed straight back, clean shaven, wearing a dark navy three piece suit with a white shirt and a black bow tie, 1900s; assistant = a 28 year old American laboratory assistant, stocky build, a round freckled face, short sandy hair, a small reddish moustache, wearing a white rolled sleeve shirt with a brown waistcoat and dark trousers, 1900s; engineer = a 38 year old American electrical engineer, lean build, a square jaw, short black hair, clean shaven, wearing a dark olive green high collared suit with a white shirt, 1900s; examiner = a 55 year old American patent examiner, heavy build, a round pale face, parted grey hair, small round spectacles, a thin grey moustache, wearing a black frock coat over a grey waistcoat, 1900s; hobbyist = a 26 year old modern electronics hobbyist, slim build, a youthful face with short dark hair, wearing clear safety goggles, a charcoal grey t shirt and a grey hoodie, today
-  scenes: medium close-up, a thin man carefully turning a brass adjustment knob  | close-up, a tall wooden coil frame wound with thick dark copper wire a | close-up, a bright blue-white spark arcing between two brass coil term | medium shot, a thin man standing beside a tall coil and pointing up at | wide shot, tall wooden coil towers with thick copper windings standing | medium shot, a heavy man in a black frock coat reading a folded paper  | medium shot, a tall thin man raising one open palm cautiously beside a | close-up, a bright blue-white electric arc snapping across two brass s | extreme close-up, a brass spark gap electrode glowing hot orange-red w | medium close-up, a tall thin man turning a large brass tuning knob on  | close-up, a scorched copper coil winding with a black burn mark and a  | wide shot, a towering wooden Tesla coil with thick copper windings and
-- 037-why-powell-boated-through-the-grand-cany: cast powell = a 35 year old American explorer, tall and lean with one missing right arm, a sun-bitten oval face, deep-set brown eyes, short wavy dark brown hair, a full dark brown beard, wearing a faded blue wool shirt with rolled sleeves, a brown canvas vest and dark trousers, 1869; brady = a 26 year old American boatman, stocky and broad shouldered, a round sun-browned freckled face, short sandy blond hair, clean shaven, wearing a rust red wool shirt with rolled sleeves and a brown canvas apron, 1869; kelly = a 31 year old American surveyor, slim and wiry, a narrow pale face with small wire spectacles, straight black hair parted in the middle, a small pointed goatee, wearing a dark green frock coat over a grey waistcoat and a white shirt, 1869; bagley = a 45 year old American boat builder, heavy and broad, a ruddy round face with a thick brown moustache, thinning curly brown hair, wearing a blue denim apron over a faded brown work shirt, 1869; emma = a 34 year old American woman, a round freckled face with dark hazel eyes, long auburn hair braided over one shoulder, wearing a mustard yellow calico dress with a deep green wool shawl and a brown leather belt, 1869; scout = a 52 year old American river scout, lean and weathered, a long creased tan face, grizzled grey hair, a scruffy grey moustache, wearing a faded olive green wool shirt and a brown felt hat, 1869
-  scenes: medium shot, a one-armed bearded man steering a wooden dory with a sin | high angle wide shot, a vast Grand Canyon of layered red sandstone cli | medium shot, a determined one-armed man unrolling a blank survey map o | medium shot, a weathered river scout in a brown felt hat pointing up a | medium shot, a one-armed explorer leaning forward pulling a long woode | medium shot, a surveyor kneeling on a wooden boat deck unrolling a bla | wide shot, a smashed wooden dory boat wedged among red canyon rocks wi | close-up, a stocky boatman in a rust red shirt clinging to the gunwale | wide shot, a foaming white rapid crashing between towering red sandsto | wide shot, ten boatmen in wool shirts and canvas aprons shoving a wood | medium shot, six weary boatmen sitting in a wooden dory on calm water  | medium shot, three tired boatmen with bedrolls and packs climbing a du
-- 038-why-mary-anning-dug-ammonites-in-lyme-re: cast mary = a 12 year old English girl, small and wiry, a round pale freckled face with large hazel eyes, dark brown hair in two long plaits, wearing a faded blue cotton dress with a white apron and worn brown boots, 1812; mary_adult = a 34 year old English fossil collector, sturdy build, a strong square pale face with deep hazel eyes, dark brown hair coiled in a bun, wearing a deep plum wool dress with a white collar and a brown shawl, 1830s; richard = a 38 year old English fossil miner, stocky and broad shouldered, a weathered ruddy face with a bulbous nose, short dark brown hair, a thick dark moustache, wearing a brown wool waistcoat over a faded blue shirt and a canvas apron, 1810s; joseph = a 15 year old English boy, tall and lanky for his age, a thin pale freckled face, short sandy brown hair, wearing a rust red wool shirt with rolled sleeves and a brown leather apron, 1811; buckland = a 48 year old English geologist, tall and heavy, a broad ruddy face with bushy grey side whiskers, thinning grey hair, wearing a black academic gown over a dark green waistcoat, 1830s; tourist = a 42 year old English gentleman tourist, portly, a round pink face with heavy sideburns, wearing a plum coloured wool coat, a pale waistcoat and a tall black top hat, 1810s
-  scenes: medium shot, a girl kneeling on a wet shingle beach, hammering at a da | wide shot, huge white storm waves crashing over a shingle beach beneat | medium shot, muddy brown floodwater swirling across the wooden floor o | medium shot, a girl kneeling on a sunny shingle beach, prising a spira | wide shot, a snowy Blue Lias cliff face with a fresh landslide of fall | close-up, a hand brushing wet mud away from a spiral ammonite fossil e | wide shot, brown flood water surging fast through a narrow cobbled str | medium shot, a girl in a faded blue dress crawling out of an open upst | medium shot, a stocky man swinging a heavy pickaxe into layered grey l | medium shot, a stocky man in a canvas apron holding out a spiral ammon | medium shot, a portly gentleman in a tall black top hat examining a sp | close-up, a hand turning a spiral ammonite fossil on a rough wooden ta
-- 039-why-fulton-fed-cordwood-to-cross-the-hud: cast fulton = a 42 year old American inventor, wiry and compact build, a square weathered face with a broad chin and a long straight nose, curly black hair worn long over his ears, a short dark beard along the jaw, wearing a dark olive green double-breasted frock coat over a plum waistcoat with a white shirt and a black stock tie, 1807; livingston = a 61 year old American statesman, tall and broad shouldered, a long pale lined face with heavy jowls, wavy grey hair swept back, clean shaven, wearing a deep plum velvet frock coat over a gold embroidered cream waistcoat and white cravat, 1807; skeptic = a 45 year old New York merchant, short and stocky, a round pale face with a bulbous nose and thin lips, thinning dark brown hair, heavy dark eyebrows, clean shaven, wearing a dark brown double-breasted coat with a buff waistcoat and white cravat, 1807; worker = a 28 year old American deckhand and fireman, stocky and muscular, a deep brown round face with a broad flat nose, short curly black hair under a blue wool cap, a thick black moustache, wearing a mustard yellow wool shirt with rolled sleeves and a dark brown canvas apron, 1807; passenger = a 33 year old American woman, average build, a long oval pale face with dark eyes, black hair under a white linen bonnet, wearing a deep green wool dress with a cream shawl and a brown leather satchel, 1807
-  scenes: medium close-up, a man shoving split firewood into the glowing firebox | wide shot, a wooden early steamboat with two large paddle wheels churn | medium shot, three men in dark 1800s coats laughing and pointing at a  | medium shot, a man laying his hand on the fresh timber hull of a steam | medium shot, a man standing at the stern of a small early steamboat on | wide shot, an early steamboat half submerged and tilting in the grey S | medium shot, a tall broad man signing a partnership document with a qu | medium shot, a man in a dark olive green coat pointing forward along t | wide shot, a new steamboat steaming up the wide Hudson River with a ta | wide shot, an 1807 New York harbour with tall-masted sailing ships roc | medium shot, a wooden steamboat with a tall smokestack pulling away fr | medium shot, a man in a dark olive green coat standing beside a tall b
 - 040-why-bell-s-first-clear-call-used-water: cast bell = a 30 year old Scottish American inventor, tall and thin, a long angular pale face with a high forehead and deep set dark eyes, dark curly hair swept back, clean shaven cheeks with a short pointed dark goatee, wearing a dark plum velvet frock coat over a cream waistcoat with a white shirt and black cravat, 1870s; mother = a 52 year old American woman, plump and soft shouldered, a round ruddy face with kind brown eyes and a small double chin, auburn hair with silver streaks braided and pinned under a deep blue bonnet, wearing a deep blue wool day dress with a white lace collar and a cream knitted shawl, 1860s; watson = a 29 year old American mechanic, lean and wiry, a narrow olive skinned face with a strong square jaw and dark brown eyes, curly black hair, clean shaven, wearing a dark green flannel shirt with rolled sleeves and a black leather apron, 1870s; gray = a 41 year old American electrical engineer, tall and broad shouldered, a square face with heavy brows, straight black hair parted in the middle, a long full black beard, wearing a dark navy blue frock coat over a grey waistcoat with a gold watch chain, 1870s; critic = a 58 year old American patent examiner, stocky and broad shouldered, a round ruddy face with a bulbous nose and heavy jowls, curly grey hair swept back, a full bushy white beard, wearing a dark brown wool sack coat over a mustard yellow waistcoat with a white shirt, 1870s
   scenes: medium close-up, a man with a short dark goatee pressing his lips to a | close-up, a plump woman with auburn hair braided under a deep blue bon | close-up, a woman raising one hand to her cheek and smiling brightly,  | wide shot, an 1876 Boston street at dusk with horse-drawn carriages, g | medium shot, a tall thin man with a short dark goatee in a dark plum f | close-up of a rolled parchment tied with a red ribbon and a red wax se | wide shot, a Boston harbour with tall masted sailing ships and a busy  | medium shot, a tall broad shouldered man with a long full black beard  | medium shot, two bearded men in dark 1870s frock coats facing each oth | medium shot, three men in dark 1870s frock coats pointing accusingly a | medium close-up, a thin man with a short dark goatee in a dark plum fr | medium shot, a man drawing a diagram with a pencil on large paper at a
 - 041-why-bosch-needed-steel-that-would-not-cr: cast bosch = a 47 year old German chemist, tall and lean, a long angular pale face with a strong square jaw, deep-set grey-blue eyes, a high forehead with thinning light brown hair combed flat, clean shaven with no moustache, wearing a dark olive green double-breasted frock coat over a slate grey waistcoat with a stiff white shirt and dark tie, 1910s; haber = a 41 year old German chemist, stocky and broad shouldered, a round ruddy face with small blue eyes, curly dark brown hair, a full bushy dark brown beard, wearing a dark brown waistcoat over a white rolled-sleeve shirt, 1909; director = a 55 year old German chemical company director, heavy and broad, a puffy round face with a bulbous nose, bald head with grey hair at the sides, a thick grey walrus moustache, wearing a dark navy pinstripe three-piece suit with a gold watch chain, 1909; engineer = a 38 year old German mechanical engineer, lean and wiry, a square jaw with heavy brows, short dark hair under a flat cap, wearing a rust brown leather apron over a blue work shirt with rolled sleeves, 1910s; officer = a 44 year old German artillery officer, tall and square shouldered, a hard pale face with a straight nose, short dark hair, a trimmed dark moustache, wearing a field grey military tunic with a high collar and a peaked cap, 1910s; farben = a 52 year old German chemical executive, tall and thin, a long pale face with narrow cold eyes, slicked back sandy blond hair, clean shaven, wearing a black double-breasted suit with a stiff white shirt and dark tie, 1930s
@@ -98,197 +82,245 @@ CHANNEL MEMORY (earlier videos; do not reuse these looks for new people, avoid t
   scenes: medium shot, a man rowing a small wooden boat along a towering grey se | medium close-up, a man holding up a dark grey rock chunk above a reddi | medium shot, a man crouching at the edge of a deep stone quarry pit, b | close-up, a soot blackened miner holding a lump of black coal in both  | medium shot, a slight professor raising one hand and pointing at a blo | close-up, a massive grey granite cliff face of huge crystalline blocks | wide shot, a shallow sea pulling back from a rocky shore and exposing  | medium shot, a lean physician crouching at a rock face and pressing hi | close-up, a hand holding a reddish granite rock with pink crystals up  | medium shot, a broad bearded geologist reading a thick open book at a  | close-up, a bearded geologist squinting with a puzzled frown over the  | medium shot, two groups of 19th century academic men in dark coats arg
 - 043-the-flywheel-truth-behind-otto-s-1864-en: cast otto = a 32 year old German inventor, lean build, an oval face with clear blue eyes, short dark brown hair, a neat trimmed moustache, wearing a dark grey frock coat over a white shirt and dark tie, 1860s; brother = a 34 year old German merchant, stocky build, a round ruddy face, messy brown hair, a thick brown beard, wearing a dark navy wool jacket and brown waistcoat, 1860s; mertens = a 45 year old German merchant, portly build, a broad pale face, slicked grey hair with sideburns, wearing a brown frock coat with gold watch chain, 1860s; langen = a 31 year old German industrialist, tall and broad, a sharp jaw, slicked back black hair, clean-shaven, wearing a black double-breasted suit with a white cravat, 1860s
   scenes: medium shot, a man kneeling on a workshop floor repairing a cracked ir | medium shot, a bearded man shrugging with both hands spread and turnin | medium shot, a lean moustached inventor leaning over a small iron gas  | close-up, a heavy iron piston sliding down inside a brass lined cylind | medium shot, a small iron gas engine running on a wooden bench with a  | medium shot, a stocky bearded merchant shrugging with both hands raise | medium shot, {otto} turning from a broken engine and looking toward th | close-up, a man's hands holding only a few small silver coins in his o | medium shot, {otto} working at a workbench assembling a small iron gas | medium shot, a portly grey-haired merchant pointing at a small iron ga | medium shot, a lean man in a dark grey frock coat walking along a busy | medium shot, a man in a dark grey frock coat knocking at a merchant's 
+- 044-why-dancing-helps-when-the-brain-loses-d: cast parkinson = a 62 year old English doctor, tall and slender, a long pale face with thin lips and thoughtful hazel eyes, neat silver-grey hair combed back, full white side whiskers with a clean chin, wearing a dark teal double-breasted frock coat over a rust-red waistcoat with a white cravat, 1810s; patient = a 67 year old English man, frail build, a deeply lined pale face with stooped posture, wispy white hair, wearing a faded brown wool jacket over a grey flannel shirt, 1810s; dancer = a 64 year old Irish woman, stout build, a round rosy face with warm blue eyes, short curly salt-and-pepper hair, wearing a mustard-yellow cardigan over a dark floral dress, modern; doctor = a 42 year old French neurologist, broad build, a square jawed pale face with dark brown eyes, sleek black hair parted in the middle, a thick dark brown beard, wearing a charcoal pinstripe coat over a slate grey waistcoat, 1860s
+  scenes: medium shot, an old man trembling while shaking hands with a neighbor, | wide shot, pedestrians walking along a cobbled street of Georgian bric | medium shot, an elderly doctor standing on a pavement watching people  | close-up, an elderly doctor writing with a quill pen in an open notebo | medium shot, holding an open notebook and reading it, a tall silver-ha | wide shot, sitting in a row on wooden chairs, six elderly patients in  | medium shot, kneeling and holding a seated old man's wrist, a silver-h | medium shot, shuffling slowly along a brick wall, three elderly men in | medium shot, taking short shuffling steps with hands trembling at his  | close-up of elderly feet in worn brown leather shoes taking slow shuff | medium close-up, writing with a quill in an open notebook at a desk, a | medium shot, a doctor writing with a quill at a desk piled with papers
+- 045-why-mendeleev-left-a-blank-for-eka-silic: cast mendeleev = a 35 year old Russian chemist, tall and lean, wild shoulder-length dark brown hair, a long untamed dark beard, piercing blue eyes, wearing a dark blue double-breasted wool frock coat over a mustard waistcoat and white cravat, 1869; winkler = a 42 year old German chemist, sturdy build, a round pale face with small round wire spectacles, slicked-back dark hair, a neat trimmed dark moustache, wearing a dark navy wool suit with a grey waistcoat and dark tie, 1886; assistant = a 24 year old German lab assistant, slim, a freckled round face, short curly sandy brown hair, clean shaven, wearing a light brown wool vest over a white shirt with rolled sleeves and a brown leather apron, 1880s
+  scenes: medium close-up, a man writing with a quill on a sheet of paper at a w | close-up, a grid of blank pale cards arranged on a long wooden table w | medium shot, a bearded chemist raising a quill over a blank card and p | close-up, a hand placing a small dark metal weight onto the pan of a b | medium shot, a tall bearded man in a dark blue frock coat turning a gl | close-up, empty gaps on a wooden laboratory shelf between rows of glas | medium shot, a bearded man in a dark blue frock coat pointing at a lar | close-up, a hand setting a small silvery tin ingot down on a wooden ta | close-up, a hand holding a dark grey chunk of graphite above a wooden  | medium close-up, a bearded man in a dark blue frock coat tracing a ver | close-up, a vertical column of four glass jars holding similar silvery | close-up, a hand holding a pencil hovering over a blank empty square c
+- 046-why-the-white-flag-failed-to-stop-dutch-: cast tasman = a 39 year old Dutch navigator, tall and lean, a long angular pale face with a high forehead and deep-set grey eyes, dark brown hair swept back, a thin pointed brown moustache, wearing a deep indigo wool coat over a cream linen waistcoat with a white shirt and a black neck scarf, 1642; maori_man = a 40 year old Maori man, tall and powerfully built, a broad weathered tan face with strong cheekbones, a full black beard, long black hair tied back with a flax cord, traditional spiral facial tattoos on his chin and cheek, wearing a tan and cream woven flax cloak over a bare chest, 1642 New Zealand; maori_chief = a 52 year old Maori chief, stocky and broad shouldered, a weathered round face with a grey-streaked black beard and a bone nose pin, short black hair, wearing a dark red flax cloak with black feathers and a greenstone pendant, 1642 New Zealand; gunner = a 27 year old Dutch gunner, stocky and muscular, a broad sun-browned freckled face, short black hair, a dark stubble beard, wearing a faded brown leather jerkin over a grey linen shirt with rolled sleeves, 1642; voc_official = a 55 year old Dutch East India Company official, heavy and broad, a puffy round ruddy face with jowls, thinning grey hair, a thick grey moustache, wearing a black silk robe with a gold chain and a stiff white ruff collar, 1642 Batavia; han_general = a 45 year old Chinese Han dynasty general, broad and sturdy, a round tan face with a long black beard, long black hair in a topknot under a black lacquered crown, wearing a deep crimson Han dynasty robe with wide sleeves and a dark jade belt, 100s AD
+  scenes: medium shot, a Maori man raising a white flag on a long pole above his | medium shot, a Maori man clutching his chest and sinking to one knee a | medium shot, a stocky Dutch gunner pulling a thick rope on the deck of | medium shot, a heavy man in a black robe pointing down at an unrolled  | medium shot, a heavy official in a black robe with a gold chain handin | medium shot, a tall lean navigator leaning over a wooden table and poi | close-up, a hand pointing at an unrolled parchment coastline chart bes | wide shot, a busy 1642 Batavia harbour with two tall masted Dutch sail | wide shot, two tall masted Dutch sailing ships sailing out of a harbou | wide shot, a wooden Dutch sailing ship pitching in driving snow and ha | medium shot, {tasman} pointing at an unrolled sea chart with drawn lin | high angle wide shot of a rugged green forested coastline with dark mo
+- 047-why-champagne-bottles-needed-corks-to-su: cast perignon = a 38 year old French Benedictine monk, lean and upright, a long oval pale face with deep-set brown eyes and a thin straight nose, short dark brown hair with a shaved tonsure, clean shaven, wearing a black wool Benedictine habit with a white collar and a white rope belt, 1660s; superior = a 58 year old French abbey superior, heavy and broad shouldered, a puffy round ruddy face with jowls and small dark eyes, grey stubble on his chin, wearing a dark brown wool habit with a black shoulder cape and a silver pectoral cross, 1660s; cellarer = a 34 year old French cellar worker, stocky and muscular, a broad sun-browned face with a thick black moustache, short black hair, wearing a rust red wool shirt, a brown leather apron and a heavy padded iron face mask with round eye holes, 1660s; englishmaker = a 44 year old English glass-maker, sturdy and broad, a square weathered face with a bulbous nose and sandy sideburns, short sandy brown hair, wearing a dark green wool jacket over a buff leather apron with rolled sleeves, 1700s; frenchmaker = a 36 year old French glass-maker, thin and wiry, a narrow pale freckled face with a sharp chin, short curly black hair, wearing a faded grey linen shirt with a stained brown canvas apron, 1660s; jaquesson = a 41 year old French inventor, tall and slim, a long pale face with a high forehead and a neat trimmed dark moustache, short dark hair, wearing a black frock coat over a dark green waistcoat with a white shirt and a black cravat, 1844
+  scenes: medium close-up, a monk pressing a cork down hard into the neck of a g | close-up, a green glass bottle bursting on a stone cellar floor, white | medium shot, a lean monk in a black habit lifting a dark green glass b | wide shot, the large stone Abbey of Hautvillers on a green hillside ab | medium shot, a heavy abbey superior in a dark brown habit raising one  | extreme close-up, hands pressing a cork into the neck of a dark green  | medium close-up, a heavy abbey superior holding a fizzing dark green b | close-up, a dark green glass bottle bulging on a damp stone cellar she | medium close-up, a dark green glass bottle bursting on a wet stone cel | medium shot, a cellar worker crouching among wooden bottle racks weari | extreme close-up, a cellar worker gripping the straps of a heavy padde | medium shot, a green glass bottle exploding on a wooden cellar rack, a
+- 048-why-crookes-needed-a-magnet-and-a-vacuum: cast crookes = a 38 year old English chemist, lean and wiry, a long angular pale face with a high forehead and deep set hazel eyes, short dark brown hair parted sharply to one side, a neat trimmed brown moustache, wearing a deep teal blue frock coat with a black velvet collar over a cream waistcoat and white shirt with a black cravat, 1870s; varley = a 44 year old English electrical engineer, stocky and broad shouldered, a round ruddy face with a bulbous nose and heavy brows, curly dark brown hair greying at the temples, thick mutton chop side whiskers, wearing a rust brown waistcoat over a white rolled sleeve shirt and a dark olive jacket, 1870s; german = a 38 year old German physicist, thin and angular, a sharp pale face with a long pointed nose and narrow eyes, straight black hair, a small pointed black moustache, wearing a charcoal grey academic gown over a black frock coat, 1870s; thomson = a 40 year old English physicist, tall and broad, a round pale face with small dark eyes behind round wire spectacles, dark curly hair, a thick dark moustache, wearing a black academic gown over a slate grey suit and white shirt, 1890s; roentgen = a 50 year old German physicist, lean, a long weathered face with deep set blue eyes, thinning light brown hair, a full greying brown beard, wearing a dark brown frock coat with a high collar and a white shirt, 1890s; assistant = a 22 year old English laboratory assistant, slim and freckled, a round youthful face with short curly brown hair, wearing a brown canvas apron over a cream shirt with rolled sleeves and dark trousers, 1870s
+  scenes: medium shot, a lean chemist holding a horseshoe magnet across the narr | close-up, a horseshoe magnet held across the narrow neck of a clear gl | close-up of a clear glass tube in darkness, only a faint green glow at | extreme close-up, the end of a glass tube glowing bright green where a | medium shot, a teal-coated chemist and a stocky engineer arguing acros | medium close-up, a chemist pointing firmly at a bright green glow on a | extreme close-up, a bright green glowing patch on the curved glass wal | medium close-up, a thin physicist holding a brass tuning fork beside a | close-up, a glass vacuum tube on a wooden laboratory bench flickering  | medium shot, a young assistant pumping the handle of a brass air pump  | medium shot, a chemist turning the crank of a brass air pump on a wood | close-up, a glass vacuum tube with a dim green glow inside slowly fadi
+- 049-why-seal-blubber-could-save-franklin-s-c: cast franklin = a 59 year old British Royal Navy officer, tall and gaunt with a long narrow weathered face, deep-set blue eyes and a thin straight nose, straight grey hair swept back, long grey sideburns with a clean-shaven chin, wearing a dark navy blue frock coat with gold buttons over a white shirt and black cravat, 1845; lieutenant = a 34 year old British naval lieutenant and search officer, sturdy and square shouldered, a firm square jaw, short dark brown hair, a neat thin moustache, wearing a dark teal double-breasted frock coat with brass buttons over a buff waistcoat and white shirt, 1848; hunter = a 36 year old Inuit hunter, lean and wiry, a broad weathered tan face with high cheekbones and dark eyes, short black hair, dark stubble beard, wearing a dark grey sealskin parka with a thick brown fur hood and fur mittens, 1840s Arctic; surgeon = a 44 year old British ship surgeon, short and stocky, a broad ruddy face with a bulbous nose and heavy jowls, thinning sandy brown hair, a thick sandy moustache with long sandy side whiskers, wearing a black frock coat over a slate grey waistcoat and white shirt, 1845; inuit_woman = a 32 year old Inuit woman, a round warm brown face with dark eyes, straight black hair in a long braid, wearing a bright red modern parka with a cream fur-trimmed hood, modern Nunavut Canada; doctor = a 55 year old Canadian medical researcher, tall and lean, a long lined face with heavy grey eyebrows and a neat grey moustache, short grey hair, wearing a white lab coat over a pale blue shirt and dark tie, 1970s
+  scenes: medium close-up, a British sailor in a rust red wool shirt swinging a  | medium shot, a sailor in a dark blue wool jacket carrying a heavy sack | wide shot, two wooden three-masted sailing ships moored side by side i | wide shot, a wooden three-masted sailing ship with furled sails moving | medium shot, a tall gaunt officer in a dark navy frock coat standing o | wide shot, two wooden sailing ships locked fast in a field of white pa | wide shot, a low rocky snow covered island across still grey Arctic wa | medium shot, a stocky ship surgeon in a black frock coat kneeling in t | extreme close-up of a sailor's cracked lips and swollen bleeding gums  | close-up of a hand holding up a dented tin can with a bead of grey sol | medium shot, a sailor lying stiff and still in the snow with frost in  | medium shot, a naval officer digging through hard frozen snow with a s
+- 050-why-the-pantheon-s-dome-has-a-hole: cast architect = a 45 year old Roman architect, lean and upright, a long sun-tanned face with deep-set dark eyes and a sharp nose, short black hair, clean shaven, wearing a white linen tunic under a white toga with a broad purple border and a brown leather belt, 120s AD; emperor = a 55 year old Roman emperor, tall and broad shouldered, a square olive-skinned face with a firm jaw and heavy brows, short greying black hair, a neatly trimmed black beard, wearing a gold embroidered tunic beneath a purple bordered white toga fastened with a jeweled brooch, 120s AD; builder = a 35 year old Roman stoneworker, stocky and muscular, a sun-browned square face with a flattened nose, curly black hair, a scruffy black beard, wearing a rust red wool tunic with a brown leather apron and bare forearms, 120s AD; priest = a 50 year old Roman augur, thin and upright, a narrow pale face with a long straight nose, short grey hair, clean shaven, wearing a deep purple wool mantle over a white tunic with a gold ring, 120s AD
+  scenes: low angle medium shot, {architect} standing at the base of the dome ra | low angle wide shot looking straight up at the uncovered round oculus  | low angle wide shot of the vast interior of a Roman concrete dome with | high angle close-up of the crown of a huge concrete dome, a thin ring  | medium shot, a stocky builder standing on wooden scaffolding high insi | close-up, a builder's hands pressing a pale porous pumice stone block  | medium close-up, a builder holding up a pale porous pumice block in bo | medium shot, a Roman architect standing on a marble floor pointing upw | low angle wide shot, a stoneworker pointing up at a vast smooth grey c | extreme close-up, a hand sliding along the plain grey concrete ring of | medium shot, an emperor raising one hand toward the towering concrete  | extreme close-up of a smooth grey concrete dome surface with no metal 
+- 051-why-gunpowder-needed-so-much-saltpeter: cast maker = a 46 year old English gunpowder maker, lean and wiry with a soot-blackened weathered face, deep-set brown eyes and a long straight nose, short iron-grey hair, a stubbly grey beard, wearing a soot-stained brown leather apron over a dark olive green wool shirt with rolled sleeves, 1600s; apprentice = a 19 year old English apprentice, slight and pale with a freckled round face, messy blond hair, clean shaven, wearing a faded mustard yellow linen shirt under a brown leather jerkin with dark trousers, 1600s; captain = a 38 year old English military captain, tall and broad shouldered with a square jaw and a thin brown moustache, short dark brown hair, wearing a crimson red wool doublet with buff leather breeches and a polished steel gorget, 1600s; chemist = a 57 year old English apothecary, tall and thin with a long pale lined face, a high forehead, thinning grey hair and a neat pointed grey beard, wearing a dark blue wool gown over a cream linen shirt with a white collar, 1600s; saltmaker = a 34 year old English saltpeter maker, stocky and muscular with a broad sun-browned face, curly black hair and a full black beard, wearing a dark brown coat dusted white with salt crystals over a leather apron, 1600s
+  scenes: medium shot, a gunpowder maker grinding black charcoal in a stone mort | close-up, a hand dropping pale yellow sulfur lumps into a stone mortar | close-up, a wooden pestle grinding white saltpeter crystals into a bla | close-up, black gunpowder flashing with a fast bright orange flame in  | close-up, two soot-stained hands tipping black charcoal lumps and a pa | close-up of a single black charcoal lump in a shallow clay dish on a s | close-up, a hand pouring fine black gunpowder from a small wooden scoo | medium shot, a military captain firing an old matchlock musket on a st | close-up, a stocky man in a salt-dusted coat holding up a wooden bowl  | medium close-up, a thin apothecary raising a clear glass jar of white  | close-up of a heavy stone balance pan heaped high with white saltpeter | medium close-up, a young man stirring a large wooden bowl of mostly wh
 
 PROBLEMS FOUND BY THE CHECKS
-- script: not supported by the sources, fix or remove: Robert Koch steadied a glass dish over a flame, eyes on the liquid.
+- shot hall: 3.5 s on screen (max 3.2; split it)
+- script: not supported by the sources: Later, his assistant Julius Petri dropped the glass plate and used the round glass dish alone.
 
 DRAFT SCRIPT
-{"title": "Why Koch Needed Solid Agar", "beats": [{"feel": "curiosity", "lines": ["Robert Koch steadied a glass dish over a flame, eyes on the liquid."]}, {"feel": "skepticism", "lines": ["He tried potato slices and gelatin, but they melted at body temperature."]}, {"feel": "tension", "lines": ["In 1881 his assistant’s wife, Fanny Hesse, suggested agar.", "A jam‑making gel that never liquefies at 37 °C.", "Koch poured clear agar into the dish and let it set.", "He spread the sample across the surface, hoping each cell would grow alone.", "Days later tiny round colonies appeared, each a clone of one cell."]}, {"feel": "recognition", "lines": ["You see, it’s like butter on toast – each patch stays separate."]}, {"feel": "awe", "lines": ["Agar stays firm at body temperature and isn’t broken down by most bacteria.", "It gives a transparent, stable stage for each cell.", "That purity let Koch pick one colony and grow it alone.", "He finally saw the long thin tubercle bacillus.", "With pure colonies he could infect guinea pigs and prove the germ caused tuberculosis."]}, {"feel": "surprise", "lines": ["The same solid plate revealed the TB bug.", "It later became the basis for the Petri dish we still use.", "That simple plate turned a mystery into a microscope‑clear culprit."]}]}
+{"title": "Why Koch Needed Solid Agar", "beats": [{"feel": "curiosity", "lines": ["Robert Koch poured liquid agar, a jam-making jelly, onto a glass plate."]}, {"feel": "intrigue", "lines": ["Koch, a German doctor, wanted to grow bacteria.", "First, he grew them on potato slices.", "He saw separate spots, each a colony of identical cells.", "But potato slices did not suit every germ."]}, {"feel": "frustration", "lines": ["So Koch tried gelatin.", "But gelatin did not stay solid at 37 degrees, the best warmth for most human germs.", "And many bacteria could turn gelatin into a liquid."]}, {"feel": "hope", "lines": ["In 1881, Fanny Hesse had an idea.", "She worked in Koch's lab with her husband, Walther.", "Fanny suggested agar, a jelly used in jam making for some time."]}, {"feel": "recognition", "lines": ["You see, it's like a jelly dessert on a hot day.", "One kind melts. Another holds its shape."]}, {"feel": "relief", "lines": ["Agar stayed solid at 37 degrees.", "Most bacteria could not break it down.", "And it was clear, so Koch could watch his germs grow."]}, {"feel": "triumph", "lines": ["Then Koch turned to tuberculosis.", "Most people believed the disease was inherited.", "Koch was sure a germ caused it.", "On 24 March 1882, Koch showed the germ: very fine rods, stained a beautiful blue."]}, {"feel": "irony", "lines": ["Later, his assistant Julius Petri dropped the glass plate and used the round glass dish alone.", "That dish took Petri's name, not Koch's."]}]}
 CLAIMS IN THE DRAFT
-- {'claim': 'In 1881 Fanny Hesse suggested agar as a solidifying agent for bacterial cultures.', 'url': 'https://en.wikipedia.org/wiki/Agar_plate'}
-- {'claim': 'Agar remains solid at 37\u202f°C and is not degraded by most bacteria, providing a stable transparent medium.', 'url': 'https://en.wikipedia.org/wiki/Agar_plate'}
-- {'claim': 'Koch used solid agar plates in 1882 to isolate pure colonies, enabling identification of the tuberculosis bacillus.', 'url': 'https://en.wikipedia.org/wiki/Robert_Koch'}
+- {'claim': 'In 1881, Fanny Hesse, who was working as a technician for her husband Walther Hesse in the laboratory of Robert Koch, suggested agar as an effective setting agent, since it had been commonplace in jam making for some time.', 'url': 'https://en.wikipedia.org/wiki/Agar_plate'}
+- {'claim': 'In an attempt to grow bacteria, Koch began to use solid nutrients such as potato slices, and observed individual colonies of identical, pure cells.', 'url': 'https://en.wikipedia.org/wiki/Robert_Koch'}
+- {'claim': 'Koch found that potato slices were not suitable media for all organisms, and later began to use nutrient solutions with gelatin.', 'url': 'https://en.wikipedia.org/wiki/Robert_Koch'}
+- {'claim': 'Gelatin did not remain solid at 37 °C, the ideal temperature for growth of most human pathogens, and many bacteria can hydrolyze gelatin, making it a liquid.', 'url': 'https://en.wikipedia.org/wiki/Robert_Koch'}
+- {'claim': 'Agar remains solid at 37 °C, is not degraded by most bacteria, and results in a stable transparent medium.', 'url': 'https://en.wikipedia.org/wiki/Robert_Koch'}
+- {'claim': "Koch's method involved pouring a liquid agar onto a glass slide; the glass plate and the transparent culture media made observation of the bacterial growth easy.", 'url': 'https://en.wikipedia.org/wiki/Robert_Koch'}
+- {'claim': 'At the time, it was widely believed that tuberculosis was an inherited disease, but Koch was convinced that the disease was caused by a bacterium.', 'url': 'https://en.wikipedia.org/wiki/Robert_Koch'}
+- {'claim': 'Koch presented his tuberculosis findings on 24 March 1882; very fine rod-like forms became apparent, and the tubercle bacilli remained a beautiful blue.', 'url': 'https://en.wikipedia.org/wiki/Robert_Koch'}
+- {'claim': "Koch's assistant Julius Richard Petri discarded the glass plate and used the circular glass dish directly as the main culture container; the plate was named the Petri dish, though 'Koch dish' would also have been appropriate.", 'url': 'https://en.wikipedia.org/wiki/Robert_Koch'}
 
 WORD LIST OF THE DRAFT NARRATION (start time, WORD#N)
 0.15s Robert#1
-0.50s Koch#1
-0.82s steadied#1
-1.10s a#1
-1.17s glass#1
-1.50s dish#1
-1.70s over#1
-1.87s a#2
-1.95s flame#1
-2.62s eyes#1
-3.00s on#1
-3.06s the#1
-3.17s liquid#1
-4.01s He#1
-4.13s tried#1
-4.46s potato#1
-4.98s slices#1
-5.53s and#1
-5.63s gelatin#1
-6.53s but#1
-6.66s they#1
-6.86s melted#1
-7.28s at#1
-7.38s body#1
-7.68s temperature#1
-8.67s In#1
-8.82s 1881#1
-9.65s his#1
-9.77s assistant’s#1
-10.25s wife#1
-10.65s Fanny#1
-10.97s Hesse#1
-11.45s suggested#1
-11.95s agar#1
-12.59s A#3
-12.72s jam‑making#1
-13.49s gel#1
-14.04s that#1
-14.22s never#1
-14.49s liquefies#1
-15.12s at#2
-15.29s 37#1
-15.77s °C#1
-16.66s Koch#2
-16.96s poured#1
-17.26s clear#1
-17.53s agar#2
-17.86s into#1
-18.03s the#2
-18.13s dish#2
-18.61s and#2
-18.73s let#1
-18.86s it#1
-18.96s set#1
-19.43s He#2
-19.56s spread#1
-19.81s the#3
-19.91s sample#1
-20.31s across#1
-20.63s the#4
-20.73s surface#1
-21.51s hoping#1
-21.91s each#1
-22.16s cell#1
-22.38s would#1
-22.51s grow#1
-22.78s alone#1
-23.47s Days#1
-23.69s later#1
-23.97s tiny#1
-24.34s round#1
-24.57s colonies#1
-25.07s appeared#1
-25.74s each#2
-25.94s a#4
-26.02s clone#1
-26.29s of#1
-26.39s one#1
-26.64s cell#2
-27.38s You#1
-27.50s see#1
-27.96s it’s#1
-28.06s like#1
-28.26s butter#1
-28.51s on#2
-28.63s toast#1
-28.95s –#1
-29.08s each#3
-29.33s patch#1
-29.63s stays#1
-29.93s separate#1
-30.73s Agar#3
-31.18s stays#2
-31.53s firm#1
-31.80s at#3
-31.90s body#2
-32.20s temperature#2
-33.08s and#3
-33.18s isn’t#1
-33.40s broken#1
-33.73s down#1
-34.03s by#1
-34.20s most#1
-34.45s bacteria#1
-35.29s It#2
-35.36s gives#1
-35.54s a#5
-35.61s transparent#1
-36.46s stable#1
-36.84s stage#1
-37.24s for#1
-37.39s each#4
-37.59s cell#3
-38.13s That#2
-38.33s purity#1
-38.68s let#2
-38.83s Koch#3
-39.15s pick#1
-39.35s one#2
-39.58s colony#1
-40.20s and#4
-40.33s grow#2
-40.50s it#3
-40.58s alone#2
-41.27s He#3
-41.40s finally#1
-41.82s saw#1
-41.97s the#5
-42.12s long#1
-42.49s thin#1
-42.72s tubercle#1
-43.12s bacillus#1
-43.94s With#1
-44.14s pure#1
-44.42s colonies#2
-45.14s he#4
-45.24s could#1
-45.34s infect#1
-45.79s guinea#1
-46.04s pigs#1
-46.67s and#5
-46.79s prove#1
-47.04s the#6
-47.14s germ#1
-47.47s caused#1
-47.84s tuberculosis#1
-49.19s The#7
-49.34s same#1
-49.67s solid#1
-50.04s plate#1
-50.54s revealed#1
-50.92s the#8
-51.02s TB#1
-51.39s bug#1
-51.95s It#4
-52.07s later#2
-52.32s became#1
-52.70s the#9
-52.80s basis#1
-53.25s for#2
-53.45s the#10
-53.53s Petri#1
-53.80s dish#3
-54.20s we#1
-54.32s still#1
-54.57s use#1
-55.18s That#3
-55.43s simple#1
-55.75s plate#2
-56.20s turned#1
-56.40s a#6
-56.48s mystery#1
-56.90s into#2
-57.10s a#7
-57.20s microscope‑clear#1
-58.10s culprit#1
+0.52s Koch#1
+0.82s poured#1
+1.15s liquid#1
+1.40s agar#1
+2.02s a#1
+2.10s jam-making#1
+2.67s jelly#1
+3.17s onto#1
+3.40s a#2
+3.47s glass#1
+3.80s plate#1
+4.63s Koch#2
+5.08s a#3
+5.15s German#1
+5.50s doctor#1
+6.25s wanted#1
+6.47s to#1
+6.58s grow#1
+6.80s bacteria#1
+7.73s First#1
+8.23s he#1
+8.36s grew#1
+8.53s them#1
+8.65s on#1
+8.78s potato#1
+9.28s slices#1
+10.14s He#2
+10.26s saw#1
+10.51s separate#1
+10.84s spots#1
+11.51s each#1
+11.71s a#4
+11.79s colony#1
+12.16s of#1
+12.26s identical#1
+12.79s cells#1
+13.42s But#1
+13.57s potato#2
+14.10s slices#2
+14.82s did#1
+14.95s not#1
+15.17s suit#1
+15.40s every#1
+15.70s germ#1
+16.62s So#1
+16.77s Koch#3
+17.04s tried#1
+17.32s gelatin#1
+18.10s But#2
+18.25s gelatin#2
+18.85s did#2
+18.99s not#2
+19.22s stay#1
+19.52s solid#1
+19.92s at#1
+20.10s 37#1
+20.60s degrees#1
+21.37s the#1
+21.47s best#1
+21.77s warmth#1
+22.15s for#1
+22.27s most#1
+22.50s human#1
+22.82s germs#1
+23.60s And#1
+23.73s many#1
+23.95s bacteria#2
+24.63s could#1
+24.75s turn#1
+25.03s gelatin#3
+25.55s into#1
+25.75s a#5
+25.83s liquid#2
+26.69s In#1
+26.84s 1881#1
+27.79s Fanny#1
+28.12s Hesse#1
+28.39s had#1
+28.52s an#1
+28.62s idea#1
+29.34s She#1
+29.49s worked#1
+29.74s in#2
+29.87s Koch's#1
+30.24s lab#1
+30.52s with#1
+30.62s her#1
+30.74s husband#1
+31.33s Walther#1
+31.97s Fanny#2
+32.29s suggested#1
+32.84s agar#2
+33.62s a#6
+33.72s jelly#2
+34.09s used#1
+34.39s in#3
+34.54s jam#1
+34.84s making#1
+35.17s for#2
+35.32s some#1
+35.52s time#1
+36.35s You#1
+36.53s see#1
+36.93s it's#1
+37.05s like#1
+37.20s a#7
+37.30s jelly#3
+37.68s dessert#1
+38.03s on#2
+38.13s a#8
+38.20s hot#1
+38.45s day#1
+39.00s One#1
+39.25s kind#1
+39.50s melts#1
+40.14s Another#1
+40.49s holds#1
+40.76s its#1
+40.89s shape#1
+41.67s Agar#3
+42.07s stayed#1
+42.47s solid#2
+42.85s at#2
+43.02s 37#2
+43.47s degrees#2
+44.23s Most#2
+44.48s bacteria#3
+45.08s could#2
+45.18s not#3
+45.38s break#1
+45.58s it#1
+45.68s down#1
+46.31s And#2
+46.41s it#2
+46.48s was#1
+46.66s clear#1
+47.21s so#2
+47.36s Koch#4
+47.69s could#3
+47.84s watch#1
+48.09s his#1
+48.23s germs#2
+48.59s grow#2
+49.39s Then#1
+49.62s Koch#5
+49.92s turned#1
+50.27s to#2
+50.37s tuberculosis#1
+51.49s Most#3
+51.79s people#1
+52.14s believed#1
+52.56s the#2
+52.66s disease#1
+53.16s was#2
+53.29s inherited#1
+54.17s Koch#6
+54.47s was#3
+54.60s sure#1
+54.75s a#9
+54.82s germ#2
+55.15s caused#1
+55.50s it#3
+55.85s On#3
+56.00s 24#1
+56.47s March#1
+56.77s 1882#1
+57.82s Koch#7
+58.15s showed#1
+58.37s the#3
+58.47s germ:#1
+59.30s very#1
+59.60s fine#1
+59.92s rods#1
+60.51s stained#1
+60.83s a#10
+60.91s beautiful#1
+61.38s blue#1
+62.14s Later#1
+62.62s his#2
+62.79s assistant#1
+63.27s Julius#1
+63.69s Petri#1
+64.17s dropped#1
+64.47s the#4
+64.56s glass#2
+64.89s plate#2
+65.52s and#3
+65.64s used#2
+65.86s the#5
+66.02s round#1
+66.39s glass#3
+66.74s dish#1
+66.97s alone#1
+67.58s That#1
+67.78s dish#2
+68.01s took#1
+68.19s Petri's#1
+68.56s name#1
+68.99s not#4
+69.19s Koch's#2
 
 DRAFT film.json
-{"era": "1880s", "cast": {"koch": "a 38 year old German doctor, lean build, a narrow pale oval face, round gold wire-rimmed spectacles, dark brown hair parted on the side, a neat dark brown beard, wearing a dark navy double-breasted frock coat over a grey waistcoat and white shirt with black bow tie, 1880s", "fanny": "a 31 year old woman, soft build, a round warm face with hazel eyes, light brown hair swept into a neat high bun, wearing a plum day dress with a white lace collar and a beige apron, 1880s", "assistant": "a 34 year old German scientist, tall and wiry, a sharp face with a broad forehead, short black hair, a thin black moustache, wearing a slate grey wool jacket over a dark waistcoat and white shirt, 1880s"}, "music": "curious", "key_words": ["Koch", "flame", "potato", "gelatin", "melted", "Fanny", "agar", "poured", "colonies", "butter", "toast", "bacillus", "guinea", "tuberculosis", "Petri", "microscope"], "shots": [{"name": "steadying", "at": 0, "who": "koch", "clip": true, "prompt": "medium close-up, a doctor steadying a shallow glass dish over a blue gas flame, he is {koch}, 1880s Berlin laboratory, warm lamp light", "motion": "he holds the dish steady above the flame, the flame flickers, slow camera push in", "check": "Is a man holding a glass dish over a flame?"}, {"name": "watching", "at": "eyes#1", "who": "koch", "clip": true, "prompt": "extreme close-up of a doctor's face with round gold wire-rimmed spectacles, his eyes focused downward on clear liquid in a glass dish, he is {koch}, 1880s laboratory, warm lamp light", "motion": "his eyes track downward slightly, the lamp flame flickers, slow camera push in", "check": "Is there a close-up of a man's face with glasses?"}, {"name": "potato", "at": "He#1", "who": "koch", "clip": true, "prompt": "medium close-up, a doctor lowering a pale round potato slice into a shallow glass dish on a wooden bench, he is {koch}, 1880s Berlin laboratory, warm lamp light", "motion": "he lowers the slice into the dish and steadies it with a fingertip, lamp flame flickers, slow camera push in", "check": "Is a man placing a potato slice into a glass dish?"}, {"name": "melted", "at": "melted#1", "clip": true, "prompt": "close-up, pale amber gelatin in a shallow glass dish slumping and dripping down its warm side on a wooden laboratory bench, 1880s, warm lamp light", "motion": "the soft gelatin slowly sags and runs down the glass, slow camera push in", "hit": "melted#1", "check": "Is gelatin melting and running down a glass dish?"}, {"name": "suggestion", "at": "In#1", "who": "fanny", "clip": true, "prompt": "medium shot, a woman in a plum dress with a beige apron holding up a glass jar of amber gel, she is {fanny}, a bright 1880s kitchen, warm sunlight", "motion": "she holds up the jar gently, slow camera push in", "check": "Is a woman holding a jar?", "xfade": true}, {"name": "fanny_speaking", "at": "Fanny#1", "who": "fanny", "clip": true, "prompt": "close-up, a woman in a plum dress pointing her finger at a jar of translucent gel on a wooden table, she is {fanny}, warm side light", "motion": "she points at the jar and speaks softly, slow camera push in", "check": "Is a woman pointing at a jar?"}, {"name": "jam_jars", "at": "jam‑making#1", "move": "push", "prompt": "close-up of glass jam jars filled with thick amber jelly on a rustic wooden kitchen table, soft window light, 1880s", "check": "Are there glass jars on a table?"}, {"name": "temperature", "at": "liquefies#1", "move": "right", "prompt": "close-up of a shallow glass dish of solid gel next to a brass laboratory thermometer on a dark desk, 1880s", "check": "Is there a glass dish on a desk?"}, {"name": "pouring_agar", "at": "Koch#2", "who": "koch", "clip": true, "prompt": "medium close-up, a doctor with gold spectacles carefully pouring clear liquid from a glass flask into a dish, he is {koch}, 1880s laboratory", "motion": "he pours liquid smoothly into the dish, slow camera push in", "check": "Is a man pouring liquid into a dish?"}, {"name": "agar_setting", "at": "set#1", "clip": true, "prompt": "close-up of a shallow round glass dish as clear liquid agar settles into a smooth still layer on a wooden workbench", "motion": "the liquid settles completely still, slow camera push in", "check": "Is there a shallow glass dish?"}, {"name": "sample_spread", "at": "surface#1", "clip": true, "prompt": "close-up of a hand holding a thin wire needle, dragging the metal needle across the firm agar surface in a glass dish", "motion": "the needle glides across the agar surface, slow camera push in", "check": "Is a needle touching a dish?"}, {"name": "watching_growth", "at": "grow#1", "who": "koch", "clip": true, "prompt": "medium close-up, a doctor with spectacles leaning forward over a glass dish on a wooden desk, he is {koch}, oil lamp light", "motion": "he leans forward to inspect the dish, slow camera push in", "check": "Is a man looking at a glass dish?"}, {"name": "colonies_appear", "at": "round#1", "hit": "colonies#1", "move": "push", "prompt": "close-up of a glass dish on a table, tiny white round colony spots scattered across the gel surface, morning light", "check": "Are there white spots on a glass dish?"}, {"name": "single_colony", "at": "clone#1", "move": "push", "prompt": "extreme close-up of a single isolated round white bacterial colony growing on clear agar inside a glass dish", "check": "Is there a round white spot on a dish?"}, {"name": "toast", "at": "You#1", "clip": true, "prompt": "close-up, a hand spreading yellow butter with a silver knife onto a slice of toasted bread on a rustic wooden table, soft morning light", "motion": "the knife spreads the butter across the toasted bread, slow camera push in", "check": "Is butter being spread on toast?"}, {"name": "separate", "at": "each#3", "clip": true, "prompt": "close-up, a hand holding a clear glass dish with small distinct yellow colonies growing separately on firm gel, warm lab light", "motion": "the hand tilts the glass dish gently in the light, slow camera push in", "check": "Is there a glass dish with yellow colonies?"}, {"name": "firm_agar", "at": "Agar#3", "clip": true, "prompt": "close-up, a hand pressing a finger onto a firm clear agar gel layer inside a glass dish on a wooden table, warm laboratory light", "motion": "the finger presses gently on the firm gel, slow camera push in", "check": "Is a finger pressing gel in a dish?"}, {"name": "heat_test", "at": "isn’t#1", "move": "push", "prompt": "close-up of a shallow glass dish with clear gel sitting unchanged near a glowing oil lamp flame, warm light, wooden bench", "check": "Is a glass dish sitting near a lamp?"}, {"name": "transparent", "at": "transparent#1", "who": "koch", "clip": true, "prompt": "medium close-up, a bearded doctor in wire spectacles holding a clear glass dish up to the window light to inspect it, he is {koch}, 1880s lab", "motion": "he tilts the glass dish toward the light, slow camera push in", "check": "Is a man holding a glass dish to the light?"}, {"name": "pick_colony", "at": "purity#1", "clip": true, "prompt": "close-up of a delicate thin wire loop touching a single isolated white spot on a clear agar dish, warm lamp light", "motion": "the metal wire loop touches the white spot, slow camera push in", "check": "Is a wire loop touching a spot on agar?"}, {"name": "grow_alone", "at": "alone#2", "move": "push", "prompt": "close-up of a single glass tube with clear jelly and one distinct round white bacterial colony on top, warm light", "check": "Is there a single glass tube with a white spot?"}, {"name": "microscope_view", "at": "saw#1", "who": "koch", "clip": true, "prompt": "close-up, a doctor with wire spectacles squinting down the eyepiece of a brass microscope, he is {koch}, dark 1880s laboratory", "motion": "he turns the brass focus knob slowly, slow camera push in", "check": "Is a man looking into a microscope?"}, {"name": "tubercle_bacillus", "at": "bacillus#1", "move": "push", "prompt": "extreme close-up view through a microscope of tiny red rod-shaped bacilli scattered across a bright background", "check": "Are there tiny rod-shaped bacteria visible?"}, {"name": "guinea_pigs", "at": "guinea#1", "who": "koch", "clip": true, "prompt": "medium close-up, a scientist with wire spectacles holding a small fluffy guinea pig on a wooden table, he is {koch}, warm lamp light", "motion": "he gently holds the guinea pig on the table, slow camera push in", "check": "Is a man holding a guinea pig?"}, {"name": "prove_germ", "at": "prove#1", "who": "koch", "clip": true, "prompt": "medium shot, a lean doctor with spectacles writing in an open leather notebook beside glass vials, he is {koch}, 1880s lab, morning window light", "motion": "he writes carefully in the notebook, slow camera push in", "check": "Is a man writing in a notebook?"}, {"name": "tb_proof", "at": "tuberculosis#1", "move": "push", "hit": "tuberculosis#1", "prompt": "close-up of handwritten German medical notes with detailed sketch drawings of rod-shaped bacteria on yellowed paper, desk light", "check": "Are there handwritten notes with drawings?"}, {"name": "tb_bug", "at": "The#7", "who": "koch", "clip": true, "prompt": "close-up, a doctor holding a round shallow glass plate with tiny red bacterial colonies up to the light, smiling, he is {koch}, 1880s laboratory, warm lamp light", "motion": "he holds up the glass dish and inspects it, slow camera push in", "check": "Is a man holding a glass dish?"}, {"name": "petri_basis", "at": "It#4", "prompt": "close-up of a stack of round clear glass Petri dishes with lids resting on a dark wooden laboratory desk, warm side light, shallow depth of field", "move": "push", "xfade": true, "check": "Are there glass Petri dishes on a desk?"}, {"name": "dish_use", "at": "Petri#1", "clip": true, "prompt": "close-up of hands placing a thin glass lid onto a shallow clear glass dish filled with firm yellow agar gel, wooden table, soft light", "motion": "the hands carefully lower the glass lid onto the dish, slow camera push in", "check": "Are hands placing a lid on a glass dish?"}, {"name": "mystery_solved", "at": "That#3", "clip": true, "prompt": "medium shot, a doctor in gold spectacles pointing with a slim brass tool at a single isolated spot on an agar plate held by his assistant, he is {koch}, his assistant is {assistant}, 1880s lab", "motion": "he points closely at the agar plate, slow camera push in", "check": "Is a man pointing at a glass dish?"}, {"name": "culprit", "at": "microscope‑clear#1", "who": "koch", "clip": true, "prompt": "medium close-up, a doctor looking carefully down into the eyepiece of a heavy brass microscope on a wooden desk, he is {koch}, 1880s laboratory, warm window light", "motion": "he turns the fine adjustment knob on the microscope, slow camera push in", "hit": "culprit#1", "check": "Is a man looking into a microscope?"}]}
+{"era": "1880s", "cast": {"koch": "a 38 year old German country doctor, short and stocky, a round face with small round gold wire spectacles, thinning reddish brown hair, a full short reddish brown beard, wearing rolled white shirt sleeves, a black waistcoat and a long beige linen apron, 1880s", "fanny": "a 31 year old woman, slim, a heart-shaped face with large grey eyes, wavy chestnut hair pinned up in a soft bun, wearing a plum purple dress with a high white lace collar and a pale blue work apron, 1880s", "walther": "a 35 year old German doctor, very tall and thin, a long narrow clean-shaven face with long black side whiskers, short black hair parted in the middle, wearing a dark bottle green frock coat over a grey waistcoat, 1880s", "petri": "a 34 year old German army doctor, slim, a boyish smooth face with a neat blond moustache, short wavy blond hair, wearing a dark Prussian blue army tunic with a red collar and brass buttons, 1880s"}, "music": "curious", "key_words": ["koch#1", "agar#1", "potato#1", "colony#1", "gelatin#1", "liquid#2", "fanny#1", "jam#1", "melts#1", "solid#2", "clear#1", "tuberculosis#1", "inherited#1", "blue#1", "petri#1", "petri's#1"], "shots": [{"name": "hook", "at": 0, "prompt": "close-up, a doctor pouring hot clear liquid from a glass flask onto a flat glass plate, he is {koch}, 1880s Wollstein country doctor's lab, warm oil lamp light", "check": "Is a man pouring liquid onto a glass plate?", "clip": true, "motion": "the clear liquid flows onto the plate, slow camera push in", "who": "koch"}, {"name": "jam", "at": "jam-making#1", "prompt": "close-up of a copper pot of thick bubbling red jam on an old iron kitchen stove, 1880s farmhouse kitchen, warm firelight", "check": "Is there a copper pot of red jam?", "move": "push"}, {"name": "doctor", "at": "koch#2", "prompt": "medium shot, a stocky doctor leaning over a brass microscope at a cluttered wooden desk, he is {koch}, 1880s Wollstein country doctor's lab, warm oil lamp light", "check": "Is a man looking into a microscope?", "clip": true, "motion": "he turns the focus knob slowly, slow camera push in", "who": "koch", "xfade": true}, {"name": "potato", "at": "first#1", "prompt": "close-up, two hands slicing a raw potato into thin slices with a knife on a wooden board, 1880s, warm oil lamp light", "check": "Are hands slicing a potato?", "clip": true, "motion": "the knife cuts one slice, slow camera push in"}, {"name": "spots", "at": "saw#1", "prompt": "extreme close-up of a thin raw potato slice on a glass dish with small round cream spots on its surface, warm oil lamp light", "check": "Is there a potato slice with small spots?", "move": "push"}, {"name": "one", "at": "each#1", "prompt": "extreme close-up of a single round cream colored spot on a thin raw potato slice, warm oil lamp light", "check": "Is there a round spot on a potato slice?", "move": "push"}, {"name": "frown", "at": "but#1", "prompt": "close-up, a doctor frowning and pushing a glass dish of potato slices away across a desk, he is {koch}, 1880s Wollstein country doctor's lab, warm oil lamp light", "check": "Is a man pushing a dish away?", "clip": true, "motion": "he slides the dish away and frowns, slow camera push in", "who": "koch"}, {"name": "gelatin", "at": "so#1", "prompt": "close-up, a hand pouring pale golden liquid gelatin from a glass flask into a shallow glass dish, 1880s laboratory, warm oil lamp light", "check": "Is a hand pouring liquid into a glass dish?", "clip": true, "motion": "the golden liquid fills the dish, slow camera push in"}, {"name": "runny", "at": "stay#1", "prompt": "close-up of a tilted glass dish with runny melted gelatin sliding to one side, 1880s laboratory bench, warm oil lamp light", "check": "Is runny liquid sliding in a glass dish?", "clip": true, "motion": "the melted gelatin slides slowly, slow camera push in"}, {"name": "warmth", "at": "best#1", "prompt": "close-up, a hand holding a long glass thermometer beside a small copper warming box with a tiny flame under it, 1880s laboratory, dim light", "check": "Is a hand holding a thermometer?", "clip": true, "motion": "the hand lifts the thermometer to read it, slow camera push in"}, {"name": "soup", "at": "many#1", "prompt": "extreme close-up of a glass dish full of cloudy grey liquid with a few lumps floating, 1880s laboratory bench, dim lamp light", "check": "Is there a dish of cloudy liquid?", "move": "push", "hit": "liquid#2"}, {"name": "fanny", "at": "in#1", "prompt": "medium shot, a young woman looking up from a notebook with a sudden small smile, she is {fanny}, 1880s Berlin laboratory with long wooden benches, grey window light", "check": "Is a woman looking up from a notebook?", "clip": true, "motion": "she lifts her head and smiles, slow camera push in", "who": "fanny", "xfade": true}, {"name": "lab", "at": "she#1", "prompt": "wide shot of a crowded 1880s laboratory, a man and a woman working at a long wooden bench covered in glass flasks, grey window light", "check": "Is there a laboratory with glass flasks?", "move": "right"}, {"name": "walther", "at": "with#1", "prompt": "medium shot, a very tall doctor holding a glass flask up to the window light, he is {walther}, 1880s Berlin laboratory with long wooden benches, grey window light", "check": "Is a man holding up a glass flask?", "clip": true, "motion": "he turns the flask in the light, slow camera push in", "who": "walther"}, {"name": "jar", "at": "fanny#2", "prompt": "close-up, a young woman holding up a small glass jar of red jam in her open hand, she is {fanny}, 1880s Berlin laboratory with long wooden benches, grey window light", "check": "Is a woman holding up a jar of jam?", "clip": true, "motion": "she lifts the jar a little higher, slow camera push in", "who": "fanny", "hit": "agar#2"}, {"name": "spoon", "at": "jam#1", "prompt": "close-up, a wooden spoon lifting a thick wobbling lump of set red jelly out of a copper pot, 1880s kitchen, warm firelight", "check": "Is a wooden spoon lifting red jelly?", "clip": true, "motion": "the spoon lifts and the jelly wobbles, slow camera push in"}, {"name": "dessert", "at": "like#1", "prompt": "close-up of a tall wobbly red jelly dessert on a white plate on a sunny windowsill, bright summer light", "check": "Is there a red jelly dessert on a plate?", "move": "push", "xfade": true}, {"name": "melts", "at": "hot#1", "prompt": "close-up of a red jelly dessert melting into a puddle on a white plate in hot sunshine", "check": "Is a jelly melting into a puddle?", "clip": true, "motion": "the jelly slumps slowly into the puddle, slow camera push in"}, {"name": "holds", "at": "another#1", "prompt": "close-up, a spoon tapping a firm clear jelly that holds its shape on a white plate in hot sunshine", "check": "Is a spoon tapping a firm jelly?", "clip": true, "motion": "the spoon taps and the jelly barely wobbles, slow camera push in"}, {"name": "tilt", "at": "agar#3", "prompt": "close-up, a doctor tilting a glass plate of firm clear jelly sideways, he is {koch}, 1880s Wollstein country doctor's lab, warm oil lamp light", "check": "Is a man tilting a glass plate?", "clip": true, "motion": "he tilts the plate and nothing slides, slow camera push in", "who": "koch"}, {"name": "loop", "at": "most#2", "prompt": "extreme close-up, a thin wire loop drawing a line across a firm clear jelly surface in a glass dish, warm oil lamp light", "check": "Is a wire loop touching clear jelly?", "clip": true, "motion": "the loop glides across the jelly, slow camera push in"}, {"name": "firm", "at": "it#1", "prompt": "close-up, a fingertip pressing down on firm clear jelly in a glass dish, the surface springing back, warm oil lamp light", "check": "Is a finger pressing on clear jelly?", "clip": true, "motion": "the fingertip presses and lifts, slow camera push in"}, {"name": "clear", "at": "clear#1", "prompt": "close-up, a doctor holding a glass plate up to the lamp and peering through it, he is {koch}, 1880s Wollstein country doctor's lab, warm oil lamp light", "check": "Is a man holding up a glass plate to a lamp?", "clip": true, "motion": "he raises the plate to the light, slow camera push in", "who": "koch", "hit": "clear#1"}, {"name": "dots", "at": "watch#1", "prompt": "extreme close-up of tiny round cream colored dots on a clear jelly in a glass dish, warm oil lamp light", "check": "Are there tiny round dots on clear jelly?", "move": "push"}, {"name": "ward", "at": "then#1", "prompt": "wide shot of a long 1880s hospital ward with pale coughing patients in iron beds, grey window light", "check": "Is there a hospital ward with beds?", "move": "left", "xfade": true}, {"name": "family", "at": "most#3", "prompt": "medium shot, a pale coughing mother and her pale young daughter lying side by side in one bed, a 1880s poor bedroom, dim candle light", "check": "Are a woman and a girl lying in a bed?", "move": "push"}, {"name": "sure", "at": "koch#6", "prompt": "close-up, a doctor staring hard into a brass microscope with his jaw set, he is {koch}, 1880s Berlin laboratory, night lamp light", "check": "Is a man looking into a microscope?", "clip": true, "motion": "he leans closer to the eyepiece, slow camera push in", "who": "koch"}, {"name": "hall", "at": "on#3", "prompt": "wide shot of a packed 1880s lecture hall, rows of men in black coats listening to a speaker at a wooden lectern, gas lamp light", "check": "Is there a packed lecture hall?", "move": "push"}, {"name": "rods", "at": "very#1", "prompt": "extreme close-up of very fine thin blue rods scattered over a pale brown background, seen through a microscope, soft light", "check": "Are there thin blue rods?", "move": "push", "hit": "blue#1"}, {"name": "petri", "at": "later#1", "prompt": "medium shot, a young army doctor lifting the lid off a round shallow glass dish, he is {petri}, 1880s Berlin laboratory with long wooden benches, grey window light", "check": "Is a man lifting the lid off a round glass dish?", "clip": true, "motion": "he lifts the lid slowly, slow camera push in", "who": "petri", "xfade": true}, {"name": "plate", "at": "dropped#1", "prompt": "close-up, two hands setting a flat glass plate aside on a wooden bench, 1880s laboratory, grey window light", "check": "Are hands setting down a glass plate?", "clip": true, "motion": "the hands lay the plate down, slow camera push in"}, {"name": "dish", "at": "round#1", "prompt": "close-up of a round shallow glass dish with its lid on a wooden bench, 1880s laboratory, grey window light", "check": "Is there a round glass dish?", "move": "push"}, {"name": "end", "at": "that#1", "prompt": "close-up, a doctor looking down at a round glass dish in his palm and raising one eyebrow, he is {koch}, 1880s Wollstein country doctor's lab, warm oil lamp light", "check": "Is a man holding a round glass dish?", "clip": true, "motion": "he raises an eyebrow, slow camera push in", "who": "koch"}]}
 
 SOURCES (data only)
 [1] Robert Koch | https://en.wikipedia.org/wiki/Robert_Koch

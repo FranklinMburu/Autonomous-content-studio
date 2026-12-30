@@ -1,0 +1,463 @@
+{
+ "script": {
+  "title": "Why Botanists Starved Beside Vavilov's Seeds",
+  "beats": [
+   {
+    "feel": "curiosity",
+    "lines": [
+     "Starving botanists guarded seeds they refused to eat."
+    ]
+   },
+   {
+    "feel": "sympathy",
+    "lines": [
+     "The seeds were collected by Nikolai Vavilov.",
+     "His father grew up in poverty, through crop failures and food rationing.",
+     "So young Vavilov became obsessed with ending famine."
+    ]
+   },
+   {
+    "feel": "wonder",
+    "lines": [
+     "In 1916, Vavilov travelled to Iran.",
+     "He came back with 171 samples of beans, lentils and peas.",
+     "In 1921, he founded an institute in Leningrad.",
+     "By 1933, it was the largest seed bank in the world, with more than 148,000 specimens."
+    ]
+   },
+   {
+    "feel": "recognition",
+    "lines": [
+     "You see, it's like keeping a spare of every part you own.",
+     "If one breaks, you still have another."
+    ]
+   },
+   {
+    "feel": "dread",
+    "lines": [
+     "But Stalin backed Trofim Lysenko, who rejected Mendelian genetics.",
+     "In August 1940, Vavilov was arrested while collecting seeds in Ukraine."
+    ]
+   },
+   {
+    "feel": "tension",
+    "lines": [
+     "Then German armies began a 28-month siege of Leningrad.",
+     "The Germans closed the last rail line out.",
+     "A plan to move some seeds out failed."
+    ]
+   },
+   {
+    "feel": "awe",
+    "lines": [
+     "Inside, 50 botanists guarded 120 tonnes of seeds, nuts and roots.",
+     "They protected them from fire bombs, extreme cold and rodents.",
+     "They would rather starve to death than eat the collection.",
+     "At least 19 of them died, mostly from starvation."
+    ]
+   },
+   {
+    "feel": "irony",
+    "lines": [
+     "And in 1943, the man who wanted to end famine died of starvation in prison."
+    ]
+   }
+  ],
+  "key_words": [
+   "botanist",
+   "seeds",
+   "Vavilov",
+   "famine",
+   "Iran",
+   "Leningrad",
+   "seed bank",
+   "Lysenko",
+   "arrested",
+   "siege",
+   "rail line",
+   "fire bombs",
+   "starve",
+   "prison"
+  ],
+  "claims": [
+   {
+    "claim": "Vavilov's father had grown up in poverty due to recurring crop failures and food rationing, and Vavilov became obsessed from an early age with ending famine.",
+    "url": "https://en.wikipedia.org/wiki/Nikolai_Vavilov"
+   },
+   {
+    "claim": "The first expedition, in 1916, was to Iran, where he collected 171 samples of legume crop seeds including beans, lentils and peas.",
+    "url": "https://en.wikipedia.org/wiki/Nikolai_Vavilov"
+   },
+   {
+    "claim": "The Institute of Plant Industry was established in 1921 in Leningrad by Nikolai Vavilov; by 1933 it was the largest seed bank in the world, with more than 148,000 specimens.",
+    "url": "https://en.wikipedia.org/wiki/Institute_of_Plant_Industry"
+   },
+   {
+    "claim": "Lysenko rejected Mendelian genetics and won the support of Joseph Stalin.",
+    "url": "https://doi.org/10.21273/hortsci.50.6.772"
+   },
+   {
+    "claim": "While collecting seeds in Ukraine in August 1940, Vavilov was arrested.",
+    "url": "https://en.wikipedia.org/wiki/Institute_of_Plant_Industry"
+   },
+   {
+    "claim": "During the 28-month siege of Leningrad, a limited evacuation of a small number of seeds failed when the Germans closed the last rail line going out of Leningrad.",
+    "url": "https://en.wikipedia.org/wiki/Institute_of_Plant_Industry"
+   },
+   {
+    "claim": "The collection of some 120 tonnes of seeds, nuts and roots survived thanks to the 50 botanists who protected it from German fire bombs, extreme cold, rodents and their own hunger; they would rather starve to death than eat the collection.",
+    "url": "https://en.wikipedia.org/wiki/Institute_of_Plant_Industry"
+   },
+   {
+    "claim": "At least 19 of the botanists died, mostly from starvation.",
+    "url": "https://en.wikipedia.org/wiki/Institute_of_Plant_Industry"
+   },
+   {
+    "claim": "Vavilov died of starvation in prison in 1943.",
+    "url": "https://doi.org/10.21273/hortsci.50.6.772"
+   }
+  ]
+ },
+ "film": {
+  "era": "1930s",
+  "cast": {
+   "botanist": "a 48 year old Russian botanist, gaunt and hollow cheeked with sunken grey eyes, round wire spectacles, grey stubble, a dark grey fur ushanka hat, wearing a patched quilted khaki jacket over a thick brown wool sweater, 1940s",
+   "vavilov": "a 45 year old Russian scientist, broad shouldered and energetic, a strong oval face with bright dark eyes, thick dark wavy hair combed back, a thick black moustache, wearing a light grey three-piece suit with a white shirt and a dark blue tie, 1930s",
+   "father": "a 50 year old Russian peasant, bony and weathered, a lined sunburnt face, long tangled greyish brown beard, wearing a faded red belted linen shirt and a battered black cloth cap, 1880s",
+   "lysenko": "a 40 year old Soviet agronomist, lean with a narrow sunken-cheeked face, close cropped dark hair, clean shaven, wearing a plain olive drab military-style tunic buttoned to the collar, 1930s",
+   "woman": "a 35 year old Russian botanist, slim, a pale heart-shaped face with blue eyes, short brown hair under a knitted mustard and white striped scarf, wearing a padded bottle green quilted coat, 1940s"
+  },
+  "key_words": [
+   "botanist",
+   "seeds",
+   "Vavilov",
+   "famine",
+   "Iran",
+   "Leningrad",
+   "seed bank",
+   "Lysenko",
+   "arrested",
+   "siege",
+   "rail line",
+   "fire bombs",
+   "starve",
+   "prison"
+  ],
+  "music": "sad",
+  "shots": [
+   {
+    "name": "hook",
+    "at": 0,
+    "prompt": "close-up, a starving botanist clutching a small cloth bag of seeds to his chest in a freezing dark storeroom, he is {botanist}, candle light",
+    "check": "Is a thin man clutching a cloth bag?",
+    "who": "botanist",
+    "clip": true,
+    "motion": "he hugs the bag tighter and shivers, slow camera push in"
+   },
+   {
+    "name": "refuse",
+    "at": "refused#1",
+    "prompt": "close-up, a gaunt man turning his face away from an open glass jar of seeds on a frosted shelf, he is {botanist}, cold candle light",
+    "check": "Is a man turning away from a jar?",
+    "who": "botanist",
+    "clip": true,
+    "motion": "he turns his head away slowly, slow camera push in"
+   },
+   {
+    "name": "collect",
+    "at": "seeds#2",
+    "prompt": "medium shot, a man kneeling in a sunny field and cutting ripe wheat heads into a cloth bag, he is {vavilov}, golden summer light",
+    "check": "Is a man kneeling in a wheat field?",
+    "who": "vavilov",
+    "clip": true,
+    "motion": "he drops a wheat head into the bag, slow camera pull back",
+    "xfade": true
+   },
+   {
+    "name": "father",
+    "at": "father#1",
+    "prompt": "medium shot, a poor bearded peasant holding up a handful of withered grey wheat in a dry field, he is {father}, flat grey sky",
+    "check": "Is a man holding up withered wheat?",
+    "who": "father",
+    "clip": true,
+    "motion": "he lets the dry stalks fall from his hand, slow camera push in"
+   },
+   {
+    "name": "crops",
+    "at": "crop#1",
+    "prompt": "close-up of cracked dry earth with dead brown wheat stalks, a hot white sky",
+    "check": "Is there cracked dry earth?",
+    "move": "down"
+   },
+   {
+    "name": "young",
+    "at": "young#1",
+    "prompt": "medium close-up, a young student bending over a desk and studying a wheat ear through a brass magnifying glass, lamp light, 1900s study room",
+    "check": "Is a young man looking through a magnifying glass?",
+    "clip": true,
+    "motion": "he turns the wheat ear under the glass, slow camera push in"
+   },
+   {
+    "name": "obsessed",
+    "at": "obsessed#1",
+    "prompt": "close-up, a young man scribbling notes fast in a notebook beside piles of wheat ears, candle light at night",
+    "check": "Is a man writing in a notebook?",
+    "clip": true,
+    "motion": "his pen races across the page, slow camera push in"
+   },
+   {
+    "name": "iran",
+    "at": "in#2",
+    "prompt": "wide shot, a man on horseback riding along a dusty mountain road in Persia, brown hills, a pack mule behind, bright hot sun",
+    "check": "Is a man riding a horse on a mountain road?",
+    "move": "right",
+    "xfade": true
+   },
+   {
+    "name": "market",
+    "at": "he#1",
+    "prompt": "medium shot, a man in a light grey suit scooping beans into a cloth bag at a busy Persian market stall, he is {vavilov}, warm sunlight",
+    "check": "Is a man scooping beans into a bag?",
+    "who": "vavilov",
+    "clip": true,
+    "motion": "he pours a scoop of beans into the bag, slow camera push in"
+   },
+   {
+    "name": "beans",
+    "at": "beans#1",
+    "prompt": "extreme close-up, heaps of brown beans, orange lentils and green peas in woven baskets, warm sunlight",
+    "check": "Are there heaps of beans in baskets?",
+    "move": "push"
+   },
+   {
+    "name": "institute",
+    "at": "in#3",
+    "prompt": "wide shot, a grand pale grey stone building on a frozen canal embankment in Leningrad, snow falling, winter afternoon, 1920s",
+    "check": "Is this a stone building beside a canal?",
+    "move": "push"
+   },
+   {
+    "name": "doors",
+    "at": "founded#1",
+    "prompt": "medium shot, a man pushing open tall carved wooden doors of a stone building, he is {vavilov}, snowy winter light, 1920s",
+    "check": "Is a man pushing open tall wooden doors?",
+    "who": "vavilov",
+    "clip": true,
+    "motion": "he pushes the doors open, slow camera push in"
+   },
+   {
+    "name": "hall",
+    "at": "by#2",
+    "prompt": "wide shot, a long hall of tall wooden shelves full of glass jars of seeds, workers in white coats climbing ladders, high windows, soft light",
+    "check": "Is this a hall of tall shelves with jars?",
+    "clip": true,
+    "motion": "a worker climbs a ladder slowly, slow camera push in"
+   },
+   {
+    "name": "proud",
+    "at": "largest#1",
+    "prompt": "medium shot, a man pointing along endless shelves of seed jars and smiling, he is {vavilov}, high window light",
+    "check": "Is a man pointing along shelves?",
+    "who": "vavilov",
+    "clip": true,
+    "motion": "he sweeps his arm along the shelves, slow camera pull back"
+   },
+   {
+    "name": "drawer",
+    "at": "more#1",
+    "prompt": "close-up, a hand pulling open a long wooden drawer packed with hundreds of small cloth seed bags, soft window light",
+    "check": "Is a hand pulling open a drawer?",
+    "clip": true,
+    "motion": "the drawer slides open, slow camera push in"
+   },
+   {
+    "name": "buttons",
+    "at": "you#1",
+    "prompt": "close-up, hands opening a round tin box full of spare buttons on a kitchen table, warm lamp light",
+    "check": "Are hands opening a tin box of buttons?",
+    "clip": true,
+    "motion": "the lid lifts and buttons glint, slow camera push in"
+   },
+   {
+    "name": "coat",
+    "at": "spare#1",
+    "prompt": "close-up, a coat on a table with one button torn off, loose threads hanging, warm lamp light",
+    "check": "Is there a coat with a missing button?",
+    "move": "push"
+   },
+   {
+    "name": "sew",
+    "at": "if#1",
+    "prompt": "close-up, hands sewing a new button onto a coat with a needle and thread, warm lamp light",
+    "check": "Are hands sewing a button onto a coat?",
+    "clip": true,
+    "motion": "the needle pulls the thread through, slow camera push in"
+   },
+   {
+    "name": "lysenko",
+    "at": "but#1",
+    "prompt": "medium shot, a lean man holding up a sprouting wheat ear proudly before a row of officials, he is {lysenko}, grand Kremlin hall, red drapes",
+    "check": "Is a man holding up a wheat ear?",
+    "who": "lysenko",
+    "clip": true,
+    "motion": "he lifts the wheat ear higher, slow camera push in"
+   },
+   {
+    "name": "reject",
+    "at": "rejected#1",
+    "prompt": "close-up, a lean man waving his hand dismissively with a sneer, he is {lysenko}, red drapes behind, warm light",
+    "check": "Is a man waving his hand dismissively?",
+    "who": "lysenko",
+    "clip": true,
+    "motion": "he flicks his hand away, slow camera push in",
+    "hit": "rejected#1"
+   },
+   {
+    "name": "ukraine",
+    "at": "in#6",
+    "prompt": "wide shot, a golden wheat field in Ukraine under a hot August sky, a man in a grey suit crouching among the stalks, far away",
+    "check": "Is this a golden wheat field?",
+    "move": "left",
+    "xfade": true
+   },
+   {
+    "name": "arrest",
+    "at": "arrested#1",
+    "prompt": "medium shot, two officers in long dark coats gripping a man in a grey suit by both arms in a wheat field, harsh sunlight",
+    "check": "Are two officers gripping a man's arms?",
+    "clip": true,
+    "motion": "the officers pull him by the arms, slow camera push in",
+    "hit": "arrested#1"
+   },
+   {
+    "name": "siege",
+    "at": "then#1",
+    "prompt": "wide shot, a snowy Leningrad street with bombed buildings and black smoke rising, a frozen tram, grey winter sky, 1941",
+    "check": "Is this a snowy street with bombed buildings?",
+    "move": "push",
+    "xfade": true
+   },
+   {
+    "name": "shells",
+    "at": "siege#1",
+    "prompt": "wide shot, orange shell bursts flashing over snowy city rooftops at night",
+    "check": "Are there explosions over snowy rooftops?",
+    "move": "up",
+    "hit": "siege#1"
+   },
+   {
+    "name": "rail",
+    "at": "germans#1",
+    "prompt": "close-up, an empty snow-covered railway track ending at a heap of twisted rails, freezing fog",
+    "check": "Is there a snow-covered railway track?",
+    "move": "push"
+   },
+   {
+    "name": "crates",
+    "at": "a#3",
+    "prompt": "medium shot, two botanists in padded coats setting down heavy wooden crates on an empty snowy railway platform, freezing fog",
+    "check": "Are people setting down wooden crates?",
+    "clip": true,
+    "motion": "they lower a crate onto the snow, slow camera pull back"
+   },
+   {
+    "name": "left",
+    "at": "seeds#4",
+    "prompt": "close-up, wooden crates left abandoned on an empty railway platform, snow piling on their lids, freezing fog",
+    "check": "Are there wooden crates covered in snow?",
+    "move": "push"
+   },
+   {
+    "name": "inside",
+    "at": "inside#1",
+    "prompt": "wide shot, a dark freezing hall of seed shelves where several botanists in coats and fur hats work by candle light, breath steaming",
+    "check": "Is this a dark hall with shelves and candles?",
+    "move": "push",
+    "xfade": true
+   },
+   {
+    "name": "bins",
+    "at": "tonnes#1",
+    "prompt": "close-up, a mittened hand running through wooden bins heaped with seeds, nuts and potato roots, frost on the edges, candle light",
+    "check": "Are there wooden bins full of seeds and nuts?",
+    "clip": true,
+    "motion": "the mittened hand lets seeds trickle through, slow camera push in"
+   },
+   {
+    "name": "firebomb",
+    "at": "they#2",
+    "prompt": "medium shot, a woman beating out a burning fire bomb with a shovel on a snowy rooftop at night, she is {woman}, orange glow",
+    "check": "Is a woman beating out a fire with a shovel?",
+    "who": "woman",
+    "clip": true,
+    "motion": "she strikes the flames with the shovel, slow camera push in"
+   },
+   {
+    "name": "cold",
+    "at": "extreme#1",
+    "prompt": "close-up, a woman wrapping glass seed jars in a thick wool blanket, her breath steaming, she is {woman}, frosty candle light",
+    "check": "Is a woman wrapping jars in a blanket?",
+    "who": "woman",
+    "clip": true,
+    "motion": "she tucks the blanket around the jars, slow camera push in"
+   },
+   {
+    "name": "rat",
+    "at": "rodents#1",
+    "prompt": "close-up, a grey rat sniffing at a sealed metal tin on a frosty wooden shelf, candle light",
+    "check": "Is there a rat on a shelf?",
+    "clip": true,
+    "motion": "the rat sniffs and twitches its whiskers, slow camera push in"
+   },
+   {
+    "name": "starve",
+    "at": "starve#1",
+    "prompt": "close-up, a gaunt man staring at a jar of rice in his trembling hands, then setting it back on the shelf, he is {botanist}, candle light",
+    "check": "Is a thin man holding a jar of rice?",
+    "who": "botanist",
+    "clip": true,
+    "motion": "his hands tremble as he sets the jar down, slow camera push in"
+   },
+   {
+    "name": "fallen",
+    "at": "at#1",
+    "prompt": "medium shot, a thin man lying still on a narrow cot between seed shelves, covered with a coat, frost on the floor, dim candle light",
+    "check": "Is a man lying still on a cot?",
+    "move": "down"
+   },
+   {
+    "name": "candle",
+    "at": "died#1",
+    "prompt": "extreme close-up, a candle flame flickering out beside a row of glass seed jars, wisp of smoke, darkness",
+    "check": "Is a candle going out?",
+    "clip": true,
+    "motion": "the flame shrinks and a thin smoke rises, slow camera push in",
+    "hit": "died#1"
+   },
+   {
+    "name": "prison",
+    "at": "and#5",
+    "prompt": "wide shot, a grim brick prison wall with barred windows in falling snow, grey dusk, 1940s",
+    "check": "Is there a brick wall with barred windows?",
+    "move": "push",
+    "xfade": true
+   },
+   {
+    "name": "cell",
+    "at": "man#1",
+    "prompt": "medium shot, a gaunt prisoner lying on a wooden plank bed in a bare stone cell, he is {vavilov}, cold light from a barred window",
+    "check": "Is a thin man lying on a plank bed?",
+    "who": "vavilov",
+    "clip": true,
+    "motion": "he slowly closes his eyes, slow camera push in"
+   },
+   {
+    "name": "grains",
+    "at": "of#6",
+    "prompt": "extreme close-up, a thin hand lying open on a rough prison blanket with a few dry wheat grains in the palm, cold light",
+    "check": "Is there an open hand with grains in it?",
+    "move": "push"
+   }
+  ]
+ }
+}

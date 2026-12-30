@@ -3,5 +3,8 @@
  "draft": "draft-048-why-wells-chose-laughing-gas-run226",
  "episode": "episodes/hidden_reasons/048-why-wells-chose-laughing-gas",
  "opened": "2026-12-17T17:26:09+00:00",
- "status": "waiting"
+ "status": "accepted",
+ "checked": "2026-12-30T09:32:05+00:00",
+ "last_answer_by": "pull request #316 by FranklinMburu",
+ "tries": 0
 }

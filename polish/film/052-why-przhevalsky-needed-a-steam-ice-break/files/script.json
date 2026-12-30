@@ -1,0 +1,72 @@
+{
+ "title": "Why Przhevalsky needed a steam ice‑breaker",
+ "channel": "Hidden Reasons",
+ "topic": "Why the Russian explorer Nikolai Przhevalsky used a portable steam‑powered ice‑breaker on his Central Asian expeditions (Mongolia, 1879)",
+ "voice": "af_heart",
+ "speed": 1.15,
+ "pace": {
+  "gap_line": 0.22,
+  "gap_beat": 0.42,
+  "lead_in": 0.08,
+  "tail": 0.7,
+  "trim_tail": 0.06
+ },
+ "beats": [
+  {
+   "lines": [
+    "Nikolai dragged a clanking, steam‑powered ice‑breaker across the frozen steppe."
+   ],
+   "feel": "curiosity"
+  },
+  {
+   "lines": [
+    "His fellow officers scoffed, saying a tiny boat could not melt endless Siberian ice."
+   ],
+   "feel": "sympathy"
+  },
+  {
+   "lines": [
+    "Winter storms battered the camp.",
+    "The river froze solid, sealing the supply route.",
+    "Przhevalsky’s caravan stared at a glass wall of ice."
+   ],
+   "feel": "dread"
+  },
+  {
+   "lines": [
+    "You see, it feels like trying to push a grocery cart over a thick sheet of ice."
+   ],
+   "feel": "frustration"
+  },
+  {
+   "lines": [
+    "The real reason: a portable steam engine could lift the hull onto ice, shatter it, and keep a narrow channel open.",
+    "That channel let horse‑drawn sleds move forward when they would otherwise be stuck."
+   ],
+   "feel": "recognition"
+  },
+  {
+   "lines": [
+    "Ironically, the same ice‑breaker later helped Russian troops rush across frozen rivers during the Great Game."
+   ],
+   "feel": "surprise"
+  }
+ ],
+ "claims": [
+  {
+   "claim": "Nikolai Przhevalsky led a Central Asian expedition in 1879 that crossed Mongolia.",
+   "url": "https://en.wikipedia.org/wiki/Nikolay_Przhevalsky"
+  },
+  {
+   "claim": "Steam‑powered ice‑breakers use a reinforced hull and a steam engine to push onto ice and break it.",
+   "url": "https://en.wikipedia.org/wiki/Icebreaker"
+  }
+ ],
+ "key_words": [
+  "steam‑powered",
+  "ice‑breaker",
+  "frozen steppe",
+  "navigation channel",
+  "Great Game"
+ ]
+}
