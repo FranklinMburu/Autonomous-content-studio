@@ -3,5 +3,7 @@
  "draft": "draft-046-why-dr-drew-dried-plasma-run222",
  "episode": "episodes/hidden_reasons/046-why-dr-drew-dried-plasma",
  "opened": "2026-12-16T21:37:43+00:00",
- "status": "waiting"
+ "status": "needs-fix",
+ "checked": "2026-12-30T09:23:44+00:00",
+ "last_answer_by": "pull request #316 by FranklinMburu"
 }
