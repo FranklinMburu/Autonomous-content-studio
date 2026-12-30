@@ -1,0 +1,79 @@
+{
+ "off": 1798517300,
+ "a": 1798517300,
+ "b": 1798517305,
+ "views": 10691,
+ "fan_titles": [
+  "10691: Case said a BEEP"
+ ],
+ "fan_clip": "https://www.twitch.tv/caseoh_/clip/ColdbloodedJollyPepperoniMVGame-o696_k9gCYS_r_v4",
+ "file": "caseoh_-01.mp4",
+ "section_start_in_vod": 1798517300,
+ "section_end_in_vod": 1798517305,
+ "fan_moment_in_section": 0,
+ "vod_page": "https://www.twitch.tv/caseoh_/clips",
+ "stream_title": "fan clips",
+ "streamer_channel": "caseoh_",
+ "words": [
+  {
+   "w": "Don't",
+   "s": 0.05,
+   "e": 0.41
+  },
+  {
+   "w": "eat",
+   "s": 0.41,
+   "e": 0.61
+  },
+  {
+   "w": "wild",
+   "s": 0.61,
+   "e": 1.03
+  },
+  {
+   "w": "pasta,",
+   "s": 1.03,
+   "e": 1.71
+  },
+  {
+   "w": "it'll",
+   "s": 2.03,
+   "e": 2.41
+  },
+  {
+   "w": "make",
+   "s": 2.41,
+   "e": 2.63
+  },
+  {
+   "w": "you",
+   "s": 2.63,
+   "e": 2.91
+  },
+  {
+   "w": "sick",
+   "s": 2.91,
+   "e": 3.33
+  },
+  {
+   "w": "and",
+   "s": 3.33,
+   "e": 3.63
+  },
+  {
+   "w": "hurt",
+   "s": 3.63,
+   "e": 3.87
+  },
+  {
+   "w": "your",
+   "s": 3.87,
+   "e": 4.17
+  },
+  {
+   "w": "tummy.",
+   "s": 4.17,
+   "e": 4.87
+  }
+ ]
+}
