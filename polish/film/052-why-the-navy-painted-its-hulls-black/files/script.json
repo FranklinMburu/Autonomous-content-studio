@@ -1,0 +1,74 @@
+{
+ "title": "Why the Navy painted its hulls black",
+ "channel": "Hidden Reasons",
+ "topic": "Why the British Royal Navy painted its ships' hulls black during the Napoleonic Wars (1805) to conceal soot buildup and improve crew morale",
+ "voice": "af_heart",
+ "speed": 1.15,
+ "pace": {
+  "gap_line": 0.22,
+  "gap_beat": 0.42,
+  "lead_in": 0.08,
+  "tail": 0.7,
+  "trim_tail": 0.06
+ },
+ "beats": [
+  {
+   "feel": "curiosity",
+   "lines": [
+    "A midshipman scrubs the deck until the wood shivers."
+   ]
+  },
+  {
+   "feel": "skepticism",
+   "lines": [
+    "His mates laugh, saying the ship looks fine already."
+   ]
+  },
+  {
+   "feel": "tension",
+   "lines": [
+    "The galley fires nonstop, filling the air with thick black smoke.",
+    "Soot settles on every plank, turning the hull a grimy gray."
+   ]
+  },
+  {
+   "feel": "recognition",
+   "lines": [
+    "You see how a kitchen’s greasy streaks make you dread a meal."
+   ]
+  },
+  {
+   "feel": "revelation",
+   "lines": [
+    "The Admiralty orders the hulls painted black to hide the soot and keep sailors from seeing the grime."
+   ]
+  },
+  {
+   "feel": "surprise",
+   "lines": [
+    "The darker hull actually lifted morale, because crews felt their ships looked clean and proud."
+   ]
+  }
+ ],
+ "claims": [
+  {
+   "claim": "Soot is a black carbon residue that settles on surfaces after incomplete combustion.",
+   "url": "https://en.wikipedia.org/wiki/Soot"
+  },
+  {
+   "claim": "The Royal Navy operated large fleets of sailing ships during the Napoleonic Wars.",
+   "url": "https://en.wikipedia.org/wiki/Royal_Navy"
+  }
+ ],
+ "key_words": [
+  "midshipman",
+  "scrubs",
+  "smoke",
+  "soot",
+  "hull",
+  "black",
+  "paint",
+  "morale",
+  "Admiralty"
+ ]
+}

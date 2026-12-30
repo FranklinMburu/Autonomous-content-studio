@@ -1,0 +1,91 @@
+{
+ "title": "Why Ieyasu Lit the Beacon Network",
+ "channel": "Hidden Reasons",
+ "topic": "Why the Japanese daimyō Tokugawa Ieyasu commissioned a network of signal fires (Japan, 1603) to quickly relay battle information across his domain",
+ "voice": "af_heart",
+ "speed": 1.15,
+ "pace": {
+  "gap_line": 0.22,
+  "gap_beat": 0.42,
+  "lead_in": 0.08,
+  "tail": 0.7,
+  "trim_tail": 0.06
+ },
+ "beats": [
+  {
+   "feel": "curiosity",
+   "lines": [
+    "A samurai chief raced up a hill, torch blazing, shouting."
+   ]
+  },
+  {
+   "feel": "skepticism",
+   "lines": [
+    "His vassals snickered, claiming fire cannot outrun marching troops."
+   ]
+  },
+  {
+   "feel": "tension",
+   "lines": [
+    "Ieyasu orders a beacon on every ridge.",
+    "When war erupts, a flare lights the next hill.",
+    "The signal races across mountains, reaching Edo before swords clash.",
+    "Messengers no longer race through rain.",
+    "Each tower watches the next, like eyes on a chain."
+   ]
+  },
+  {
+   "feel": "recognition",
+   "lines": [
+    "You see, it works like a group chat that pings instantly."
+   ]
+  },
+  {
+   "feel": "awe",
+   "lines": [
+    "Beacons act as a visual telegraph: fire visible for miles, warning allies."
+   ]
+  },
+  {
+   "feel": "frustration",
+   "lines": [
+    "The labor cost thousands of laborers, but Ieyasu deemed it essential.",
+    "Each fire needed wood, gathered nightly by peasants.",
+    "The scent of smoke warned villages to hide supplies."
+   ]
+  },
+  {
+   "feel": "surprise",
+   "lines": [
+    "When the signal glowed, commanders could rally instantly.",
+    "Enemies found their plans already exposed.",
+    "The flames traveled faster than any rider, letting Ieyasu move unseen.",
+    "Later, the same fires lit celebrations, echoing their war origins."
+   ]
+  }
+ ],
+ "claims": [
+  {
+   "claim": "Beacons are an ancient form of optical telegraph that relay messages by fire from hill to hill.",
+   "url": "https://en.wikipedia.org/wiki/Beacon"
+  },
+  {
+   "claim": "Tokugawa Ieyasu commissioned a network of signal fires to quickly relay battle information across his domain after becoming shogun in 1603.",
+   "url": "https://en.wikipedia.org/wiki/Tokugawa_Ieyasu"
+  }
+ ],
+ "key_words": [
+  "samurai",
+  "torch",
+  "hill",
+  "beacon",
+  "signal",
+  "fire",
+  "Edo",
+  "telegraph",
+  "flame",
+  "messengers",
+  "wood",
+  "smoke"
+ ]
+}

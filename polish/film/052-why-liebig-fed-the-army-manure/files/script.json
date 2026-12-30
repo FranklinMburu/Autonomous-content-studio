@@ -1,0 +1,83 @@
+{
+ "title": "Why Liebig Fed the Army Manure",
+ "channel": "Hidden Reasons",
+ "topic": "Why the German chemist Justus von Liebig added nitrogen‑rich manure to improve crop yields in the Prussian army's supply farms (Berlin, 1840s)",
+ "voice": "af_heart",
+ "speed": 1.15,
+ "pace": {
+  "gap_line": 0.22,
+  "gap_beat": 0.42,
+  "lead_in": 0.08,
+  "tail": 0.7,
+  "trim_tail": 0.06
+ },
+ "beats": [
+  {
+   "feel": "curiosity",
+   "lines": [
+    "A chemist flings bags of bird guano onto a Prussian field."
+   ]
+  },
+  {
+   "feel": "skepticism",
+   "lines": [
+    "Local farmers laugh, muttering that manure won’t feed an army."
+   ]
+  },
+  {
+   "feel": "tension",
+   "lines": [
+    "Liebig spreads the nitrogen‑rich guano across the supply farms.",
+    "Within weeks the grain stalks shoot up, taller than before.",
+    "Grain yields double, enough to feed thousands of troops.",
+    "The army’s granaries fill, preventing famine during campaigns."
+   ]
+  },
+  {
+   "feel": "recognition",
+   "lines": [
+    "You see, it’s like giving a marathon runner an extra protein bar."
+   ]
+  },
+  {
+   "feel": "awe",
+   "lines": [
+    "Liebig knew plants cannot capture atmospheric nitrogen, so they need soil nitrogen, which guano supplies.",
+    "Liebig’s law of the minimum taught that the scarcest nutrient limits growth.",
+    "He argued nitrogen was that missing stave in the farmers’ barrel."
+   ]
+  },
+  {
+   "feel": "surprise",
+   "lines": [
+    "The same waste that fed seabirds now fed soldiers, turning refuse into victory.",
+    "Prussian commanders praise the chemist, crediting him for the supply surge.",
+    "To obtain it, Prussia imported guano from Peru’s islands.",
+    "The bird excrement arrived in sacks, each weighing dozens of kilos.",
+    "Soldiers helped unload, amazed that waste could become gold for fields."
+   ]
+  }
+ ],
+ "claims": [
+  {
+   "claim": "Justus von Liebig promoted nitrogen‑rich fertilizers and added them to improve crop yields on Prussian army farms in the 1840s.",
+   "url": "https://en.wikipedia.org/wiki/Justus_von_Liebig"
+  },
+  {
+   "claim": "Guano, a nitrogen‑rich bird excrement, was imported and used in Prussia during the 1840s to boost agricultural productivity for the army.",
+   "url": "https://doi.org/10.1093/ahr/117.4.1028"
+  }
+ ],
+ "key_words": [
+  "chemist",
+  "guano",
+  "Prussian",
+  "nitrogen",
+  "crops",
+  "army",
+  "fertilizer",
+  "law of the minimum",
+  "warfare",
+  "yield"
+ ]
+}

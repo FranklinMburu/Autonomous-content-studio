@@ -1,0 +1,79 @@
+{
+ "title": "Why Priestley Sealed His Gas",
+ "channel": "Hidden Reasons",
+ "topic": "Why the French chemist Joseph Priestley stored carbon dioxide in a sealed flask (London, 1772) to study its properties without atmospheric contamination",
+ "voice": "af_heart",
+ "speed": 1.15,
+ "pace": {
+  "gap_line": 0.22,
+  "gap_beat": 0.42,
+  "lead_in": 0.08,
+  "tail": 0.7,
+  "trim_tail": 0.06
+ },
+ "beats": [
+  {
+   "feel": "curiosity",
+   "lines": [
+    "A chemist slammed a heavy glass flask shut, gas hissing inside."
+   ]
+  },
+  {
+   "feel": "skepticism",
+   "lines": [
+    "His peers scoffed, saying the air would seep in anyway."
+   ]
+  },
+  {
+   "feel": "tension",
+   "lines": [
+    "Priestley twists the stopper tight and walks away.",
+    "He watches the sealed flask sit alone on the bench."
+   ]
+  },
+  {
+   "feel": "recognition",
+   "lines": [
+    "You see, it’s like trying to keep a secret in a crowded room."
+   ]
+  },
+  {
+   "feel": "awe",
+   "lines": [
+    "He captured carbon dioxide from a nearby brewery.",
+    "By sealing it, he stopped ordinary air from diluting the gas.",
+    "That let him measure its weight, its solubility in water, and its ability to snuff out flames.",
+    "All without the invisible mix of oxygen and nitrogen."
+   ]
+  },
+  {
+   "feel": "surprise",
+   "lines": [
+    "The sealed flask proved a “new air” could exist on its own.",
+    "It pushed the idea that gases were distinct substances, not just one element."
+   ]
+  }
+ ],
+ "claims": [
+  {
+   "claim": "Priestley stored carbon dioxide in a sealed flask to study its properties without atmospheric contamination.",
+   "url": "https://doi.org/10.1098/rsta.2014.0229"
+  },
+  {
+   "claim": "He obtained a steady supply of carbon dioxide from a neighbouring brewery for his experiments.",
+   "url": "https://en.wikipedia.org/wiki/Joseph_Priestley"
+  }
+ ],
+ "key_words": [
+  "flask",
+  "sealed",
+  "carbon",
+  "dioxide",
+  "brewery",
+  "air",
+  "contamination",
+  "weight",
+  "solubility",
+  "flames"
+ ]
+}
