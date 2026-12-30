@@ -5,7 +5,7 @@
    {
     "feel": "curiosity",
     "lines": [
-     "A woman in a long silk gown stepped up onto tall heeled shoes."
+     "A Renaissance woman wore high heels on damp and dirty streets."
     ]
    },
    {
@@ -58,7 +58,7 @@
   ],
   "key_words": [
    "silk",
-   "heeled",
+   "heels",
    "Renaissance",
    "velvet",
    "Medicis",
@@ -132,7 +132,7 @@
   },
   "key_words": [
    "silk#1",
-   "heeled#1",
+   "heels#1",
    "Renaissance#1",
    "velvet#1",
    "Medicis#1",
@@ -152,13 +152,13 @@
     "at": 0,
     "who": "lady",
     "clip": true,
-    "prompt": "close-up, a young woman lifting the hem of her silk gown with both hands, she is {lady}, 1400s Italian palace doorway, warm morning light",
+    "prompt": "close-up, a young woman in tall heeled shoes stepping over a muddy stone street, lifting her long gown with both hands, she is {lady}, 1400s Italian street, warm morning light",
     "motion": "she lifts the hem a little higher, slow camera push in",
-    "check": "Is a woman lifting the hem of a gown?"
+    "check": "Is a woman in heeled shoes stepping over a muddy street?"
    },
    {
     "name": "stepup",
-    "at": "stepped#1",
+    "at": "heels#1",
     "clip": true,
     "prompt": "close-up, a woman's foot in a silk slipper stepping up onto a tall wooden platform shoe on a stone floor, blue silk hem above it, warm morning light",
     "motion": "the foot presses down onto the platform, slow camera push in",
@@ -277,7 +277,7 @@
    },
    {
     "name": "overgown",
-    "at": "gown#2",
+    "at": "gown#1",
     "clip": true,
     "prompt": "medium shot, a stout servant woman lowering a long blue outer gown over a young woman's shoulders, 1400s Italian bedroom, candle light",
     "motion": "the gown slides down over the shoulders, slow camera push in",
@@ -293,10 +293,10 @@
    },
    {
     "name": "street",
-    "at": "streets#1",
+    "at": "streets#2",
     "move": "push",
     "xfade": true,
-    "hit": "dirty#1",
+    "hit": "dirty#2",
     "prompt": "wide shot of a narrow muddy 1400s Italian street with dark puddles between stone houses, grey overcast light",
     "check": "Is there a muddy street with puddles?",
     "clip": false

@@ -219,6 +219,14 @@
     "check": "Is there a huge fleet of ships at sea?"
    },
    {
+    "name": "sails",
+    "at": "360#1",
+    "clip": true,
+    "prompt": "close-up, a black steamship towing a tall sailing ship by a thick rope across a calm sea, smoke pouring from its funnel, golden light",
+    "motion": "the tow rope tightens as the ships move forward, slow camera pan",
+    "check": "Is a steamship towing a sailing ship?"
+   },
+   {
     "name": "crimea",
     "at": "crimea#1",
     "move": "right",
@@ -411,6 +419,14 @@
     "prompt": "wide shot of a ruined stone fort on a hill above a harbour with smoke rising from broken walls, soldiers climbing over rubble, autumn light",
     "motion": "smoke drifts up from the broken walls, slow camera pull back",
     "check": "Is there a ruined stone fort?"
+   },
+   {
+    "name": "enter",
+    "at": "september#2",
+    "clip": true,
+    "prompt": "medium shot, allied soldiers in red and blue coats marching through a smoking ruined harbour street, broken walls on both sides, grey autumn light",
+    "motion": "the soldiers march forward through the smoke, slow camera push in",
+    "check": "Are soldiers marching through a ruined street?"
    },
    {
     "name": "treaty",
