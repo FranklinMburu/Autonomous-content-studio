@@ -5,7 +5,7 @@
    {
     "feel": "curiosity",
     "lines": [
-     "Horace Wells pressed a bag of laughing gas to a patient's mouth."
+     "Dentist Horace Wells pulled a tooth, and his patient felt no pain."
     ]
    },
    {
@@ -84,6 +84,10 @@
    "anxious"
   ],
   "claims": [
+   {
+    "claim": "Dentist Horace Wells demonstrated insensitivity to pain from a dental extraction on 11 December 1844.",
+    "url": "https://en.wikipedia.org/wiki/Nitrous_oxide"
+   },
    {
     "claim": "In the early days, nitrous oxide was given through simple inhalers consisting of a breathing bag made of rubber cloth.",
     "url": "https://en.wikipedia.org/wiki/Nitrous_oxide"
@@ -174,26 +178,19 @@
    {
     "name": "hook",
     "at": 0,
-    "prompt": "close-up, a young dentist in a sky blue tailcoat pressing the wooden mouthpiece of a brown rubber bag to a bearded man's lips, 1840s dental room, warm window light",
-    "check": "Is a man holding a rubber bag to someone's mouth?",
+    "prompt": "close-up, a young dentist in a sky blue tailcoat pulling a tooth with steel forceps from a calm bearded man's open mouth, 1840s dental room, warm window light",
+    "check": "Is a man pulling a tooth with forceps?",
     "clip": true,
-    "motion": "he presses the mouthpiece gently to the lips, slow camera push in"
-   },
-   {
-    "name": "bag",
-    "at": "laughing#1",
-    "prompt": "extreme close-up of a brown rubber cloth breathing bag swelling with gas, a wooden mouthpiece at its end, 1840s dental room, warm light",
-    "check": "Is there a brown rubber bag?",
-    "move": "push"
+    "motion": "he draws the forceps out slowly, slow camera push in"
    },
    {
     "name": "breathe",
-    "at": "patient's#1",
-    "prompt": "close-up, a bearded man breathing in deeply through a wooden mouthpiece, eyes closing, he is {patient}, 1840s dental chair, warm window light",
-    "check": "Is a bearded man breathing through a mouthpiece?",
+    "at": "his#1",
+    "prompt": "close-up, a bearded man in a dental chair smiling calmly with his eyes half closed, he is {patient}, 1840s dental room, warm window light",
+    "check": "Is a bearded man smiling in a chair?",
     "who": "patient",
     "clip": true,
-    "motion": "his chest rises and his eyes close, slow camera push in"
+    "motion": "he smiles calmly and breathes out, slow camera push in"
    },
    {
     "name": "davy",
@@ -289,7 +286,7 @@
    },
    {
     "name": "dentist",
-    "at": "dentist#1",
+    "at": "dentist#2",
     "prompt": "medium shot, a young dentist holding up a full brown rubber gas bag and smiling, he is {wells}, 1840s Hartford dental room, warm window light",
     "check": "Is a man holding up a rubber bag?",
     "who": "wells",
@@ -298,7 +295,7 @@
    },
    {
     "name": "forceps",
-    "at": "tooth#1",
+    "at": "tooth#2",
     "prompt": "close-up, a hand lifting steel dental forceps from a wooden tray beside a dental chair, 1840s, warm window light",
     "check": "Is a hand lifting steel forceps?",
     "clip": true,
@@ -323,7 +320,7 @@
    },
    {
     "name": "tooth",
-    "at": "pulled#1",
+    "at": "pulled#2",
     "prompt": "extreme close-up of steel dental forceps holding up a pulled tooth, warm window light",
     "check": "Are forceps holding a tooth?",
     "hit": "tooth#2",
@@ -332,7 +329,7 @@
    },
    {
     "name": "nopain",
-    "at": "no#1",
+    "at": "no#2",
     "prompt": "close-up, a young man in a dental chair opening his eyes and smiling in surprise, he is {wells}, 1840s dental room, warm light",
     "check": "Is a man in a chair smiling?",
     "who": "wells",
@@ -390,7 +387,7 @@
    },
    {
     "name": "tears",
-    "at": "you#2",
+    "at": "hard#1",
     "prompt": "close-up, a boy laughing so hard that tears run down his cheeks, 1840s farmhouse kitchen, morning light",
     "check": "Is a boy laughing with tears?",
     "clip": true,
