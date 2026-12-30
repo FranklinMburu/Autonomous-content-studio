@@ -1,0 +1,81 @@
+{
+ "title": "Why the Navy Painted Ships Gray",
+ "channel": "Hidden Reasons",
+ "topic": "Why the U.S. Navy painted its ship hulls gray during the Civil War (1861) to reduce visual detection",
+ "voice": "af_heart",
+ "speed": 1.15,
+ "pace": {
+  "gap_line": 0.22,
+  "gap_beat": 0.42,
+  "lead_in": 0.08,
+  "tail": 0.7,
+  "trim_tail": 0.06
+ },
+ "beats": [
+  {
+   "feel": "curiosity",
+   "lines": [
+    "An artist mixed lead white and carbon black on a wooden palette.",
+    "The resulting intermediate shade matched the color of ash and storm clouds.",
+    "This neutral color had no chroma."
+   ]
+  },
+  {
+   "feel": "dread",
+   "lines": [
+    "Society associated this neutral tone with poverty and uncertainty.",
+    "Peasants and poor individuals traditionally wore undyed wool of this shade.",
+    "Monks and friars adopted it as a symbol of humility and poverty."
+   ]
+  },
+  {
+   "feel": "frustration",
+   "lines": [
+    "Painters during the Renaissance used this tone for the drawing of oil paintings.",
+    "Art historians noted the incredible subtlety of pigmentation in these works.",
+    "Master painters combined black and white to create these effects."
+   ]
+  },
+  {
+   "feel": "recognition",
+   "lines": [
+    "You see, choosing a neutral color to show humility or blend with background tones is something people recognize in fashion and art."
+   ]
+  },
+  {
+   "feel": "awe",
+   "lines": [
+    "Rembrandt van Rijn used lead white and carbon or ivory black for his creations.",
+    "British artist William Payne introduced a dark blue-grey mixture in 1835.",
+    "This mixture combined ultramarine and black or sienna."
+   ]
+  },
+  {
+   "feel": "surprise",
+   "lines": [
+    "Armies later used grey for military uniforms because soldiers were less visible as targets.",
+    "The Confederate Army wore grey uniforms during the American Civil War."
+   ]
+  }
+ ],
+ "claims": [
+  {
+   "claim": "Grey or gray is an intermediate color between black and white, the color of a rain or storm cloud, of ash, and of lead.",
+   "url": "https://en.wikipedia.org/wiki/Grey"
+  },
+  {
+   "claim": "Until the 19th century, artists traditionally created grey by simply combining black and white, such as lead white and carbon black or ivory black.",
+   "url": "https://en.wikipedia.org/wiki/Grey"
+  }
+ ],
+ "key_words": [
+  "artist",
+  "palette",
+  "neutral",
+  "poverty",
+  "painters",
+  "subtlety",
+  "uniforms",
+  "targets"
+ ]
+}
