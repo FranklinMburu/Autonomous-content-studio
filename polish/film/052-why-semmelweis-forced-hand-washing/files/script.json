@@ -1,0 +1,84 @@
+{
+ "title": "Why Semmelweis Forced Hand‑Washing",
+ "channel": "Hidden Reasons",
+ "topic": "Why the 19th‑century German physician Ignaz Semmelweis mandated hand‑washing with chlorinated lime (Vienna, 1847) after a mysterious spike in postpartum fever",
+ "voice": "af_heart",
+ "speed": 1.15,
+ "pace": {
+  "gap_line": 0.22,
+  "gap_beat": 0.42,
+  "lead_in": 0.08,
+  "tail": 0.7,
+  "trim_tail": 0.06
+ },
+ "beats": [
+  {
+   "feel": "curiosity",
+   "lines": [
+    "A surgeon scrubbed his hands until the skin bled, demanding the room stay silent."
+   ]
+  },
+  {
+   "feel": "frustration",
+   "lines": [
+    "His colleagues laughed, saying no doctor ever needs to wash after an autopsy."
+   ]
+  },
+  {
+   "feel": "dread",
+   "lines": [
+    "Every day, more new mothers died with a fever no one could explain.",
+    "The death rate in the First Clinic sat at eighteen percent."
+   ]
+  },
+  {
+   "feel": "recognition",
+   "lines": [
+    "You see, it’s like ignoring a dirty plate after cooking and then serving it to guests."
+   ]
+  },
+  {
+   "feel": "awe",
+   "lines": [
+    "Semmelweis realized the “cadaveric poison” on doctors’ hands spread the fever, so he ordered washing with chlorinated lime – calcium hypochlorite that destroys that invisible grime.",
+    "Within weeks mortality fell below two percent, matching the clean midwives’ ward."
+   ]
+  },
+  {
+   "feel": "surprise",
+   "lines": [
+    "The doctors felt insulted, mocked the rule, and eventually drove Semmelweis out of Vienna."
+   ]
+  },
+  {
+   "feel": "irony",
+   "lines": [
+    "Ironically, the very men who rejected his simple solution later died because they never learned to wash their hands."
+   ]
+  }
+ ],
+ "claims": [
+  {
+   "claim": "In 1847 Semmelweis mandated hand‑washing with chlorinated lime after autopsies, cutting mortality from 18% to under 2% in the First Obstetrical Clinic.",
+   "url": "https://en.wikipedia.org/wiki/Ignaz_Semmelweis"
+  },
+  {
+   "claim": "Doctors mocked Semmelweis’s hand‑washing rule and later rejected his ideas, leading to his forced resignation.",
+   "url": "https://en.wikipedia.org/wiki/Ignaz_Semmelweis"
+  },
+  {
+   "claim": "The “cadaveric material” hypothesis led Semmelweis to use calcium hypochlorite, which removed the foul smell and likely killed the contaminating agent.",
+   "url": "https://en.wikipedia.org/wiki/Ignaz_Semmelweis"
+  }
+ ],
+ "key_words": [
+  "scrubbed",
+  "laugh",
+  "fever",
+  "eighteen percent",
+  "chlorinated lime",
+  "mortality",
+  "mocked",
+  "ironic"
+ ]
+}

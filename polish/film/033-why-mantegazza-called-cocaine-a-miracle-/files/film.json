@@ -1,0 +1,320 @@
+{
+ "era": "1850s",
+ "cast": {
+  "mantegazza": "a 48 year old Italian surgeon and physiologist, tall and lean, a long olive face with a strong nose and deep dark eyes, thick black wavy hair swept back, a full black beard streaked with grey, wearing a deep plum frock coat over a cream waistcoat with a stiff white shirt and black cravat, 1850s",
+  "assistant": "a 26 year old Italian medical student, slim, a smooth round face with dark curly hair and large brown eyes, clean shaven, wearing a white shirt with rolled sleeves under a brown waistcoat and dark trousers, 1850s",
+  "critic": "a 55 year old Italian medical professor, portly and heavy shouldered, a round ruddy face with heavy brows, thin grey hair combed flat, a short grey moustache, wearing a dark brown academic gown with dull green velvet trim over a black suit, 1850s",
+  "patient": "a 28 year old Italian labourer, muscular, a tanned square face with a heavy jaw, short black hair and a dark stubble beard, wearing a torn dusty blue cotton shirt with a bloodstained bandage on his forearm, 1850s",
+  "indigenous": "a 40 year old Indigenous South American woman, sturdy build, a broad brown face with warm dark eyes, long straight black hair in a single braid, wearing a handwoven red and ochre wool shawl over a plain cream cotton tunic, 1850s",
+  "modern": "a 38 year old modern hospital doctor, a woman of average build, a calm oval face with short dark hair and thin metal glasses, wearing a crisp white lab coat over a teal blouse, today"
+ },
+ "music": "curious",
+ "key_words": [
+  "surgeon",
+  "coca",
+  "cocaine",
+  "vivisection",
+  "Milan",
+  "1859",
+  "Indigenous",
+  "leaves",
+  "numb",
+  "wounds",
+  "blood",
+  "bloodstream",
+  "miracle",
+  "abuse"
+ ],
+ "shots": [
+  {
+   "name": "surgeon",
+   "at": 0,
+   "who": "mantegazza",
+   "clip": true,
+   "prompt": "medium shot, a tall bearded surgeon standing in a stone hospital corridor holding up a small bundle of fresh green coca leaves in one hand, he is {mantegazza}, 1850s Milan hospital, cool window light",
+   "motion": "he turns the green leaves slowly in his hand, slow camera push in",
+   "check": "Is a man holding up green leaves?"
+  },
+  {
+   "name": "chewing",
+   "at": "chewed#1",
+   "who": "mantegazza",
+   "clip": true,
+   "prompt": "close-up, a bearded surgeon chewing fresh green coca leaves, jaw working, he is {mantegazza}, a lamp-lit 1850s study with books and a wooden desk, warm oil lamp light",
+   "motion": "he chews slowly and swallows, slow camera push in",
+   "check": "Is a man chewing leaves?"
+  },
+  {
+   "name": "selftest",
+   "at": "tested#1",
+   "who": "mantegazza",
+   "clip": true,
+   "prompt": "medium close-up, a bearded surgeon pressing a green coca leaf onto the bare skin of his own forearm and watching closely, he is {mantegazza}, 1850s study with an oil lamp, warm lamp light",
+   "motion": "he slowly rubs the leaf over his forearm, slow camera push in",
+   "hit": "tested#1",
+   "xfade": true,
+   "check": "Is a man pressing a leaf on his arm?"
+  },
+  {
+   "name": "return",
+   "at": "Mantegazza#2",
+   "who": "mantegazza",
+   "clip": true,
+   "xfade": true,
+   "prompt": "medium shot, a tall bearded surgeon gripping the wooden rail of a ship deck and looking toward the distant Italian coast, he is {mantegazza}, 1850s sailing ship, bright sea light",
+   "motion": "he grips the rail while the sails billow behind him, slow camera push in",
+   "check": "Is a man gripping a ship rail?"
+  },
+  {
+   "name": "milan",
+   "at": "became#1",
+   "move": "push",
+   "prompt": "wide shot, a tall bearded surgeon in a deep plum frock coat and white apron walking between iron beds in a busy 1850s Milan hospital ward, tall windows, cool morning light",
+   "check": "Is a surgeon walking between iron beds in a hospital ward?"
+  },
+  {
+   "name": "attacks",
+   "at": "attacks#1",
+   "who": "critic",
+   "clip": true,
+   "xfade": true,
+   "hit": "attacks#1",
+   "prompt": "medium close-up, a portly professor in a dark brown academic gown with green velvet trim jabbing an accusing finger forward from a wooden lectern, a 1850s university lecture hall, warm lamp light",
+   "motion": "he jabs his finger forward and scowls, slow camera push in",
+   "check": "Is a man pointing an accusing finger?"
+  },
+  {
+   "name": "vivisection",
+   "at": "vivisection#1",
+   "clip": false,
+   "prompt": "medium shot, a surgeon in a deep plum frock coat leaning over a wooden operating table where a brown dog lies on its side under a white cloth, a 1850s anatomy theatre, cold daylight",
+   "motion": "the surgeon raises a small scalpel and the cloth shifts, slow camera push in",
+   "check": "Is a surgeon leaning over a dog on a table?",
+   "move": "push"
+  },
+  {
+   "name": "coca",
+   "at": "1859#1",
+   "who": "mantegazza",
+   "clip": true,
+   "xfade": true,
+   "prompt": "medium shot, a tall bearded surgeon sorting glossy green coca leaves onto a sheet of paper on a wooden desk, he is {mantegazza}, a 1859 study, warm lamp light",
+   "motion": "he sorts the leaves slowly and the lamp flickers, slow camera push in",
+   "check": "Is a man sorting green leaves on a desk?"
+  },
+  {
+   "name": "chew",
+   "at": "tested#2",
+   "who": "mantegazza",
+   "clip": true,
+   "prompt": "close-up, a bearded man chewing a glossy green coca leaf with more leaves resting in his open palm, he is {mantegazza}, a 1859 study, warm lamp light",
+   "motion": "he chews slowly and swallows, slow camera push in",
+   "check": "Is a man chewing a green leaf?"
+  },
+  {
+   "name": "himself",
+   "at": "himself#1",
+   "clip": true,
+   "prompt": "extreme close-up of a man's hands pressing a crushed green coca leaf onto the skin of his own hairy forearm, a wooden desk, warm lamp light",
+   "motion": "his fingers rub the crushed leaf onto his skin, slow camera push in",
+   "check": "Are hands pressing a green leaf onto a forearm?"
+  },
+  {
+   "name": "coca_chew",
+   "at": "In#3",
+   "who": "indigenous",
+   "clip": true,
+   "prompt": "medium shot, an indigenous woman sitting on a woven mat raising a small bundle of green coca leaves to her mouth and chewing, she is {indigenous}, an Andean stone hut with open doorway, bright highland daylight",
+   "motion": "she chews the leaves slowly, slow camera push in",
+   "xfade": true,
+   "check": "Is a woman chewing green leaves?"
+  },
+  {
+   "name": "witness",
+   "at": "seen#1",
+   "who": "mantegazza",
+   "clip": true,
+   "prompt": "medium shot, a tall bearded man standing in an Andean village square looking down at green coca leaves held out in a woman's hand, he is {mantegazza}, stone huts and mountains, warm afternoon light",
+   "motion": "he reaches out and takes the leaves, slow camera push in",
+   "check": "Is a man reaching toward green leaves?"
+  },
+  {
+   "name": "vial",
+   "at": "Mantegazza#6",
+   "who": "mantegazza",
+   "clip": true,
+   "prompt": "medium close-up, a bearded man holding up a small glass vial of white powder to the light and turning it, he is {mantegazza}, a 1850s Milan laboratory with glass flasks, warm lamp light",
+   "motion": "he turns the vial slowly in his fingers, slow camera push in",
+   "check": "Is a man holding up a small glass vial?"
+  },
+  {
+   "name": "miracle",
+   "at": "miracle#1",
+   "who": "mantegazza",
+   "clip": true,
+   "prompt": "medium shot, a bearded man rising from his writing desk and lifting both hands in astonishment, ink-stained fingers, he is {mantegazza}, a 1850s study with scattered papers, candle light",
+   "motion": "he lifts both hands and looks up, slow camera push in",
+   "hit": "miracle#1",
+   "check": "Is a man raising both hands?"
+  },
+  {
+   "name": "hospital",
+   "at": "humankind#1",
+   "move": "push",
+   "prompt": "wide shot of a busy 1850s Milan hospital courtyard with doctors in dark coats hurrying past patients on stone steps, bright morning light",
+   "xfade": true,
+   "check": "Is there a busy hospital courtyard?"
+  },
+  {
+   "name": "two_leaves",
+   "at": "leaves#3",
+   "clip": true,
+   "prompt": "close-up of a hand setting two green coca leaves down on a wooden desk beside a thick stack of handwritten pages, warm lamp light",
+   "motion": "the hand sets the two leaves down, slow camera push in",
+   "check": "Is a hand placing two green leaves on a desk?"
+  },
+  {
+   "name": "words",
+   "at": "words#1",
+   "clip": true,
+   "prompt": "extreme close-up of a quill writing many lines of dark handwriting across cream paper, ink-stained fingers, a 1850s wooden desk, warm candlelight",
+   "motion": "the quill moves steadily across the page, slow camera push in",
+   "hit": "words#1",
+   "check": "Is a quill writing on paper?"
+  },
+  {
+   "name": "ice_on_knee",
+   "at": "You#1",
+   "who": "patient",
+   "clip": true,
+   "xfade": true,
+   "prompt": "medium close-up, a man sitting on a hospital cot pressing a small white block of ice onto his own raw scraped knee, he is {patient}, 1850s hospital ward, warm lamp light",
+   "motion": "he presses the ice gently onto the scrape, slow camera push in",
+   "check": "Is a man pressing ice onto a scraped knee?"
+  },
+  {
+   "name": "melting",
+   "at": "knee#1",
+   "clip": true,
+   "prompt": "extreme close-up of a raw scraped knee with a white block of ice melting on it, clear meltwater beading and running down the skin, 1850s hospital cot, warm lamp light",
+   "motion": "the ice slowly melts and water trickles down, slow camera push in",
+   "check": "Is there a scraped knee with melting ice?"
+  },
+  {
+   "name": "numb_patch",
+   "at": "touches#1",
+   "clip": true,
+   "prompt": "close-up, a scraped knee with a pale numb patch where the ice rested and red irritated skin around it, a finger gently touching the pale patch, 1850s hospital ward, soft daylight",
+   "motion": "the finger taps the pale patch gently, slow camera push in",
+   "check": "Is there a pale patch on a scraped knee?"
+  },
+  {
+   "name": "apply",
+   "at": "Cocaine#2",
+   "clip": true,
+   "prompt": "close-up of a hand painting clear liquid onto a bare muscular forearm with a small glass brush, wooden table, 1850s surgical room, cool window light",
+   "motion": "the brush strokes the clear liquid onto the skin, slow camera push in",
+   "xfade": true,
+   "check": "Is a brush painting liquid on a forearm?"
+  },
+  {
+   "name": "numb",
+   "at": "numb#1",
+   "clip": true,
+   "prompt": "extreme close-up of a white cotton pad pressed onto a pale puckered patch of skin on a forearm, wooden table, soft window light",
+   "motion": "the pad presses down and the skin puckers, slow camera push in",
+   "hit": "numb#1",
+   "check": "Is a cotton pad pressed on a forearm?"
+  },
+  {
+   "name": "vessels",
+   "at": "Cocaine#3",
+   "clip": true,
+   "prompt": "close-up of a hand pressing a folded white cloth firmly onto a bleeding cut on a muscular forearm, blood slowly soaking the cloth, 1850s surgery room, warm lamp light",
+   "motion": "the hand presses the cloth harder, the bleeding slows, slow camera push in",
+   "xfade": true,
+   "hit": "Cocaine#3",
+   "check": "Is a hand pressing a cloth onto a bleeding arm?"
+  },
+  {
+   "name": "topical",
+   "at": "Topical#1",
+   "who": "mantegazza",
+   "clip": true,
+   "prompt": "medium close-up, a man holding up a small glass bottle of clear liquid and examining it against the window light, he is {mantegazza}, 1850s hospital surgery room, bright window light",
+   "motion": "he turns the bottle slowly in his hand, slow camera push in",
+   "check": "Is a man holding up a small glass bottle?"
+  },
+  {
+   "name": "absorption",
+   "at": "absorption#1",
+   "clip": false,
+   "prompt": "extreme close-up of a glass microscope slide holding a red blood smear under a brass microscope eyepiece, a hand turning the focus knob, 1850s laboratory, warm lamp light",
+   "motion": "the hand turns the focus knob and the blood smear sharpens, slow camera push in",
+   "xfade": true,
+   "hit": "absorption#1",
+   "check": "Is there a glass slide with a red blood smear?",
+   "move": "push"
+  },
+  {
+   "name": "calm",
+   "at": "Its#1",
+   "who": "patient",
+   "clip": true,
+   "prompt": "medium shot, a labourer lying awake and calm in a hospital bed with clear alert eyes, blanket over him, he is {patient}, 1850s ward, soft morning light",
+   "motion": "he blinks slowly and breathes calmly, slow camera push in",
+   "check": "Is a man lying awake in a hospital bed?"
+  },
+  {
+   "name": "writing",
+   "at": "Yet#1",
+   "who": "mantegazza",
+   "clip": true,
+   "prompt": "medium shot, a tall bearded man writing with a feather quill at a wooden desk, green coca leaves and an inkwell beside him, he is {mantegazza}, 1850s study, warm oil lamp light",
+   "motion": "he writes steadily with the quill, the lamp flame flickers, slow camera push in",
+   "check": "Is a man writing at a desk?"
+  },
+  {
+   "name": "chew_27",
+   "at": "that#4",
+   "who": "mantegazza",
+   "clip": true,
+   "prompt": "medium close-up, a bearded man raising a green coca leaf to his lips and chewing it, he is {mantegazza}, 1850s study, warm oil lamp light",
+   "motion": "he chews slowly and lowers the leaf, slow camera push in",
+   "check": "Is a man chewing a green leaf?"
+  },
+  {
+   "name": "leaves",
+   "at": "coca#5",
+   "move": "push",
+   "prompt": "close-up of green coca leaves resting in an open palm on a worn wooden table, warm lamplight, dark background",
+   "check": "Are there green leaves in an open hand?"
+  },
+  {
+   "name": "centuries",
+   "at": "centuries#1",
+   "move": "pull",
+   "prompt": "wide shot of an old cemetery with rows of weathered stone tombs and crosses under a grey dusk sky, bare trees",
+   "check": "Are there many old stone tombs?",
+   "hit": "centuries#1"
+  },
+  {
+   "name": "today",
+   "at": "Today#1",
+   "who": "modern",
+   "clip": true,
+   "xfade": true,
+   "prompt": "medium shot, a doctor closing a locked glass medicine cabinet, she is {modern}, modern hospital pharmacy, cool fluorescent light",
+   "motion": "she closes the cabinet door and turns away, slow camera push in",
+   "check": "Is a doctor in a white coat closing a cabinet?"
+  },
+  {
+   "name": "rare",
+   "at": "potential#1",
+   "move": "push",
+   "prompt": "close-up of a single small glass vial of clear liquid on a modern pharmacy shelf with empty spaces around it, cool clinical light",
+   "check": "Is there a single glass vial on a shelf?",
+   "hit": "potential#1"
+  }
+ ]
+}

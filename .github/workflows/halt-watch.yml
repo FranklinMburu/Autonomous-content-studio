@@ -1,0 +1,27 @@
+name: Halt watch (one alert when the studio stops producing)
+
+# Once a day: opens ONE issue when no film was finished for 3 days or a workflow keeps failing, and closes it when
+# everything moves again. See tools/halt_watch.py. Free; no AI.
+on:
+  schedule:
+    - cron: "41 5 * * *"   # 08:41 Nairobi
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  actions: read
+  issues: write
+
+concurrency:
+  group: halt-watch
+  cancel-in-progress: false
+
+jobs:
+  watch:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    env:
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 tools/halt_watch.py

@@ -1,0 +1,316 @@
+{
+ "era": "1840s-1860s",
+ "cast": {
+  "wells": "a 29 year old American dentist, slight wiry build, a narrow pale face with deep blue eyes and bushy dark brown eyebrows, short straight jet-black hair with sideburns, clean shaven chin, wearing a dark navy blue frock coat over a mustard yellow waistcoat with a white shirt and dark necktie, 1844",
+  "patient": "a 34 year old American carpenter, broad muscular build, a square sun-tanned face with a full reddish brown beard, short brown hair, wearing a faded blue wool shirt with rolled sleeves and a brown canvas apron, 1844",
+  "colleague": "a 50 year old American dentist, tall and slender build, a square weathered face with a broad jaw, thick slicked-back grey hair, clean shaven, wearing an olive green double-breasted coat over a dark brown waistcoat, 1844",
+  "student": "a 22 year old American dental student, slim, a youthful freckled face, short curly black hair, wearing a light tan waistcoat over a white shirt with a blue neckerchief, 1844",
+  "colton": "a 41 year old American dentist and businessman, tall and square shouldered, a long angular face with heavy brows, a thick dark brown moustache, short black hair, wearing a black frock coat over a white shirt and dark tie, 1863",
+  "modern_dentist": "a 38 year old American dentist, medium build, a friendly round face with dark skin and short black curls, wearing teal medical scrubs under a clean white coat, today"
+ },
+ "music": "curious",
+ "key_words": [
+  "Horace#1",
+  "tooth#1",
+  "forceps#1",
+  "Colleagues#1",
+  "iron#1",
+  "forceps#2",
+  "rubber#1",
+  "bag#1",
+  "laughing#1",
+  "breathe#1",
+  "screams#1",
+  "socket#1",
+  "blood#1",
+  "mouth#1",
+  "vanished#1",
+  "candy#1",
+  "Nitrous#1",
+  "pathways#1",
+  "sensitivity#1",
+  "conscious#1",
+  "oxygen#1",
+  "thinking#1",
+  "GABA#1",
+  "anxiety#1",
+  "terrified#1",
+  "Boston#1",
+  "1863#1",
+  "Gardner#1",
+  "Colton#1",
+  "thousands#1",
+  "routine#1",
+  "Today#1",
+  "dentists#1"
+ ],
+ "shots": [
+  {
+   "name": "tooth_lift",
+   "at": 0,
+   "clip": true,
+   "prompt": "close-up, steel forceps gripping and lifting a bloodied tooth from a man's open mouth, a dentist's steady hand above the jaw, 1844 Hartford dentist room, warm window light",
+   "motion": "the tooth trembles in the grip as it lifts, slow camera push in",
+   "check": "Are forceps lifting a tooth?"
+  },
+  {
+   "name": "gas_breath",
+   "at": "inhaling#1",
+   "who": "patient",
+   "clip": true,
+   "prompt": "medium close-up, a bearded man breathing deep from a soft rubber gas bag held to his face, a dentist's hand holding glinting steel forceps in the foreground, he is {patient}, 1844 Hartford dentist room, warm lamp light",
+   "motion": "the rubber bag squeezes as he breathes deep, slow camera push in",
+   "hit": "glinted#1",
+   "check": "Is a man breathing from a rubber bag?"
+  },
+  {
+   "name": "scoff",
+   "at": "Colleagues#1",
+   "who": "colleague",
+   "clip": true,
+   "xfade": true,
+   "prompt": "medium shot, a tall dentist in an olive green coat laughing and crossing his arms mockingly, he is {colleague}, 1844 dental office with wooden cabinets and brass lamps",
+   "motion": "he laughs and shakes his head, slow camera push in",
+   "check": "Is a dentist laughing?"
+  },
+  {
+   "name": "ironforceps",
+   "at": "iron#1",
+   "clip": true,
+   "prompt": "close-up, a hand lifting heavy iron dental forceps with blunt steel jaws, a 1844 dental office with a wooden cabinet behind, warm lamp light glinting on the metal",
+   "motion": "the hand lifts the forceps slightly, slow camera push in",
+   "check": "Is a hand holding iron forceps?"
+  },
+  {
+   "name": "bag_fill",
+   "at": "Wells#2",
+   "who": "wells",
+   "clip": true,
+   "xfade": true,
+   "prompt": "medium close-up, a dentist holding a dark rubber bag open as it swells with gas, he is {wells}, 1844 Hartford dental room, soft window light",
+   "motion": "the rubber bag swells slightly in his hands, slow camera push in",
+   "check": "Is a man holding a rubber bag?"
+  },
+  {
+   "name": "instruction",
+   "at": "tells#1",
+   "move": "push",
+   "prompt": "medium shot, a lean dentist in a dark navy coat leaning toward a seated bearded carpenter and raising one open palm to instruct, 1844 Hartford dental room, warm lamp light",
+   "check": "Is a man raising an open hand toward a seated man?"
+  },
+  {
+   "name": "breathe",
+   "at": "deep#1",
+   "who": "patient",
+   "clip": true,
+   "prompt": "medium close-up, {patient} holding the dark rubber bag to his face and inhaling deeply, 1844 Hartford dental room, bright window light",
+   "motion": "the bag squeezes as he breathes in, slow camera push in",
+   "check": "Is a man breathing from a rubber bag?"
+  },
+  {
+   "name": "extraction",
+   "at": "pulls#1",
+   "clip": true,
+   "prompt": "close-up, a dentist's hands pulling steel forceps with a white tooth from a bearded man's open mouth, 1844 dental room, window light",
+   "motion": "the forceps lift the tooth free, slow camera push in",
+   "hit": "pulls#1",
+   "check": "Are forceps pulling a tooth from a mouth?"
+  },
+  {
+   "name": "sigh",
+   "at": "sighs#1",
+   "who": "patient",
+   "clip": true,
+   "prompt": "close-up, {patient} leaning back with eyes closed and exhaling with a calm relieved face, 1844 Hartford dental room, warm lamp light",
+   "motion": "he exhales slowly and his shoulders relax, slow camera push in",
+   "check": "Is a man leaning back with his eyes closed?"
+  },
+  {
+   "name": "socket",
+   "at": "socket#1",
+   "move": "push",
+   "xfade": true,
+   "hit": "socket#1",
+   "prompt": "extreme close-up, an empty clean tooth socket in pink gums with no blood, 1844 dental room, soft lamp light",
+   "check": "Is there a clean empty tooth socket?"
+  },
+  {
+   "name": "clean_towel",
+   "at": "drips#1",
+   "move": "push",
+   "prompt": "close-up of a white linen towel resting on a wooden dental tray with no blood spots, soft morning window light",
+   "check": "Is there a clean white towel?"
+  },
+  {
+   "name": "mouth_open",
+   "at": "patient#3",
+   "who": "patient",
+   "clip": true,
+   "prompt": "medium close-up, {patient} opening his mouth wide and smiling with no pain, 1844 Hartford dental room, warm window light",
+   "motion": "he opens his mouth wide and grins, slow camera push in",
+   "check": "Is a man opening his mouth and smiling?"
+  },
+  {
+   "name": "smile",
+   "at": "Wells#3",
+   "who": "wells",
+   "clip": true,
+   "prompt": "medium close-up, {wells} smiling beside a wooden tray where steel forceps lie unused, 1844 Hartford dental room, warm lamp light",
+   "motion": "he smiles and glances down at the idle forceps, slow camera push in",
+   "check": "Is a man smiling beside unused forceps?"
+  },
+  {
+   "name": "candy_bite",
+   "at": "You#1",
+   "clip": true,
+   "prompt": "close-up, a freckled young man biting down on a round white sugar candy held between his fingers, warm lamplight, dark wooden table, 1840s",
+   "motion": "he bites down on the candy and his jaw closes, slow camera push in",
+   "check": "Is a man biting a candy?"
+  },
+  {
+   "name": "numb_tongue",
+   "at": "numbs#1",
+   "clip": true,
+   "prompt": "extreme close-up, a freckled young man licking a melting white sugar candy on his extended pink tongue, relaxed slack lips, warm lamplight, 1840s",
+   "motion": "the white candy slowly melts on his tongue, slow camera push in",
+   "check": "Is a man licking a candy?"
+  },
+  {
+   "name": "gasbag",
+   "at": "Nitrous#1",
+   "clip": true,
+   "xfade": true,
+   "prompt": "close-up, two hands squeezing a dark brown rubber gas bag connected to a brass valve on a wooden dentist's table, 1844 Hartford surgery room, warm lamp light",
+   "motion": "the hands squeeze the rubber bag, slow camera push in",
+   "check": "Are hands squeezing a rubber gas bag?"
+  },
+  {
+   "name": "pathways",
+   "at": "dulls#1",
+   "move": "push",
+   "hit": "dulls#1",
+   "prompt": "close-up, an anatomical brain model on a wooden desk with pale nerve threads, one bright red thread fading to dull grey, 1844 dentist's study, warm lamp light",
+   "check": "Is there a brain model?"
+  },
+  {
+   "name": "breathing",
+   "at": "It#1",
+   "who": "patient",
+   "clip": true,
+   "prompt": "medium close-up, a bearded man sitting in a wooden dentist's chair breathing through a rubber tube, eyes open and calm, he is {patient}, 1844 Hartford surgery room, warm lamp light",
+   "motion": "he breathes slowly and blinks, slow camera push in",
+   "check": "Is a bearded man sitting in a chair?"
+  },
+  {
+   "name": "jaw",
+   "at": "sensitivity#1",
+   "who": "patient",
+   "clip": true,
+   "prompt": "close-up, a bearded man touching his own jaw with one hand and smiling with no pain, he is {patient}, 1844 dentist's chair, warm lamp light",
+   "motion": "he rubs his jaw gently and smiles, slow camera push in",
+   "check": "Is a man touching his jaw?"
+  },
+  {
+   "name": "conscious",
+   "at": "conscious#1",
+   "who": "patient",
+   "clip": true,
+   "hit": "conscious#1",
+   "prompt": "medium shot, a bearded man sitting upright in a wooden dentist's chair with wide open alert eyes, raising one hand, he is {patient}, 1844 Hartford surgery room, lamp light",
+   "motion": "he raises one hand and nods, slow camera push in",
+   "check": "Is a man raising one hand?"
+  },
+  {
+   "name": "oxygen",
+   "at": "oxygen#1",
+   "move": "push",
+   "prompt": "close-up, a glass inhaler bottle with a clear rubber tube and brass nozzle on a wooden dentist's table, pale gas inside the glass, 1844, warm lamp light",
+   "check": "Is there a glass bottle with a tube?"
+  },
+  {
+   "name": "clear_thinking",
+   "at": "thinking#1",
+   "clip": true,
+   "prompt": "close-up, a hand writing clear notes with a brass fountain pen on parchment paper beside an open anatomy book, warm desk lamp light, 1844",
+   "motion": "the hand writes smoothly across the parchment, slow camera push in",
+   "check": "Is a hand writing with a pen?"
+  },
+  {
+   "name": "receptors",
+   "at": "GABA#1",
+   "move": "push",
+   "xfade": true,
+   "prompt": "close-up, a branching nerve cell with small round receptor shapes glowing softly on its branches, dark background, cool soft light",
+   "check": "Is there a branching nerve cell?"
+  },
+  {
+   "name": "light",
+   "at": "Patients#1",
+   "who": "patient",
+   "clip": true,
+   "prompt": "medium shot, a bearded man sitting in a wooden dentist's chair with a bright light smile, eyes shining and unafraid, he is {patient}, 1844 Hartford surgery room, warm lamp light",
+   "motion": "he smiles and gently nods, slow camera push in",
+   "check": "Is a smiling man sitting in a chair?"
+  },
+  {
+   "name": "flop",
+   "at": "Ironically#1",
+   "who": "wells",
+   "clip": true,
+   "prompt": "medium shot, walking dejectedly down a dim wooden corridor carrying a leather bag, he is {wells}, gas lamps flickering on dark paneling",
+   "motion": "he walks slowly with head down, gas light flickers, slow camera move back",
+   "check": "Is a man walking down a hall?"
+  },
+  {
+   "name": "perfect",
+   "at": "others#1",
+   "who": "colleague",
+   "clip": true,
+   "prompt": "medium close-up, turning a shiny brass valve on a thick rubber gas reservoir, he is {colleague}, bright 1850s dental clinic",
+   "motion": "his fingers carefully adjust the brass valve, slow camera push in",
+   "check": "Is a man turning a valve?"
+  },
+  {
+   "name": "saved",
+   "at": "smiles#2",
+   "who": "patient",
+   "clip": true,
+   "prompt": "close-up, a man sitting relaxed in a plush velvet dental chair smiling warmly, he is {patient}, soft morning window light",
+   "motion": "he smiles warmly and breathes easily, slow camera push in",
+   "check": "Is a man smiling in a chair?"
+  },
+  {
+   "name": "colton",
+   "at": "Gardner#1",
+   "who": "colton",
+   "clip": true,
+   "prompt": "medium shot, holding a black rubber gas bag and brass mouthpiece, he is {colton}, 1863 dental office with framed certificates",
+   "motion": "he lifts the rubber gas bag smoothly, slow camera push in",
+   "check": "Is a man holding a gas bag?"
+  },
+  {
+   "name": "thousands",
+   "at": "thousands#1",
+   "move": "right",
+   "prompt": "wide shot, five patients sitting calmly on wooden benches in a bright 1860s waiting room, sunlight streaming through tall windows",
+   "check": "Are people sitting in a waiting room?"
+  },
+  {
+   "name": "modern",
+   "at": "Today#1",
+   "who": "modern_dentist",
+   "clip": true,
+   "prompt": "medium close-up, placing a small blue nose mask onto a patient's face, she is {modern_dentist}, bright modern clinic with modern equipment",
+   "motion": "her hands gently adjust the nose mask, slow camera push in",
+   "check": "Is a dentist placing a mask on a patient?"
+  },
+  {
+   "name": "laughing",
+   "at": "for#1",
+   "clip": true,
+   "prompt": "close-up, a relaxed patient wearing a small blue nose mask looking up and smiling happily, clean modern dental operatory light",
+   "motion": "the patient smiles softly and closes eyes relaxed, slow camera push in",
+   "check": "Is a patient wearing a nose mask?"
+  }
+ ]
+}

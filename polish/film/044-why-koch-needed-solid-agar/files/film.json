@@ -1,0 +1,287 @@
+{
+ "era": "1880s",
+ "cast": {
+  "koch": "a 38 year old German doctor, lean build, a narrow pale oval face, round gold wire-rimmed spectacles, dark brown hair parted on the side, a neat dark brown beard, wearing a dark navy double-breasted frock coat over a grey waistcoat and white shirt with black bow tie, 1880s",
+  "fanny": "a 31 year old woman, soft build, a round warm face with hazel eyes, light brown hair swept into a neat high bun, wearing a plum day dress with a white lace collar and a beige apron, 1880s",
+  "assistant": "a 34 year old German scientist, tall and wiry, a sharp face with a broad forehead, short black hair, a thin black moustache, wearing a slate grey wool jacket over a dark waistcoat and white shirt, 1880s"
+ },
+ "music": "curious",
+ "key_words": [
+  "Koch",
+  "flame",
+  "potato",
+  "gelatin",
+  "melted",
+  "Fanny",
+  "agar",
+  "poured",
+  "colonies",
+  "butter",
+  "toast",
+  "bacillus",
+  "guinea",
+  "tuberculosis",
+  "Petri",
+  "microscope"
+ ],
+ "shots": [
+  {
+   "name": "steadying",
+   "at": 0,
+   "who": "koch",
+   "clip": true,
+   "prompt": "medium close-up, a doctor steadying a shallow glass dish over a blue gas flame, he is {koch}, 1880s Berlin laboratory, warm lamp light",
+   "motion": "he holds the dish steady above the flame, the flame flickers, slow camera push in",
+   "check": "Is a man holding a glass dish over a flame?"
+  },
+  {
+   "name": "watching",
+   "at": "eyes#1",
+   "who": "koch",
+   "clip": true,
+   "prompt": "extreme close-up of a doctor's face with round gold wire-rimmed spectacles, his eyes focused downward on clear liquid in a glass dish, he is {koch}, 1880s laboratory, warm lamp light",
+   "motion": "his eyes track downward slightly, the lamp flame flickers, slow camera push in",
+   "check": "Is there a close-up of a man's face with glasses?"
+  },
+  {
+   "name": "potato",
+   "at": "He#1",
+   "who": "koch",
+   "clip": true,
+   "prompt": "medium close-up, a doctor lowering a pale round potato slice into a shallow glass dish on a wooden bench, he is {koch}, 1880s Berlin laboratory, warm lamp light",
+   "motion": "he lowers the slice into the dish and steadies it with a fingertip, lamp flame flickers, slow camera push in",
+   "check": "Is a man placing a potato slice into a glass dish?"
+  },
+  {
+   "name": "melted",
+   "at": "melted#1",
+   "clip": true,
+   "prompt": "close-up, pale amber gelatin in a shallow glass dish slumping and dripping down its warm side on a wooden laboratory bench, 1880s, warm lamp light",
+   "motion": "the soft gelatin slowly sags and runs down the glass, slow camera push in",
+   "hit": "melted#1",
+   "check": "Is gelatin melting and running down a glass dish?"
+  },
+  {
+   "name": "suggestion",
+   "at": "In#1",
+   "who": "fanny",
+   "clip": true,
+   "prompt": "medium shot, a woman in a plum dress with a beige apron holding up a glass jar of amber gel, she is {fanny}, a bright 1880s kitchen, warm sunlight",
+   "motion": "she holds up the jar gently, slow camera push in",
+   "check": "Is a woman holding a jar?",
+   "xfade": true
+  },
+  {
+   "name": "fanny_speaking",
+   "at": "Fanny#1",
+   "who": "fanny",
+   "clip": true,
+   "prompt": "close-up, a woman in a plum dress pointing her finger at a jar of translucent gel on a wooden table, she is {fanny}, warm side light",
+   "motion": "she points at the jar and speaks softly, slow camera push in",
+   "check": "Is a woman pointing at a jar?"
+  },
+  {
+   "name": "jam_jars",
+   "at": "jam‑making#1",
+   "move": "push",
+   "prompt": "close-up of glass jam jars filled with thick amber jelly on a rustic wooden kitchen table, soft window light, 1880s",
+   "check": "Are there glass jars on a table?"
+  },
+  {
+   "name": "temperature",
+   "at": "liquefies#1",
+   "move": "right",
+   "prompt": "close-up of a shallow glass dish of solid gel next to a brass laboratory thermometer on a dark desk, 1880s",
+   "check": "Is there a glass dish on a desk?"
+  },
+  {
+   "name": "pouring_agar",
+   "at": "Koch#2",
+   "who": "koch",
+   "clip": true,
+   "prompt": "medium close-up, a doctor with gold spectacles carefully pouring clear liquid from a glass flask into a dish, he is {koch}, 1880s laboratory",
+   "motion": "he pours liquid smoothly into the dish, slow camera push in",
+   "check": "Is a man pouring liquid into a dish?"
+  },
+  {
+   "name": "agar_setting",
+   "at": "set#1",
+   "clip": true,
+   "prompt": "close-up of a shallow round glass dish as clear liquid agar settles into a smooth still layer on a wooden workbench",
+   "motion": "the liquid settles completely still, slow camera push in",
+   "check": "Is there a shallow glass dish?"
+  },
+  {
+   "name": "sample_spread",
+   "at": "surface#1",
+   "clip": true,
+   "prompt": "close-up of a hand holding a thin wire needle, dragging the metal needle across the firm agar surface in a glass dish",
+   "motion": "the needle glides across the agar surface, slow camera push in",
+   "check": "Is a needle touching a dish?"
+  },
+  {
+   "name": "watching_growth",
+   "at": "grow#1",
+   "who": "koch",
+   "clip": true,
+   "prompt": "medium close-up, a doctor with spectacles leaning forward over a glass dish on a wooden desk, he is {koch}, oil lamp light",
+   "motion": "he leans forward to inspect the dish, slow camera push in",
+   "check": "Is a man looking at a glass dish?"
+  },
+  {
+   "name": "colonies_appear",
+   "at": "round#1",
+   "hit": "colonies#1",
+   "move": "push",
+   "prompt": "close-up of a glass dish on a table, tiny white round colony spots scattered across the gel surface, morning light",
+   "check": "Are there white spots on a glass dish?"
+  },
+  {
+   "name": "single_colony",
+   "at": "clone#1",
+   "move": "push",
+   "prompt": "extreme close-up of a single isolated round white bacterial colony growing on clear agar inside a glass dish",
+   "check": "Is there a round white spot on a dish?"
+  },
+  {
+   "name": "toast",
+   "at": "You#1",
+   "clip": true,
+   "prompt": "close-up, a hand spreading yellow butter with a silver knife onto a slice of toasted bread on a rustic wooden table, soft morning light",
+   "motion": "the knife spreads the butter across the toasted bread, slow camera push in",
+   "check": "Is butter being spread on toast?"
+  },
+  {
+   "name": "separate",
+   "at": "each#3",
+   "clip": true,
+   "prompt": "close-up, a hand holding a clear glass dish with small distinct yellow colonies growing separately on firm gel, warm lab light",
+   "motion": "the hand tilts the glass dish gently in the light, slow camera push in",
+   "check": "Is there a glass dish with yellow colonies?"
+  },
+  {
+   "name": "firm_agar",
+   "at": "Agar#3",
+   "clip": true,
+   "prompt": "close-up, a hand pressing a finger onto a firm clear agar gel layer inside a glass dish on a wooden table, warm laboratory light",
+   "motion": "the finger presses gently on the firm gel, slow camera push in",
+   "check": "Is a finger pressing gel in a dish?"
+  },
+  {
+   "name": "heat_test",
+   "at": "isn’t#1",
+   "move": "push",
+   "prompt": "close-up of a shallow glass dish with clear gel sitting unchanged near a glowing oil lamp flame, warm light, wooden bench",
+   "check": "Is a glass dish sitting near a lamp?"
+  },
+  {
+   "name": "transparent",
+   "at": "transparent#1",
+   "who": "koch",
+   "clip": true,
+   "prompt": "medium close-up, a bearded doctor in wire spectacles holding a clear glass dish up to the window light to inspect it, he is {koch}, 1880s lab",
+   "motion": "he tilts the glass dish toward the light, slow camera push in",
+   "check": "Is a man holding a glass dish to the light?"
+  },
+  {
+   "name": "pick_colony",
+   "at": "purity#1",
+   "clip": true,
+   "prompt": "close-up of a delicate thin wire loop touching a single isolated white spot on a clear agar dish, warm lamp light",
+   "motion": "the metal wire loop touches the white spot, slow camera push in",
+   "check": "Is a wire loop touching a spot on agar?"
+  },
+  {
+   "name": "grow_alone",
+   "at": "alone#2",
+   "move": "push",
+   "prompt": "close-up of a single glass tube with clear jelly and one distinct round white bacterial colony on top, warm light",
+   "check": "Is there a single glass tube with a white spot?"
+  },
+  {
+   "name": "microscope_view",
+   "at": "saw#1",
+   "who": "koch",
+   "clip": true,
+   "prompt": "close-up, a doctor with wire spectacles squinting down the eyepiece of a brass microscope, he is {koch}, dark 1880s laboratory",
+   "motion": "he turns the brass focus knob slowly, slow camera push in",
+   "check": "Is a man looking into a microscope?"
+  },
+  {
+   "name": "tubercle_bacillus",
+   "at": "bacillus#1",
+   "move": "push",
+   "prompt": "extreme close-up view through a microscope of tiny red rod-shaped bacilli scattered across a bright background",
+   "check": "Are there tiny rod-shaped bacteria visible?"
+  },
+  {
+   "name": "guinea_pigs",
+   "at": "guinea#1",
+   "who": "koch",
+   "clip": true,
+   "prompt": "medium close-up, a scientist with wire spectacles holding a small fluffy guinea pig on a wooden table, he is {koch}, warm lamp light",
+   "motion": "he gently holds the guinea pig on the table, slow camera push in",
+   "check": "Is a man holding a guinea pig?"
+  },
+  {
+   "name": "prove_germ",
+   "at": "prove#1",
+   "who": "koch",
+   "clip": true,
+   "prompt": "medium shot, a lean doctor with spectacles writing in an open leather notebook beside glass vials, he is {koch}, 1880s lab, morning window light",
+   "motion": "he writes carefully in the notebook, slow camera push in",
+   "check": "Is a man writing in a notebook?"
+  },
+  {
+   "name": "tb_proof",
+   "at": "tuberculosis#1",
+   "move": "push",
+   "hit": "tuberculosis#1",
+   "prompt": "close-up of handwritten German medical notes with detailed sketch drawings of rod-shaped bacteria on yellowed paper, desk light",
+   "check": "Are there handwritten notes with drawings?"
+  },
+  {
+   "name": "tb_bug",
+   "at": "The#7",
+   "who": "koch",
+   "clip": true,
+   "prompt": "close-up, a doctor holding a round shallow glass plate with tiny red bacterial colonies up to the light, smiling, he is {koch}, 1880s laboratory, warm lamp light",
+   "motion": "he holds up the glass dish and inspects it, slow camera push in",
+   "check": "Is a man holding a glass dish?"
+  },
+  {
+   "name": "petri_basis",
+   "at": "It#4",
+   "prompt": "close-up of a stack of round clear glass Petri dishes with lids resting on a dark wooden laboratory desk, warm side light, shallow depth of field",
+   "move": "push",
+   "xfade": true,
+   "check": "Are there glass Petri dishes on a desk?"
+  },
+  {
+   "name": "dish_use",
+   "at": "Petri#1",
+   "clip": true,
+   "prompt": "close-up of hands placing a thin glass lid onto a shallow clear glass dish filled with firm yellow agar gel, wooden table, soft light",
+   "motion": "the hands carefully lower the glass lid onto the dish, slow camera push in",
+   "check": "Are hands placing a lid on a glass dish?"
+  },
+  {
+   "name": "mystery_solved",
+   "at": "That#3",
+   "clip": true,
+   "prompt": "medium shot, a doctor in gold spectacles pointing with a slim brass tool at a single isolated spot on an agar plate held by his assistant, he is {koch}, his assistant is {assistant}, 1880s lab",
+   "motion": "he points closely at the agar plate, slow camera push in",
+   "check": "Is a man pointing at a glass dish?"
+  },
+  {
+   "name": "culprit",
+   "at": "microscope‑clear#1",
+   "who": "koch",
+   "clip": true,
+   "prompt": "medium close-up, a doctor looking carefully down into the eyepiece of a heavy brass microscope on a wooden desk, he is {koch}, 1880s laboratory, warm window light",
+   "motion": "he turns the fine adjustment knob on the microscope, slow camera push in",
+   "hit": "culprit#1",
+   "check": "Is a man looking into a microscope?"
+  }
+ ]
+}

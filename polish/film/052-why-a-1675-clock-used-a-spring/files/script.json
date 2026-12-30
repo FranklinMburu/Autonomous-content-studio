@@ -1,0 +1,82 @@
+{
+ "title": "Why a 1675 Clock Used a Spring",
+ "channel": "Hidden Reasons",
+ "topic": "Why the 18th‑century Dutch astronomer Christiaan Huygens built a clock with a spiral spring to improve marine navigation (The Hague, 1675)",
+ "voice": "af_heart",
+ "speed": 1.15,
+ "pace": {
+  "gap_line": 0.22,
+  "gap_beat": 0.42,
+  "lead_in": 0.08,
+  "tail": 0.7,
+  "trim_tail": 0.06
+ },
+ "beats": [
+  {
+   "feel": "curiosity",
+   "lines": [
+    "Christiaan Huygens watched his pendulum clock wobble on a storm‑tossed deck."
+   ]
+  },
+  {
+   "feel": "dread",
+   "lines": [
+    "Sailors needed a clock that could survive the ship’s rocking.",
+    "Heavy weather in early trials made the pendulum swing erratically.",
+    "The clock lost minutes every hour and became useless."
+   ]
+  },
+  {
+   "feel": "frustration",
+   "lines": [
+    "The failure meant the pendulum could not guide a marine chronometer.",
+    "In 1675 Huygens abandons the swinging pendulum.",
+    "He bends a thin metal strip into a tight spiral."
+   ]
+  },
+  {
+   "feel": "recognition",
+   "lines": [
+    "You see, keeping a pendulum steady on rolling waves is like trying to balance a tall ladder on a shaking horse."
+   ]
+  },
+  {
+   "feel": "awe",
+   "lines": [
+    "The spiral spring makes a balance wheel vibrate at a constant rate without gravity.",
+    "A pocket watch with this spring can keep time even while the ship pitches.",
+    "Its tiny coil turned the whole idea of portable timekeeping upside down."
+   ]
+  },
+  {
+   "feel": "surprise",
+   "lines": [
+    "But the watch still used a crude verge escapement, so the spring’s accuracy was limited, and Robert Hooke later disputed who invented the spring first."
+   ]
+  }
+ ],
+ "claims": [
+  {
+   "claim": "Huygens’ pendulum clock failed on rough seas because the ship’s rocking disturbed the pendulum swing.",
+   "url": "https://en.wikipedia.org/wiki/Christiaan_Huygens"
+  },
+  {
+   "claim": "In 1675 Huygens designed a spiral balance spring to control a vibrating balance wheel in pocket watches.",
+   "url": "https://en.wikipedia.org/wiki/Christiaan_Huygens"
+  },
+  {
+   "claim": "Watches of Huygens’s time used a verge escapement that reduced the spring’s effectiveness, and Robert Hooke later contested the invention’s priority.",
+   "url": "https://en.wikipedia.org/wiki/Christiaan_Huygens"
+  }
+ ],
+ "key_words": [
+  "Huygens",
+  "pendulum",
+  "spring",
+  "balance",
+  "waves",
+  "watch",
+  "verge",
+  "Hooke"
+ ]
+}

@@ -1,0 +1,77 @@
+{
+ "title": "Why Dr. Drew Dried Plasma",
+ "channel": "Hidden Reasons",
+ "topic": "Why the 1920s American physician Dr. Charles R. Drew pioneered blood plasma preservation by drying plasma on glass plates (Chicago, 1940)",
+ "voice": "af_heart",
+ "speed": 1.15,
+ "pace": {
+  "gap_line": 0.22,
+  "gap_beat": 0.42,
+  "lead_in": 0.08,
+  "tail": 0.7,
+  "trim_tail": 0.06
+ },
+ "beats": [
+  {
+   "feel": "curiosity",
+   "lines": [
+    "A surgeon spread fresh blood on a glass plate, watching it disappear."
+   ]
+  },
+  {
+   "feel": "skepticism",
+   "lines": [
+    "His lab mates scoffed, saying liquid blood cannot travel overseas."
+   ]
+  },
+  {
+   "feel": "tension",
+   "lines": [
+    "Drew spun the blood, separated the clear plasma, then let it dry on the glass.",
+    "He sealed the thin film in tiny tins and shipped them to Britain."
+   ]
+  },
+  {
+   "feel": "recognition",
+   "lines": [
+    "You see, it’s like drying a puddle until it becomes a solid sheet you can carry."
+   ]
+  },
+  {
+   "feel": "awe",
+   "lines": [
+    "Removing the water lets plasma stay usable for months.",
+    "When troops need it, they add water and the plasma works in minutes."
+   ]
+  },
+  {
+   "feel": "surprise",
+   "lines": [
+    "Those dried packs later supplied over six million units to Allied forces, saving countless lives."
+   ]
+  }
+ ],
+ "claims": [
+  {
+   "claim": "Drew’s 1940 doctoral thesis showed plasma could be preserved longer by removing its liquid component.",
+   "url": "https://en.wikipedia.org/wiki/Charles_R._Drew"
+  },
+  {
+   "claim": "During the Blood for Britain project, Drew created a dried plasma package that could be reconstituted in three minutes and stay fresh for hours.",
+   "url": "https://en.wikipedia.org/wiki/Blood_plasma"
+  },
+  {
+   "claim": "The dried plasma packages were used throughout World War II, ultimately providing over six million units to U.S. forces.",
+   "url": "https://en.wikipedia.org/wiki/Charles_R._Drew"
+  }
+ ],
+ "key_words": [
+  "surgeon",
+  "plasma",
+  "drying",
+  "glass plate",
+  "re‑hydrate",
+  "World War II",
+  "lifeline"
+ ]
+}

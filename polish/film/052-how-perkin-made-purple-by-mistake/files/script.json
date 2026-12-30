@@ -1,0 +1,101 @@
+{
+ "title": "How Perkin Made Purple by Mistake",
+ "channel": "Hidden Reasons",
+ "topic": "Why the British chemist William Henry Perkin accidentally discovered the first synthetic dye while trying to synthesize quinine (London, 1856)",
+ "voice": "af_heart",
+ "speed": 1.15,
+ "pace": {
+  "gap_line": 0.22,
+  "gap_beat": 0.42,
+  "lead_in": 0.08,
+  "tail": 0.7,
+  "trim_tail": 0.06
+ },
+ "beats": [
+  {
+   "feel": "curiosity",
+   "lines": [
+    "A teenage chemist smashed a glass flask on his kitchen table.",
+    "He needed a miracle to make quinine for malaria."
+   ]
+  },
+  {
+   "feel": "skepticism",
+   "lines": [
+    "Professor Hofmann scoffed, saying the boy would never crack quinine.",
+    "His classmates whispered that the experiment was doomed."
+   ]
+  },
+  {
+   "feel": "tension",
+   "lines": [
+    "Perkin mixes aniline with potassium dichromate in sulfuric acid.",
+    "The mixture fizzes, turning a black sludge.",
+    "He rinses the flask with alcohol and spots a vivid purple streak."
+   ]
+  },
+  {
+   "feel": "recognition",
+   "lines": [
+    "You see, it’s like scrubbing a wine stain and finding a rainbow."
+   ]
+  },
+  {
+   "feel": "awe",
+   "lines": [
+    "The acid oxidizes aniline, linking the molecules into new aromatic compounds.",
+    "Those linked compounds are called mauveine, the first synthetic dye."
+   ]
+  },
+  {
+   "feel": "surprise",
+   "lines": [
+    "That waste product soon colored silk for queens and sparked industry."
+   ]
+  },
+  {
+   "feel": "pride",
+   "lines": [
+    "By age eighteen he filed a patent and built a factory.",
+    "The cheap purple replaced expensive natural dyes and made fashion affordable."
+   ]
+  },
+  {
+   "feel": "legacy",
+   "lines": [
+    "Today mauveine’s chemistry still teaches students about oxidation reactions.",
+    "Its success launched the synthetic organic chemicals industry that powers modern textiles."
+   ]
+  }
+ ],
+ "claims": [
+  {
+   "claim": "Perkin was trying to synthesize quinine for malaria treatment when he discovered mauveine in 1856.",
+   "url": "https://en.wikipedia.org/wiki/William_Henry_Perkin"
+  },
+  {
+   "claim": "He oxidized aniline with potassium dichromate, producing a purple substance that could dye silk.",
+   "url": "https://en.wikipedia.org/wiki/Mauveine"
+  },
+  {
+   "claim": "Mauveine is a mixture of aromatic compounds formed by linking aniline molecules in acid.",
+   "url": "https://en.wikipedia.org/wiki/Mauveine"
+  },
+  {
+   "claim": "The discovery sparked the synthetic organic chemicals industry and changed fashion.",
+   "url": "https://en.wikipedia.org/wiki/William_Henry_Perkin"
+  }
+ ],
+ "key_words": [
+  "flask",
+  "quinine",
+  "aniline",
+  "purple",
+  "mauveine",
+  "synthetic",
+  "dye",
+  "fashion",
+  "oxidation",
+  "industry"
+ ]
+}
