@@ -1,0 +1,277 @@
+{
+ "era": "1890s",
+ "cast": {
+  "engineer": "a 43 year old Russian engineer with a sharp angular face, deep-set dark eyes, a handlebar moustache, short dark brown hair, wearing a dark wool frock coat with a stiff white collar and dark tie, 1890s",
+  "assistant": "a 25 year old Russian laboratory assistant with a round youthful face, messy light brown hair, clean shaven, wearing a brown canvas work apron over a rolled-sleeve linen shirt, 1890s",
+  "worker": "a 35 year old Russian metal worker with a broad weathered face, short black hair, a thick black beard, wearing a heavy leather apron over a grey wool shirt, 1890s",
+  "merchant": "a 51 year old Russian merchant with a thin gaunt face, a long drooping white moustache, sparse white hair combed straight back, wearing a dark green velvet jacket over a cream waistcoat and black cravat, 1890s"
+ },
+ "music": "epic",
+ "key_words": [
+  "Engineer#1",
+  "tower#1",
+  "Standard#1",
+  "Traditional#1",
+  "Heavy#1",
+  "Building#1",
+  "holding#1",
+  "Shukhov#1",
+  "Straight#1",
+  "This#1",
+  "The#1",
+  "That#1",
+  "Thousands#1"
+ ],
+ "shots": [
+  {
+   "name": "eng",
+   "at": 0,
+   "who": "engineer",
+   "clip": true,
+   "prompt": "medium shot, an engineer in a dark wool frock coat pointing at a blueprint on a wooden table, he is {engineer}, 1890s drafting room, warm lamp light",
+   "motion": "he points firmly at the blueprint, slow camera push in",
+   "check": "Is a man pointing at a blueprint?"
+  },
+  {
+   "name": "stack",
+   "at": "stacked#1",
+   "clip": true,
+   "prompt": "close-up of hands laying straight steel metal beams across each other on a workshop floor, 1890s, bright natural light",
+   "motion": "the hands position a steel beam into place, slow camera push in",
+   "check": "Are hands placing steel beams?"
+  },
+  {
+   "name": "cage",
+   "at": "twisting#1",
+   "hit": "twisting#1",
+   "clip": true,
+   "prompt": "medium shot, a metal worker holding a curved steel rod forming a twisting lattice structure, he is {worker}, 1890s factory, smoke and sparks",
+   "motion": "he bends the steel rod slightly, sparks fly, slow camera push in",
+   "check": "Is a man holding a steel rod?"
+  },
+  {
+   "name": "build",
+   "at": "built#1",
+   "xfade": true,
+   "move": "push",
+   "prompt": "wide shot of a tall open-framework metal water-tower rising against a grey sky, 1890s industrial yard",
+   "check": "Is there a tall metal tower?"
+  },
+  {
+   "name": "tower",
+   "at": "water-tower#1",
+   "who": "engineer",
+   "clip": true,
+   "prompt": "medium shot, an engineer looking up admiringly at a tall metal tower structure, he is {engineer}, 1890s, bright daylight",
+   "motion": "he looks up and shields his eyes from the sun, slow camera push in",
+   "check": "Is a man looking up?"
+  },
+  {
+   "name": "standard",
+   "at": "Standard#1",
+   "who": "merchant",
+   "clip": true,
+   "prompt": "medium shot, a thin merchant pointing at a pile of heavy steel girders on a muddy wharf, he is {merchant}, 1890s industrial port, overcast day",
+   "motion": "he points at the heavy girders and shakes his head, slow camera push in",
+   "check": "Is a man pointing at steel girders?"
+  },
+  {
+   "name": "required",
+   "at": "required#1",
+   "who": "engineer",
+   "clip": true,
+   "prompt": "medium close-up, an engineer writing calculations on an unrolled blueprint at a wooden desk piled with iron weights, he is {engineer}, 1890s office, warm lamp light",
+   "motion": "he writes fast on the blueprint and frowns, slow camera push in",
+   "check": "Is a man writing on a blueprint?"
+  },
+  {
+   "name": "traditional",
+   "at": "Traditional#1",
+   "who": "worker",
+   "clip": true,
+   "prompt": "medium shot, {worker} lifting a heavy stone block onto a wooden cart with great strain, dirty apron, 1890s construction site, morning light",
+   "motion": "he hoists the heavy stone block onto the cart, slow camera push in",
+   "xfade": true,
+   "check": "Is a man lifting a stone block?"
+  },
+  {
+   "name": "expensive",
+   "at": "expensive#1",
+   "who": "merchant",
+   "clip": true,
+   "prompt": "close-up, a thin merchant holding a long ledger book and rubbing his forehead with a worried expression, he is {merchant}, 1890s office, oil lamp",
+   "motion": "he rubs his forehead and closes the ledger, slow camera push in",
+   "hit": "expensive#1",
+   "check": "Is a man holding a ledger book?"
+  },
+  {
+   "name": "heavy",
+   "at": "Heavy#2",
+   "who": "worker",
+   "clip": true,
+   "prompt": "medium shot, a metal worker carrying a massive dark iron beam on his shoulder, he is {worker}, a cluttered 1890s factory yard, overcast light",
+   "motion": "he stumbles slightly under the heavy iron beam, slow camera push in",
+   "check": "Is a man carrying an iron beam?"
+  },
+  {
+   "name": "quantities",
+   "at": "quantities#1",
+   "move": "push",
+   "prompt": "wide shot of a huge pile of heavy iron beams stacked high on the ground inside a dark industrial yard, 1890s",
+   "check": "Are there piles of iron beams?"
+  },
+  {
+   "name": "loads",
+   "at": "loads#1",
+   "who": "engineer",
+   "clip": true,
+   "prompt": "medium close-up, an engineer frowning at a huge pile of heavy iron girders, he is {engineer}, 1890s construction site, grey daylight",
+   "motion": "he frowns deeply at the girders, slow camera push in",
+   "hit": "loads#1",
+   "check": "Is an engineer frowning at girders?"
+  },
+  {
+   "name": "weight",
+   "at": "heavy#3",
+   "who": "worker",
+   "clip": true,
+   "prompt": "close-up, a metal worker wiping sweat from his forehead with the back of his hand, he is {worker}, dark factory interior, dim light",
+   "motion": "he wipes his sweaty forehead, slow camera push in",
+   "hit": "weight#1",
+   "check": "Is a worker wiping his forehead?"
+  },
+  {
+   "name": "umbrella",
+   "at": "You#1",
+   "who": "assistant",
+   "clip": true,
+   "prompt": "medium shot, a young man holding a wide black umbrella tilted against a strong gust of wind on a rainy street, he is {assistant}, grey stormy sky",
+   "motion": "he grips the umbrella tightly as wind tugs it, slow camera push in",
+   "check": "Is a man holding an umbrella?"
+  },
+  {
+   "name": "wind_catch",
+   "at": "strong#1",
+   "clip": true,
+   "prompt": "close-up of a wide flat wooden panel straining against strong wind, autumn leaves blowing past, outdoor cloudy daylight",
+   "motion": "the wooden panel shakes in the wind, slow camera push in",
+   "check": "Is there a wooden panel in the wind?"
+  },
+  {
+   "name": "open_mesh",
+   "at": "surfaces#1",
+   "move": "push",
+   "prompt": "close-up of an open metal wire grid panel letting air blow freely through, autumn leaves passing between wire gaps, grey daylight",
+   "check": "Is there an open metal grid panel?"
+  },
+  {
+   "name": "air_through",
+   "at": "open#1",
+   "who": "worker",
+   "clip": true,
+   "prompt": "medium shot, a metal worker holding up a light wire lattice frame while wind blows faint smoke right through open gaps, he is {worker}, workshop yard",
+   "motion": "smoke drifts through the lattice frame, slow camera push in",
+   "check": "Is a man holding a metal frame?"
+  },
+  {
+   "name": "geometry",
+   "at": "Shukhov#2",
+   "who": "engineer",
+   "xfade": true,
+   "clip": true,
+   "prompt": "medium shot, a man drawing precise hyperbolic geometric curves with a brass compass on a large paper blueprint, he is {engineer}, warm desk lamp light",
+   "motion": "he draws a smooth curve on paper with a compass, slow camera push in",
+   "check": "Is a man drawing on paper with a compass?"
+  },
+  {
+   "name": "hyperboloid_model",
+   "at": "design#1",
+   "move": "push",
+   "prompt": "close-up of a small tabletop model made of crisscrossing straight wooden sticks forming a curved hyperboloid cage, wooden desk, morning window light",
+   "check": "Is there a small model made of wooden sticks?"
+  },
+  {
+   "name": "curved_forms",
+   "at": "structural#1",
+   "who": "engineer",
+   "clip": true,
+   "prompt": "medium close-up, a man lifting a light wire hyperboloid structure model off a wooden desk to inspect it, he is {engineer}, 1890s drafting room",
+   "motion": "he lifts the model gently and turns it, slow camera push in",
+   "check": "Is a man holding a metal model?"
+  },
+  {
+   "name": "beams",
+   "at": "Straight#2",
+   "who": "engineer",
+   "clip": true,
+   "prompt": "medium shot, {engineer} placing long straight steel beams across a wooden workbench in a workshop, 1890s, warm lamp light",
+   "motion": "he lays the steel beam flat, slow camera push in",
+   "check": "Is a man placing steel beams?"
+  },
+  {
+   "name": "surface",
+   "at": "This#1",
+   "clip": true,
+   "prompt": "close-up of hands twisting two straight metal rods into a curved lattice shape on a wooden table, 1890s workshop, warm light",
+   "motion": "the hands twist the metal rods into a curve, slow camera push in",
+   "check": "Are hands twisting metal rods?"
+  },
+  {
+   "name": "design",
+   "at": "The#2",
+   "who": "engineer",
+   "clip": true,
+   "prompt": "medium shot, {engineer} drawing curved architectural lines on a large parchment paper with a compass, 1890s desk, oil lamp",
+   "motion": "he draws an arc with the compass, slow camera push in",
+   "check": "Is a man drawing on paper?"
+  },
+  {
+   "name": "material",
+   "at": "strength#1",
+   "clip": true,
+   "prompt": "close-up of a lightweight metal lattice tower model standing on a wooden table, 1890s workshop, warm side light",
+   "motion": "light glints off the metal bars, slow camera push in",
+   "check": "Is there a metal lattice tower model?"
+  },
+  {
+   "name": "model_tower",
+   "at": "That#2",
+   "who": "engineer",
+   "clip": true,
+   "prompt": "medium shot, {engineer} pointing proudly at the base of a tall steel tower, bright morning light",
+   "motion": "he points up at the tower, slow camera push in",
+   "xfade": true,
+   "check": "Is a man pointing at a steel tower?"
+  },
+  {
+   "name": "model_tower_top",
+   "at": "water-tower#2",
+   "move": "up",
+   "prompt": "low angle medium shot looking up at the top section of a tall curved steel water tower against a bright blue sky, 1890s",
+   "check": "Is there a top of a tall steel tower?"
+  },
+  {
+   "name": "map_russia",
+   "at": "Imperial#1",
+   "move": "push",
+   "prompt": "close-up of an old paper map of Imperial Russia on a wooden table, with dozens of tiny drawn steel towers marked in ink, warm lamp light",
+   "hit": "Imperial#1",
+   "check": "Is there a map with drawn towers?"
+  },
+  {
+   "name": "thousands",
+   "at": "Thousands#1",
+   "move": "pull",
+   "prompt": "wide shot of a sunny landscape with tall steel water towers standing across green fields, 1890s",
+   "hit": "world#1",
+   "check": "Are there tall steel towers across a landscape?"
+  },
+  {
+   "name": "thousands_end",
+   "at": "world#1",
+   "move": "push",
+   "prompt": "wide shot of another tall steel water tower rising against a bright sunset sky, 1890s",
+   "check": "Is there a tall steel tower against a sunset sky?"
+  }
+ ]
+}
