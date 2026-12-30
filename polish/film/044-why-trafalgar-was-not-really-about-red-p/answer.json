@@ -18,16 +18,14 @@
    {
     "feel": "dread",
     "lines": [
-     "Nelson had 27 ships of the line. Villeneuve had 33.",
      "Nelson was outnumbered and outgunned."
     ]
    },
    {
     "feel": "determination",
     "lines": [
-     "Back then, fleets fought in two parallel lines, often with no clear winner.",
-     "Nelson wanted chaos instead.",
-     "Two columns would sail straight into the enemy line and break it into pieces.",
+     "Nelson wanted to break the enemy line into a chaotic fight.",
+     "His two columns would sail straight at the line and break it into pieces.",
      "Then his well-trained crews could fight ship to ship."
     ]
    },
@@ -80,13 +78,13 @@
    "Villeneuve",
    "Cádiz",
    "outnumbered",
-   "parallel lines",
-   "chaos",
+   "chaotic fight",
    "two columns",
    "well-trained",
    "Nelson Chequer",
    "football",
    "flagship",
+   "pennants",
    "captured",
    "destroyed",
    "marksman",
@@ -107,15 +105,7 @@
     "url": "https://en.wikipedia.org/wiki/Battle_of_Trafalgar"
    },
    {
-    "claim": "On 21 October, Admiral Nelson had 27 ships of the line; Villeneuve fielded 33 ships of the line.",
-    "url": "https://en.wikipedia.org/wiki/Battle_of_Trafalgar"
-   },
-   {
     "claim": "Nelson was outnumbered and outgunned.",
-    "url": "https://en.wikipedia.org/wiki/Battle_of_Trafalgar"
-   },
-   {
-    "claim": "The prevailing tactic was to approach in a single line of battle and engage in parallel lines, which often led to inconclusive battles.",
     "url": "https://en.wikipedia.org/wiki/Battle_of_Trafalgar"
    },
    {
@@ -217,24 +207,8 @@
     "check": "Is a man looking through a spyglass?"
    },
    {
-    "name": "nelson_counts",
-    "at": "Nelson#2",
-    "who": "nelson",
-    "clip": true,
-    "prompt": "medium shot, a one-armed admiral pointing out to sea from the rail of his flagship, he is {nelson}, grey Atlantic swell behind, overcast light",
-    "motion": "he points and moves his arm along the horizon, slow camera push in",
-    "check": "Is a man pointing out to sea?"
-   },
-   {
-    "name": "enemy_line",
-    "at": "Villeneuve#2",
-    "move": "right",
-    "prompt": "wide shot, a long line of huge dark wooden warships with rows of cannons along their sides, grey sea and low clouds",
-    "check": "Is there a long line of warships?"
-   },
-   {
     "name": "outnumbered",
-    "at": "Nelson#3",
+    "at": "Nelson#2",
     "who": "nelson",
     "clip": true,
     "prompt": "close-up, a one-armed admiral gripping the wooden rail and frowning hard at the horizon, he is {nelson}, wind in his hair, cold grey light",
@@ -243,32 +217,25 @@
     "hit": "outnumbered#1"
    },
    {
-    "name": "parallel",
-    "at": "Back#1",
-    "move": "down",
-    "prompt": "high angle wide shot, two straight parallel lines of sailing warships firing cannons at each other across open water, white smoke clouds between them",
-    "check": "Are two lines of ships firing at each other?",
-    "xfade": true
-   },
-   {
-    "name": "no_winner",
-    "at": "often#1",
-    "move": "pull",
-    "prompt": "wide shot, battered sailing warships drifting apart through thick grey gun smoke on a calm sea, torn sails, late afternoon light",
-    "check": "Are warships drifting apart in smoke?"
-   },
-   {
     "name": "chaos",
-    "at": "Nelson#4",
+    "at": "Nelson#3",
     "who": "nelson",
     "clip": true,
     "prompt": "medium shot, a one-armed admiral slapping his hand down on a sea chart spread on a cabin table, he is {nelson}, a wood panelled ship cabin, lantern light",
     "motion": "his hand comes down on the chart, slow camera push in",
-    "check": "Is a man slapping his hand on a table?"
+    "check": "Is a man slapping his hand on a table?",
+    "xfade": true
+   },
+   {
+    "name": "enemy_line",
+    "at": "enemy#1",
+    "move": "right",
+    "prompt": "wide shot, a long line of huge dark wooden warships with rows of cannons along their sides, grey sea and low clouds",
+    "check": "Is there a long line of warships?"
    },
    {
     "name": "columns",
-    "at": "Two#2",
+    "at": "His#2",
     "move": "push",
     "prompt": "high angle wide shot, two long columns of sailing warships heading straight toward a long line of enemy ships, open blue sea, bright sun",
     "check": "Are there two columns of sailing ships?"
@@ -354,12 +321,19 @@
     "check": "Is a boy kicking a ball?"
    },
    {
-    "name": "cut_line",
+    "name": "dawn",
     "at": "On#2",
+    "move": "push",
+    "prompt": "wide shot, a calm grey Atlantic sea at dawn with a fleet of sailing warships on the far horizon, pale pink sky",
+    "check": "Are sailing ships on the horizon?",
+    "xfade": true
+   },
+   {
+    "name": "cut_line",
+    "at": "Nelson's#1",
     "move": "down",
     "prompt": "high angle wide shot, two columns of sailing warships slicing through a long curved line of enemy ships, white cannon smoke rising, grey sea",
-    "check": "Are ships cutting through a line of ships?",
-    "xfade": true
+    "check": "Are ships cutting through a line of ships?"
    },
    {
     "name": "broadside",
@@ -371,7 +345,7 @@
    },
    {
     "name": "spyglass",
-    "at": "Nelson#7",
+    "at": "Nelson#6",
     "who": "nelson",
     "clip": true,
     "prompt": "close-up, a one-armed admiral squinting through a brass spyglass on a smoky deck, he is {nelson}, drifting gun smoke, hazy light",
@@ -429,7 +403,7 @@
    },
    {
     "name": "dying",
-    "at": "Nelson#9",
+    "at": "Nelson#8",
     "who": "nelson",
     "clip": true,
     "prompt": "close-up, a pale one-armed admiral lying on a blanket below deck, eyes half closed, he is {nelson}, a low wooden ceiling, dim lantern light",
@@ -439,7 +413,7 @@
    },
    {
     "name": "sword",
-    "at": "Villeneuve#3",
+    "at": "Villeneuve#2",
     "who": "villeneuve",
     "clip": true,
     "prompt": "medium shot, an admiral handing his sword to a British officer on a ruined deck, he is {villeneuve}, smoke behind, grey evening light",
