@@ -179,6 +179,15 @@
     "xfade": true
    },
    {
+    "name": "arrive",
+    "at": "joined#1",
+    "prompt": "medium shot, a young doctor pushing open a tall wooden ward door and stepping in, he is {semmelweis}, 1840s hospital corridor, grey morning light",
+    "check": "Is a man pushing open a tall door?",
+    "who": "semmelweis",
+    "clip": true,
+    "motion": "he pushes the door open, slow camera push in"
+   },
+   {
     "name": "ward",
     "at": "maternity#1",
     "prompt": "wide shot, a long vaulted hospital ward with two rows of iron beds and women lying in them, tall arched windows, grey daylight, 1840s",

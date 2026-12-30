@@ -231,10 +231,19 @@
    },
    {
     "name": "institute",
-    "at": "he#2",
+    "at": "in#3",
     "prompt": "wide shot, a grand pale grey stone building on a frozen canal embankment in Leningrad, snow falling, winter afternoon, 1920s",
     "check": "Is this a stone building beside a canal?",
     "move": "push"
+   },
+   {
+    "name": "doors",
+    "at": "founded#1",
+    "prompt": "medium shot, a man pushing open tall carved wooden doors of a stone building, he is {vavilov}, snowy winter light, 1920s",
+    "check": "Is a man pushing open tall wooden doors?",
+    "who": "vavilov",
+    "clip": true,
+    "motion": "he pushes the doors open, slow camera push in"
    },
    {
     "name": "hall",

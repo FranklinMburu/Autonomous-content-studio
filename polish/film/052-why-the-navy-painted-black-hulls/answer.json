@@ -253,6 +253,14 @@
     "motion": "he taps the model ship and frowns, slow camera push in"
    },
    {
+    "name": "vote",
+    "at": "considered#1",
+    "prompt": "medium shot, a row of admirals in black tailcoats raising their hands in a vote around a long polished table, wood-panelled room, window light",
+    "check": "Are men raising their hands around a table?",
+    "clip": true,
+    "motion": "the admirals raise their hands, slow camera pull back"
+   },
+   {
     "name": "push",
     "at": "sell#1",
     "prompt": "close-up, a hand pushing a small model iron ship away across a polished wooden table, window light",
