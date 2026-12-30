@@ -3,5 +3,8 @@
  "draft": "draft-052-why-james-lind-tested-citrus-run261",
  "episode": "episodes/hidden_reasons/052-why-james-lind-tested-citrus",
  "opened": "2026-12-24T17:25:42+00:00",
- "status": "waiting"
+ "status": "accepted",
+ "checked": "2026-12-30T09:41:21+00:00",
+ "last_answer_by": "pull request #353 by FranklinMburu",
+ "tries": 0
 }
