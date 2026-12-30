@@ -3,7 +3,8 @@ name: "Pipeline 2: polish gate"
 # files as DATA only (PR code is never executed), runs the gates, fact check and judge, copies accepted scripts
 # into pipeline/ready on main, records reasons for rejected ones, then closes the PR.
 on:
-  pull_request_target:
+  # not pull_request_target: GitHub blocks it by default in public repos since 2 Dec 2026 (see polish-return.yml)
+  pull_request:
     types: [opened, reopened, synchronize, ready_for_review]
     branches: [main]
     paths: ["pipeline/queue/**"]
@@ -17,6 +18,7 @@ concurrency:
   cancel-in-progress: true
 jobs:
   gate:
+    if: github.event.pull_request.head.repo.full_name == github.repository   # forks get no secrets: skip them
     runs-on: ubuntu-latest
     timeout-minutes: 30
     env:

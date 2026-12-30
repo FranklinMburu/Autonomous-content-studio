@@ -1,0 +1,88 @@
+{
+ "title": "Why Koch Needed Solid Agar",
+ "channel": "Hidden Reasons",
+ "topic": "Why Robert Koch used solid agar plates in 1882 (Germany) to isolate pure bacterial colonies, enabling the identification of the tuberculosis bacillus",
+ "voice": "af_heart",
+ "speed": 1.15,
+ "pace": {
+  "gap_line": 0.22,
+  "gap_beat": 0.42,
+  "lead_in": 0.08,
+  "tail": 0.7,
+  "trim_tail": 0.06
+ },
+ "beats": [
+  {
+   "feel": "curiosity",
+   "lines": [
+    "Robert Koch steadied a glass dish over a flame, eyes on the liquid."
+   ]
+  },
+  {
+   "feel": "skepticism",
+   "lines": [
+    "He tried potato slices and gelatin, but they melted at body temperature."
+   ]
+  },
+  {
+   "feel": "tension",
+   "lines": [
+    "In 1881 his assistant’s wife, Fanny Hesse, suggested agar.",
+    "A jam‑making gel that never liquefies at 37 °C.",
+    "Koch poured clear agar into the dish and let it set.",
+    "He spread the sample across the surface, hoping each cell would grow alone.",
+    "Days later tiny round colonies appeared, each a clone of one cell."
+   ]
+  },
+  {
+   "feel": "recognition",
+   "lines": [
+    "You see, it’s like butter on toast – each patch stays separate."
+   ]
+  },
+  {
+   "feel": "awe",
+   "lines": [
+    "Agar stays firm at body temperature and isn’t broken down by most bacteria.",
+    "It gives a transparent, stable stage for each cell.",
+    "That purity let Koch pick one colony and grow it alone.",
+    "He finally saw the long thin tubercle bacillus.",
+    "With pure colonies he could infect guinea pigs and prove the germ caused tuberculosis."
+   ]
+  },
+  {
+   "feel": "surprise",
+   "lines": [
+    "The same solid plate revealed the TB bug.",
+    "It later became the basis for the Petri dish we still use.",
+    "That simple plate turned a mystery into a microscope‑clear culprit."
+   ]
+  }
+ ],
+ "claims": [
+  {
+   "claim": "In 1881 Fanny Hesse suggested agar as a solidifying agent for bacterial cultures.",
+   "url": "https://en.wikipedia.org/wiki/Agar_plate"
+  },
+  {
+   "claim": "Agar remains solid at 37 °C and is not degraded by most bacteria, providing a stable transparent medium.",
+   "url": "https://en.wikipedia.org/wiki/Agar_plate"
+  },
+  {
+   "claim": "Koch used solid agar plates in 1882 to isolate pure colonies, enabling identification of the tuberculosis bacillus.",
+   "url": "https://en.wikipedia.org/wiki/Robert_Koch"
+  }
+ ],
+ "key_words": [
+  "Koch",
+  "agar",
+  "pure",
+  "colonies",
+  "tuberculosis",
+  "bacillus",
+  "solid",
+  "plate",
+  "isolate",
+  "identification"
+ ]
+}

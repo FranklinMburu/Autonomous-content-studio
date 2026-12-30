@@ -1,0 +1,107 @@
+{
+ "title": "Why Mantegazza Called Cocaine A Miracle Drug",
+ "channel": "Hidden Reasons",
+ "topic": "Why the Italian surgeon Paolo Mantegazza used a mixture of cocaine and ether as a local anesthetic in battlefield surgeries (Italy, 1867)",
+ "voice": "af_heart",
+ "speed": 1.15,
+ "pace": {
+  "gap_line": 0.22,
+  "gap_beat": 0.42,
+  "lead_in": 0.08,
+  "tail": 0.7,
+  "trim_tail": 0.06
+ },
+ "beats": [
+  {
+   "lines": [
+    "A surgeon chewed coca leaves and tested the drug on his own body.",
+    "That surgeon was Paolo Mantegazza."
+   ],
+   "feel": "curiosity"
+  },
+  {
+   "lines": [
+    "Mantegazza returned to Italy in 1858 and became a surgeon at Milan Hospital.",
+    "Mantegazza faced fierce attacks because of how much vivisection he practiced.",
+    "In 1859, Mantegazza tested coca leaves on himself."
+   ],
+   "feel": "sympathy"
+  },
+  {
+   "lines": [
+    "In South America, Mantegazza had seen Indigenous people use coca.",
+    "Mantegazza believed cocaine was a miracle drug that would change humankind.",
+    "Mantegazza wrote that two coca leaves carried him through tens of thousands of words."
+   ],
+   "feel": "wonder"
+  },
+  {
+   "lines": [
+    "You see, it's like putting ice on a scraped knee.",
+    "The sting fades only where the ice touches."
+   ],
+   "feel": "recognition"
+  },
+  {
+   "lines": [
+    "Cocaine makes the skin numb where it is applied.",
+    "Cocaine squeezes blood vessels smaller, so wounds bleed less.",
+    "Topical cocaine has limited absorption into the bloodstream.",
+    "Its mind-altering effects stay minimal."
+   ],
+   "feel": "awe"
+  },
+  {
+   "lines": [
+    "Yet Mantegazza wrote that he would rather have ten years with coca.",
+    "Mantegazza would rather have that than countless centuries without it.",
+    "Today, cocaine is rarely prescribed because its abuse potential is huge."
+   ],
+   "feel": "surprise"
+  }
+ ],
+ "claims": [
+  {
+   "claim": "Mantegazza returned to Italy in 1858, was appointed surgeon at Milan Hospital, and later became the object of fierce attacks because of the extent to which he practised vivisection.",
+   "url": "https://en.wikipedia.org/wiki/Paolo_Mantegazza"
+  },
+  {
+   "claim": "After returning from South America, where he had witnessed the use of coca by indigenous people, Mantegazza tested coca leaves on himself in 1859 and wrote that two coca leaves carried him flying through 77,438 words of his own writing.",
+   "url": "https://en.wikipedia.org/wiki/Paolo_Mantegazza"
+  },
+  {
+   "claim": "Mantegazza believed drugs and certain foods would change humankind in the future and defended the experimental investigation and use of cocaine as one of these miracle drugs.",
+   "url": "https://en.wikipedia.org/wiki/Paolo_Mantegazza"
+  },
+  {
+   "claim": "Cocaine was historically a standard topical medication used as a local anesthetic with intrinsic vasoconstrictor properties, and is used to help control pain and bleeding during surgery.",
+   "url": "https://en.wikipedia.org/wiki/Cocaine"
+  },
+  {
+   "claim": "When used topically, cocaine is generally safe; although some absorption and systemic effects may occur, its absorption into the bloodstream is limited and its psychoactive effects are minimal.",
+   "url": "https://en.wikipedia.org/wiki/Cocaine"
+  },
+  {
+   "claim": "Cocaine is rarely prescribed in modern medicine due to its high potential for abuse and significant risk of adverse effects.",
+   "url": "https://en.wikipedia.org/wiki/Cocaine"
+  },
+  {
+   "claim": "Mantegazza wrote that he would rather have a life span of ten years with coca than one of countless centuries without coca.",
+   "url": "https://en.wikipedia.org/wiki/Paolo_Mantegazza"
+  }
+ ],
+ "key_words": [
+  "cocaine",
+  "coca",
+  "Mantegazza",
+  "surgeon",
+  "numb",
+  "vessels",
+  "wounds",
+  "bleed",
+  "bloodstream",
+  "miracle",
+  "vivisection",
+  "safe"
+ ]
+}

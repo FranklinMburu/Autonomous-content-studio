@@ -1,0 +1,88 @@
+{
+ "title": "Why Millikan Chose Oil Droplets",
+ "channel": "Hidden Reasons",
+ "topic": "Why the American physicist Robert A. Millikan used oil droplets to measure the electron charge (Chicago, 1909)",
+ "voice": "af_heart",
+ "speed": 1.15,
+ "pace": {
+  "gap_line": 0.22,
+  "gap_beat": 0.42,
+  "lead_in": 0.08,
+  "tail": 0.7,
+  "trim_tail": 0.06
+ },
+ "beats": [
+  {
+   "feel": "curiosity",
+   "lines": [
+    "Robert Millikan steadied a tiny bead of oil, letting it hover between two plates."
+   ]
+  },
+  {
+   "feel": "skepticism",
+   "lines": [
+    "Many physicists thought a speck of oil could not tell anything about invisible electrons."
+   ]
+  },
+  {
+   "feel": "determination",
+   "lines": [
+    "He sprayed a fine mist of oil into a glass chamber.",
+    "Some droplets picked up charge from the nozzle’s friction.",
+    "He turned the voltage on and watched charged drops rise against gravity."
+   ]
+  },
+  {
+   "feel": "recognition",
+   "lines": [
+    "You see, it's like feeling a feather lift when you blow gently on it."
+   ]
+  },
+  {
+   "feel": "awe",
+   "lines": [
+    "Because the oil’s vapor pressure is almost zero, the droplet’s mass stays constant.",
+    "With the electric field known, he balanced electric force against gravity and air resistance.",
+    "He measured the droplet’s fall speed to get its radius using Stokes’ law.",
+    "From that balance he calculated each droplet’s charge.",
+    "Repeating the measurement showed every charge was an exact multiple of one tiny value – the electron’s charge."
+   ]
+  },
+  {
+   "feel": "surprise",
+   "lines": [
+    "The simple oil drop became the first precise ruler for the elementary charge."
+   ]
+  }
+ ],
+ "claims": [
+  {
+   "claim": "Millikan and Fletcher measured the elementary charge using oil droplets between parallel metal plates in 1909.",
+   "url": "https://en.wikipedia.org/wiki/Oil_drop_experiment"
+  },
+  {
+   "claim": "The oil used had extremely low vapor pressure so its mass did not change during the experiment.",
+   "url": "https://en.wikipedia.org/wiki/Oil_drop_experiment"
+  },
+  {
+   "claim": "Droplets became charged through friction with the nozzle and could be made to rise by applying a voltage.",
+   "url": "https://en.wikipedia.org/wiki/Oil_drop_experiment"
+  },
+  {
+   "claim": "Balancing electric force with gravity and viscous drag allowed calculation of each droplet’s charge, revealing integer multiples of a base value.",
+   "url": "https://en.wikipedia.org/wiki/Oil_drop_experiment"
+  }
+ ],
+ "key_words": [
+  "oil",
+  "droplets",
+  "electric",
+  "charge",
+  "gravity",
+  "viscosity",
+  "millikan",
+  "electron",
+  "hover",
+  "plate"
+ ]
+}

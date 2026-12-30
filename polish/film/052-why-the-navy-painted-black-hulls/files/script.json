@@ -1,0 +1,79 @@
+{
+ "title": "Why the Navy painted black hulls",
+ "channel": "Hidden Reasons",
+ "topic": "Why the Royal Navy painted its ships' hulls black during the War of 1812 (Atlantic, 1813) to reduce fouling by barnacles in cold waters",
+ "voice": "af_heart",
+ "speed": 1.15,
+ "pace": {
+  "gap_line": 0.22,
+  "gap_beat": 0.42,
+  "lead_in": 0.08,
+  "tail": 0.7,
+  "trim_tail": 0.06
+ },
+ "beats": [
+  {
+   "feel": "curiosity",
+   "lines": [
+    "A shipwright drenched a new frigate’s hull in thick black tar.",
+    "The crew watched the dark slime spread like midnight ink."
+   ]
+  },
+  {
+   "feel": "skepticism",
+   "lines": [
+    "Sailors snickered, shouting, “Barnacles love wood, not paint!”",
+    "They mocked the idea that colour could stop sea growth."
+   ]
+  },
+  {
+   "feel": "tension",
+   "lines": [
+    "The ship turned north into the icy Atlantic of 1813.",
+    "Barnacle larvae swarmed, ready to cling to any surface.",
+    "Every knot of speed vanished as slime thickened."
+   ]
+  },
+  {
+   "feel": "recognition",
+   "lines": [
+    "You see how a greasy pan slows water flow from the faucet."
+   ]
+  },
+  {
+   "feel": "clarity",
+   "lines": [
+    "The black coating was an early anti‑fouling paint.",
+    "Its copper‑rich mixture leached biocide into the cold water.",
+    "Barnacle larvae could not attach, keeping the hull smooth."
+   ]
+  },
+  {
+   "feel": "surprise",
+   "lines": [
+    "Ironically, the same dark paint that saved speed also stained the sea.",
+    "That copper runoff foreshadowed the modern pollution debates."
+   ]
+  }
+ ],
+ "claims": [
+  {
+   "claim": "Anti‑fouling paint slows the growth of barnacles on a hull.",
+   "url": "https://en.wikipedia.org/wiki/Anti-fouling_paint"
+  },
+  {
+   "claim": "Copper compounds in early anti‑fouling coatings release biocide into the water.",
+   "url": "https://en.wikipedia.org/wiki/Anti-fouling_paint"
+  }
+ ],
+ "key_words": [
+  "black hull",
+  "anti‑fouling",
+  "barnacles",
+  "copper",
+  "drag",
+  "cold waters",
+  "paint",
+  "Royal Navy"
+ ]
+}
