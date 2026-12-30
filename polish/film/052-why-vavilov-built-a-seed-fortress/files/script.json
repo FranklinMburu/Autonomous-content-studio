@@ -1,0 +1,81 @@
+{
+ "title": "Why Vavilov Built a Seed Fortress",
+ "channel": "Hidden Reasons",
+ "topic": "Why the Soviet geologist Nikolai Vavilov established a network of seed banks across the USSR (Moscow, 1921) to safeguard crop diversity against future famines",
+ "voice": "af_heart",
+ "speed": 1.15,
+ "pace": {
+  "gap_line": 0.22,
+  "gap_beat": 0.42,
+  "lead_in": 0.08,
+  "tail": 0.7,
+  "trim_tail": 0.06
+ },
+ "beats": [
+  {
+   "feel": "curiosity",
+   "lines": [
+    "A scientist sprinted through Moscow, arms loaded with seed crates, heart pounding."
+   ]
+  },
+  {
+   "feel": "sympathy",
+   "lines": [
+    "Bystanders jeered, calling his frantic haul a pointless hoard.",
+    "They whispered that a bank of seeds could never feed a starving nation."
+   ]
+  },
+  {
+   "feel": "dread",
+   "lines": [
+    "Across the Soviet steppe, famine gnawed at villages already weakened by forced collectivization.",
+    "Harvests failed, and empty fields turned families into shadows of hunger.",
+    "Vavilov remembered his father's poverty and vowed to stop the next disaster."
+   ]
+  },
+  {
+   "feel": "recognition",
+   "lines": [
+    "You see, it’s like keeping a spare key for every door you own."
+   ]
+  },
+  {
+   "feel": "awe",
+   "lines": [
+    "In 1921 Vavilov founded the Institute of Plant Industry, the world’s first massive seed bank.",
+    "He opened vaults in Moscow, Leningrad and other cities, each holding thousands of wheat, legume and grain varieties.",
+    "These collections let future breeders restore crops after any catastrophe."
+   ]
+  },
+  {
+   "feel": "surprise",
+   "lines": [
+    "When the 28‑month Siege of Leningrad raged, botanists refused to eat the precious seeds, choosing starvation instead.",
+    "Their sacrifice saved the gene bank, which later fed global agriculture for decades."
+   ]
+  }
+ ],
+ "claims": [
+  {
+   "claim": "Vavilov founded the Institute of Plant Industry in 1921 to create a large seed collection.",
+   "url": "https://en.wikipedia.org/wiki/Institute_of_Plant_Industry"
+  },
+  {
+   "claim": "Famine in the late 1920s drove Vavilov to safeguard crop diversity.",
+   "url": "https://en.wikipedia.org/wiki/Nikolai_Vavilov"
+  },
+  {
+   "claim": "During the 28‑month Siege of Leningrad, staff protected the seed bank at the cost of their own lives.",
+   "url": "https://en.wikipedia.org/wiki/Institute_of_Plant_Industry"
+  }
+ ],
+ "key_words": [
+  "seed",
+  "bank",
+  "famine",
+  "Vavilov",
+  "Leningrad",
+  "collection",
+  "survival"
+ ]
+}

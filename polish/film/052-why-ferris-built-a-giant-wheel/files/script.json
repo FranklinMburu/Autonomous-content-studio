@@ -1,0 +1,90 @@
+{
+ "title": "Why Ferris Built a Giant Wheel",
+ "channel": "Hidden Reasons",
+ "topic": "Why the American civil‑engineer George Washington Gale Ferris Jr. designed a rotating wheel for the 1893 World’s Columbian Exposition (Chicago, 1893)",
+ "voice": "af_heart",
+ "speed": 1.15,
+ "pace": {
+  "gap_line": 0.22,
+  "gap_beat": 0.42,
+  "lead_in": 0.08,
+  "tail": 0.7,
+  "trim_tail": 0.06
+ },
+ "beats": [
+  {
+   "lines": [
+    "A bridge builder lifts a huge steel rim, daring the fair judges."
+   ],
+   "feel": "curiosity"
+  },
+  {
+   "lines": [
+    "The judges laugh, saying a wheel could never beat the Eiffel Tower."
+   ],
+   "feel": "sympathy"
+  },
+  {
+   "lines": [
+    "Ferris replies with a plan for a wheel taller than any tower.",
+    "He gathers four hundred thousand dollars from local investors.",
+    "Pittsburgh workers forge a seventy‑one‑ton axle, the biggest hollow piece of steel yet."
+   ],
+   "feel": "determination"
+  },
+  {
+   "lines": [
+    "Thirty‑six cabins, each holding sixty people, are attached around the rim.",
+    "The wheel turns two full circles in twenty minutes.",
+    "Every day it carries about thirty‑eight thousand visitors."
+   ],
+   "feel": "dread"
+  },
+  {
+   "lines": [
+    "You see, it feels like lifting a small house with a crane."
+   ],
+   "feel": "recognition"
+  },
+  {
+   "lines": [
+    "The directors wanted an American marvel that would ‘out‑Eiffel,’ so Ferris built a rotating wheel to give everyone a panoramic view of the fair.",
+    "From the rim riders can see the whole exhibition, the lake, and the city skyline."
+   ],
+   "feel": "awe"
+  },
+  {
+   "lines": [
+    "Ironically, the wheel that outshone the Eiffel Tower was later blown up with dynamite, leaving only its name.",
+    "Now every amusement park calls its big wheel a Ferris wheel."
+   ],
+   "feel": "surprise"
+  }
+ ],
+ "claims": [
+  {
+   "claim": "The Exposition directors issued a 1891 challenge for an attraction that would ‘out‑Eiffel.’",
+   "url": "https://en.wikipedia.org/wiki/George_Washington_Gale_Ferris_Jr."
+  },
+  {
+   "claim": "Ferris raised four hundred thousand dollars from local investors.",
+   "url": "https://en.wikipedia.org/wiki/George_Washington_Gale_Ferris_Jr."
+  },
+  {
+   "claim": "The wheel used a seventy‑one‑ton axle, the world’s largest hollow forging at the time.",
+   "url": "https://en.wikipedia.org/wiki/Ferris_wheel"
+  },
+  {
+   "claim": "The wheel was eighty point four metres tall, had thirty‑six cars holding sixty people each, and carried about thirty‑eight thousand passengers daily.",
+   "url": "https://en.wikipedia.org/wiki/Ferris_wheel"
+  }
+ ],
+ "key_words": [
+  "bridge builder",
+  "Eiffel Tower",
+  "four hundred thousand",
+  "seventy‑one‑ton axle",
+  "panoramic view",
+  "dynamite"
+ ]
+}
