@@ -1,3 +1,9 @@
-# Accepted (checked 2026-12-30T09:51:51Z, answer by pull request #346 by FranklinMburu)
+# Needs fixes (checked 2026-12-30T09:54:15Z, answer by pull request #346 by FranklinMburu)
 
-Every check passed. The video is queued: the Film queue makes it automatically.
+Fix every PROBLEM below in answer.json,
+run `python -m studio.story.filmkit check-answer polish/film/052-why-liebig-fed-the-army-manure`, then push again.
+
+```
+PROBLEM: shot bricks: only 0.58 s on screen (min 0.7)
+1 problem(s)
+```
