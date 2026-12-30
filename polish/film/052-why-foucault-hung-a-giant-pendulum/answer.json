@@ -164,14 +164,21 @@
     "move": "up"
    },
    {
-    "name": "viviani",
+    "name": "florence",
     "at": "In#1",
+    "prompt": "wide shot, red-tiled rooftops of 1660s Florence around a great brick cathedral dome, morning haze, warm light",
+    "check": "Is there a city with red-tiled roofs and a dome?",
+    "move": "right",
+    "xfade": true
+   },
+   {
+    "name": "viviani",
+    "at": "student#1",
     "prompt": "medium shot, a tall man with long curly black hair leaning over a desk and watching a small swinging weight, he is {viviani}, 1660s Florence study, candle light",
     "check": "Is a man watching a swinging weight?",
     "clip": true,
     "motion": "his eyes follow the swing, slow camera push in",
-    "who": "viviani",
-    "xfade": true
+    "who": "viviani"
    },
    {
     "name": "veer",
@@ -352,6 +359,14 @@
     "prompt": "close-up, a fan of short white chalk lines on a marble floor spreading around in a slow arc, soft daylight",
     "check": "Are there white chalk lines on a marble floor?",
     "move": "right"
+   },
+   {
+    "name": "watch",
+    "at": "11.3#1",
+    "prompt": "close-up, a brass pocket watch ticking in an open palm above a marble floor, soft daylight, 1850s",
+    "check": "Is a pocket watch in an open palm?",
+    "clip": true,
+    "motion": "the watch hand ticks forward, slow camera push in"
    },
    {
     "name": "crowd",
