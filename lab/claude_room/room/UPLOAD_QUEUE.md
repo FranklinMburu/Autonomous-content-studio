@@ -26,3 +26,4 @@ Method notes: click the title box once (real click) before the execCommand fill;
 # 12 Dec run (fired 09:09 UTC): nothing added, nothing uploaded (Studio 403; laptop helper silent 17 days). Queue: dog-L1 held, k03 held.
 # 24 Dec 21:20 UTC run: nothing added, nothing uploaded (desktop not connected; laptop helper silent 29 days). Queue: dog-L1 held, k03 held.
 # 28 Dec 08:55 UTC run: nothing added, nothing uploaded (browser signed out of Google; laptop helper silent 33 days). Queue: dog-L1 held, k03 held.
+# 30 Dec 16:23 UTC run: held (below the 8 bar), on shorts/sc: ron-bottle 7.5, ron-tractor 7, lacy-plan 5.5. Upload ron-bottle/ron-tractor only on Franklin's word, and only before the white room ends (~1 Jan); after that they are stale.
