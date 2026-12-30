@@ -37,7 +37,7 @@
     "lines": [
      "It would demonstrate a theory from Galileo.",
      "Without air resistance, objects fall at the same rate, regardless of mass.",
-     "You see, drop a coin and a leaf outside. The leaf drifts. Air holds it back."
+     "You see, air drag holds a feather back. With no drag, it falls like a hammer."
     ],
     "feel": "wonder"
    },
@@ -370,26 +370,26 @@
    {
     "name": "drop",
     "at": "You#1",
-    "prompt": "medium shot, a girl dropping a coin and a green leaf from her raised hands in a sunny backyard, green lawn, afternoon sun",
-    "check": "Is a girl dropping a leaf?",
+    "prompt": "medium shot, a man in a grey wool coat dropping a hammer and a white feather from raised hands in a breezy field, afternoon sun",
+    "check": "Is a man dropping a feather?",
     "clip": true,
-    "motion": "she opens her hands and lets go, slow camera push in"
+    "motion": "he lets go and the feather flutters sideways, slow camera push in"
    },
    {
     "name": "coin",
-    "at": "coin#1",
-    "prompt": "close-up, a shiny coin falling fast toward a green lawn, a green leaf hanging in the air above it, sunny backyard, afternoon light",
-    "check": "Is a coin falling?",
+    "at": "drag#1",
+    "prompt": "close-up, a white feather drifting slowly down through the breeze while a hammer already lies in the grass below, breezy field, afternoon sun",
+    "check": "Is a feather drifting down?",
     "clip": true,
-    "motion": "the coin drops into the grass, slow camera tilt down"
+    "motion": "the feather rocks gently as it sinks, slow camera tilt down"
    },
    {
     "name": "drift",
-    "at": "The#7",
-    "prompt": "close-up, a green leaf drifting slowly down through sunny air above a green lawn, soft afternoon light",
-    "check": "Is a leaf floating in the air?",
+    "at": "drag#2",
+    "prompt": "close-up, a white feather and a steel hammer falling side by side in an empty glass vacuum chamber, cold white light",
+    "check": "Is a feather falling beside a hammer?",
     "clip": true,
-    "motion": "the leaf rocks gently from side to side as it sinks, slow camera tilt down"
+    "motion": "both fall together at the same speed, slow camera tilt down"
    },
    {
     "name": "plain",
@@ -410,7 +410,7 @@
    },
    {
     "name": "tvcam",
-    "at": "The#9",
+    "at": "The#8",
     "prompt": "close-up of a boxy white television camera on a pole mount pointing across grey lunar dust, black sky, harsh sunlight",
     "check": "Is there a white camera?",
     "move": "push"
@@ -443,7 +443,7 @@
    },
    {
     "name": "airless",
-    "at": "The#11",
+    "at": "The#10",
     "prompt": "wide shot of a silent grey lunar plain with sharp black shadows under a pure black sky, blinding white sun low on the horizon",
     "check": "Is there a grey plain under a black sky?",
     "move": "right"
@@ -483,7 +483,7 @@
    },
    {
     "name": "closeup",
-    "at": "And#7",
+    "at": "And#6",
     "prompt": "extreme close-up of a brown striped feather resting on grey lunar dust, harsh sunlight, deep black shadows",
     "check": "Is there a feather on grey dust?",
     "move": "push",

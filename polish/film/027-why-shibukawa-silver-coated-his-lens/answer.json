@@ -166,7 +166,7 @@
    },
    {
     "name": "mirror",
-    "at": "mirror#1",
+    "at": "telescope#1",
     "prompt": "close-up of a round polished curved metal mirror gleaming at the bottom of a short wooden tube, dark study, warm candlelight",
     "check": "Is there a round shiny mirror?",
     "clip": true,
