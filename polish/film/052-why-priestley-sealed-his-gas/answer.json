@@ -1,0 +1,436 @@
+{
+ "script": {
+  "title": "Why Priestley Trapped Mice in His New Air",
+  "beats": [
+   {
+    "feel": "curiosity",
+    "lines": [
+     "Joseph Priestley trapped live mice with a strange new air."
+    ]
+   },
+   {
+    "feel": "intrigue",
+    "lines": [
+     "In Leeds, Priestley was a chapel minister.",
+     "A neighbouring brewery gave him a steady supply of carbon dioxide.",
+     "In 1767, he found a way to mix that gas into water.",
+     "He had invented soda water."
+    ]
+   },
+   {
+    "feel": "determination",
+    "lines": [
+     "But Priestley wanted more.",
+     "He hunted new airs, meaning gases.",
+     "In August 1774, he focused the sun's rays on a sample of mercuric oxide.",
+     "An air came off that appeared to be completely new."
+    ]
+   },
+   {
+    "feel": "dread",
+    "lines": [
+     "Could anything breathe it?",
+     "He first tested it on mice.",
+     "The mice surprised him.",
+     "They survived quite a while, trapped with the new air."
+    ]
+   },
+   {
+    "feel": "recognition",
+    "lines": [
+     "You see, it's like stepping out of a stuffy room into a cool breeze."
+    ]
+   },
+   {
+    "feel": "awe",
+    "lines": [
+     "So Priestley breathed it himself.",
+     "He wrote that it was five or six times better than common air.",
+     "He had discovered oxygen."
+    ]
+   },
+   {
+    "feel": "irony",
+    "lines": [
+     "Priestley believed burning released a substance called phlogiston.",
+     "In Paris, he showed his experiment to French chemist Antoine Lavoisier.",
+     "Lavoisier explained oxygen without phlogiston.",
+     "His work overthrew the very theory Priestley defended."
+    ]
+   }
+  ],
+  "key_words": [
+   "Priestley",
+   "mice",
+   "brewery",
+   "soda",
+   "mercuric",
+   "oxygen",
+   "phlogiston",
+   "Lavoisier"
+  ],
+  "claims": [
+   {
+    "claim": "When he moved to Leeds, Priestley continued his chemical experiments, aided by a steady supply of carbon dioxide from a neighbouring brewery.",
+    "url": "https://en.wikipedia.org/wiki/Joseph_Priestley"
+   },
+   {
+    "claim": "Priestley moved to Leeds in 1767 and became Mill Hill Chapel's minister.",
+    "url": "https://en.wikipedia.org/wiki/Joseph_Priestley"
+   },
+   {
+    "claim": "Priestley is credited with inventing carbonated water (soda water) in 1767, after devising a method to infuse water with carbon dioxide gas.",
+    "url": "https://en.wikipedia.org/wiki/Joseph_Priestley"
+   },
+   {
+    "claim": "In August 1774 he isolated an air that appeared to be completely new, made by focusing the sun's rays on a sample of mercuric oxide.",
+    "url": "https://en.wikipedia.org/wiki/Joseph_Priestley"
+   },
+   {
+    "claim": "He first tested it on mice, who surprised him by surviving quite a while entrapped with the air, and then on himself, writing that it was five or six times better than common air.",
+    "url": "https://en.wikipedia.org/wiki/Joseph_Priestley"
+   },
+   {
+    "claim": "He had discovered oxygen gas.",
+    "url": "https://en.wikipedia.org/wiki/Joseph_Priestley"
+   },
+   {
+    "claim": "Under phlogiston theory, combustion corresponded to the release of a material substance; Priestley was determined to defend phlogiston theory.",
+    "url": "https://en.wikipedia.org/wiki/Joseph_Priestley"
+   },
+   {
+    "claim": "While in Paris, Priestley replicated the experiment for others, including French chemist Antoine Lavoisier, who was the first to explain oxygen without phlogiston theory.",
+    "url": "https://en.wikipedia.org/wiki/Joseph_Priestley"
+   },
+   {
+    "claim": "Lavoisier's work culminated in the overthrow of phlogiston theory and the establishment of modern chemistry.",
+    "url": "https://en.wikipedia.org/wiki/Joseph_Priestley"
+   }
+  ]
+ },
+ "film": {
+  "era": "1770s",
+  "music": "curious",
+  "cast": {
+   "priestley": "a 41 year old English minister and experimenter, slim with narrow shoulders, a long pale face with a large straight nose, pale grey eyes and a gentle half smile, a short white curled wig tied back with a black ribbon, clean shaven, wearing a plain black wool clergyman's coat with white preaching bands at the collar, 1770s",
+   "lavoisier": "a 31 year old French chemist, slender and elegant, a fine oval face with large dark brown eyes and arched dark brows, powdered white hair rolled at the sides, clean shaven, wearing a pale sky blue silk coat embroidered with silver thread over a white lace jabot, 1770s",
+   "brewer": "a 30 year old English brewery worker, burly and barrel chested, a broad red cheeked face with a broken nose, shaggy ginger hair under a green knitted cap, a short ginger beard, wearing a sleeveless brown leather jerkin over a cream linen shirt with rolled sleeves, 1760s"
+  },
+  "key_words": [
+   "mice#1",
+   "brewery#1",
+   "soda#1",
+   "mercuric#1",
+   "surprised#1",
+   "oxygen#1",
+   "phlogiston#1",
+   "lavoisier#1",
+   "overthrew#1"
+  ],
+  "shots": [
+   {
+    "name": "hook",
+    "who": "priestley",
+    "clip": true,
+    "prompt": "medium close-up, a man lowering a large upturned glass jar over a live brown mouse on a wooden bench, he is {priestley}, cluttered 1770s study, warm window light",
+    "motion": "he lowers the jar slowly over the mouse, slow camera push in",
+    "check": "Is a man lowering a glass jar over a mouse?",
+    "at": 0
+   },
+   {
+    "name": "mouse",
+    "clip": true,
+    "prompt": "close-up, a small brown mouse sniffing the air inside an upturned glass jar on a wooden bench, soft window light",
+    "motion": "the mouse lifts its nose and sniffs, slow camera push in",
+    "check": "Is there a mouse inside a glass jar?",
+    "at": "live#1"
+   },
+   {
+    "name": "leeds",
+    "xfade": true,
+    "move": "push",
+    "prompt": "wide shot, a grey stone northern English town with smoking chimneys and a small stone chapel on a hill, 1760s, overcast morning",
+    "check": "Is this a stone town with chimneys?",
+    "at": "in#1"
+   },
+   {
+    "name": "pulpit",
+    "who": "priestley",
+    "clip": true,
+    "prompt": "medium shot, a minister preaching from a plain wooden pulpit with one hand raised, he is {priestley}, whitewashed chapel, soft daylight",
+    "motion": "he raises his hand as he speaks, slow camera pull back",
+    "check": "Is a man preaching from a pulpit?",
+    "at": "chapel#1"
+   },
+   {
+    "name": "brewery",
+    "who": "brewer",
+    "clip": true,
+    "prompt": "medium shot, a burly brewer stirring a huge wooden vat of foaming beer with a long wooden paddle, he is {brewer}, brick brewery hall, warm lamplight",
+    "motion": "he pushes the paddle through the foam, slow camera push in",
+    "check": "Is a man stirring a big wooden vat?",
+    "at": "neighbouring#1"
+   },
+   {
+    "name": "bubbles",
+    "move": "push",
+    "prompt": "close-up, big bubbles rising and bursting on dark foaming beer inside a wooden vat, warm lamplight",
+    "check": "Are there bubbles on dark beer?",
+    "at": "steady#1"
+   },
+   {
+    "name": "mix",
+    "clip": true,
+    "prompt": "medium close-up, a man shaking a glass bottle of clear water in both hands, he is {priestley}, brick brewery corner, warm lamplight",
+    "motion": "he shakes the bottle gently, slow camera push in",
+    "check": "Is a man shaking a glass bottle?",
+    "at": "in#2"
+   },
+   {
+    "name": "water",
+    "clip": true,
+    "prompt": "close-up, a stream of tiny bubbles rising through a tall glass of clear water on a wooden table, candle light",
+    "motion": "tiny bubbles stream upward, slow camera push in",
+    "check": "Is there a glass of water with bubbles?",
+    "at": "mix#1"
+   },
+   {
+    "name": "soda",
+    "hit": "soda#1",
+    "move": "up",
+    "prompt": "close-up, a glass of sparkling water fizzing over the rim onto a pewter plate, candle light, 1760s parlour table",
+    "check": "Is a glass of water fizzing?",
+    "at": "he#2"
+   },
+   {
+    "name": "more",
+    "xfade": true,
+    "who": "priestley",
+    "clip": true,
+    "prompt": "medium shot, a man lifting a glass flask toward a window and squinting at it, he is {priestley}, cluttered study with shelves of glass jars, morning light",
+    "motion": "he tilts the flask in the light, slow camera push in",
+    "check": "Is a man holding up a glass flask?",
+    "at": "but#1"
+   },
+   {
+    "name": "jars",
+    "move": "left",
+    "prompt": "close-up, a row of upturned glass jars standing in a shallow wooden trough of water on a bench, morning light",
+    "check": "Are there glass jars upside down in water?",
+    "at": "he#3"
+   },
+   {
+    "name": "sun",
+    "move": "down",
+    "prompt": "low angle wide shot, bright summer sunbeams pouring through a tall window onto a cluttered wooden bench of glassware, 1770s room",
+    "check": "Is sunlight pouring through a window?",
+    "at": "in#3"
+   },
+   {
+    "name": "lens",
+    "who": "priestley",
+    "clip": true,
+    "prompt": "medium shot, a man holding a large round glass lens up to the sun above a wooden bench, he is {priestley}, sunlit study",
+    "motion": "he tilts the lens slightly, slow camera push in",
+    "check": "Is a man holding up a big round lens?",
+    "at": "focused#1"
+   },
+   {
+    "name": "powder",
+    "clip": true,
+    "hit": "mercuric#1",
+    "prompt": "extreme close-up, a bright point of focused sunlight on a small heap of red powder in a glass dish",
+    "motion": "the powder glows and a faint wisp rises, slow camera push in",
+    "check": "Is there a heap of red powder?",
+    "at": "sample#1"
+   },
+   {
+    "name": "vapour",
+    "clip": true,
+    "prompt": "close-up, a faint clear wisp of vapour curling up into an upturned glass jar above a dish, sunlit bench",
+    "motion": "the wisp curls upward, slow camera push in",
+    "check": "Is there a glass jar above a dish?",
+    "at": "an#1"
+   },
+   {
+    "name": "peer",
+    "who": "priestley",
+    "clip": true,
+    "prompt": "medium close-up, a man peering closely at an empty glass jar held up to the light, eyebrows raised, he is {priestley}, sunlit study",
+    "motion": "he turns the jar slowly in his fingers, slow camera push in",
+    "check": "Is a man looking closely at a glass jar?",
+    "at": "appeared#1"
+   },
+   {
+    "name": "hand_mouse",
+    "clip": true,
+    "prompt": "close-up, a small brown mouse sitting in a man's cupped open palm, black coat sleeve, warm window light",
+    "motion": "the mouse twitches its whiskers, slow camera push in",
+    "check": "Is a mouse sitting in a hand?",
+    "at": "could#1"
+   },
+   {
+    "name": "test",
+    "who": "priestley",
+    "clip": true,
+    "prompt": "high angle medium shot, a man placing a glass jar over two mice on a bench, he is {priestley}, wooden bench by a window, soft light",
+    "motion": "he presses the jar down gently, slow camera move down",
+    "check": "Is a man putting a jar over mice?",
+    "at": "he#5"
+   },
+   {
+    "name": "surprised",
+    "clip": true,
+    "hit": "surprised#1",
+    "prompt": "close-up, two brown mice running in circles inside an upturned glass jar on a bench, warm light",
+    "motion": "the mice scurry around the jar, slow camera push in",
+    "check": "Are mice running inside a glass jar?",
+    "at": "the#2"
+   },
+   {
+    "name": "smile",
+    "who": "priestley",
+    "clip": true,
+    "prompt": "medium close-up, a man leaning over a bench and smiling with wide eyes, he is {priestley}, glass jars around him, warm evening light",
+    "motion": "his smile grows as he leans closer, slow camera push in",
+    "check": "Is a man smiling?",
+    "at": "they#1"
+   },
+   {
+    "name": "breathing",
+    "move": "push",
+    "prompt": "extreme close-up, a brown mouse breathing calmly behind curved glass, whiskers twitching, warm light",
+    "check": "Is there a mouse behind glass?",
+    "at": "trapped#2"
+   },
+   {
+    "name": "window",
+    "xfade": true,
+    "clip": true,
+    "prompt": "medium shot, a young woman pushing open wooden window shutters and breathing in deeply, a dim stuffy room behind her, fresh morning light",
+    "motion": "she pushes the shutters wide and breathes in, slow camera push in",
+    "check": "Is a woman opening window shutters?",
+    "at": "you#1"
+   },
+   {
+    "name": "stuffy",
+    "move": "pull",
+    "prompt": "medium shot, a dim stuffy room with closed wooden shutters and dust floating in a thin beam of light",
+    "check": "Is this a dim room with closed shutters?",
+    "at": "a#8"
+   },
+   {
+    "name": "breeze",
+    "move": "right",
+    "prompt": "wide shot, tall green grass bending in a cool breeze on a hillside under a bright blue sky",
+    "check": "Is there green grass on a hillside?",
+    "at": "into#2"
+   },
+   {
+    "name": "breathe",
+    "xfade": true,
+    "who": "priestley",
+    "clip": true,
+    "prompt": "close-up, a man holding a glass jar to his mouth and breathing in with eyes closed, he is {priestley}, warm candle light",
+    "motion": "he breathes in slowly, slow camera push in",
+    "check": "Is a man breathing from a glass jar?",
+    "at": "so#1"
+   },
+   {
+    "name": "quill",
+    "clip": true,
+    "prompt": "close-up, a hand writing fast with a quill pen in an open notebook by a candle, 1770s desk",
+    "motion": "the quill scratches across the page, slow camera push in",
+    "check": "Is a hand writing with a quill?",
+    "at": "he#6"
+   },
+   {
+    "name": "laugh",
+    "who": "priestley",
+    "clip": true,
+    "prompt": "medium shot, a man laughing with both arms spread wide in his study, he is {priestley}, shelves of glass jars, warm light",
+    "motion": "he spreads his arms and laughs, slow camera pull back",
+    "check": "Is a man laughing with arms spread?",
+    "at": "five#1"
+   },
+   {
+    "name": "flame",
+    "clip": true,
+    "prompt": "close-up, a candle flame flaring bright and tall inside a clear glass jar on a bench, dark room",
+    "motion": "the flame flares taller, slow camera push in",
+    "check": "Is a candle burning inside a glass jar?",
+    "at": "better#1"
+   },
+   {
+    "name": "oxygen",
+    "who": "priestley",
+    "clip": true,
+    "hit": "oxygen#1",
+    "prompt": "medium close-up, a man raising a glass jar high above his head in triumph, he is {priestley}, sunlit study",
+    "motion": "he lifts the jar higher, slow camera push in",
+    "check": "Is a man raising a glass jar?",
+    "at": "he#7"
+   },
+   {
+    "name": "fire",
+    "xfade": true,
+    "move": "push",
+    "prompt": "close-up, logs burning in a stone fireplace with grey smoke curling up the chimney, 1770s room, dim light",
+    "check": "Is there a fire in a fireplace?",
+    "at": "priestley#5"
+   },
+   {
+    "name": "smoke",
+    "move": "up",
+    "prompt": "close-up, a burnt out candle stub on a pewter dish with a thin curl of smoke rising, dark background",
+    "check": "Is smoke rising from a candle?",
+    "at": "a#10"
+   },
+   {
+    "name": "show",
+    "clip": true,
+    "prompt": "medium shot, an English minister in a black coat pointing at a glass jar while an elegant man in a pale blue silk coat leans in, grand Paris laboratory",
+    "motion": "the minister taps the jar, slow camera push in",
+    "check": "Is a man pointing at a glass jar?",
+    "at": "in#4"
+   },
+   {
+    "name": "lavoisier",
+    "who": "lavoisier",
+    "clip": true,
+    "prompt": "medium close-up, a chemist lifting a glass flask to the light and studying it, he is {lavoisier}, grand Paris laboratory, bright daylight",
+    "motion": "he turns the flask slowly, slow camera push in",
+    "check": "Is a man holding up a glass flask?",
+    "at": "french#1"
+   },
+   {
+    "name": "balance",
+    "who": "lavoisier",
+    "clip": true,
+    "prompt": "medium shot, a chemist setting a glass flask on a large brass balance, he is {lavoisier}, Paris laboratory, bright daylight",
+    "motion": "the balance pan dips slightly, slow camera push in",
+    "check": "Is there a brass balance?",
+    "at": "lavoisier#2"
+   },
+   {
+    "name": "lecture",
+    "who": "lavoisier",
+    "clip": true,
+    "hit": "overthrew#1",
+    "prompt": "medium shot, a chemist pointing firmly at a brass balance as he speaks, he is {lavoisier}, Paris laboratory, bright daylight",
+    "motion": "he jabs his finger toward the balance, slow camera push in",
+    "check": "Is a man pointing at a balance?",
+    "at": "his#2"
+   },
+   {
+    "name": "defended",
+    "who": "priestley",
+    "clip": true,
+    "prompt": "medium close-up, a man frowning and slowly shaking his head, he is {priestley}, dim study, candle light",
+    "motion": "he shakes his head slowly, slow camera push in",
+    "check": "Is a man frowning?",
+    "at": "theory#1"
+   }
+  ]
+ }
+}
