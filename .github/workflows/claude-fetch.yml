@@ -17,22 +17,26 @@ jobs:
       fail-fast: false
       matrix:
         include:
-          - name: f6-agent00
-            args: twitch --channel agent00 --top 6 --use-clips --from-s 1795975200 --to-s 1e13
-          - name: f6-kaicenat
-            args: twitch --channel kaicenat --top 6 --use-clips --from-s 1795975200 --to-s 1e13
-          - name: f6-lacy
-            args: twitch --channel lacy --top 6 --use-clips --from-s 1795975200 --to-s 1e13
-          - name: f6-jynxzi
-            args: twitch --channel jynxzi --top 6 --use-clips --from-s 1795975200 --to-s 1e13
-          - name: f6-nickeh30
-            args: twitch --channel nickeh30 --top 6 --use-clips --from-s 1795975200 --to-s 1e13
-          - name: f6-caseoh
-            args: twitch --channel caseoh_ --top 6 --use-clips --from-s 1795975200 --to-s 1e13
-          - name: f6-stableronaldo
-            args: twitch --channel stableronaldo --top 6 --use-clips --from-s 1795975200 --to-s 1e13
-          - name: f6-zackrawrr
-            args: twitch --channel zackrawrr --top 6 --use-clips --from-s 1795975200 --to-s 1e13
+          - name: d30-kaicenat
+            args: twitch --channel kaicenat --top 4 --use-clips --from-s 1798473600 --to-s 1e13
+          - name: d30-dukedennis
+            args: twitch --channel dukedennis --top 4 --use-clips --from-s 1798473600 --to-s 1e13
+          - name: d30-agent00
+            args: twitch --channel agent00 --top 4 --use-clips --from-s 1798473600 --to-s 1e13
+          - name: d30-fanum
+            args: twitch --channel fanum --top 4 --use-clips --from-s 1798473600 --to-s 1e13
+          - name: d30-plaqueboymax
+            args: twitch --channel plaqueboymax --top 4 --use-clips --from-s 1798473600 --to-s 1e13
+          - name: d30-lacy
+            args: twitch --channel lacy --top 4 --use-clips --from-s 1798473600 --to-s 1e13
+          - name: d30-jynxzi
+            args: twitch --channel jynxzi --top 4 --use-clips --from-s 1798473600 --to-s 1e13
+          - name: d30-caseoh
+            args: twitch --channel caseoh_ --top 4 --use-clips --from-s 1798473600 --to-s 1e13
+          - name: d30-stableronaldo
+            args: twitch --channel stableronaldo --top 4 --use-clips --from-s 1798473600 --to-s 1e13
+          - name: d30-zackrawrr
+            args: twitch --channel zackrawrr --top 4 --use-clips --from-s 1798473600 --to-s 1e13
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
