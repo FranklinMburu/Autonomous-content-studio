@@ -3,5 +3,8 @@
  "draft": "draft-052-why-liebig-fed-the-army-manure-run255",
  "episode": "episodes/hidden_reasons/052-why-liebig-fed-the-army-manure",
  "opened": "2026-12-23T11:05:48+00:00",
- "status": "waiting"
+ "status": "accepted",
+ "checked": "2026-12-30T09:51:53+00:00",
+ "last_answer_by": "pull request #346 by FranklinMburu",
+ "tries": 0
 }
