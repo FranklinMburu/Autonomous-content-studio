@@ -2,6 +2,7 @@
 
 Everything heavy is downloaded into cache/ on first use, so the code itself stays small.
 """
+import unicodedata
 import hashlib, io, json, os, platform, shutil, subprocess, tarfile, urllib.request
 from pathlib import Path
 
@@ -90,7 +91,9 @@ def ensure_fonts():
 
 
 def slugify(s):
-    keep = "".join(c.lower() if c.isalnum() else "-" for c in s)
+    # plain a-z and 0-9 only: folder names, release tags and tickets are checked against that ("Kekulé" broke them, 28 Dec)
+    s = "".join(c for c in unicodedata.normalize("NFKD", s) if not unicodedata.combining(c))
+    keep = "".join(c.lower() if c.isascii() and c.isalnum() else "-" for c in s)
     while "--" in keep:
         keep = keep.replace("--", "-")
     return keep.strip("-")[:60] or "video"

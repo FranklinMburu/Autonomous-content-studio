@@ -12,7 +12,7 @@ Command line (used by the GitHub workflows, also handy locally):
     python -m studio.story.filmkit check  <episode-folder> [--memory used.json]
     python -m studio.story.filmkit remember <episode-folder> <used.json>
 """
-import json, re, sys
+import json, os, re, sys
 from pathlib import Path
 
 from . import board as B, lib as L
@@ -570,18 +570,28 @@ this issue with a new box (same 4 steps). If it's good, it makes the video by it
 the link here."""
 
 
+ISSUE_LIMIT = 60000   # GitHub refuses issue and comment bodies over 65,536 characters (4 drafts were lost, 12-18 Dec)
+
+
 def issue_body(folder, draft_tag, memory=None, problems=None, retry=False):
     """The GitHub issue (or comment) that asks the owner to paste one prompt into Claude and paste the answer back."""
     folder = Path(folder)
     script = json.loads((folder / "script.json").read_text(encoding="utf-8"))
     prompt = polish_prompt(folder, memory, problems)
     head = ("### Almost there: Claude's answer needs a few fixes\n\nThe checks found:\n" +
-            "\n".join(f"- {x}" for x in (problems or [])[:15]) + "\n\nThe box below already includes them.\n"
+            "\n".join(f"- {x}" for x in (problems or [])[:15]) + "\n\nThe prompt below already includes them.\n"
             if retry else
             f"### This video needs your quick polish\n\n**{script.get('title')}**: the free AI models wrote and "
             "fact-checked the story but could not finish the shot list on their own. Claude can, in one message.\n")
-    return (f"<!-- polish: episode={folder.as_posix()} draft={draft_tag} -->\n{head}\n{HOW_TO}\n\n"
-            f"`````text\n{prompt.strip()}\n`````\n")
+    top = f"<!-- polish: episode={folder.as_posix()} draft={draft_tag} -->\n{head}\n"
+    body = f"{top}{HOW_TO}\n\n`````text\n{prompt.strip()}\n`````\n"
+    if len(body) <= ISSUE_LIMIT:
+        return body
+    # Too long for GitHub: the same prompt is in the repo ticket (saved right after this issue is made).
+    repo = os.environ.get("GITHUB_REPOSITORY", "FranklinMburu/Autonomous-content-studio")
+    url = f"https://github.com/{repo}/blob/main/{(TICKET_ROOT / folder.name / 'PROMPT.md').as_posix()}"
+    return (f"{top}The prompt is too long for a GitHub issue, so it is saved here: {url}\n\n1. Open that link, tap "
+            "**Copy raw file**, and paste it into a new Claude chat.\n2. Paste Claude's whole answer here as a comment.\n")
 
 
 # ---------- polish tickets: the draft lives in the repo, so ANY agent (Claude, Codex) or a person can polish it ----------
