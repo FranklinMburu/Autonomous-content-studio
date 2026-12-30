@@ -191,6 +191,26 @@ def test_fixing_a_polish_pr_causes_no_conflict():
                   f"polish_continue: {status} by {who!r}: answer on main = {on_main} {out.stderr[-200:]}")
 
 
+def test_halt_watch():
+    import datetime as dt
+    from tools import halt_watch as H
+    now = dt.datetime(2026, 12, 30, tzinfo=dt.timezone.utc)
+    film = lambda d: [{"tag_name": "film-001-a-run1", "published_at": d}, {"tag_name": "draft-002-b-run2", "published_at": "2026-12-30T00:00:00Z"}]
+    run = lambda *c: [{"conclusion": x, "created_at": "2026-12-29T00:00:00Z", "html_url": "u"} for x in c]
+    p = lambda f, r: H.problems(film(f), {"Polish return": r}, now)
+    ok, old = "2026-12-29T00:00:00Z", "2026-12-18T00:00:00Z"
+    check(not p(ok, run("success", "failure", "failure")), "halt watch: quiet when films come out and the last run worked")
+    check(len(p(old, run("success"))) == 1, "halt watch: a new draft doesn't hide that films stopped")
+    check(len(p(ok, run("startup_failure", "skipped", "startup_failure", "startup_failure"))) == 1, "halt watch: sees runs that die at startup")
+    check(not p(ok, run("failure", "failure", "success")), "halt watch: two failures are not an alert yet")
+
+
+def test_accents_in_titles():
+    from studio.paths import slugify
+    check(slugify("Why Kekulé's Snake Dream") == "why-kekule-s-snake-dream" and slugify("Кто") == "video",
+          "slugify: accents become plain letters (28 Dec: a ticket the pipeline refused)")
+
+
 def test_no_retired_models():
     """Models whose free endpoint is gone must not come back into the lists the films depend on."""
     cfg = json.loads((ROOT / "pipeline" / "config.json").read_text(encoding="utf-8"))
