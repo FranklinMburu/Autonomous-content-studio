@@ -74,22 +74,6 @@ Return JSON only: {"era": "...", "cast": {...}, "key_words": [...], "music": "<o
            {"name": ..., "at": ..., "prompt": ..., "check": "Is ...?", "move": "push"}, ...]}
 
 CHANNEL MEMORY (earlier videos; do not reuse these looks for new people, avoid these exact scenes):
-- 032-why-lely-built-two-walls-against-the-sea: cast lely = a 54 year old Dutch engineer, tall and stately, sharp jaw, neat greying hair, a thick iron-grey moustache, wearing a dark navy double-breasted frock coat over a slate grey waistcoat with a white collared shirt and black silk cravat, 1910s; fisher = a 35 year old Dutch fisherman, stocky build, a weathered bronze face, shaggy dark brown hair under a black wool cap, clean shaven, wearing a heavy navy wool sweater and dark canvas trousers with wooden clogs, 1910s; critic = a 48 year old Dutch politician, thin and frail, a pale long face, round wire-rimmed spectacles, slicked black hair, wearing a charcoal black morning suit over a gold-embroidered cream waistcoat with a dark tie, 1910s; farmer = a 42 year old Dutch farmer, rugged build, a broad sun-tanned face with warm brown eyes, short brown hair, a short scruffy brown beard, wearing a rust-brown canvas work jacket over a faded indigo denim shirt, 1910s
-  scenes: medium shot, {lely} drawing a long straight dam line across a large se | wide shot, a long grey earthen dam stretching across a choppy open sea | close-up, {lely} drawing a smooth circle on a large parchment map with | medium shot, a team of Dutch engineers in dark coats holding a long me | wide shot, a long earthen dam closing off a wide grey sea with calm wa | medium shot, {fisher} raising his open palm and protesting on a wooden | close-up, grey seawater swelling up over a low muddy bank and swallowi | medium close-up, {fisher} kneeling on a wet wooden quay lifting a limp | medium shot, {critic} shrugging and turning away from a table with a s | wide shot, a low crude earth dam with rough wooden planks and stakes s | medium shot, {farmer} straining to push down the long iron handle of a | medium shot, {fisher} standing on a snow-dusted earth dike looking out
-- 033-why-mantegazza-called-cocaine-a-miracle-: cast mantegazza = a 28 year old Italian surgeon, lean build, a sharp pale oval face with piercing dark brown eyes, short curly black hair, a neat dark moustache, wearing a charcoal grey double-breasted frock coat over a slate grey waistcoat and a white cravat, 1850s; indigenous_guide = a 35 year old Quechua man, sturdy build, a weathered bronze face with strong jawline, straight jet-black hair tied back, wearing a vibrant woven red and brown pattern poncho over dark linen trousers, 1850s; critic = a 52 year old Italian medical professor, stout build, a broad pale face with heavy jowls, bushy dark eyebrows, grey hair parted on the side, a thick grey beard, gold spectacles, wearing a dark navy wool frock coat with a black cravat, 1850s; patient = a 40 year old Italian hospital patient, pale thin face with hollow cheeks, messy dark brown hair, wearing a simple beige linen hospital tunic, 1850s
-  scenes: close-up, a surgeon chewing fresh green coca leaves, his jaw working a | extreme close-up, bare hands rubbing crushed green coca leaves onto a  | medium shot, a surgeon holding up a single green coca leaf and smiling | medium shot, a young surgeon stepping down a wooden ship gangplank ont | wide shot of an Italian city square in 1858 with a domed basilica, hor | wide shot of a large pale stone hospital building in Milan with an ope | medium shot, a stout grey-bearded professor in a dark navy frock coat  | medium shot, a surgeon in a stained leather apron leaning over a drape | medium close-up, a surgeon holding a small pile of glossy green coca l | close-up, a surgeon placing a green coca leaf into his mouth and chewi | wide shot of a high Andean mountain valley with terraced green fields, | medium shot, an indigenous man chewing coca leaves while holding a wov
-- 034-why-carver-urged-southern-farmers-to-pla: cast carver = a 50 year old African American botanist, medium build, deep brown skin, a broad gentle face with high cheekbones, short black hair greying at the temples, a neat short black moustache, wearing a dark brown three-piece suit with a white shirt and a dark bow tie, 1890s-1920s; congressman = a 58 year old white Southern congressman, heavy build, a broad ruddy face with heavy jowls, swept-back silver hair, a thick white moustache, wearing a dark charcoal pinstripe suit with a white shirt and a pale tie, 1920s; chairman = a 65 year old white congressional committee chairman, tall and thin, a long pale lined face, thinning white hair, small wire spectacles, wearing a black three-piece suit with a grey tie, 1921; farmer = a 46 year old white Southern farmer, stocky, a deeply weathered tanned face, short brown hair under a straw hat, a scruffy brown beard, wearing faded denim overalls over a dusty blue work shirt, 1900s; student = a 22 year old African American student, slim, a youthful oval face, short curly black hair, wearing a light blue work shirt with rolled sleeves and dark trousers, 1890s; cook = a 38 year old African American woman, sturdy, a round warm face, black hair in a neat bun under a white headwrap, wearing a deep red dress with a white apron, 1920s
-  scenes: medium shot, a man lifting a burlap sack of peanuts from an open woode | close-up of a hand lifting a handful of brown peanuts from a white pla | medium shot, several white congressmen in dark suits laughing and poin | medium shot, a farmer crouching in a dusty field and pulling at a thin | close-up of two weathered hands cupping cracked grey soil that crumble | medium shot, a man lifting a bunch of green peanut plants with pods in | close-up, a wooden bowl heaped with freshly shelled peanuts on a rough | medium shot, a man raising one hand firmly while speaking to farmers s | close-up, two weathered hands lifting a large orange sweet potato from | medium shot, a man pointing at alternating rows of cotton and peanut p | wide shot, a red brick Tuskegee Institute building with long green cro | medium shot, a man standing on a wooden farmhouse porch pointing out t
-- 035-why-a-hot-frying-pan-changed-rubber: cast goodyear = a 39 year old American inventor, lean and wiry, a long angular face with a prominent hooked nose and deep-set dark eyes, dark brown hair swept back, clean-shaven chin with long dark sideburns, wearing a dark brown wool frock coat over a mustard yellow waistcoat with a white shirt and black cravat, 1830s; creditor = a 56 year old American creditor, heavy and broad, a puffy pink face with jowls and small pale eyes, receding grey hair, a thick grey moustache, wearing a dark plum frock coat over a slate grey waistcoat with a white shirt and black cravat, 1830s; investor = a 46 year old American merchant, tall and thin, a long pale lined face with a sharp nose, dark brown hair greying at the temples, clean-shaven, wearing a dark olive green tailcoat over a cream waistcoat with a white shirt and a plum silk cravat, 1830s; millman = a 31 year old American mill worker, wiry and lean, a freckled round face, curly blond hair, a short sandy moustache, wearing a faded olive green wool shirt with rolled sleeves and a dark brown leather apron, 1830s; jailer = a 40 year old American jailer, stocky, a square weathered face, short brown hair, dark stubble beard, wearing a brown leather vest over a grey shirt with a heavy iron key ring, 1830s; founder = a 51 year old American tyre manufacturer, tall and broad-shouldered, a long oval face with a high forehead and deep-set blue eyes, thinning light brown hair swept back, clean-shaven with short grey sideburns, wearing a dark plum double-breasted frock coat over a cream waistcoat with a white shirt and a black bow tie, 1890s
-  scenes: close-up, a hand dropping a pale lump of rubber into a hot black fryin | extreme close-up, a pale lump of rubber sizzling and smoking in a hot  | medium shot, a lean man in a dark brown frock coat leaning over a work | close-up, hands sprinkling yellow sulfur powder onto a dark sticky lum | wide shot, a horse-drawn carriage with big pale rubber tyres rolling o | medium shot, a man in a faded olive green wool shirt pressing a hot so | close-up, a sticky rubber carriage tyre with a thick crust of mud, sto | medium shot, a lean man holding up a dark rubber sheet with both hands | close-up, a stiff black rubber sheet cracking and crumbling into britt | medium close-up, a lean man turning a crumbling grey-brown rotten rubb | wide shot, a crowded 1837 New York street with dozens of men in dark f | medium close-up, a thin man sitting on a dusty wooden attic floor turn
-- 036-why-tesla-chased-wireless-power-in-color: cast tesla = a 46 year old Serbian American inventor, tall and very thin, a long angular face with high cheekbones and deep set dark eyes, dark brown hair combed straight back, clean shaven, wearing a dark navy three piece suit with a white shirt and a black bow tie, 1900s; assistant = a 28 year old American laboratory assistant, stocky build, a round freckled face, short sandy hair, a small reddish moustache, wearing a white rolled sleeve shirt with a brown waistcoat and dark trousers, 1900s; engineer = a 38 year old American electrical engineer, lean build, a square jaw, short black hair, clean shaven, wearing a dark olive green high collared suit with a white shirt, 1900s; examiner = a 55 year old American patent examiner, heavy build, a round pale face, parted grey hair, small round spectacles, a thin grey moustache, wearing a black frock coat over a grey waistcoat, 1900s; hobbyist = a 26 year old modern electronics hobbyist, slim build, a youthful face with short dark hair, wearing clear safety goggles, a charcoal grey t shirt and a grey hoodie, today
-  scenes: medium close-up, a thin man carefully turning a brass adjustment knob  | close-up, a tall wooden coil frame wound with thick dark copper wire a | close-up, a bright blue-white spark arcing between two brass coil term | medium shot, a thin man standing beside a tall coil and pointing up at | wide shot, tall wooden coil towers with thick copper windings standing | medium shot, a heavy man in a black frock coat reading a folded paper  | medium shot, a tall thin man raising one open palm cautiously beside a | close-up, a bright blue-white electric arc snapping across two brass s | extreme close-up, a brass spark gap electrode glowing hot orange-red w | medium close-up, a tall thin man turning a large brass tuning knob on  | close-up, a scorched copper coil winding with a black burn mark and a  | wide shot, a towering wooden Tesla coil with thick copper windings and
-- 037-why-powell-boated-through-the-grand-cany: cast powell = a 35 year old American explorer, tall and lean with one missing right arm, a sun-bitten oval face, deep-set brown eyes, short wavy dark brown hair, a full dark brown beard, wearing a faded blue wool shirt with rolled sleeves, a brown canvas vest and dark trousers, 1869; brady = a 26 year old American boatman, stocky and broad shouldered, a round sun-browned freckled face, short sandy blond hair, clean shaven, wearing a rust red wool shirt with rolled sleeves and a brown canvas apron, 1869; kelly = a 31 year old American surveyor, slim and wiry, a narrow pale face with small wire spectacles, straight black hair parted in the middle, a small pointed goatee, wearing a dark green frock coat over a grey waistcoat and a white shirt, 1869; bagley = a 45 year old American boat builder, heavy and broad, a ruddy round face with a thick brown moustache, thinning curly brown hair, wearing a blue denim apron over a faded brown work shirt, 1869; emma = a 34 year old American woman, a round freckled face with dark hazel eyes, long auburn hair braided over one shoulder, wearing a mustard yellow calico dress with a deep green wool shawl and a brown leather belt, 1869; scout = a 52 year old American river scout, lean and weathered, a long creased tan face, grizzled grey hair, a scruffy grey moustache, wearing a faded olive green wool shirt and a brown felt hat, 1869
-  scenes: medium shot, a one-armed bearded man steering a wooden dory with a sin | high angle wide shot, a vast Grand Canyon of layered red sandstone cli | medium shot, a determined one-armed man unrolling a blank survey map o | medium shot, a weathered river scout in a brown felt hat pointing up a | medium shot, a one-armed explorer leaning forward pulling a long woode | medium shot, a surveyor kneeling on a wooden boat deck unrolling a bla | wide shot, a smashed wooden dory boat wedged among red canyon rocks wi | close-up, a stocky boatman in a rust red shirt clinging to the gunwale | wide shot, a foaming white rapid crashing between towering red sandsto | wide shot, ten boatmen in wool shirts and canvas aprons shoving a wood | medium shot, six weary boatmen sitting in a wooden dory on calm water  | medium shot, three tired boatmen with bedrolls and packs climbing a du
-- 038-why-mary-anning-dug-ammonites-in-lyme-re: cast mary = a 12 year old English girl, small and wiry, a round pale freckled face with large hazel eyes, dark brown hair in two long plaits, wearing a faded blue cotton dress with a white apron and worn brown boots, 1812; mary_adult = a 34 year old English fossil collector, sturdy build, a strong square pale face with deep hazel eyes, dark brown hair coiled in a bun, wearing a deep plum wool dress with a white collar and a brown shawl, 1830s; richard = a 38 year old English fossil miner, stocky and broad shouldered, a weathered ruddy face with a bulbous nose, short dark brown hair, a thick dark moustache, wearing a brown wool waistcoat over a faded blue shirt and a canvas apron, 1810s; joseph = a 15 year old English boy, tall and lanky for his age, a thin pale freckled face, short sandy brown hair, wearing a rust red wool shirt with rolled sleeves and a brown leather apron, 1811; buckland = a 48 year old English geologist, tall and heavy, a broad ruddy face with bushy grey side whiskers, thinning grey hair, wearing a black academic gown over a dark green waistcoat, 1830s; tourist = a 42 year old English gentleman tourist, portly, a round pink face with heavy sideburns, wearing a plum coloured wool coat, a pale waistcoat and a tall black top hat, 1810s
-  scenes: medium shot, a girl kneeling on a wet shingle beach, hammering at a da | wide shot, huge white storm waves crashing over a shingle beach beneat | medium shot, muddy brown floodwater swirling across the wooden floor o | medium shot, a girl kneeling on a sunny shingle beach, prising a spira | wide shot, a snowy Blue Lias cliff face with a fresh landslide of fall | close-up, a hand brushing wet mud away from a spiral ammonite fossil e | wide shot, brown flood water surging fast through a narrow cobbled str | medium shot, a girl in a faded blue dress crawling out of an open upst | medium shot, a stocky man swinging a heavy pickaxe into layered grey l | medium shot, a stocky man in a canvas apron holding out a spiral ammon | medium shot, a portly gentleman in a tall black top hat examining a sp | close-up, a hand turning a spiral ammonite fossil on a rough wooden ta
-- 039-why-fulton-fed-cordwood-to-cross-the-hud: cast fulton = a 42 year old American inventor, wiry and compact build, a square weathered face with a broad chin and a long straight nose, curly black hair worn long over his ears, a short dark beard along the jaw, wearing a dark olive green double-breasted frock coat over a plum waistcoat with a white shirt and a black stock tie, 1807; livingston = a 61 year old American statesman, tall and broad shouldered, a long pale lined face with heavy jowls, wavy grey hair swept back, clean shaven, wearing a deep plum velvet frock coat over a gold embroidered cream waistcoat and white cravat, 1807; skeptic = a 45 year old New York merchant, short and stocky, a round pale face with a bulbous nose and thin lips, thinning dark brown hair, heavy dark eyebrows, clean shaven, wearing a dark brown double-breasted coat with a buff waistcoat and white cravat, 1807; worker = a 28 year old American deckhand and fireman, stocky and muscular, a deep brown round face with a broad flat nose, short curly black hair under a blue wool cap, a thick black moustache, wearing a mustard yellow wool shirt with rolled sleeves and a dark brown canvas apron, 1807; passenger = a 33 year old American woman, average build, a long oval pale face with dark eyes, black hair under a white linen bonnet, wearing a deep green wool dress with a cream shawl and a brown leather satchel, 1807
-  scenes: medium close-up, a man shoving split firewood into the glowing firebox | wide shot, a wooden early steamboat with two large paddle wheels churn | medium shot, three men in dark 1800s coats laughing and pointing at a  | medium shot, a man laying his hand on the fresh timber hull of a steam | medium shot, a man standing at the stern of a small early steamboat on | wide shot, an early steamboat half submerged and tilting in the grey S | medium shot, a tall broad man signing a partnership document with a qu | medium shot, a man in a dark olive green coat pointing forward along t | wide shot, a new steamboat steaming up the wide Hudson River with a ta | wide shot, an 1807 New York harbour with tall-masted sailing ships roc | medium shot, a wooden steamboat with a tall smokestack pulling away fr | medium shot, a man in a dark olive green coat standing beside a tall b
 - 040-why-bell-s-first-clear-call-used-water: cast bell = a 30 year old Scottish American inventor, tall and thin, a long angular pale face with a high forehead and deep set dark eyes, dark curly hair swept back, clean shaven cheeks with a short pointed dark goatee, wearing a dark plum velvet frock coat over a cream waistcoat with a white shirt and black cravat, 1870s; mother = a 52 year old American woman, plump and soft shouldered, a round ruddy face with kind brown eyes and a small double chin, auburn hair with silver streaks braided and pinned under a deep blue bonnet, wearing a deep blue wool day dress with a white lace collar and a cream knitted shawl, 1860s; watson = a 29 year old American mechanic, lean and wiry, a narrow olive skinned face with a strong square jaw and dark brown eyes, curly black hair, clean shaven, wearing a dark green flannel shirt with rolled sleeves and a black leather apron, 1870s; gray = a 41 year old American electrical engineer, tall and broad shouldered, a square face with heavy brows, straight black hair parted in the middle, a long full black beard, wearing a dark navy blue frock coat over a grey waistcoat with a gold watch chain, 1870s; critic = a 58 year old American patent examiner, stocky and broad shouldered, a round ruddy face with a bulbous nose and heavy jowls, curly grey hair swept back, a full bushy white beard, wearing a dark brown wool sack coat over a mustard yellow waistcoat with a white shirt, 1870s
   scenes: medium close-up, a man with a short dark goatee pressing his lips to a | close-up, a plump woman with auburn hair braided under a deep blue bon | close-up, a woman raising one hand to her cheek and smiling brightly,  | wide shot, an 1876 Boston street at dusk with horse-drawn carriages, g | medium shot, a tall thin man with a short dark goatee in a dark plum f | close-up of a rolled parchment tied with a red ribbon and a red wax se | wide shot, a Boston harbour with tall masted sailing ships and a busy  | medium shot, a tall broad shouldered man with a long full black beard  | medium shot, two bearded men in dark 1870s frock coats facing each oth | medium shot, three men in dark 1870s frock coats pointing accusingly a | medium close-up, a thin man with a short dark goatee in a dark plum fr | medium shot, a man drawing a diagram with a pencil on large paper at a
 - 041-why-bosch-needed-steel-that-would-not-cr: cast bosch = a 47 year old German chemist, tall and lean, a long angular pale face with a strong square jaw, deep-set grey-blue eyes, a high forehead with thinning light brown hair combed flat, clean shaven with no moustache, wearing a dark olive green double-breasted frock coat over a slate grey waistcoat with a stiff white shirt and dark tie, 1910s; haber = a 41 year old German chemist, stocky and broad shouldered, a round ruddy face with small blue eyes, curly dark brown hair, a full bushy dark brown beard, wearing a dark brown waistcoat over a white rolled-sleeve shirt, 1909; director = a 55 year old German chemical company director, heavy and broad, a puffy round face with a bulbous nose, bald head with grey hair at the sides, a thick grey walrus moustache, wearing a dark navy pinstripe three-piece suit with a gold watch chain, 1909; engineer = a 38 year old German mechanical engineer, lean and wiry, a square jaw with heavy brows, short dark hair under a flat cap, wearing a rust brown leather apron over a blue work shirt with rolled sleeves, 1910s; officer = a 44 year old German artillery officer, tall and square shouldered, a hard pale face with a straight nose, short dark hair, a trimmed dark moustache, wearing a field grey military tunic with a high collar and a peaked cap, 1910s; farben = a 52 year old German chemical executive, tall and thin, a long pale face with narrow cold eyes, slicked back sandy blond hair, clean shaven, wearing a black double-breasted suit with a stiff white shirt and dark tie, 1930s
@@ -98,208 +82,257 @@ CHANNEL MEMORY (earlier videos; do not reuse these looks for new people, avoid t
   scenes: medium shot, a man rowing a small wooden boat along a towering grey se | medium close-up, a man holding up a dark grey rock chunk above a reddi | medium shot, a man crouching at the edge of a deep stone quarry pit, b | close-up, a soot blackened miner holding a lump of black coal in both  | medium shot, a slight professor raising one hand and pointing at a blo | close-up, a massive grey granite cliff face of huge crystalline blocks | wide shot, a shallow sea pulling back from a rocky shore and exposing  | medium shot, a lean physician crouching at a rock face and pressing hi | close-up, a hand holding a reddish granite rock with pink crystals up  | medium shot, a broad bearded geologist reading a thick open book at a  | close-up, a bearded geologist squinting with a puzzled frown over the  | medium shot, two groups of 19th century academic men in dark coats arg
 - 043-the-flywheel-truth-behind-otto-s-1864-en: cast otto = a 32 year old German inventor, lean build, an oval face with clear blue eyes, short dark brown hair, a neat trimmed moustache, wearing a dark grey frock coat over a white shirt and dark tie, 1860s; brother = a 34 year old German merchant, stocky build, a round ruddy face, messy brown hair, a thick brown beard, wearing a dark navy wool jacket and brown waistcoat, 1860s; mertens = a 45 year old German merchant, portly build, a broad pale face, slicked grey hair with sideburns, wearing a brown frock coat with gold watch chain, 1860s; langen = a 31 year old German industrialist, tall and broad, a sharp jaw, slicked back black hair, clean-shaven, wearing a black double-breasted suit with a white cravat, 1860s
   scenes: medium shot, a man kneeling on a workshop floor repairing a cracked ir | medium shot, a bearded man shrugging with both hands spread and turnin | medium shot, a lean moustached inventor leaning over a small iron gas  | close-up, a heavy iron piston sliding down inside a brass lined cylind | medium shot, a small iron gas engine running on a wooden bench with a  | medium shot, a stocky bearded merchant shrugging with both hands raise | medium shot, {otto} turning from a broken engine and looking toward th | close-up, a man's hands holding only a few small silver coins in his o | medium shot, {otto} working at a workbench assembling a small iron gas | medium shot, a portly grey-haired merchant pointing at a small iron ga | medium shot, a lean man in a dark grey frock coat walking along a busy | medium shot, a man in a dark grey frock coat knocking at a merchant's 
+- 044-why-dancing-helps-when-the-brain-loses-d: cast parkinson = a 62 year old English doctor, tall and slender, a long pale face with thin lips and thoughtful hazel eyes, neat silver-grey hair combed back, full white side whiskers with a clean chin, wearing a dark teal double-breasted frock coat over a rust-red waistcoat with a white cravat, 1810s; patient = a 67 year old English man, frail build, a deeply lined pale face with stooped posture, wispy white hair, wearing a faded brown wool jacket over a grey flannel shirt, 1810s; dancer = a 64 year old Irish woman, stout build, a round rosy face with warm blue eyes, short curly salt-and-pepper hair, wearing a mustard-yellow cardigan over a dark floral dress, modern; doctor = a 42 year old French neurologist, broad build, a square jawed pale face with dark brown eyes, sleek black hair parted in the middle, a thick dark brown beard, wearing a charcoal pinstripe coat over a slate grey waistcoat, 1860s
+  scenes: medium shot, an old man trembling while shaking hands with a neighbor, | wide shot, pedestrians walking along a cobbled street of Georgian bric | medium shot, an elderly doctor standing on a pavement watching people  | close-up, an elderly doctor writing with a quill pen in an open notebo | medium shot, holding an open notebook and reading it, a tall silver-ha | wide shot, sitting in a row on wooden chairs, six elderly patients in  | medium shot, kneeling and holding a seated old man's wrist, a silver-h | medium shot, shuffling slowly along a brick wall, three elderly men in | medium shot, taking short shuffling steps with hands trembling at his  | close-up of elderly feet in worn brown leather shoes taking slow shuff | medium close-up, writing with a quill in an open notebook at a desk, a | medium shot, a doctor writing with a quill at a desk piled with papers
+- 045-why-mendeleev-left-a-blank-for-eka-silic: cast mendeleev = a 35 year old Russian chemist, tall and lean, wild shoulder-length dark brown hair, a long untamed dark beard, piercing blue eyes, wearing a dark blue double-breasted wool frock coat over a mustard waistcoat and white cravat, 1869; winkler = a 42 year old German chemist, sturdy build, a round pale face with small round wire spectacles, slicked-back dark hair, a neat trimmed dark moustache, wearing a dark navy wool suit with a grey waistcoat and dark tie, 1886; assistant = a 24 year old German lab assistant, slim, a freckled round face, short curly sandy brown hair, clean shaven, wearing a light brown wool vest over a white shirt with rolled sleeves and a brown leather apron, 1880s
+  scenes: medium close-up, a man writing with a quill on a sheet of paper at a w | close-up, a grid of blank pale cards arranged on a long wooden table w | medium shot, a bearded chemist raising a quill over a blank card and p | close-up, a hand placing a small dark metal weight onto the pan of a b | medium shot, a tall bearded man in a dark blue frock coat turning a gl | close-up, empty gaps on a wooden laboratory shelf between rows of glas | medium shot, a bearded man in a dark blue frock coat pointing at a lar | close-up, a hand setting a small silvery tin ingot down on a wooden ta | close-up, a hand holding a dark grey chunk of graphite above a wooden  | medium close-up, a bearded man in a dark blue frock coat tracing a ver | close-up, a vertical column of four glass jars holding similar silvery | close-up, a hand holding a pencil hovering over a blank empty square c
+- 046-why-the-white-flag-failed-to-stop-dutch-: cast tasman = a 39 year old Dutch navigator, tall and lean, a long angular pale face with a high forehead and deep-set grey eyes, dark brown hair swept back, a thin pointed brown moustache, wearing a deep indigo wool coat over a cream linen waistcoat with a white shirt and a black neck scarf, 1642; maori_man = a 40 year old Maori man, tall and powerfully built, a broad weathered tan face with strong cheekbones, a full black beard, long black hair tied back with a flax cord, traditional spiral facial tattoos on his chin and cheek, wearing a tan and cream woven flax cloak over a bare chest, 1642 New Zealand; maori_chief = a 52 year old Maori chief, stocky and broad shouldered, a weathered round face with a grey-streaked black beard and a bone nose pin, short black hair, wearing a dark red flax cloak with black feathers and a greenstone pendant, 1642 New Zealand; gunner = a 27 year old Dutch gunner, stocky and muscular, a broad sun-browned freckled face, short black hair, a dark stubble beard, wearing a faded brown leather jerkin over a grey linen shirt with rolled sleeves, 1642; voc_official = a 55 year old Dutch East India Company official, heavy and broad, a puffy round ruddy face with jowls, thinning grey hair, a thick grey moustache, wearing a black silk robe with a gold chain and a stiff white ruff collar, 1642 Batavia; han_general = a 45 year old Chinese Han dynasty general, broad and sturdy, a round tan face with a long black beard, long black hair in a topknot under a black lacquered crown, wearing a deep crimson Han dynasty robe with wide sleeves and a dark jade belt, 100s AD
+  scenes: medium shot, a Maori man raising a white flag on a long pole above his | medium shot, a Maori man clutching his chest and sinking to one knee a | medium shot, a stocky Dutch gunner pulling a thick rope on the deck of | medium shot, a heavy man in a black robe pointing down at an unrolled  | medium shot, a heavy official in a black robe with a gold chain handin | medium shot, a tall lean navigator leaning over a wooden table and poi | close-up, a hand pointing at an unrolled parchment coastline chart bes | wide shot, a busy 1642 Batavia harbour with two tall masted Dutch sail | wide shot, two tall masted Dutch sailing ships sailing out of a harbou | wide shot, a wooden Dutch sailing ship pitching in driving snow and ha | medium shot, {tasman} pointing at an unrolled sea chart with drawn lin | high angle wide shot of a rugged green forested coastline with dark mo
+- 047-why-champagne-bottles-needed-corks-to-su: cast perignon = a 38 year old French Benedictine monk, lean and upright, a long oval pale face with deep-set brown eyes and a thin straight nose, short dark brown hair with a shaved tonsure, clean shaven, wearing a black wool Benedictine habit with a white collar and a white rope belt, 1660s; superior = a 58 year old French abbey superior, heavy and broad shouldered, a puffy round ruddy face with jowls and small dark eyes, grey stubble on his chin, wearing a dark brown wool habit with a black shoulder cape and a silver pectoral cross, 1660s; cellarer = a 34 year old French cellar worker, stocky and muscular, a broad sun-browned face with a thick black moustache, short black hair, wearing a rust red wool shirt, a brown leather apron and a heavy padded iron face mask with round eye holes, 1660s; englishmaker = a 44 year old English glass-maker, sturdy and broad, a square weathered face with a bulbous nose and sandy sideburns, short sandy brown hair, wearing a dark green wool jacket over a buff leather apron with rolled sleeves, 1700s; frenchmaker = a 36 year old French glass-maker, thin and wiry, a narrow pale freckled face with a sharp chin, short curly black hair, wearing a faded grey linen shirt with a stained brown canvas apron, 1660s; jaquesson = a 41 year old French inventor, tall and slim, a long pale face with a high forehead and a neat trimmed dark moustache, short dark hair, wearing a black frock coat over a dark green waistcoat with a white shirt and a black cravat, 1844
+  scenes: medium close-up, a monk pressing a cork down hard into the neck of a g | close-up, a green glass bottle bursting on a stone cellar floor, white | medium shot, a lean monk in a black habit lifting a dark green glass b | wide shot, the large stone Abbey of Hautvillers on a green hillside ab | medium shot, a heavy abbey superior in a dark brown habit raising one  | extreme close-up, hands pressing a cork into the neck of a dark green  | medium close-up, a heavy abbey superior holding a fizzing dark green b | close-up, a dark green glass bottle bulging on a damp stone cellar she | medium close-up, a dark green glass bottle bursting on a wet stone cel | medium shot, a cellar worker crouching among wooden bottle racks weari | extreme close-up, a cellar worker gripping the straps of a heavy padde | medium shot, a green glass bottle exploding on a wooden cellar rack, a
+- 048-why-crookes-needed-a-magnet-and-a-vacuum: cast crookes = a 38 year old English chemist, lean and wiry, a long angular pale face with a high forehead and deep set hazel eyes, short dark brown hair parted sharply to one side, a neat trimmed brown moustache, wearing a deep teal blue frock coat with a black velvet collar over a cream waistcoat and white shirt with a black cravat, 1870s; varley = a 44 year old English electrical engineer, stocky and broad shouldered, a round ruddy face with a bulbous nose and heavy brows, curly dark brown hair greying at the temples, thick mutton chop side whiskers, wearing a rust brown waistcoat over a white rolled sleeve shirt and a dark olive jacket, 1870s; german = a 38 year old German physicist, thin and angular, a sharp pale face with a long pointed nose and narrow eyes, straight black hair, a small pointed black moustache, wearing a charcoal grey academic gown over a black frock coat, 1870s; thomson = a 40 year old English physicist, tall and broad, a round pale face with small dark eyes behind round wire spectacles, dark curly hair, a thick dark moustache, wearing a black academic gown over a slate grey suit and white shirt, 1890s; roentgen = a 50 year old German physicist, lean, a long weathered face with deep set blue eyes, thinning light brown hair, a full greying brown beard, wearing a dark brown frock coat with a high collar and a white shirt, 1890s; assistant = a 22 year old English laboratory assistant, slim and freckled, a round youthful face with short curly brown hair, wearing a brown canvas apron over a cream shirt with rolled sleeves and dark trousers, 1870s
+  scenes: medium shot, a lean chemist holding a horseshoe magnet across the narr | close-up, a horseshoe magnet held across the narrow neck of a clear gl | close-up of a clear glass tube in darkness, only a faint green glow at | extreme close-up, the end of a glass tube glowing bright green where a | medium shot, a teal-coated chemist and a stocky engineer arguing acros | medium close-up, a chemist pointing firmly at a bright green glow on a | extreme close-up, a bright green glowing patch on the curved glass wal | medium close-up, a thin physicist holding a brass tuning fork beside a | close-up, a glass vacuum tube on a wooden laboratory bench flickering  | medium shot, a young assistant pumping the handle of a brass air pump  | medium shot, a chemist turning the crank of a brass air pump on a wood | close-up, a glass vacuum tube with a dim green glow inside slowly fadi
+- 049-why-seal-blubber-could-save-franklin-s-c: cast franklin = a 59 year old British Royal Navy officer, tall and gaunt with a long narrow weathered face, deep-set blue eyes and a thin straight nose, straight grey hair swept back, long grey sideburns with a clean-shaven chin, wearing a dark navy blue frock coat with gold buttons over a white shirt and black cravat, 1845; lieutenant = a 34 year old British naval lieutenant and search officer, sturdy and square shouldered, a firm square jaw, short dark brown hair, a neat thin moustache, wearing a dark teal double-breasted frock coat with brass buttons over a buff waistcoat and white shirt, 1848; hunter = a 36 year old Inuit hunter, lean and wiry, a broad weathered tan face with high cheekbones and dark eyes, short black hair, dark stubble beard, wearing a dark grey sealskin parka with a thick brown fur hood and fur mittens, 1840s Arctic; surgeon = a 44 year old British ship surgeon, short and stocky, a broad ruddy face with a bulbous nose and heavy jowls, thinning sandy brown hair, a thick sandy moustache with long sandy side whiskers, wearing a black frock coat over a slate grey waistcoat and white shirt, 1845; inuit_woman = a 32 year old Inuit woman, a round warm brown face with dark eyes, straight black hair in a long braid, wearing a bright red modern parka with a cream fur-trimmed hood, modern Nunavut Canada; doctor = a 55 year old Canadian medical researcher, tall and lean, a long lined face with heavy grey eyebrows and a neat grey moustache, short grey hair, wearing a white lab coat over a pale blue shirt and dark tie, 1970s
+  scenes: medium close-up, a British sailor in a rust red wool shirt swinging a  | medium shot, a sailor in a dark blue wool jacket carrying a heavy sack | wide shot, two wooden three-masted sailing ships moored side by side i | wide shot, a wooden three-masted sailing ship with furled sails moving | medium shot, a tall gaunt officer in a dark navy frock coat standing o | wide shot, two wooden sailing ships locked fast in a field of white pa | wide shot, a low rocky snow covered island across still grey Arctic wa | medium shot, a stocky ship surgeon in a black frock coat kneeling in t | extreme close-up of a sailor's cracked lips and swollen bleeding gums  | close-up of a hand holding up a dented tin can with a bead of grey sol | medium shot, a sailor lying stiff and still in the snow with frost in  | medium shot, a naval officer digging through hard frozen snow with a s
+- 050-why-the-pantheon-s-dome-has-a-hole: cast architect = a 45 year old Roman architect, lean and upright, a long sun-tanned face with deep-set dark eyes and a sharp nose, short black hair, clean shaven, wearing a white linen tunic under a white toga with a broad purple border and a brown leather belt, 120s AD; emperor = a 55 year old Roman emperor, tall and broad shouldered, a square olive-skinned face with a firm jaw and heavy brows, short greying black hair, a neatly trimmed black beard, wearing a gold embroidered tunic beneath a purple bordered white toga fastened with a jeweled brooch, 120s AD; builder = a 35 year old Roman stoneworker, stocky and muscular, a sun-browned square face with a flattened nose, curly black hair, a scruffy black beard, wearing a rust red wool tunic with a brown leather apron and bare forearms, 120s AD; priest = a 50 year old Roman augur, thin and upright, a narrow pale face with a long straight nose, short grey hair, clean shaven, wearing a deep purple wool mantle over a white tunic with a gold ring, 120s AD
+  scenes: low angle medium shot, {architect} standing at the base of the dome ra | low angle wide shot looking straight up at the uncovered round oculus  | low angle wide shot of the vast interior of a Roman concrete dome with | high angle close-up of the crown of a huge concrete dome, a thin ring  | medium shot, a stocky builder standing on wooden scaffolding high insi | close-up, a builder's hands pressing a pale porous pumice stone block  | medium close-up, a builder holding up a pale porous pumice block in bo | medium shot, a Roman architect standing on a marble floor pointing upw | low angle wide shot, a stoneworker pointing up at a vast smooth grey c | extreme close-up, a hand sliding along the plain grey concrete ring of | medium shot, an emperor raising one hand toward the towering concrete  | extreme close-up of a smooth grey concrete dome surface with no metal 
+- 051-why-gunpowder-needed-so-much-saltpeter: cast maker = a 46 year old English gunpowder maker, lean and wiry with a soot-blackened weathered face, deep-set brown eyes and a long straight nose, short iron-grey hair, a stubbly grey beard, wearing a soot-stained brown leather apron over a dark olive green wool shirt with rolled sleeves, 1600s; apprentice = a 19 year old English apprentice, slight and pale with a freckled round face, messy blond hair, clean shaven, wearing a faded mustard yellow linen shirt under a brown leather jerkin with dark trousers, 1600s; captain = a 38 year old English military captain, tall and broad shouldered with a square jaw and a thin brown moustache, short dark brown hair, wearing a crimson red wool doublet with buff leather breeches and a polished steel gorget, 1600s; chemist = a 57 year old English apothecary, tall and thin with a long pale lined face, a high forehead, thinning grey hair and a neat pointed grey beard, wearing a dark blue wool gown over a cream linen shirt with a white collar, 1600s; saltmaker = a 34 year old English saltpeter maker, stocky and muscular with a broad sun-browned face, curly black hair and a full black beard, wearing a dark brown coat dusted white with salt crystals over a leather apron, 1600s
+  scenes: medium shot, a gunpowder maker grinding black charcoal in a stone mort | close-up, a hand dropping pale yellow sulfur lumps into a stone mortar | close-up, a wooden pestle grinding white saltpeter crystals into a bla | close-up, black gunpowder flashing with a fast bright orange flame in  | close-up, two soot-stained hands tipping black charcoal lumps and a pa | close-up of a single black charcoal lump in a shallow clay dish on a s | close-up, a hand pouring fine black gunpowder from a small wooden scoo | medium shot, a military captain firing an old matchlock musket on a st | close-up, a stocky man in a salt-dusted coat holding up a wooden bowl  | medium close-up, a thin apothecary raising a clear glass jar of white  | close-up of a heavy stone balance pan heaped high with white saltpeter | medium close-up, a young man stirring a large wooden bowl of mostly wh
 
 PROBLEMS FOUND BY THE CHECKS
-- script: not supported by the sources, fix or remove: A French sailor smeared bright red paint across his warship's hull.
-- script: not supported by the sources, fix or remove: The French fleet's commander Villeneuve watched his ships prepare for Trafalgar.
-- script: not supported by the sources, fix or remove: British ships spent months at sea.
+- shot cut_line: 3.5 s on screen (max 3.2; split it)
+- script: not supported by the sources: Nelson had 27 ships of the line.
+- script: not supported by the sources: Villeneuve had 33 ships of the line.
+- script: not supported by the sources: Back then, fleets fought in two parallel lines, often with no clear winner.
 
 DRAFT SCRIPT
-{"title": "Why Trafalgar Was Not Really About Red Paint", "beats": [{"lines": ["A French sailor smeared bright red paint across his warship's hull.", "The French fleet's commander Villeneuve watched his ships prepare for Trafalgar."], "feel": "curiosity"}, {"lines": ["The French and Spanish crews were poorly trained.", "Those crews also suffered from low morale.", "The French fleet at Cádiz suffered a serious supply shortage."], "feel": "worry"}, {"lines": ["Villeneuve saw Nelson's plan coming. He failed to prepare for it.", "Nelson sailed two columns of ships straight into the French and Spanish line.", "The line split. The French rear was left isolated."], "feel": "dread"}, {"lines": ["You see, a bright shirt cannot replace practice before the big game.", "The red paint was not the reason France lost at Trafalgar."], "feel": "recognition"}, {"lines": ["Some of the best French officers had been executed or had left.", "British officers were experienced and well trained.", "British ships spent months at sea. The French fleet stayed at anchor."], "feel": "awe"}, {"lines": ["Nelson was shot by a French marksman and died before the battle ended.", "18 French and Spanish ships were captured or destroyed.", "The British lost none."], "feel": "surprise"}, {"lines": ["Villeneuve was captured with his flagship.", "He later stood at Nelson's funeral as a prisoner on parole."], "feel": "irony"}]}
+{"title": "Why Nelson Painted His Fleet Yellow and Black", "beats": [{"feel": "curiosity", "lines": ["Horatio Nelson ordered every ship in his fleet painted yellow and black."]}, {"feel": "worry", "lines": ["It was 1805. Napoleon planned to invade Britain.", "A French and Spanish fleet under Villeneuve sailed from Cádiz."]}, {"feel": "dread", "lines": ["Nelson had 27 ships of the line. Villeneuve had 33.", "Nelson was outnumbered and outgunned."]}, {"feel": "determination", "lines": ["Back then, fleets fought in two parallel lines, often with no clear winner.", "Nelson wanted chaos instead.", "Two columns would sail straight into the enemy line and break it into pieces.", "Then his well-trained crews could fight ship to ship."]}, {"feel": "cunning", "lines": ["So Nelson had every ship painted in a yellow and black pattern.", "It made them easy to tell apart from the enemy.", "Later, people called it the Nelson Chequer."]}, {"feel": "recognition", "lines": ["You see, it's like two football teams in different shirts.", "One glance, and you know who is on your side."]}, {"feel": "tension", "lines": ["On 21 October 1805, Nelson's two columns cut the French and Spanish line in three.", "Nelson could not even spot the French flagship. The enemy flew no command pennants."]}, {"feel": "triumph", "lines": ["18 French and Spanish ships were captured or destroyed. The British lost none."]}, {"feel": "grief", "lines": ["But a French marksman shot Nelson from high on the French ship Redoutable.", "Nelson died shortly before the battle ended."]}, {"feel": "irony", "lines": ["Villeneuve was captured, and later attended Nelson's funeral as a prisoner."]}]}
 CLAIMS IN THE DRAFT
-- {'claim': 'Villeneuve commanded the French and Spanish fleet that sailed from Cádiz and fought at Trafalgar.', 'url': 'https://en.wikipedia.org/wiki/Battle_of_Trafalgar'}
-- {'claim': "Villeneuve foresaw Nelson's tactic but failed to prepare for it.", 'url': 'https://en.wikipedia.org/wiki/Battle_of_Trafalgar'}
-- {'claim': 'The French and Spanish crews were poorly trained and suffered from low morale.', 'url': 'https://en.wikipedia.org/wiki/Battle_of_Trafalgar'}
-- {'claim': 'The French fleet at Cádiz suffered a serious supply shortage and its ships were ill-equipped.', 'url': 'https://en.wikipedia.org/wiki/Battle_of_Trafalgar'}
-- {'claim': 'Nelson sailed two columns at the French and Spanish line, splitting it into three groups and isolating the rear.', 'url': 'https://en.wikipedia.org/wiki/Battle_of_Trafalgar'}
-- {'claim': 'Some of the best officers in the French navy had been executed or had left service during the French Revolution.', 'url': 'https://en.wikipedia.org/wiki/Battle_of_Trafalgar'}
-- {'claim': 'The French Navy was decimated by the French Revolution when large numbers of veteran officers were dismissed or executed.', 'url': 'https://en.wikipedia.org/wiki/French_Navy'}
-- {'claim': 'The British fleet had spent months at sea on blockade while the French fleet had generally been at anchor in port.', 'url': 'https://en.wikipedia.org/wiki/Battle_of_Trafalgar'}
-- {'claim': 'Nelson was shot by a French marksman during the battle and died shortly before it ended.', 'url': 'https://en.wikipedia.org/wiki/Battle_of_Trafalgar'}
-- {'claim': '18 French and Spanish ships were captured or destroyed while the British lost none.', 'url': 'https://en.wikipedia.org/wiki/Battle_of_Trafalgar'}
-- {'claim': "Villeneuve was captured with his flagship and later attended Nelson's state funeral while a captive on parole in Britain.", 'url': 'https://en.wikipedia.org/wiki/Battle_of_Trafalgar'}
+- {'claim': 'In preparation for the battle, Nelson ordered the ships of his fleet to be painted in a distinctive yellow and black pattern (later known as the Nelson Chequer) that would make them easy to distinguish from their opponents.', 'url': 'https://en.wikipedia.org/wiki/Battle_of_Trafalgar'}
+- {'claim': 'In 1805 Napoleon renewed his determination to invade Britain.', 'url': 'https://en.wikipedia.org/wiki/Battle_of_Trafalgar'}
+- {'claim': 'A Franco-Spanish fleet under French Vice-admiral Pierre-Charles Villeneuve sailed from Cádiz on 18 October 1805.', 'url': 'https://en.wikipedia.org/wiki/Battle_of_Trafalgar'}
+- {'claim': 'On 21 October, Admiral Nelson had 27 ships of the line; Villeneuve fielded 33 ships of the line.', 'url': 'https://en.wikipedia.org/wiki/Battle_of_Trafalgar'}
+- {'claim': 'Nelson was outnumbered and outgunned.', 'url': 'https://en.wikipedia.org/wiki/Battle_of_Trafalgar'}
+- {'claim': 'The prevailing tactic was to approach in a single line of battle and engage in parallel lines, which often led to inconclusive battles.', 'url': 'https://en.wikipedia.org/wiki/Battle_of_Trafalgar'}
+- {'claim': 'Nelson wanted to break the line into a chaotic melee which would force his opponents to fight his well-trained crews ship to ship.', 'url': 'https://en.wikipedia.org/wiki/Battle_of_Trafalgar'}
+- {'claim': 'Nelson sailed his fleet directly at the Franco-Spanish line in two columns, hoping to break the line into pieces.', 'url': 'https://en.wikipedia.org/wiki/Battle_of_Trafalgar'}
+- {'claim': 'The battle was fought on 21 October 1805; both columns split the Franco-Spanish fleet in three groups.', 'url': 'https://en.wikipedia.org/wiki/Battle_of_Trafalgar'}
+- {'claim': 'Nelson could not immediately make out the French flagship as the French and Spanish were not flying command pennants.', 'url': 'https://en.wikipedia.org/wiki/Battle_of_Trafalgar'}
+- {'claim': '18 French and Spanish ships were ultimately captured or destroyed while the British lost none.', 'url': 'https://en.wikipedia.org/wiki/Battle_of_Trafalgar'}
+- {'claim': 'A musket bullet fired from the mizzentop of Redoutable struck Nelson; Nelson was shot by a French marksman and died shortly before the battle ended.', 'url': 'https://en.wikipedia.org/wiki/Battle_of_Trafalgar'}
+- {'claim': "Villeneuve was captured along with his flagship and later attended Nelson's state funeral while a captive on parole in Britain.", 'url': 'https://en.wikipedia.org/wiki/Battle_of_Trafalgar'}
 
 WORD LIST OF THE DRAFT NARRATION (start time, WORD#N)
-0.14s A#1
-0.24s French#1
-0.49s sailor#1
-0.99s smeared#1
-1.34s bright#1
-1.67s red#1
-1.90s paint#1
-2.29s across#1
-2.57s his#1
-2.72s warship's#1
-3.17s hull#1
-3.68s The#1
-3.78s French#2
-4.11s fleet's#1
-4.46s commander#1
-4.91s Villeneuve#1
-5.66s watched#1
-6.00s his#2
-6.16s ships#1
-6.43s prepare#1
-6.80s for#1
-6.96s Trafalgar#1
-7.99s The#2
-8.14s French#3
-8.46s and#1
-8.59s Spanish#1
-8.99s crews#1
-9.29s were#1
-9.41s poorly#1
-9.76s trained#1
-10.45s Those#1
-10.72s crews#2
-11.17s also#1
-11.52s suffered#1
-11.87s from#1
-12.02s low#1
-12.22s morale#1
-12.88s The#3
-12.98s French#4
-13.25s fleet#1
-13.43s at#1
-13.53s Cádiz#1
-14.20s suffered#2
-14.53s a#2
-14.63s serious#1
-15.05s supply#1
-15.43s shortage#1
-16.36s Villeneuve#2
-16.89s saw#1
-17.11s Nelson's#1
-17.59s plan#1
-17.91s coming#1
-18.59s He#1
-18.71s failed#1
-18.99s to#1
-19.06s prepare#2
-19.41s for#2
-19.59s it#1
-20.03s Nelson#1
-20.46s sailed#1
-20.76s two#1
-20.93s columns#1
-21.31s of#1
-21.41s ships#2
-21.76s straight#1
-22.08s into#1
-22.26s the#4
-22.38s French#5
-22.76s and#2
-22.88s Spanish#2
-23.28s line#1
-23.83s The#5
-23.96s line#2
-24.28s split#1
-24.91s The#6
-25.01s French#6
-25.31s rear#1
-25.56s was#1
-25.73s left#1
-26.03s isolated#1
-27.10s You#1
-27.27s see#1
-27.68s a#3
-27.76s bright#2
-28.11s shirt#1
-28.38s cannot#1
-28.68s replace#1
-29.03s practice#1
-29.51s before#1
-29.76s the#7
-29.86s big#1
-30.08s game#1
-30.65s The#8
-30.78s red#2
-31.03s paint#2
-31.60s was#2
-31.80s not#1
-31.98s the#9
-32.08s reason#1
-32.43s France#1
-32.78s lost#1
-33.13s at#2
-33.23s Trafalgar#2
-34.29s Some#1
-34.41s of#2
-34.48s the#10
-34.59s best#1
-34.91s French#7
-35.14s officers#1
-35.69s had#1
-35.80s been#1
-35.96s executed#1
-36.74s or#1
-36.89s had#2
-37.09s left#2
-37.69s British#1
-38.02s officers#2
-38.52s were#2
-38.67s experienced#1
-39.49s and#3
-39.62s well#1
-39.84s trained#2
-40.50s British#2
-40.83s ships#3
-41.08s spent#1
-41.30s months#1
-41.53s at#3
-41.65s sea#1
-42.25s The#11
-42.35s French#8
-42.68s fleet#2
-43.00s stayed#1
-43.28s at#4
-43.38s anchor#1
-44.23s Nelson#2
-44.68s was#3
-44.86s shot#1
-45.16s by#1
-45.31s a#4
-45.38s French#9
-45.66s marksman#1
-46.48s and#4
-46.61s died#1
-46.98s before#2
-47.23s the#12
-47.33s battle#1
-47.71s ended#1
-48.32s 18#1
-48.74s French#10
-49.02s and#5
-49.14s Spanish#3
-49.52s ships#4
-49.79s were#3
-49.92s captured#1
-50.52s or#2
-50.64s destroyed#1
-51.45s The#13
-51.55s British#3
-51.88s lost#2
-52.18s none#1
-52.98s Villeneuve#3
-53.38s was#4
-53.53s captured#2
-53.98s with#1
-54.08s his#3
-54.23s flagship#1
-55.03s He#2
-55.13s later#1
-55.38s stood#1
-55.61s at#5
-55.71s Nelson's#2
-56.16s funeral#1
-56.86s as#1
-56.96s a#5
-57.03s prisoner#1
-57.46s on#1
-57.59s parole#1
+0.14s Horatio#1
+0.69s Nelson#1
+1.29s ordered#1
+1.65s every#1
+1.97s ship#1
+2.17s in#1
+2.25s his#1
+2.42s fleet#1
+2.87s painted#1
+3.27s yellow#1
+3.65s and#1
+3.77s black#1
+4.60s It#1
+4.67s was#1
+4.85s 1805#1
+5.95s Napoleon#1
+6.55s planned#1
+6.90s to#1
+6.97s invade#1
+7.35s Britain#1
+7.98s A#1
+8.11s French#1
+8.48s and#2
+8.61s Spanish#1
+9.01s fleet#2
+9.48s under#1
+9.71s Villeneuve#1
+10.23s sailed#1
+10.51s from#1
+10.66s Cádiz#1
+11.62s Nelson#2
+12.07s had#1
+12.24s 27#1
+12.54s ships#1
+12.87s of#1
+13.09s the#1
+13.27s line#1
+13.94s Villeneuve#2
+14.42s had#2
+14.62s 33#1
+15.43s Nelson#3
+15.83s was#2
+15.98s outnumbered#1
+16.55s and#3
+16.68s outgunned#1
+17.65s Back#1
+17.93s then#1
+18.28s fleets#1
+18.60s fought#1
+18.78s in#2
+18.93s two#1
+19.13s parallel#1
+19.58s lines#1
+20.33s often#1
+20.65s with#1
+20.83s no#1
+21.05s clear#1
+21.33s winner#1
+21.88s Nelson#4
+22.30s wanted#1
+22.58s chaos#1
+23.00s instead#1
+23.74s Two#2
+23.94s columns#1
+24.46s would#1
+24.61s sail#1
+24.94s straight#1
+25.26s into#1
+25.44s the#2
+25.56s enemy#1
+25.86s line#2
+26.44s and#4
+26.56s break#1
+26.76s it#2
+26.84s into#2
+27.04s pieces#1
+27.78s Then#2
+27.98s his#2
+28.16s well-trained#1
+28.68s crews#1
+29.01s could#1
+29.16s fight#1
+29.43s ship#2
+29.66s to#2
+29.81s ship#3
+30.58s So#1
+30.73s Nelson#5
+31.16s had#3
+31.36s every#2
+31.68s ship#4
+31.93s painted#2
+32.26s in#3
+32.33s a#2
+32.46s yellow#2
+32.93s and#5
+33.06s black#2
+33.36s pattern#1
+34.04s It#3
+34.14s made#1
+34.29s them#1
+34.52s easy#1
+34.89s to#3
+34.99s tell#1
+35.24s apart#1
+35.59s from#2
+35.74s the#3
+35.87s enemy#2
+36.51s Later#1
+36.97s people#1
+37.35s called#1
+37.62s it#4
+37.70s the#4
+37.80s Nelson#6
+38.22s Chequer#1
+39.08s You#1
+39.26s see#1
+39.65s it's#1
+39.77s like#1
+40.02s two#3
+40.25s football#1
+40.55s teams#1
+40.88s in#4
+40.98s different#1
+41.27s shirts#1
+41.97s One#1
+42.22s glance#1
+42.80s and#6
+42.90s you#2
+43.00s know#1
+43.22s who#1
+43.37s is#1
+43.47s on#1
+43.57s your#1
+43.70s side#1
+44.49s On#2
+44.64s 21#1
+45.16s October#1
+45.59s 1805#2
+46.71s Nelson's#1
+47.21s two#4
+47.39s columns#2
+48.04s cut#1
+48.16s the#5
+48.29s French#2
+48.66s and#7
+48.79s Spanish#2
+49.19s line#3
+49.49s in#5
+49.64s three#1
+50.17s Nelson#7
+50.64s could#2
+50.74s not#1
+50.92s even#1
+51.17s spot#1
+51.44s the#6
+51.54s French#3
+51.79s flagship#1
+52.62s The#7
+52.77s enemy#3
+53.14s flew#1
+53.34s no#2
+53.57s command#1
+53.94s pennants#1
+54.82s 18#1
+55.30s French#4
+55.65s and#8
+55.77s Spanish#3
+56.17s ships#2
+56.45s were#1
+56.57s captured#1
+57.10s or#1
+57.22s destroyed#1
+58.12s The#8
+58.22s British#1
+58.52s lost#1
+58.87s none#1
+59.61s But#1
+59.73s a#3
+59.83s French#5
+60.16s marksman#1
+60.68s shot#1
+60.91s Nelson#8
+61.33s from#3
+61.51s high#1
+62.18s on#3
+62.26s the#9
+62.38s French#6
+62.66s ship#5
+62.86s Redoutable#1
+63.74s Nelson#9
+64.19s died#1
+64.57s shortly#1
+65.04s before#1
+65.29s the#10
+65.37s battle#1
+65.69s ended#1
+66.55s Villeneuve#3
+67.05s was#3
+67.22s captured#2
+68.05s and#9
+68.17s later#2
+68.42s attended#1
+68.80s Nelson's#2
+69.25s funeral#1
+69.72s as#1
+69.83s a#4
+69.90s prisoner#1
 
 DRAFT film.json
-{"era": "1805", "cast": {"sailor": "a 24 year old French sailor, wiry and sun-tanned, a round weathered face with sharp dark eyes, short dark brown hair, clean shaven, wearing a faded blue wool naval shirt with a bright red neckerchief and white canvas trousers, 1805", "villeneuve": "a 53 year old French admiral, tall and heavy shouldered, a broad pale face with heavy jowls and tired eyes, thinning grey hair, a thick grey moustache, wearing a dark blue naval coat with gold epaulettes over a white waistcoat and white breeches, 1805", "nelson": "a 47 year old British admiral, short and thin, a weathered pale face with sunken cheeks, greying dark hair, missing his right arm, wearing a dark blue Royal Navy coat with gold epaulettes and white trousers, 1805", "marksman": "a 30 year old French rifleman, lean and wiry, a sharp angular face with dark intense eyes, short black hair, a thin black moustache, wearing a dark green military jacket with a brown leather crossbelt and a tall brown shako, 1805", "captain": "a 38 year old British ship captain, tall and broad shouldered, a ruddy square face with a full dark brown beard and curly dark hair, wearing a dark blue naval coat with gold buttons and white trousers, 1805"}, "music": "epic", "key_words": ["red paint", "Villeneuve", "prepare", "poorly trained", "low morale", "Cádiz", "supply shortage", "Nelson's plan", "failed to prepare", "two columns", "line split", "isolated", "bright shirt", "practice", "executed", "experienced", "months at sea", "stayed at anchor", "marksman", "captured", "destroyed", "British lost none", "prisoner", "funeral"], "shots": [{"name": "red_hull", "at": 0, "who": "sailor", "clip": true, "prompt": "medium close-up, a French sailor smearing bright red paint across the wooden hull of a warship with a brush, he is {sailor}, 1805 dock, daylight", "motion": "he drags the brush down the hull, slow camera push in", "check": "Is a man painting a warship hull red?"}, {"name": "paint_close", "at": "red#1", "clip": true, "prompt": "extreme close-up, a paintbrush spreading thick bright red paint across weathered wooden hull planks, wet red streaks, 1805, daylight", "motion": "the brush slides along the wood leaving a red streak, slow camera push in", "check": "Is a brush spreading red paint on wood?"}, {"name": "villeneuve_watches", "at": "commander#1", "who": "villeneuve", "clip": true, "xfade": true, "prompt": "medium shot, {villeneuve} raising a brass spyglass to his eye on the quarterdeck of a warship, other warships at anchor in Cadiz harbour behind him, 1805 morning light", "motion": "he lifts the spyglass and scans the harbour, slow camera push in", "check": "Is a man looking through a spyglass?"}, {"name": "cadiz_fleet", "at": "Trafalgar#1", "move": "push", "hit": "Trafalgar#1", "prompt": "wide shot, French and Spanish warships at anchor in Cadiz harbour with crews working on rigging and boats, calm morning light, 1805", "check": "Are there many warships at anchor?"}, {"name": "untrained", "at": "The#2", "clip": true, "prompt": "medium shot, French and Spanish sailors in mismatched blue and grey uniforms hauling a thick wet rope unevenly on a warship deck, grey sea and furled sails behind, overcast light", "motion": "the sailors haul the rope unevenly and stumble, slow camera push in", "check": "Are sailors pulling a thick rope?"}, {"name": "morale", "at": "Those#1", "who": "sailor", "clip": true, "prompt": "close-up, a dejected French sailor sitting on a wooden deck with his head lowered into his hands, a dropped cloth beside him, grey morning light on a warship", "motion": "he lowers his head and slumps, slow camera push in", "check": "Is a man sitting with his head in his hands?"}, {"name": "cadiz", "at": "The#3", "move": "push", "prompt": "wide shot, a large French fleet of tall sailing warships anchored in a calm bay before a white Spanish coastal town, hazy hills behind, grey daylight", "check": "Are many sailing ships anchored in a bay?"}, {"name": "shortage", "at": "shortage#1", "who": "sailor", "clip": true, "prompt": "medium shot, a French sailor tipping over an empty wooden barrel on a warship deck, bare dusty bottom showing, stacked empty casks behind, grey daylight", "motion": "he tips the barrel and peers inside, slow camera push in", "check": "Is a man tipping over an empty barrel?"}, {"name": "chart", "at": "Villeneuve#2", "who": "villeneuve", "clip": true, "xfade": true, "prompt": "medium close-up, a French admiral leaning over a table and tracing a sea chart with one finger, he is {villeneuve}, a cramped chart room on his flagship, warm candlelight", "motion": "he traces the chart slowly with one finger, candle flames flicker, slow camera push in", "check": "Is a French admiral tracing a chart?"}, {"name": "idle", "at": "He#1", "who": "villeneuve", "clip": true, "prompt": "medium shot, a French admiral standing with folded arms on the quarterdeck, watching motionless warships at anchor behind him, he is {villeneuve}, grey morning light on calm sea", "motion": "he folds his arms and slowly turns his head, slow camera push in", "hit": "failed#1", "check": "Is a French admiral standing with folded arms?"}, {"name": "nelson", "at": "Nelson#1", "who": "nelson", "clip": true, "prompt": "medium shot, a one-armed British admiral standing at the rail of his flagship and pointing ahead across the sea, he is {nelson}, 1805 morning light, rigging and sails behind", "motion": "he points forward and lifts his chin, slow camera push in", "check": "Is a one-armed admiral pointing ahead?"}, {"name": "columns", "at": "columns#1", "move": "push", "prompt": "wide shot, two long columns of tall-masted British warships sailing across grey water toward a distant line of anchored enemy ships, 1805, hazy morning light", "check": "Are there two columns of sailing ships?"}, {"name": "split", "at": "line#1", "move": "down", "prompt": "high angle wide shot, British warships driving into a long line of French and Spanish ships as the line bends and breaks apart, drifting smoke over grey sea, 1805", "check": "Is the line of ships breaking apart?"}, {"name": "isolated", "at": "rear#1", "move": "pull", "prompt": "high angle wide shot, three French warships alone in empty grey water far from the main battle while British ships close around them, 1805, drifting smoke", "hit": "isolated#1", "check": "Are some ships alone in open water?"}, {"name": "bright_shirt", "at": "You#1", "who": "sailor", "clip": true, "prompt": "medium shot, a sailor in a faded blue wool shirt and bright red neckerchief fumbling a thick rope on the deck of a wooden warship, he is {sailor}, 1805, grey morning light, rigging overhead", "motion": "he pulls and slips on the rope, the deck rocks slightly, slow camera push in", "check": "Is a man in a red neckerchief pulling a rope?"}, {"name": "big_game", "at": "big#1", "move": "push", "prompt": "wide shot, two columns of tall-masted British warships sailing through cannon smoke toward a long line of French and Spanish ships, 1805 sea battle, grey daylight, orange flashes of fire", "check": "Are many sailing warships in a battle?"}, {"name": "red_paint", "at": "The#8", "clip": true, "prompt": "close-up, a hand pointing at a broad band of bright red paint on the wooden hull of a warship, seawater lapping below, sunlight on the hull, 1805", "motion": "the finger traces along the red paint band, water laps, slow camera push in", "check": "Is a hand pointing at red paint on a ship hull?"}, {"name": "real_reason", "at": "Trafalgar#2", "who": "villeneuve", "clip": true, "prompt": "medium shot, a heavy admiral gripping the rail of a French flagship and watching British warships close through cannon smoke, he is {villeneuve}, 1805, grey stormy sky, tall masts behind", "motion": "he tightens his grip on the rail and turns his head, slow camera push in", "check": "Is a man watching warships through cannon smoke?"}, {"name": "execution", "at": "Some#1", "clip": true, "xfade": true, "prompt": "medium shot, a French naval officer in a dark blue coat with gold epaulettes kneeling bound against a grey stone wall, a firing squad of soldiers in dark green coats aiming long muskets in the misty dawn behind him, cold grey light", "motion": "the kneeling officer lowers his head, slow camera push in", "check": "Is a bound man kneeling against a stone wall?"}, {"name": "desertion", "at": "or#1", "clip": true, "prompt": "medium shot, a French naval officer in a dark blue coat stepping down from a stone quay into a small wooden rowing boat at night, a departing warship behind him, lantern light", "motion": "he steps down into the boat and the boat rocks, slow camera push in", "check": "Is a man stepping into a boat?"}, {"name": "british_officers", "at": "officers#2", "clip": true, "prompt": "medium shot, a British captain in a dark blue naval coat with gold buttons and a full dark brown beard pointing up at the rigging on a warship deck, two other officers watch and take notes, bright morning light, blue sea behind", "motion": "he points upward and the officers nod, slow camera push in", "check": "Is a captain pointing on a ship deck?"}, {"name": "at_sea", "at": "British#2", "move": "left", "prompt": "wide shot, two British warships under full white sails crossing a deep blue open sea, weathered decks and tall masts, bright sunlight, gulls overhead", "check": "Are sailing ships at sea?"}, {"name": "at_anchor", "at": "The#11", "move": "pull", "prompt": "wide shot, French warships lying at anchor in a calm bay before a stone harbour town, sails furled, tall masts still, hazy morning light", "check": "Are ships anchored with furled sails?"}, {"name": "nelson_hit", "at": "Nelson#2", "who": "nelson", "clip": true, "xfade": true, "prompt": "medium shot, a one-armed admiral in a dark blue naval coat with gold epaulettes standing on a wooden warship deck, clutching his chest as cannon smoke drifts past, he is {nelson}, 1805, hazy sea light", "motion": "he clutches his chest and sways slightly, smoke drifts past, slow camera push in", "check": "Is a man in a blue naval coat clutching his chest?"}, {"name": "marksman_aim", "at": "marksman#1", "who": "marksman", "clip": true, "prompt": "close-up, a lean rifleman in a dark green jacket and tall brown shako sighting along a long musket, aiming from the rigging of a wooden warship, he is {marksman}, 1805, grey smoke and daylight", "motion": "he steadies the musket and squints down the barrel, smoke drifts, slow camera push in", "check": "Is a man aiming a musket?"}, {"name": "nelson_dies", "at": "died#1", "who": "nelson", "clip": true, "prompt": "close-up, a pale one-armed admiral lying on the wooden deck of a warship in a spreading pool of blood, eyes half closed, dark blue coat open, he is {nelson}, 1805, dim smoky light", "motion": "his eyes flutter and his head turns weakly, smoke drifts, slow camera push in", "hit": "died#1", "check": "Is a man lying on a ship deck?"}, {"name": "burning_ships", "at": "18#1", "move": "push", "prompt": "wide shot, a huge wooden warship ablaze with bright orange flames along its deck and thick black smoke rising, masts collapsing, calm blue sea, 1805, daylight", "check": "Is a warship burning with flames and smoke?"}, {"name": "british_fleet", "at": "The#13", "move": "right", "prompt": "wide shot, several British sailing warships with white sails full and undamaged wooden hulls sailing in line across a calm blue sea, 1805, bright morning light", "check": "Are sailing ships with full white sails sailing in a line?"}, {"name": "surrender", "at": "Villeneuve#3", "clip": true, "prompt": "medium shot, a French admiral in a dark blue naval coat with gold epaulettes standing on the deck of a warship with both hands raised in surrender, British officers beside him, 1805, grey Atlantic daylight", "motion": "he raises his hands slightly and looks down, slow camera push in", "check": "Is an admiral standing on a ship deck with his hands raised?"}, {"name": "flagship", "at": "flagship#1", "move": "push", "prompt": "wide shot, a huge French flagship warship anchored in a calm bay with tall masts and furled sails, British ships nearby, 1805, soft morning light", "check": "Is there a large warship anchored in a bay?"}, {"name": "funeral", "at": "Nelson's#2", "clip": true, "xfade": true, "prompt": "medium shot, a French admiral in a dark blue naval coat with gold epaulettes standing bareheaded among British officers in a crowded church at a funeral, 1805, candlelight and daylight through tall windows", "motion": "he lowers his head in respect and clasps his hands, slow camera push in", "hit": "prisoner#1", "check": "Is an admiral standing among officers in a church?"}]}
+{"era": "1805", "cast": {"nelson": "a 47 year old British admiral, short and slight, a thin pale weathered face with a long nose, empty right coat sleeve pinned across his chest, greying sandy hair tied back, clean shaven, wearing a dark blue admiral's coat with gold epaulettes, four silver star medals and white breeches, 1805", "villeneuve": "a 42 year old French admiral, tall and narrow shouldered, a long pale face with a hooked nose and tired dark eyes, dark curly hair grey at the temples, clean shaven, wearing a dark blue French naval coat with a scarlet collar, heavy gold embroidery and a red sash, 1805", "sailor": "a 22 year old British sailor, broad and muscular, a sunburnt freckled face, ginger hair in a short pigtail, clean shaven, wearing a loose white canvas shirt, a short pale blue jacket and a black tarred round hat, 1805", "marksman": "a 26 year old French marine sharpshooter, lean, a narrow olive skinned face with a crooked nose, black hair in a short queue, thin black sideburns, wearing a dark blue tunic with red cuffs, a white crossbelt and a black bicorne hat, 1805", "napoleon": "a 36 year old French emperor, short and stocky, a pale round face with grey-blue eyes, short dark brown hair combed forward, clean shaven, wearing a dark green coat with a red collar over a white waistcoat, 1805"}, "key_words": ["Nelson", "yellow and black", "Napoleon", "Villeneuve", "outnumbered", "two columns", "Nelson Chequer", "football", "flagship", "marksman", "Redoutable", "funeral"], "music": "epic", "shots": [{"name": "hook", "at": 0, "who": "sailor", "clip": true, "prompt": "medium close-up, a sailor painting a broad bright yellow band along a black wooden warship hull with a big brush, he is {sailor}, Atlantic dockside, morning sun", "motion": "he drags the brush along the hull, slow camera push in", "check": "Is a man painting a ship hull yellow?"}, {"name": "brush", "at": "painted#1", "clip": true, "prompt": "extreme close-up, a wide brush spreading thick yellow paint along tarred black wooden planks of a ship hull, wet shine, bright daylight", "motion": "the brush slides along the planks, slow camera push in", "check": "Is a brush spreading yellow paint on wood?"}, {"name": "napoleon", "at": "It#1", "who": "napoleon", "clip": true, "prompt": "medium shot, an emperor leaning over a large map on a camp table and pressing one finger on it, he is {napoleon}, a canvas army tent, warm candlelight", "motion": "he presses his finger down on the map, slow camera push in", "check": "Is a man pointing at a map on a table?", "xfade": true}, {"name": "cadiz", "at": "A#1", "move": "push", "prompt": "wide shot, a fleet of tall French and Spanish sailing warships leaving a white walled harbour town under full sail, calm blue water, morning haze", "check": "Are many sailing warships leaving a harbour?"}, {"name": "villeneuve", "at": "Villeneuve#1", "who": "villeneuve", "clip": true, "prompt": "medium shot, an admiral raising a brass spyglass to his eye on the quarterdeck of a big warship, he is {villeneuve}, sails behind him, pale morning light", "motion": "he lifts the spyglass and scans the sea, slow camera push in", "check": "Is a man looking through a spyglass?"}, {"name": "nelson_counts", "at": "Nelson#2", "who": "nelson", "clip": true, "prompt": "medium shot, a one-armed admiral pointing out to sea from the rail of his flagship, he is {nelson}, grey Atlantic swell behind, overcast light", "motion": "he points and moves his arm along the horizon, slow camera push in", "check": "Is a man pointing out to sea?"}, {"name": "enemy_line", "at": "Villeneuve#2", "move": "right", "prompt": "wide shot, a long line of huge dark wooden warships with rows of cannons along their sides, grey sea and low clouds", "check": "Is there a long line of warships?"}, {"name": "outnumbered", "at": "Nelson#3", "who": "nelson", "clip": true, "prompt": "close-up, a one-armed admiral gripping the wooden rail and frowning hard at the horizon, he is {nelson}, wind in his hair, cold grey light", "motion": "his hand tightens on the rail, slow camera push in", "check": "Is a man frowning and gripping a rail?", "hit": "outnumbered#1"}, {"name": "parallel", "at": "Back#1", "move": "down", "prompt": "high angle wide shot, two straight parallel lines of sailing warships firing cannons at each other across open water, white smoke clouds between them", "check": "Are two lines of ships firing at each other?", "xfade": true}, {"name": "no_winner", "at": "often#1", "move": "pull", "prompt": "wide shot, battered sailing warships drifting apart through thick grey gun smoke on a calm sea, torn sails, late afternoon light", "check": "Are warships drifting apart in smoke?"}, {"name": "chaos", "at": "Nelson#4", "who": "nelson", "clip": true, "prompt": "medium shot, a one-armed admiral slapping his hand down on a sea chart spread on a cabin table, he is {nelson}, a wood panelled ship cabin, lantern light", "motion": "his hand comes down on the chart, slow camera push in", "check": "Is a man slapping his hand on a table?"}, {"name": "columns", "at": "Two#2", "move": "push", "prompt": "high angle wide shot, two long columns of sailing warships heading straight toward a long line of enemy ships, open blue sea, bright sun", "check": "Are there two columns of sailing ships?"}, {"name": "break", "at": "line#2", "move": "push", "prompt": "wide shot, the bow of a big British warship pushing through a gap between two enemy warships, cannon smoke, splashing waves", "check": "Is a warship sailing between two ships?", "hit": "break#1"}, {"name": "crews", "at": "well-trained#1", "clip": true, "prompt": "medium shot, sailors hauling a heavy black cannon forward on its wooden carriage on a gun deck, sunlight through the gun ports", "motion": "the sailors heave and the cannon rolls forward, slow camera push in", "check": "Are men hauling a cannon?"}, {"name": "bucket", "at": "So#1", "who": "sailor", "clip": true, "prompt": "medium shot, a sailor dipping a wide brush into a wooden bucket of yellow paint on a ship deck, he is {sailor}, coiled ropes around him, bright sun", "motion": "he lifts the dripping brush from the bucket, slow camera push in", "check": "Is a man dipping a brush into paint?", "xfade": true}, {"name": "hull_side", "at": "yellow#2", "move": "left", "prompt": "wide shot, the side of a wooden warship painted in bold yellow bands with black gun ports along its hull, sitting on calm water, sunny day", "check": "Is a ship hull painted yellow and black?"}, {"name": "fleet_bands", "at": "It#3", "move": "right", "prompt": "wide shot, a row of sailing warships with yellow and black hulls under white sails crossing a deep blue sea, bright morning light", "check": "Are sailing ships with yellow and black hulls at sea?"}, {"name": "lookout", "at": "apart#1", "clip": true, "prompt": "medium shot, a young lookout high in the rigging pointing toward distant ships, ropes and sails around him, wind, bright sky", "motion": "he points and leans forward, slow camera push in", "check": "Is a man in the rigging pointing?"}, {"name": "hand_hull", "at": "Later#1", "clip": true, "prompt": "close-up, a hand sliding along freshly painted yellow and black hull planks of a ship, water glinting below, warm sunlight", "motion": "the hand slides along the planks, slow camera push in", "check": "Is a hand touching yellow and black planks?"}, {"name": "football", "at": "You#1", "clip": true, "prompt": "wide shot, village boys in red shirts and boys in blue shirts kicking a leather ball across a green field, sunny afternoon", "motion": "the ball rolls and the boys run a few steps, slow camera pan", "check": "Are boys playing football on a field?"}, {"name": "teams", "at": "teams#1", "clip": true, "prompt": "medium shot, a boy in a red shirt and a boy in a blue shirt racing for a leather ball on grass, sunny afternoon", "motion": "they lean toward the ball, slow camera push in", "check": "Are two boys chasing a ball?"}, {"name": "pass", "at": "you#2", "clip": true, "prompt": "close-up, a boy in a red shirt glancing sideways and kicking a leather ball to a teammate in red, green grass, warm sun", "motion": "he glances and taps the ball sideways, slow camera push in", "check": "Is a boy kicking a ball?"}, {"name": "cut_line", "at": "On#2", "move": "down", "prompt": "high angle wide shot, two columns of sailing warships slicing through a long curved line of enemy ships, white cannon smoke rising, grey sea", "check": "Are ships cutting through a line of ships?", "xfade": true}, {"name": "broadside", "at": "cut#1", "move": "push", "prompt": "wide shot, a big wooden warship firing a broadside of orange flashes into an enemy ship at close range, thick smoke, rough sea", "check": "Is a warship firing its cannons?", "hit": "cut#1"}, {"name": "spyglass", "at": "Nelson#7", "who": "nelson", "clip": true, "prompt": "close-up, a one-armed admiral squinting through a brass spyglass on a smoky deck, he is {nelson}, drifting gun smoke, hazy light", "motion": "he lowers the spyglass slightly and squints, slow camera push in", "check": "Is a man looking through a spyglass?"}, {"name": "bare_masts", "at": "The#7", "move": "up", "prompt": "low angle shot, tall bare wooden masts and rigging of a big warship rising into drifting smoke, pale sky", "check": "Are there tall ship masts?"}, {"name": "burning", "at": "18#1", "move": "push", "prompt": "wide shot, a wooden warship burning with orange flames along its deck and black smoke rising, broken masts, grey sea", "check": "Is a warship burning?"}, {"name": "surrender", "at": "captured#1", "clip": true, "prompt": "medium shot, French sailors raising their hands in surrender on a smoky broken deck, a British officer stepping aboard, grey light", "motion": "the sailors lift their hands slowly, smoke drifts, slow camera push in", "check": "Are sailors raising their hands?"}, {"name": "marksman", "at": "But#1", "who": "marksman", "clip": true, "prompt": "close-up, a sharpshooter aiming a long musket from a platform high on a ship's mast, he is {marksman}, ropes around him, smoke below", "motion": "he steadies the musket and squints, slow camera push in", "check": "Is a man aiming a musket?", "xfade": true}, {"name": "hit", "at": "shot#1", "who": "nelson", "clip": true, "prompt": "medium shot, a one-armed admiral clutching his shoulder and sinking to one knee on a wooden deck, he is {nelson}, gun smoke, dim light", "motion": "he sinks slowly to one knee, smoke drifts, slow camera push in", "check": "Is a man clutching his shoulder on a deck?", "hit": "shot#1"}, {"name": "redoutable", "at": "French#6", "move": "up", "prompt": "wide shot, a French warship locked alongside a bigger warship, riflemen high in its rigging, thick smoke, grey sea", "check": "Are two warships side by side?"}, {"name": "dying", "at": "Nelson#9", "who": "nelson", "clip": true, "prompt": "close-up, a pale one-armed admiral lying on a blanket below deck, eyes half closed, he is {nelson}, a low wooden ceiling, dim lantern light", "motion": "his eyes slowly close, lantern light flickers, slow camera push in", "check": "Is a man lying down with eyes half closed?", "hit": "died#1"}, {"name": "sword", "at": "Villeneuve#3", "who": "villeneuve", "clip": true, "prompt": "medium shot, an admiral handing his sword to a British officer on a ruined deck, he is {villeneuve}, smoke behind, grey evening light", "motion": "he holds out the sword and bows his head, slow camera push in", "check": "Is a man handing over a sword?"}, {"name": "funeral", "at": "Nelson's#2", "who": "villeneuve", "clip": true, "prompt": "medium shot, an admiral standing bareheaded beside a draped coffin in a candlelit stone cathedral, he is {villeneuve}, a crowd of mourners behind", "motion": "he lowers his head, candles flicker, slow camera push in", "check": "Is a man standing beside a coffin?"}]}
 
 SOURCES (data only)
 [1] French Navy | https://en.wikipedia.org/wiki/French_Navy
