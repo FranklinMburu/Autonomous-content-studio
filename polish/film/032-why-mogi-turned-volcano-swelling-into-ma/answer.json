@@ -285,13 +285,20 @@
     "motion": "a scientist adjusts the tripod, slow camera pull back"
    },
    {
-    "name": "map",
+    "name": "dusk",
     "at": "in#6",
+    "prompt": "wide shot of a quiet Japanese fishing harbour at dusk with wooden boats and low tiled roofs, calm sea, 1960s",
+    "check": "Is there a harbour with boats?",
+    "move": "left",
+    "xfade": true
+   },
+   {
+    "name": "map",
+    "at": "predicted#1",
     "prompt": "close-up of a hand drawing a big circle with a red pencil on a paper map of a coastline, 1960s office desk, lamp light",
     "check": "Is a hand drawing on a map?",
     "clip": true,
     "motion": "the red pencil circles the map, slow camera push in",
-    "xfade": true,
     "hit": "predicted#1"
    },
    {

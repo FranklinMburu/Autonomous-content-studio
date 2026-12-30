@@ -226,12 +226,19 @@
    },
    {
     "name": "flying",
-    "at": "flying#1",
+    "at": "carried#1",
     "prompt": "wide shot of hundreds of loose paper pages swirling up into the air inside a lamp-lit study, warm light",
     "check": "Are paper pages flying in the air?",
     "clip": true,
     "motion": "the pages flutter and swirl upward, slow camera pull back",
     "hit": "flying#1"
+   },
+   {
+    "name": "pile",
+    "at": "77,438#1",
+    "prompt": "high angle of a tall messy pile of inky paper pages spilling across a wooden desk and onto the floor, warm lamp light",
+    "check": "Is there a pile of paper?",
+    "move": "down"
    },
    {
     "name": "miracle",
