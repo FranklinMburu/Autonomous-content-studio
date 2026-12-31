@@ -4,6 +4,6 @@
  "uuid": "",
  "streamer": "N3on",
  "lane": "SC",
- "top": 12,
+ "top": 6,
  "fmt": "b[height<=1080]/b"
 }
