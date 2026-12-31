@@ -3,8 +3,9 @@
  "draft": "draft-052-why-hunter-dissected-criminals-run247",
  "episode": "episodes/hidden_reasons/052-why-hunter-dissected-criminals",
  "opened": "2026-12-21T22:04:54+00:00",
- "status": "accepted",
- "checked": "2026-12-30T09:53:11+00:00",
+ "status": "making",
+ "checked": "2026-12-31T12:53:33+00:00",
  "last_answer_by": "pull request #340 by FranklinMburu",
- "tries": 0
+ "tries": 1,
+ "started": "2026-12-31T12:53:33+00:00"
 }
