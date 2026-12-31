@@ -1,0 +1,70 @@
+{
+ "off": 1798699874,
+ "a": 1798699822,
+ "b": 1798699890,
+ "views": 955,
+ "fan_titles": [
+  "901: \"OH you mean this",
+  "54: pizza stuck"
+ ],
+ "fan_clip": "https://www.twitch.tv/caseoh_/clip/EnergeticWealthyDogeGivePLZ-hNEu6zkUUFTDr9Wu",
+ "file": "caseoh_-01.mp4",
+ "section_start_in_vod": 1798699822,
+ "section_end_in_vod": 1798699890,
+ "fan_moment_in_section": 0,
+ "vod_page": "https://www.twitch.tv/caseoh_/clips",
+ "stream_title": "fan clips",
+ "streamer_channel": "caseoh_",
+ "words": [
+  {
+   "w": "The",
+   "s": 0.69,
+   "e": 1.17
+  },
+  {
+   "w": "pizza",
+   "s": 1.17,
+   "e": 1.43
+  },
+  {
+   "w": "toss",
+   "s": 1.43,
+   "e": 1.71
+  },
+  {
+   "w": "is",
+   "s": 1.71,
+   "e": 1.91
+  },
+  {
+   "w": "frying",
+   "s": 1.91,
+   "e": 2.25
+  },
+  {
+   "w": "me.",
+   "s": 2.25,
+   "e": 2.47
+  },
+  {
+   "w": "Oh,",
+   "s": 2.59,
+   "e": 2.61
+  },
+  {
+   "w": "you",
+   "s": 2.67,
+   "e": 2.73
+  },
+  {
+   "w": "mean",
+   "s": 2.73,
+   "e": 2.89
+  },
+  {
+   "w": "this?",
+   "s": 2.89,
+   "e": 3.17
+  }
+ ]
+}

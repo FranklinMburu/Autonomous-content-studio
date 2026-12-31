@@ -1,0 +1,49 @@
+{
+ "off": 1798699961,
+ "a": 1798699961,
+ "b": 1798699991,
+ "views": 290,
+ "fan_titles": [
+  "290: 😆 🤣 😂"
+ ],
+ "fan_clip": "https://www.twitch.tv/caseoh_/clip/AbnegateToughKathyTheThing-Tia7jmDHfvd0uVAH",
+ "file": "caseoh_-02.mp4",
+ "section_start_in_vod": 1798699961,
+ "section_end_in_vod": 1798699991,
+ "fan_moment_in_section": 0,
+ "vod_page": "https://www.twitch.tv/caseoh_/clips",
+ "stream_title": "fan clips",
+ "streamer_channel": "caseoh_",
+ "words": [
+  {
+   "w": "Like,",
+   "s": 3.18,
+   "e": 3.52
+  },
+  {
+   "w": "what?!",
+   "s": 3.98,
+   "e": 4.62
+  },
+  {
+   "w": "I'll",
+   "s": 10.0,
+   "e": 10.34
+  },
+  {
+   "w": "put",
+   "s": 10.34,
+   "e": 10.46
+  },
+  {
+   "w": "the",
+   "s": 10.46,
+   "e": 10.64
+  },
+  {
+   "w": "f—",
+   "s": 10.64,
+   "e": 10.86
+  }
+ ]
+}

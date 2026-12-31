@@ -1,0 +1,99 @@
+{
+ "off": 1798697136,
+ "a": 1798697136,
+ "b": 1798697149,
+ "views": 142,
+ "fan_titles": [
+  "142: okay, dont’t be mad"
+ ],
+ "fan_clip": "https://www.twitch.tv/caseoh_/clip/EasyBelovedGarageTwitchRaid-7hVsSwrBTUyUxVYS",
+ "file": "caseoh_-03.mp4",
+ "section_start_in_vod": 1798697136,
+ "section_end_in_vod": 1798697149,
+ "fan_moment_in_section": 0,
+ "vod_page": "https://www.twitch.tv/caseoh_/clips",
+ "stream_title": "fan clips",
+ "streamer_channel": "caseoh_",
+ "words": [
+  {
+   "w": "Okay,",
+   "s": 0.75,
+   "e": 1.37
+  },
+  {
+   "w": "don't",
+   "s": 1.57,
+   "e": 1.87
+  },
+  {
+   "w": "be",
+   "s": 1.87,
+   "e": 2.01
+  },
+  {
+   "w": "mad.",
+   "s": 2.01,
+   "e": 2.33
+  },
+  {
+   "w": "What?",
+   "s": 3.29,
+   "e": 3.67
+  },
+  {
+   "w": "When",
+   "s": 4.47,
+   "e": 4.59
+  },
+  {
+   "w": "I",
+   "s": 4.59,
+   "e": 4.69
+  },
+  {
+   "w": "went",
+   "s": 4.69,
+   "e": 4.81
+  },
+  {
+   "w": "to",
+   "s": 4.81,
+   "e": 4.97
+  },
+  {
+   "w": "pee,",
+   "s": 4.97,
+   "e": 5.25
+  },
+  {
+   "w": "there",
+   "s": 5.55,
+   "e": 5.57
+  },
+  {
+   "w": "was",
+   "s": 5.57,
+   "e": 5.69
+  },
+  {
+   "w": "a",
+   "s": 5.69,
+   "e": 5.81
+  },
+  {
+   "w": "guy",
+   "s": 5.81,
+   "e": 6.01
+  },
+  {
+   "w": "up",
+   "s": 6.01,
+   "e": 6.19
+  },
+  {
+   "w": "there.",
+   "s": 6.19,
+   "e": 6.45
+  }
+ ]
+}
