@@ -160,6 +160,23 @@ def pick(a):
         print(f"judge answered {len(given) - len(lost)} of {len(given)} candidates; {len(lost)} unanswered kept at {fill:.2f}")
         ok += [(fill - 1e-6, float(t), {"t": t, "title": "", "kind": "unjudged", "why": "no judge answer; strong signal", "unjudged": True})
                for t in lost]
+    elif getattr(a, "cands", None) and Path(a.cands).exists():
+        # 27 Dec (Clipping Lab #6): the judge answered NOTHING (every model out of quota). The p25 fill above needs at
+        # least one answer, so this day used to choose 0 moments and make no Shorts. Keep the candidates instead, all
+        # tagged unjudged. 28 Dec: recall.py writes them in TIME order (an even grid), so the file order picked the
+        # stream's opening minutes. Follow each candidate's "rank" and "pick" second (recall.fallback_rank: chat burst,
+        # else the fused signals) when the file has them; an older file without them keeps its own order.
+        cs = json.loads(Path(a.cands).read_text())
+        if cs and all("rank" in c for c in cs):
+            cs = sorted(cs, key=lambda c: c["rank"])
+            by = cs[0].get("by") or "rank"
+        else:
+            by = "file order"
+        given = [int(float(c.get("pick", c["t"]))) for c in cs]
+        print(f"judge answered 0 of {len(given)} candidates: keeping them in their quota-out order, by {by} (unjudged)")
+        n = max(1, len(given))
+        ok += [(round(5 * (1 - i / n), 4), float(t), {"t": t, "title": "", "kind": "unjudged", "why": f"no judge answer; ranked by {by}", "unjudged": True})
+               for i, t in enumerate(given)]
     ok.sort(key=lambda x: (-x[0], x[1]))
     keep = []
     for sc, t, m in ok:
