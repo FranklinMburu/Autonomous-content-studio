@@ -62,14 +62,13 @@ def resolve(a):
             if v.get("source"):              # /api/v1/video/<uuid> answers 404, so every Kick run died at the download
                 return v["source"]           # ("'' is not a valid URL"). yt-dlp's Kick extractor still finds the playlist.
             u = (v.get("video") or {}).get("uuid")
-            p = subprocess.run(["yt-dlp", "-J", "--skip-download", "--no-warnings", f"https://kick.com/{a.slug}/videos/{u}"],
-                               capture_output=True, text=True, timeout=120) if u else None
-            try:
+            try:                             # each format's manifest_url is the full playlist (every quality, subtitles)
+                p = subprocess.run(["yt-dlp", "-J", "--skip-download", "--no-warnings", f"https://kick.com/{a.slug}/videos/{u}"],
+                                   capture_output=True, text=True, timeout=120)
                 d = json.loads(p.stdout)
-                fm = d.get("formats") or [{}]
-                s = d.get("manifest_url") or fm[-1].get("manifest_url") or d.get("url") or fm[-1].get("url")
-            except Exception:  # noqa: BLE001
-                print(f"  no source for {u}: {(p.stderr if p else '')[-200:]}")
+                s = next((f["manifest_url"] for f in d.get("formats") or [] if f.get("manifest_url")), None) or d.get("url")
+            except Exception as e:  # noqa: BLE001  (a hung or failed probe skips this VOD, never the run)
+                print(f"  no source for {u}: {type(e).__name__}")
                 s = None
             v["source"] = s
             return s
