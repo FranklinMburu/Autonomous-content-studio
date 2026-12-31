@@ -1,0 +1,273 @@
+{
+ "era": "1880s",
+ "cast": {
+  "koechlin": "a 28 year old French structural engineer, slim and neat, a pale oval face with dark thoughtful eyes, short dark brown hair parted on the side, a thin dark brown moustache, wearing a charcoal grey tweed suit with a stiff white collar and a dark bow tie, 1880s",
+  "eiffel": "a 52 year old French engineer, tall and robust, a broad weathered face with deep-set grey eyes, thinning grey hair, a thick white beard and moustache, wearing a dark navy wool frock coat over a buff waistcoat and a gold pocket watch chain, 1880s",
+  "critic": "an aging French art critic, heavy-set and stern, a round puffed-up face with bushy grey sideburns, a bald shiny head, wearing an expensive black velvet smoking jacket over a pleated white shirt, 1880s",
+  "worker": "a 30 year old French ironworker, muscular and stocky, a sunburnt face with a thick reddish-brown beard, sandy hair under a flat blue cap, wearing a sweat-stained grey cotton shirt with rolled sleeves and heavy leather gloves, 1880s"
+ },
+ "music": "epic",
+ "key_words": [
+  "Maurice",
+  "artists",
+  "mad",
+  "stopped",
+  "controversy",
+  "wind",
+  "gale",
+  "four",
+  "tonnes",
+  "sways",
+  "tallest",
+  "resistance"
+ ],
+ "shots": [
+  {
+   "name": "sketch",
+   "at": 0,
+   "who": "koechlin",
+   "clip": true,
+   "prompt": "close-up, a young engineer sketching blueprints with a pencil at a wooden drafting desk, he is {koechlin}, 1880s study, warm lamp light",
+   "motion": "he draws lines with a pencil on paper, slow camera push in",
+   "check": "Is a man sketching at a desk?"
+  },
+  {
+   "name": "pylon",
+   "at": "pylon#1",
+   "clip": true,
+   "prompt": "extreme close-up of a pencil drawing of an iron lattice tower on parchment paper, drafting tools, warm lamp light",
+   "motion": "the pencil tip finishes a fine crossbeam line, slow camera push in",
+   "check": "Is there a drawing on paper?"
+  },
+  {
+   "name": "home",
+   "at": "home#1",
+   "who": "koechlin",
+   "move": "push",
+   "prompt": "medium shot, {koechlin} looking up from his drafting desk toward a tall window with sunlight streaming into a cozy 1880s Paris apartment",
+   "check": "Is a man looking up from a desk?"
+  },
+  {
+   "name": "protests",
+   "at": "Artists#1",
+   "who": "critic",
+   "clip": true,
+   "prompt": "medium shot, an aging art critic pounding his fist on a wooden table covered in newspapers, he is {critic}, a grand Parisian salon, warm lamplight",
+   "motion": "he pounds his fist and shouts angrily, slow camera push in",
+   "check": "Is a man pounding his fist on a table?"
+  },
+  {
+   "name": "protests_2",
+   "at": "protests#1",
+   "who": "critic",
+   "clip": true,
+   "prompt": "medium close-up, an aging critic shouting angrily with his mouth wide open, he is {critic}, a grand Parisian salon, warm lamplight",
+   "motion": "he shouts angrily and shakes his head, slow camera push in",
+   "check": "Is a man shouting angrily?"
+  },
+  {
+   "name": "headlines",
+   "at": "Lurid#1",
+   "clip": true,
+   "prompt": "extreme close-up of bold dark French newspaper headlines on a desk, a burning candle beside them, warm lamplight",
+   "motion": "the camera pans slowly across the bold newspaper text, flicker of light",
+   "check": "Are there newspapers with bold headlines?"
+  },
+  {
+   "name": "mad",
+   "at": "Gustave#1",
+   "who": "eiffel",
+   "clip": true,
+   "prompt": "medium shot, an engineer holding his head in his hands at a cluttered desk, looking distressed, he is {eiffel}, dark 1880s study, dim lamp light",
+   "motion": "he rubs his temples and looks down, slow camera push in",
+   "check": "Is a man holding his head in his hands?"
+  },
+  {
+   "name": "asylum",
+   "at": "confined#1",
+   "hit": "asylum#1",
+   "move": "push",
+   "prompt": "wide shot of a gloomy stone asylum building with barred windows behind iron gates on a rainy night, a single street lamp, dark sky",
+   "check": "Is this a stone building at night?"
+  },
+  {
+   "name": "halt",
+   "at": "Building#1",
+   "who": "worker",
+   "clip": true,
+   "prompt": "medium shot, an ironworker dropping a heavy steel wrench onto wooden scaffolding in front of an unfinished tower leg, he is {worker}, grey morning light",
+   "motion": "the worker drops the wrench and steps back, slow camera push in",
+   "check": "Is a worker dropping a wrench on scaffolding?"
+  },
+  {
+   "name": "furious",
+   "at": "critics#1",
+   "who": "critic",
+   "clip": true,
+   "prompt": "medium shot, an angry art critic tearing a sheet of architectural blueprints in half, he is {critic}, a dark 1880s parlor with oil lamps",
+   "motion": "the critic rips the blue print in half with both hands, slow camera push in",
+   "hit": "attacked#1",
+   "xfade": true,
+   "check": "Is a man tearing paper blueprints?"
+  },
+  {
+   "name": "debate",
+   "at": "Eiffel#2",
+   "who": "eiffel",
+   "clip": true,
+   "prompt": "medium shot, an engineer arguing angrily while slamming his fist onto a wooden drafting table, he is {eiffel}, a cluttered 1880s office, warm lamp light",
+   "motion": "he slams his fist down on the table, papers flutter, slow camera push in",
+   "hit": "controversy#1",
+   "check": "Is an engineer slamming his fist on a table?"
+  },
+  {
+   "name": "blueprint",
+   "at": "the#3",
+   "who": "koechlin",
+   "clip": true,
+   "prompt": "close-up, a young engineer holding up a detailed structural drawing of lattice girders to a window, he is {koechlin}, bright daylight",
+   "motion": "he points a finger at the drawing, slow camera push in",
+   "check": "Is a man holding up an architectural drawing?"
+  },
+  {
+   "name": "wind",
+   "at": "heavy#1",
+   "clip": true,
+   "prompt": "close-up of a tall iron lattice pylon bending slightly in a violent gale, grey stormy sky, heavy rain",
+   "motion": "the iron pylon flexes hard in the wind, rain streaks, slow camera push in",
+   "hit": "collapsing#1",
+   "check": "Is an iron pylon bending in the wind?"
+  },
+  {
+   "name": "model",
+   "at": "without#1",
+   "move": "push",
+   "prompt": "close-up of a small metal wire frame model of a tower standing on a wooden testing bench, bright workshop light",
+   "xfade": true,
+   "check": "Is there a metal wire frame model on a bench?"
+  },
+  {
+   "name": "board",
+   "at": "You#1",
+   "clip": true,
+   "prompt": "medium shot, {eiffel} struggling to hold a wide wooden board against a powerful gust of wind in an open field, overcast sky, he is {eiffel}",
+   "motion": "he strains hard against the wind pushing the board, slow camera push in",
+   "check": "Is a man holding a wooden board?"
+  },
+  {
+   "name": "fence",
+   "at": "compared#1",
+   "clip": true,
+   "prompt": "close-up of a wire mesh fence with strong wind blowing through the open gaps, green grass bending, bright daylight",
+   "motion": "the wind whips through the wire fence, slow camera push in",
+   "check": "Is there a wire fence?"
+  },
+  {
+   "name": "selected",
+   "at": "Eiffel#3",
+   "who": "eiffel",
+   "clip": true,
+   "prompt": "medium close-up, an engineer pointing with a wooden ruler at a blueprint on a drawing table, he is {eiffel}, bright 1880s office, warm window light",
+   "motion": "he points at the blueprint and nods, slow camera push in",
+   "check": "Is a man pointing at a blueprint?"
+  },
+  {
+   "name": "stresses",
+   "at": "experience#1",
+   "move": "push",
+   "prompt": "close-up of an old brass wind pressure gauge with a needle trembling on a dark wooden panel, 1880s workshop, soft lamp light",
+   "hit": "stresses#1",
+   "check": "Is there a brass gauge with a needle?"
+  },
+  {
+   "name": "pylon_17",
+   "at": "devising#1",
+   "who": "eiffel",
+   "clip": true,
+   "prompt": "medium shot, {eiffel} sketching a four-legged tower structure with a pencil in a thick notebook, 1880s drafting room, daylight",
+   "motion": "he draws lines in the notebook, slow camera push in",
+   "check": "Is a man sketching in a notebook?"
+  },
+  {
+   "name": "framework",
+   "at": "The#4",
+   "clip": true,
+   "prompt": "extreme close-up of a glowing hot iron bar being hammered on an anvil by a worker with heavy leather gloves, sparks flying, 1880s forge",
+   "motion": "the hammer strikes the hot iron and sparks fly, slow camera push in",
+   "hit": "framework#1",
+   "check": "Is a hammer striking hot iron?"
+  },
+  {
+   "name": "tonnes",
+   "at": "weighs#1",
+   "move": "push",
+   "prompt": "wide shot of a massive stack of dark iron beams piled high in a bustling 1880s Paris factory yard, grey daylight",
+   "check": "Are there many iron beams piled up?"
+  },
+  {
+   "name": "sways",
+   "at": "The#5",
+   "clip": true,
+   "prompt": "close-up, the top tip of a tall iron lattice tower bending slightly against a cloudy sky, 1880s",
+   "motion": "the iron tip sways gently in the wind, slow camera push in",
+   "check": "Is the top of a tower visible?"
+  },
+  {
+   "name": "wind_21",
+   "at": "cm#1",
+   "move": "pull",
+   "prompt": "wide shot of a great iron lattice tower rising above the rooftops of Paris against a windy grey sky, 1880s",
+   "hit": "wind#3",
+   "check": "Is there a tall iron tower?"
+  },
+  {
+   "name": "tallest",
+   "at": "The#7",
+   "clip": true,
+   "prompt": "wide shot, the giant iron lattice tower rising high above Paris rooftops under a bright blue sky, tourists on the viewing platform, 1880s daylight",
+   "motion": "clouds drift slowly past the massive iron tower, slow camera push in",
+   "xfade": true,
+   "check": "Is there a tall iron tower?"
+  },
+  {
+   "name": "world",
+   "at": "centrepiece#1",
+   "move": "up",
+   "prompt": "low angle wide shot looking straight up the center of the colossal wrought iron tower structure soaring into the clouds, 1880s daylight",
+   "check": "Is this a low angle shot of a tall tower?"
+  },
+  {
+   "name": "world_2",
+   "at": "in#4",
+   "move": "push",
+   "prompt": "low angle medium shot looking up at the soaring open lattice girders of the tower against bright daylight, 1880s",
+   "check": "Are there iron girders pointing upward?"
+  },
+  {
+   "name": "experiments",
+   "at": "Eiffel#4",
+   "who": "eiffel",
+   "clip": true,
+   "prompt": "medium close-up, a man holding a small wooden model in front of a wind machine in a laboratory, he is {eiffel}, 1880s workshop, warm light",
+   "motion": "he holds the model steady against the wind, slow camera push in",
+   "check": "Is a man holding a wooden model?"
+  },
+  {
+   "name": "air",
+   "at": "used#1",
+   "clip": true,
+   "prompt": "extreme close-up of a small glass tube with rising smoke currents being tested in a wooden wind tunnel, 1880s laboratory",
+   "motion": "the white smoke swirls inside the glass tube, slow camera push in",
+   "check": "Is there smoke in a tube?"
+  },
+  {
+   "name": "resistance",
+   "at": "resistance#1",
+   "who": "eiffel",
+   "move": "push",
+   "prompt": "medium shot, {eiffel} smiling proudly while pointing at large handwritten calculation charts on a wooden wall, 1880s study, warm lamp light",
+   "hit": "resistance#1",
+   "check": "Is a man pointing at calculation charts?"
+  }
+ ]
+}
