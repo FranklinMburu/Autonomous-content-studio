@@ -1,30 +1,31 @@
 {
- "era": "1840s",
+ "era": "1835",
  "cast": {
-  "artist": "a 36 year old artist with a long narrow pale face, deep-set dark eyes, thin lips, shoulder-length dark brown hair parted in the middle, a clean-shaven chin, wearing a dark olive-green artist's smock over a white linen shirt, 1840s",
-  "monk": "a 52 year old monk with a round friendly face, a bald head with a fringe of grey hair, a short grey beard, wearing a coarse grey woolen tunic tied with a rope belt, 1840s",
-  "rembrandt": "a 58 year old master painter with a broad lined face, dark expressive eyes, bushy dark hair tinged with grey, a short dark beard, wearing a rich dark brown velvet cap and a dark fur-trimmed coat over a white linen shirt, 1660s",
-  "painter": "a 42 year old British artist with an angular face, sharp nose, light brown hair swept back, thin sideburns, wearing a dark blue frock coat with brass buttons and a white cravat, 1835",
-  "general": "a 45 year old American military officer with a square jaw, stern dark eyes, short dark hair, a neat dark brown moustache, wearing a field-grey wool double-breasted coat with dark trousers, 1860s"
+  "artist": "a 34 year old English painter, slender with an oval face, dark brown hair curled to the shoulders, deep brown eyes, wearing a dark green velvet coat over an ivory linen shirt with a ruffled collar, 1830s",
+  "rembrandt": "a 60 year old Dutch master painter, heavy-set and rugged, a round weathered face, thick unruly grey hair, a short grey beard, wearing a brown artist's smock over a dark red tunic, 1650s",
+  "soldier": "a 26 year old American soldier, tall and lean, a sunburnt face with high cheekbones, short sandy hair, clean shaven, wearing a coarse grey wool military uniform with brass buttons, 1860s",
+  "monk": "a 45 year old medieval friar, plump and calm, a round pale face, a bald crown with a ring of short brown hair, wearing a coarse undyed grey wool habit tied with a white cord, 1400s"
  },
  "music": "mysterious",
  "key_words": [
-  "artist#1",
-  "shade#1",
-  "color#1",
-  "uncertainty#1",
-  "wool#1",
-  "humility#1",
-  "paintings#1",
-  "subtlety#1",
-  "black#1",
-  "effects#1",
-  "fashion#1",
-  "creations#1",
-  "mixture#1",
-  "ultramarine#1",
-  "targets#1",
-  "Army#1"
+  "palette",
+  "white",
+  "black",
+  "shade",
+  "chroma",
+  "poverty",
+  "wool",
+  "monks",
+  "Renaissance",
+  "paintings",
+  "subtlety",
+  "Rembrandt",
+  "Payne",
+  "ultramarine",
+  "sienna",
+  "uniforms",
+  "targets",
+  "Confederate"
  ],
  "shots": [
   {
@@ -32,307 +33,277 @@
    "at": 0,
    "who": "artist",
    "clip": true,
-   "prompt": "close-up, a man mixing white paint on a wooden palette with a small knife, he is {artist}, 1840s studio, warm window light",
-   "motion": "he mixes the white paint on the palette, slow camera push in",
+   "prompt": "medium close-up, an artist mixing thick white paint and black paint on a wooden artist's palette with a metal knife, he is {artist}, a bright 1830s studio, window light",
+   "motion": "he mixes the white and black paint together on the palette, slow camera push in",
    "check": "Is a man mixing paint on a palette?"
   },
   {
    "name": "palette",
-   "at": "lead#1",
+   "at": "wooden#1",
    "clip": true,
-   "prompt": "extreme close-up of a wooden artist's palette with a dollop of white lead paint and a dollop of black carbon paint side by side, bright daylight",
-   "motion": "paint brushes touch the two dollops, slow camera push in",
-   "check": "Are there dollops of white and black paint?"
-  },
-  {
-   "name": "mix",
-   "at": "carbon#1",
-   "clip": true,
-   "prompt": "close-up of a palette knife blending white lead and black carbon together on a wooden palette, warm workshop light",
-   "motion": "the knife blends the two paints into a grey shade, slow camera push in",
-   "check": "Is a knife blending paint?"
+   "prompt": "extreme close-up of a wooden palette with a smooth swirl of grey paint formed by mixing lead white and carbon black, warm studio light",
+   "motion": "the paint glistens under the studio light, slow camera push in",
+   "check": "Is there a wooden palette with grey paint?"
   },
   {
    "name": "shade",
-   "at": "resulting#1",
+   "at": "intermediate#1",
    "move": "push",
-   "prompt": "close-up of a smooth patch of neutral grey paint brushed across a textured white canvas, soft daylight",
-   "check": "Is there grey paint on a canvas?"
+   "prompt": "close-up of a smooth grey paint swatch drying on a clean canvas, neutral ash grey tone, soft north light from a studio window",
+   "check": "Is there a grey paint swatch on canvas?"
   },
   {
-   "name": "clouds_a",
-   "at": "ash#1",
+   "name": "clouds",
+   "at": "storm#1",
    "move": "up",
-   "prompt": "wide shot of dark grey storm clouds boiling across a heavy grey sky over open fields, cold daylight",
-   "hit": "storm#1",
-   "check": "Are there dark storm clouds?"
+   "prompt": "wide shot of dark grey storm clouds boiling across a heavy overcast sky over rolling green English fields, windy afternoon light",
+   "check": "Are there dark storm clouds in the sky?"
   },
   {
-   "name": "clouds_b",
-   "at": "clouds#1",
-   "move": "push",
-   "prompt": "close-up of swirling dark grey storm clouds illuminated by a pale flash of lightning, cold daylight",
-   "check": "Are there dark storm clouds?"
+   "name": "neutral",
+   "at": "neutral#1",
+   "clip": true,
+   "prompt": "close-up of a hand holding a flat artist's brush against a grey canvas, no bright colors, simple neutral tones, soft studio light",
+   "motion": "the brush rests still against the grey canvas, slow camera push in",
+   "check": "Is a hand holding a brush against a grey canvas?"
   },
   {
-   "name": "society_a",
+   "name": "society",
    "at": "Society#1",
-   "move": "push",
-   "prompt": "wide shot of a gloomy stone street in an old 1840s European village under an overcast grey sky, muddy road",
-   "check": "Is this a gloomy village street?"
+   "clip": true,
+   "prompt": "medium shot, a poor person in a gloomy room with bare stone walls, looking sad, candle light",
+   "motion": "the person lowers their head slowly, candle flickers, slow camera push in",
+   "check": "Is a person looking sad?"
   },
   {
    "name": "peasants",
    "at": "Peasants#1",
    "who": "monk",
    "clip": true,
-   "prompt": "medium shot, {monk} standing in a grey wool tunic holding a wooden bowl on a dirt path outside a stone cottage, overcast light",
-   "motion": "he holds out the wooden bowl slowly, slow camera push in",
-   "check": "Is an older man holding a bowl?"
+   "prompt": "medium shot, {monk} standing among poor peasants in rough grey clothes outside a stone cottage, overcast light",
+   "motion": "he raises his hand in a gentle gesture, slow camera push in",
+   "check": "Is a friar in a grey habit standing with people?"
   },
   {
-   "name": "wore",
-   "at": "wore#1",
+   "name": "wool",
+   "at": "undyed#1",
    "clip": true,
-   "prompt": "close-up of rough grey undyed woolen cloth being held and rubbed by two dirt-stained hands, dim natural light",
-   "motion": "the hands rub the coarse wool cloth together, slow camera push in",
-   "check": "Are hands holding coarse grey wool?"
+   "prompt": "extreme close-up of rough undyed grey sheep wool being spun on a simple wooden drop spindle, warm window light",
+   "motion": "the spindle spins and twists the grey wool, slow camera push in",
+   "check": "Is there rough grey wool?"
   },
   {
    "name": "monks",
    "at": "Monks#1",
    "who": "monk",
    "clip": true,
-   "prompt": "medium close-up, {monk} bowing his head in prayer inside a cold stone monastery hallway, hands clasped together, pale window light",
-   "motion": "he bows his head further in prayer, slow camera push in",
-   "check": "Is a monk bowing his head?"
+   "prompt": "medium shot, {monk} kneeling in prayer in a quiet stone monastery cell, a wooden cross on the wall, soft morning light",
+   "motion": "he bows his head in prayer, slow camera push in",
+   "xfade": true,
+   "check": "Is a friar kneeling in prayer?"
   },
   {
    "name": "symbol",
    "at": "symbol#1",
-   "move": "push",
-   "prompt": "close-up of a heavy hemp rope tied around a coarse grey woolen tunic waist resting on a stone bench, dim monastery light",
-   "hit": "symbol#1",
-   "check": "Is there a rope belt on grey cloth?"
+   "clip": true,
+   "prompt": "close-up of a wooden bowl of plain brown bread and water on a simple wooden table, a single candle, dark stone background",
+   "motion": "candle light flickers on the bowl, slow camera push in",
+   "check": "Is there a bowl on a table?"
   },
   {
    "name": "poverty",
    "at": "poverty#2",
-   "move": "pull",
-   "prompt": "wide shot of a solitary grey stone stone chapel standing in a bare windswept field under grey storm clouds, 1840s",
-   "check": "Is there a stone chapel in a field?"
+   "move": "push",
+   "prompt": "wide shot of a humble medieval stone abbey nestled in green hills under a heavy grey cloud, soft overcast light",
+   "check": "Is there a stone abbey in hills?"
   },
   {
-   "name": "renaissance_a",
+   "name": "painters",
    "at": "Painters#1",
    "who": "rembrandt",
    "clip": true,
-   "prompt": "medium shot, a master painter drawing lines with a thin brush on a wood panel, he is {rembrandt}, 16th century studio, warm window light",
-   "motion": "he draws a precise line with the brush, slow camera push in",
+   "prompt": "medium close-up, a master painter sketching with a dark charcoal stick on a primed wooden panel, he is {rembrandt}, 1650s studio, warm window light",
+   "motion": "he draws firm lines on the panel, slow camera push in",
    "xfade": true,
-   "check": "Is a man painting on a panel?"
+   "check": "Is a man drawing on a panel?"
   },
   {
-   "name": "renaissance_b",
-   "at": "Renaissance#1",
+   "name": "tone",
+   "at": "tone#2",
+   "clip": true,
+   "prompt": "extreme close-up of a wooden artist's palette with a grey mixture of lead white and carbon black, a brush tip resting in the center, studio light",
+   "motion": "the brush tip stirs the grey mixture, slow camera push in",
+   "check": "Is there a palette with grey paint?"
+  },
+  {
+   "name": "drawing",
+   "at": "drawing#1",
+   "clip": true,
+   "prompt": "close-up of a hand holding a fine pointed brush sketching a detailed face outline in grey wash on a light canvas, workshop light",
+   "motion": "the brush paints a delicate line, slow camera push in",
+   "check": "Is a brush sketching on canvas?"
+  },
+  {
+   "name": "historians",
+   "at": "Art#1",
+   "who": "artist",
    "move": "push",
-   "prompt": "close-up of a wood panel painting showing fine Renaissance oil brushstrokes under warm studio light",
-   "check": "Is there a wood panel painting?"
+   "prompt": "medium shot, {artist} examining an old Renaissance oil painting in a grand museum gallery under a warm spotlight, wooden floor",
+   "check": "Is a man looking at a painting?"
   },
   {
    "name": "subtlety",
-   "at": "Art#1",
-   "move": "push",
-   "prompt": "close-up of an old leather-bound art book lying open on a wooden table, sepia pages with fine ink sketches and notes, soft lamp light",
-   "check": "Is there an open book on a table?"
-  },
-  {
-   "name": "pigment",
-   "at": "incredible#1",
+   "at": "subtlety#1",
    "clip": true,
-   "prompt": "extreme close-up of a fine artist's brush blending grey oil paint on a wooden palette, warm studio light",
-   "motion": "the brush smooths the grey paint in a circle, slow camera push in",
-   "check": "Is a brush blending grey paint?"
+   "prompt": "extreme close-up of fine grey brushstrokes on an old oil painting showing subtle shading, warm spotlight, textured canvas",
+   "motion": "light glints across the textured paint, slow camera push in",
+   "check": "Are there fine brushstrokes visible?"
   },
   {
    "name": "works",
-   "at": "in#1",
+   "at": "works#1",
    "move": "left",
-   "prompt": "wide shot of a grand Renaissance art gallery with framed oil paintings hanging on dark stone walls, arched windows, soft afternoon light",
-   "check": "Are there paintings on stone walls?"
-  },
-  {
-   "name": "master",
-   "at": "Master#1",
-   "who": "rembrandt",
-   "clip": true,
-   "prompt": "close-up, a master painter mixing black and white oil paint with a metal spatula on a dark palette, he is {rembrandt}, warm studio light",
-   "motion": "he mixes the two paints together, slow camera push in",
-   "xfade": true,
-   "check": "Is a man mixing paint on a palette?"
-  },
-  {
-   "name": "combine",
-   "at": "combined#1",
-   "clip": true,
-   "prompt": "close-up of a hand dipping a fine brush into a neat swirl of black and white oil paint on a wooden palette, warm light",
-   "motion": "the brush picks up the mixed grey paint, slow camera push in",
-   "hit": "black#2",
-   "check": "Is a brush dipping into paint?"
-  },
-  {
-   "name": "effects",
-   "at": "create#1",
-   "clip": true,
-   "prompt": "close-up of an oil painting on canvas showing dramatic light and shadow on a face, dark background, warm studio light",
-   "motion": "light glints across the painted canvas surface, very slow camera push in",
-   "check": "Is there an oil painting on canvas?"
+   "prompt": "wide shot of a sunlit 1650s artist's studio with several large oil paintings on easels, wooden furniture, old bottles, warm morning light",
+   "check": "Are there paintings on easels in a studio?"
   },
   {
    "name": "choosing",
    "at": "choosing#1",
    "who": "artist",
    "clip": true,
-   "prompt": "close-up, {artist} holding a wooden artist's palette covered in neutral grey paint, 1840s studio, warm window light",
-   "motion": "he mixes grey paint on the wooden palette with a small palette knife, slow camera push in",
+   "prompt": "close-up, a man holding a fine wooden artist's palette with mixed grey paint, he is {artist}, 1830s studio, warm window light",
+   "motion": "he holds the palette steady and looks at the paint, slow camera push in",
    "check": "Is a man holding a palette?"
   },
   {
-   "name": "blend",
-   "at": "blend#1",
+   "name": "humility",
+   "at": "humility#2",
    "who": "monk",
    "move": "push",
-   "prompt": "medium shot, {monk} standing beside a grey stone monastery wall wearing a rough grey woolen robe, overcast daylight",
-   "check": "Is a monk standing by a grey wall?",
-   "clip": true,
-   "motion": "they breathe and blink, a small natural movement, slow camera push in"
-  },
-  {
-   "name": "recognize",
-   "at": "recognize#1",
-   "who": "artist",
-   "clip": true,
-   "prompt": "medium shot, {artist} pointing a thin paintbrush toward an oil painting on an easel, 1840s studio, soft morning light",
-   "motion": "he points the brush toward the canvas and nods, slow camera push in",
+   "prompt": "medium shot, a plump friar standing with hands folded inside wide sleeves, he is {monk}, a dim stone monastery corridor, soft candlelight",
    "xfade": true,
-   "check": "Is a man pointing at a painting?"
+   "check": "Is a monk standing in a corridor?"
   },
   {
-   "name": "art",
-   "at": "art#2",
-   "move": "push",
-   "prompt": "close-up of a framed oil painting showing a stormy grey sea under dark clouds, wooden easel, warm gallery light",
-   "check": "Is there a framed painting of the sea?"
+   "name": "fashion",
+   "at": "fashion#1",
+   "clip": true,
+   "prompt": "close-up of elegant grey wool fabric folding and draping over a wooden table, soft morning window light, warm room",
+   "motion": "the grey fabric shifts and folds gently, slow camera push in",
+   "check": "Is there grey fabric on a table?"
   },
   {
    "name": "rembrandt",
    "at": "Rembrandt#1",
    "who": "rembrandt",
    "clip": true,
-   "prompt": "close-up, a master painter mixing white paint on a wooden palette with a palette knife, he is {rembrandt}, 1660s art studio, warm window light",
-   "motion": "he mixes the white paint on the palette, slow camera push in",
-   "xfade": true,
+   "prompt": "medium shot, an aging master painter mixing thick oil paint on a wooden palette with a palette knife, he is {rembrandt}, 1650s art studio, warm window light",
+   "motion": "he mixes the paint with the palette knife, slow camera push in",
    "check": "Is a man mixing paint on a palette?"
   },
   {
-   "name": "palette_23",
-   "at": "carbon#2",
+   "name": "white",
+   "at": "lead#2",
    "clip": true,
-   "prompt": "close-up of hands mixing thick white lead paint and black carbon powder on an old wooden painter's palette, warm light",
-   "motion": "the palette knife stirs the black and white pigments together, slow camera push in",
-   "check": "Are hands mixing paint on a palette?"
+   "prompt": "extreme close-up of a hand dropping a lump of chalky white lead pigment into a small clay bowl on a wooden table, warm light",
+   "motion": "the white lump drops into the bowl, slow camera push in",
+   "check": "Is there a lump of white pigment?"
   },
   {
-   "name": "creations",
-   "at": "creations#1",
-   "who": "rembrandt",
-   "move": "push",
-   "prompt": "medium shot, {rembrandt} holding a fine paintbrush and looking thoughtfully at a dark oil portrait on an easel, 1660s studio, soft light",
-   "check": "Is a man holding a paintbrush before a canvas?"
+   "name": "black",
+   "at": "ivory#1",
+   "clip": true,
+   "prompt": "close-up of a hand crushing dark charcoal black pigment into fine powder with a heavy stone pestle in a mortar, warm lamp light",
+   "motion": "the pestle grinds the black powder, slow camera push in",
+   "hit": "black#3",
+   "check": "Is a pestle grinding black powder?"
   },
   {
    "name": "payne",
    "at": "British#1",
-   "who": "painter",
-   "clip": true,
-   "prompt": "medium shot, an artist leaning over a wooden table mixing watercolors in small white dishes, he is {painter}, 1835 studio, bright natural light",
-   "motion": "he dips a small brush into a dish of dark paint, slow camera push in",
    "xfade": true,
-   "check": "Is a man mixing paints at a table?"
+   "who": "artist",
+   "clip": true,
+   "prompt": "medium shot, a young artist sitting at an easel painting a stormy landscape on canvas with a fine brush, he is {artist}, 1835 studio, soft morning light",
+   "motion": "he applies a brushstroke to the canvas, slow camera push in",
+   "check": "Is a man painting on a canvas?"
   },
   {
    "name": "mixture",
-   "at": "blue-grey#1",
+   "at": "dark#1",
    "clip": true,
-   "prompt": "extreme close-up of a wet brush swirling dark blue-grey watercolor paint in a white ceramic palette dish, bright window light",
-   "motion": "the brush swirls the dark blue-grey paint around the dish, slow camera push in",
-   "check": "Is a brush swirling dark blue-grey paint?"
+   "prompt": "close-up of a paintbrush swirling a dark blue-grey mixture of oil paint on a wooden palette, warm studio light",
+   "motion": "the brush swirls the blue-grey paint, slow camera push in",
+   "check": "Is a brush mixing blue-grey paint?"
   },
   {
    "name": "ultramarine",
-   "at": "ultramarine#1",
+   "at": "combined#2",
    "clip": true,
-   "prompt": "close-up of a hand pouring a small mound of deep blue ultramarine powder onto a wooden mixing board beside a small dish of black pigment, bright light",
-   "motion": "the blue powder pours from a small paper packet onto the board, slow camera push in",
-   "check": "Is blue powder being poured onto a board?"
+   "prompt": "extreme close-up of a hand pouring vibrant blue ultramarine powder from a small glass vial onto a wooden table, warm light",
+   "motion": "the blue powder pours from the vial, slow camera push in",
+   "check": "Is blue powder pouring from a vial?"
   },
   {
    "name": "sienna",
-   "at": "sienna#1",
-   "who": "painter",
-   "move": "push",
-   "prompt": "medium close-up, an artist holding up a small glass bottle of dark brown sienna pigment to the light, he is {painter}, 1835 studio",
-   "check": "Is a man holding up a bottle of pigment?"
+   "at": "or#3",
+   "clip": true,
+   "prompt": "close-up of three small mounds of dry pigment in blue, black, and reddish-brown sienna on a wooden board, warm studio light",
+   "motion": "dust motes drift over the pigments, slow camera push in",
+   "check": "Are there small mounds of dry pigment?"
   },
   {
    "name": "armies",
    "at": "Armies#1",
-   "who": "general",
+   "who": "soldier",
    "clip": true,
-   "prompt": "medium shot, a military officer standing straight and pointing forward, he is {general}, an 1860s military camp, grey daylight",
-   "motion": "he points forward and lowers his arm, slow camera push in",
-   "check": "Is a military officer pointing?"
-  },
-  {
-   "name": "grey",
-   "at": "grey#1",
-   "clip": true,
-   "prompt": "extreme close-up of a coarse field-grey wool fabric with brass buttons, 1860s military coat, soft window light",
-   "motion": "the camera glides slowly across the grey fabric, slow camera move right",
-   "check": "Is this a close-up of grey fabric?"
+   "prompt": "medium shot, a soldier standing in a smoky green field holding an old rifle, he is {soldier}, grey wool uniform, daylight",
+   "motion": "he grips the rifle and looks ahead, slow camera push in",
+   "check": "Is a soldier standing in a field?"
   },
   {
    "name": "visible",
-   "at": "visible#1",
+   "at": "soldiers#1",
+   "who": "soldier",
    "move": "push",
-   "prompt": "wide shot of a hazy green field under a grey sky with soldiers standing in formation far away, 1860s",
-   "check": "Are there soldiers in a field?"
+   "prompt": "wide shot of a grey-clad soldier crouching behind a green bush in a field, he is {soldier}, distant smoke, hazy light",
+   "hit": "soldiers#1",
+   "check": "Is a soldier crouching in a field?"
+  },
+  {
+   "name": "targets",
+   "at": "targets#1",
+   "clip": true,
+   "prompt": "extreme close-up of a bronze rifle sight aimed forward through green tree leaves, bright daylight",
+   "motion": "the sight holds steady on the trees, slow camera push in",
+   "check": "Is there a rifle sight?"
   },
   {
    "name": "confederate",
-   "at": "Confederate#1",
-   "who": "general",
+   "at": "The#6",
+   "who": "soldier",
    "clip": true,
-   "prompt": "medium shot, {general} holding a field-grey wool cap in his hand and looking across a camp, 1860s, smoky air",
-   "motion": "he raises the cap slightly and looks ahead, slow camera push in",
+   "prompt": "medium shot, {soldier} standing tall in a grey military coat and cap holding a flag in a camp, sunny day",
+   "motion": "he holds the flag upright, slow camera push in",
    "xfade": true,
-   "check": "Is a military officer holding a cap?"
-  },
-  {
-   "name": "uniforms",
-   "at": "uniforms#2",
-   "clip": true,
-   "prompt": "close-up of several soldiers in grey wool jackets standing side by side, 1860s, overcast daylight",
-   "motion": "the soldiers stand firmly in line, slow camera move left",
-   "check": "Are there soldiers in grey jackets?"
+   "check": "Is a soldier holding a flag?"
   },
   {
    "name": "civilwar",
-   "at": "Civil#1",
-   "hit": "War#1",
-   "move": "pull",
-   "prompt": "wide shot of a smoky battlefield with distant tents and blurred figures under a dramatic grey sky, 1860s",
-   "check": "Is this a smoky battlefield?"
+   "at": "American#1",
+   "move": "push",
+   "prompt": "wide shot of a vast green valley with lines of tents under grey storm clouds, 1860s camp",
+   "hit": "Civil#1",
+   "check": "Are there tents in a valley?"
+  },
+  {
+   "name": "end",
+   "at": "War#1",
+   "who": "soldier",
+   "clip": true,
+   "prompt": "close-up, {soldier} looking forward with a serious face in a grey military cap, camp background, warm sunlight",
+   "motion": "he blinks and looks steadily ahead, slow camera push in",
+   "check": "Is a soldier looking forward?"
   }
  ]
 }

@@ -7,4 +7,4 @@ Topic: Why the U.S. Navy painted its ship hulls gray during the Civil War (1861)
 - Logic check issues found: 0
 - Words: 176, length 67.4s, 157 words/min, 11 words in first 3 s
 - Fact check: {'partial': 1, 'supported': 13, 'unsupported': 0}
-- Film shot list: 37 shots, 2 problem(s) left for the polish step (NEEDS_POLISH.md)
+- Film shot list: 33 shots, 3 problem(s) left for the polish step (NEEDS_POLISH.md)
