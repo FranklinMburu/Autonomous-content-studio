@@ -316,7 +316,7 @@
    },
    {
     "name": "bricks",
-    "at": "like#1",
+    "at": "see#1",
     "prompt": "close-up of red clay bricks stacked in a neat pile in a builder's yard, warm sunlight",
     "check": "Are there stacked red bricks?",
     "move": "pull",

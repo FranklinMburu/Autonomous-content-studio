@@ -186,6 +186,14 @@
     "move": "up"
    },
    {
+    "name": "gaze",
+    "at": "interested#1",
+    "prompt": "close-up, a dark bearded young man in a frock coat shading his eyes and looking up at the sky, 1850s Illinois town square, sunny afternoon",
+    "check": "Is a man shading his eyes and looking up?",
+    "clip": true,
+    "motion": "he raises a hand to shade his eyes, slow camera tilt up"
+   },
+   {
     "name": "balloon",
     "at": "watching#1",
     "prompt": "low angle shot, a striped hot air balloon rising into a blue sky above brick rooftops, 1850s, sunny afternoon",
@@ -405,6 +413,14 @@
     "prompt": "wide shot, a small wooden shed camp on bare sand dunes beside the sea, grey morning",
     "check": "Is there a wooden shed on sand dunes?",
     "move": "left"
+   },
+   {
+    "name": "carry",
+    "at": "1902#1",
+    "prompt": "wide shot, two men carrying a double winged glider up a bare sand dune beside the sea, windy grey morning",
+    "check": "Are two men carrying a glider up a dune?",
+    "clip": true,
+    "motion": "they carry the glider slowly uphill, slow camera pan"
    },
    {
     "name": "refuse",
