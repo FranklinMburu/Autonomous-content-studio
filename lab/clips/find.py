@@ -58,22 +58,16 @@ def resolve(a):
         for v in vods[:8]:
             print(f"  VOD {v.get('start_time')} {v['duration']/3.6e6:.1f} h  {(v.get('video') or {}).get('uuid')}  "
                   f"{(v.get('session_title') or '')[:50]!r} [{cats(v)}] {why_not(v) and 'SKIP: ' + why_not(v)}")
-        def source(v):                       # 31 Dec: older VODs come back from the list with no "source"; the run then
-            if v.get("source"):              # died at the download ("'' is not a valid URL"). Ask the VOD's own page.
-                return v["source"]
+        def source(v):                       # 31 Dec: Kick's VOD list now gives "source": "" for every VOD and its
+            if v.get("source"):              # /api/v1/video/<uuid> answers 404, so every Kick run died at the download
+                return v["source"]           # ("'' is not a valid URL"). yt-dlp's Kick extractor still finds the playlist.
             u = (v.get("video") or {}).get("uuid")
-<<<<<<< HEAD
-            try:
-                s = get(f"https://kick.com/api/v1/video/{u}").get("source") if u else None
-            except Exception as e:  # noqa: BLE001
-=======
             try:                             # each format's manifest_url is the full playlist (every quality, subtitles)
                 p = subprocess.run(["yt-dlp", "-J", "--skip-download", "--no-warnings", f"https://kick.com/{a.slug}/videos/{u}"],
                                    capture_output=True, text=True, timeout=120)
                 d = json.loads(p.stdout)
                 s = next((f["manifest_url"] for f in d.get("formats") or [] if f.get("manifest_url")), None) or d.get("url")
             except Exception as e:  # noqa: BLE001  (a hung or failed probe skips this VOD, never the run)
->>>>>>> 990437f (Clips find: Kick source = the full HLS playlist (manifest_url), and a hung yt-dlp probe skips the VOD (reviewer))
                 print(f"  no source for {u}: {type(e).__name__}")
                 s = None
             v["source"] = s
