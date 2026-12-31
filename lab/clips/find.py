@@ -58,12 +58,29 @@ def resolve(a):
         for v in vods[:8]:
             print(f"  VOD {v.get('start_time')} {v['duration']/3.6e6:.1f} h  {(v.get('video') or {}).get('uuid')}  "
                   f"{(v.get('session_title') or '')[:50]!r} [{cats(v)}] {why_not(v) and 'SKIP: ' + why_not(v)}")
+        def source(v):                       # 31 Dec: Kick's VOD list now gives "source": "" for every VOD and its
+            if v.get("source"):              # /api/v1/video/<uuid> answers 404, so every Kick run died at the download
+                return v["source"]           # ("'' is not a valid URL"). yt-dlp's Kick extractor still finds the playlist.
+            u = (v.get("video") or {}).get("uuid")
+            p = subprocess.run(["yt-dlp", "-J", "--skip-download", "--no-warnings", f"https://kick.com/{a.slug}/videos/{u}"],
+                               capture_output=True, text=True, timeout=120) if u else None
+            try:
+                d = json.loads(p.stdout)
+                fm = d.get("formats") or [{}]
+                s = d.get("manifest_url") or fm[-1].get("manifest_url") or d.get("url") or fm[-1].get("url")
+            except Exception:  # noqa: BLE001
+                print(f"  no source for {u}: {(p.stderr if p else '')[-200:]}")
+                s = None
+            v["source"] = s
+            return s
         if a.uuid:
             v = next((v for v in vods if a.uuid in json.dumps(v)), None)
+            if v and not source(v):
+                sys.exit(f"VOD {a.uuid} has no playable source")
         else:
-            v = next((v for v in vods if not why_not(v)), None)
+            v = next((v for v in vods if not why_not(v) and source(v)), None)
             if not v:
-                sys.exit(f"no recent {a.slug} VOD passes the niche filter (no gambling, at least {a.min_hours} h)")
+                sys.exit(f"no recent {a.slug} VOD passes the niche filter (no gambling, at least {a.min_hours} h) with a playable source")
         if not v:
             sys.exit(f"VOD {a.uuid} not in {a.slug}'s list ({len(vods)} VODs)")
         uuid = a.uuid or (v.get("video") or {}).get("uuid") or ""
