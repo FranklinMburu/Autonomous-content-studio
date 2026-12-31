@@ -1,0 +1,21 @@
+name: Clips e2e stream probe (31 Dec, lab, no AI)
+on:
+  push:
+    branches: ["clips-e2eprobe/**"]
+permissions:
+  contents: read
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Which Kick channels have a recent non-gambling VOD with a source
+        run: |
+          for s in iceposeidon adinross cuffem jynxzi kingkenny bennyirl suspendas sneako; do
+            echo "=== $s"; timeout 90 python lab/clips/find.py resolve --platform kick --slug $s --out /tmp/$s.json 2>&1 | tail -12 || true
+            [ -f /tmp/$s.json ] && jq -c '.vod | {title, duration, src: (.source|tostring|.[0:60])}' /tmp/$s.json
+          done
