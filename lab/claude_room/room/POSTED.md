@@ -137,3 +137,7 @@ Studio content list checked 16:30 UTC: 26 Shorts, newest 30 Nov, 0 uploads in 24
 ## 31 Dec 08:23 UTC run (Claude in Chrome): 1 Short published
 Studio checked 08:30 UTC: 26 Shorts, newest 30 Nov, 0 uploads in 24 h; no white-room Short on the channel, so no double post.
 - **ron-jug** "Stable Ronaldo pets a jug Day 1, sacrifices one Day 2 😭": https://youtube.com/shorts/4FmwjikNfOk — published PUBLIC 31 Dec ~08:50 UTC (11:50 Nairobi), 16.7 s, no campaign (no #ad). Built from Twitch fan clips (Day 1 "you good, mutt?" 19.1K fan views + Day 2 "WE SACRIFICE CARLOS" 1.8K). Independent critic 6.8 → 7.6 → 7.8 → **8.0 SHIP** (room/CRITIQUE_ron-jug.md). Odds if the feed tests it: >1K 60%, >10K 15%, >100K 3%. Check views/stayed at 1 h, 24 h, 72 h.
+## 31 Dec 16:23 UTC run (Claude in Chrome): nothing uploaded (no candidate could reach the 8 bar)
+Studio checked 16:30 UTC: 27 Shorts, newest ron-jug; 1 upload in the last 24 h, so no double post.
+- ron-jug at ~7.5 h: 1.09K views, 53.8% stayed, avg view 0:14 / 0:17, 6 likes, 0 shares; flat since ~11:30 UTC.
+Footage: footage/e31-* (Kai, Fanum, Joe Bartolozzi: ≤57 fan views), footage/e31b-* (bad 24 h listing), footage/e31c-rona/ronb (Ron's real top-7 clips of the last 24 h, fetched by slug). Dropped before building: "Degloved" scream (self-harm wording), "phone" clip (no phone visible, claim false), HELP (already a Short), push-ups / floor / emotional clips (no turn or payoff, ≤1.8K fan views). Nothing built, so no critic pass.
