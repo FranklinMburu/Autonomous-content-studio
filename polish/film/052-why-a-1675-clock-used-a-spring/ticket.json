@@ -3,8 +3,9 @@
  "draft": "draft-052-why-a-1675-clock-used-a-spring-run239",
  "episode": "episodes/hidden_reasons/052-why-a-1675-clock-used-a-spring",
  "opened": "2026-12-20T06:05:11+00:00",
- "status": "accepted",
- "checked": "2026-12-30T10:33:38+00:00",
+ "status": "making",
+ "checked": "2026-12-31T21:31:02+00:00",
  "last_answer_by": "pull request #328 by FranklinMburu",
- "tries": 0
+ "tries": 1,
+ "started": "2026-12-31T21:31:02+00:00"
 }
