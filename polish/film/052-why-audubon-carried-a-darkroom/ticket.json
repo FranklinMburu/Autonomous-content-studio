@@ -3,8 +3,9 @@
  "draft": "draft-052-why-audubon-carried-a-darkroom-run249",
  "episode": "episodes/hidden_reasons/052-why-audubon-carried-a-darkroom",
  "opened": "2026-12-22T06:04:51+00:00",
- "status": "accepted",
- "checked": "2026-12-30T09:53:50+00:00",
+ "status": "making",
+ "checked": "2026-12-31T13:53:19+00:00",
  "last_answer_by": "pull request #346 by FranklinMburu",
- "tries": 0
+ "tries": 1,
+ "started": "2026-12-31T13:53:19+00:00"
 }
