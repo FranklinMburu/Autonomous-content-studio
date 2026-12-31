@@ -113,7 +113,7 @@ def subs(a):
     for the speech-cue signal and the judge's 'what was said'; shorts.py re-transcribes each section with Whisper)."""
     vod = json.loads(Path(a.stream).read_text())["vod"]
     master = get(vod["source"], raw=True)
-    tracks = [dict(re.findall(r'([A-Z-]+)="?([^",]*)"?', ln)) for ln in master.splitlines() if ln.startswith("#EXT-X-MEDIA:TYPE=SUBTITLES")]
+    tracks = [dict(re.findall(r'([A-Z-]+)="?([^",]*)"?', ln)) for ln in master.splitlines() if ln.startswith("#EXT-X-MEDIA:") and "TYPE=SUBTITLES" in ln]
     print("subtitle tracks:", [(t.get("LANGUAGE"), t.get("NAME")) for t in tracks])
     tr = next((t for t in tracks if (t.get("LANGUAGE") or "").startswith("en")), None)
     if not tr:
