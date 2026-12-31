@@ -13,32 +13,17 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-      - name: Kick VOD source fields (run 2)
+      - name: Kick VOD via yt-dlp and the s3 field (run 3)
         run: |
-          python - <<'PY'
-          import json, sys, urllib.request, urllib.error
+          pip install -q yt-dlp
+          python - <<'PY2'
+          import json, sys, urllib.request
           sys.path.insert(0, "lab/clips"); from find import UA
-          def g(u):
-              try:
-                  r = urllib.request.urlopen(urllib.request.Request(u, headers=UA), timeout=30); b = r.read()
-                  return r.status, b[:4000].decode("utf-8", "replace")
-              except urllib.error.HTTPError as e:
-                  return e.code, e.read()[:300].decode("utf-8", "replace")
-              except Exception as e:
-                  return type(e).__name__, ""
-          for slug in ("n3on", "cuffem"):
-              st, b = g(f"https://kick.com/api/v2/channels/{slug}/videos")
-              print("==", slug, st)
-              try:
-                  vods = json.loads(b + "" ) if False else None
-              except Exception:
-                  pass
-              u = urllib.request.urlopen(urllib.request.Request(f"https://kick.com/api/v2/channels/{slug}/videos", headers=UA), timeout=30).read()
-              vods = json.loads(u); vods = vods if isinstance(vods, list) else vods.get("data", vods)
-              for v in vods[:4]:
-                  uu = (v.get("video") or {}).get("uuid")
-                  print(" keys", sorted(v.keys())[:40]); print(" video keys", sorted((v.get("video") or {}).keys()))
-                  print(" source", repr(v.get("source"))[:100], "| title", v.get("session_title"), "| live", v.get("is_live"))
-                  for ep in (f"https://kick.com/api/v1/video/{uu}", f"https://kick.com/api/v2/video/{uu}"):
-                      st, b = g(ep); print("  ", ep, st, b[:300].replace("\n", " "))
-          PY
+          vods = json.loads(urllib.request.urlopen(urllib.request.Request("https://kick.com/api/v2/channels/cuffem/videos", headers=UA), timeout=30).read())
+          vods = vods if isinstance(vods, list) else vods.get("data", vods)
+          for v in vods[:3]:
+              print("s3", repr((v.get("video") or {}).get("s3"))[:200], "status", (v.get("video") or {}).get("status"), "pruned", (v.get("video") or {}).get("is_pruned"))
+          open("/tmp/u", "w").write("https://kick.com/cuffem/videos/" + vods[1]["video"]["uuid"])
+          PY2
+          timeout 120 yt-dlp -v -J --skip-download "$(cat /tmp/u)" 2>&1 | grep -v "^{" | tail -15 || true
+          timeout 120 yt-dlp -J --skip-download "$(cat /tmp/u)" 2>/dev/null | python -c "import json,sys; d=json.load(sys.stdin); print('YTDLP OK', d.get('title'), d.get('duration'), len(d.get('formats') or []), (d.get('url') or (d.get('formats') or [{}])[-1].get('url','')))[:300]" || echo "YTDLP FAIL"
