@@ -1,0 +1,75 @@
+{
+ "off": 1798671138,
+ "a": 1798671109,
+ "b": 1798671155,
+ "views": 2340,
+ "fan_titles": [
+  "2231: lacy gets attacked",
+  "109: ffffffffffffff"
+ ],
+ "fan_clip": "https://www.twitch.tv/lacy/clip/HelplessCrepuscularAlligatorDancingBanana-Caxv9TBiHYRfVokU",
+ "file": "lacy-01.mp4",
+ "section_start_in_vod": 1798671109,
+ "section_end_in_vod": 1798671155,
+ "fan_moment_in_section": 0,
+ "vod_page": "https://www.twitch.tv/lacy/clips",
+ "stream_title": "fan clips",
+ "streamer_channel": "lacy",
+ "words": [
+  {
+   "w": "Who",
+   "s": 5.28,
+   "e": 5.68
+  },
+  {
+   "w": "just",
+   "s": 5.68,
+   "e": 5.86
+  },
+  {
+   "w": "threw",
+   "s": 5.86,
+   "e": 6.08
+  },
+  {
+   "w": "that",
+   "s": 6.08,
+   "e": 6.18
+  },
+  {
+   "w": "at",
+   "s": 6.18,
+   "e": 6.32
+  },
+  {
+   "w": "me?",
+   "s": 6.32,
+   "e": 6.52
+  },
+  {
+   "w": "What",
+   "s": 10.51,
+   "e": 10.59
+  },
+  {
+   "w": "the",
+   "s": 10.59,
+   "e": 10.75
+  },
+  {
+   "w": "fuck",
+   "s": 10.75,
+   "e": 10.97
+  },
+  {
+   "w": "was",
+   "s": 10.97,
+   "e": 11.17
+  },
+  {
+   "w": "that?",
+   "s": 11.17,
+   "e": 11.55
+  }
+ ]
+}
