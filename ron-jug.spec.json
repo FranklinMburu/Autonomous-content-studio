@@ -1,0 +1,153 @@
+{
+ "src": "/home/claude/build/jugsrc.mp4",
+ "out": "/home/claude/build/ron-jug.mp4",
+ "segments": [
+  {
+   "a": 0,
+   "b": 1.27,
+   "cx": 900,
+   "cy": 160,
+   "w": 640,
+   "h": 800,
+   "vf": "eq=saturation=1.12:contrast=1.06"
+  },
+  {
+   "a": 2.2,
+   "b": 2.98,
+   "cx": 900,
+   "cy": 160,
+   "w": 640,
+   "h": 800,
+   "vf": "eq=saturation=1.12:contrast=1.06"
+  },
+  {
+   "a": 4.52,
+   "b": 7.1,
+   "cx": 1500,
+   "cy": 420,
+   "w": 480,
+   "h": 600,
+   "vf": "eq=saturation=1.12:contrast=1.06"
+  },
+  {
+   "a": 7.1,
+   "b": 9.3,
+   "cx": 1540,
+   "cy": 160,
+   "w": 640,
+   "h": 800,
+   "vf": "eq=saturation=1.12:contrast=1.06"
+  },
+  {
+   "a": 9.3,
+   "b": 10.2,
+   "cx": 1600,
+   "cy": 160,
+   "w": 640,
+   "h": 800,
+   "vf": "eq=saturation=1.12:contrast=1.06"
+  },
+  {
+   "a": 10.2,
+   "b": 11.06,
+   "cx": 1000,
+   "cy": 160,
+   "w": 640,
+   "h": 800,
+   "vf": "eq=saturation=1.12:contrast=1.06"
+  },
+  {
+   "a": 12.82,
+   "b": 18.48,
+   "cx": 1000,
+   "cy": 160,
+   "w": 640,
+   "h": 800,
+   "vf": "eq=saturation=1.12:contrast=1.06"
+  },
+  {
+   "a": 20.9,
+   "b": 23.25,
+   "cx": 1100,
+   "cy": 160,
+   "w": 640,
+   "h": 800,
+   "vf": "eq=saturation=1.12:contrast=1.06"
+  }
+ ],
+ "label": {
+  "text": "His water jug: Day 1 vs 2 😭",
+  "at": 0,
+  "dur": 30,
+  "y": 115,
+  "size": 72
+ },
+ "chips": [
+  {
+   "text": "DAY 1",
+   "at": 0,
+   "dur": 2.05,
+   "y": 205,
+   "size": 64,
+   "bg": [
+    255,
+    214,
+    10,
+    235
+   ],
+   "fg": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "text": "DAY 2: SACRIFICE TIME",
+   "at": 2.05,
+   "dur": 30,
+   "y": 205,
+   "size": 64,
+   "bg": [
+    255,
+    77,
+    109,
+    235
+   ],
+   "fg": [
+    255,
+    255,
+    255
+   ]
+  }
+ ],
+ "cap_y": 1330,
+ "replace": {
+  "what": "mutt?"
+ },
+ "keywords": {
+  "what": "&H0000D6FF&",
+  "sacrifice": "&H0000D6FF&",
+  "sacrificed": "&H0000D6FF&",
+  "carlos": "&H6D4DFF&",
+  "chug": "&H6D4DFF&",
+  "jug": "&H6D4DFF&",
+  "not": "&H0000D6FF&",
+  "barry": "&H6D4DFF&"
+ },
+ "drop_words": [
+  16.0
+ ],
+ "breaks": [
+  1.0,
+  2.6,
+  6.5,
+  8.4,
+  9.7,
+  14.1,
+  14.7,
+  17.0,
+  17.9,
+  21.9,
+  22.8
+ ]
+}
