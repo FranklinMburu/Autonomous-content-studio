@@ -54,6 +54,7 @@ def main(spec_path):
     words = json.loads(Path(s["src"]).with_suffix(".json").read_text())["words"]
     parts, chunks, t_out = [], [], 0.0
     drop = set(s.get("drop_words", []))
+    if s.get("breaks"): s["breaks"] = set(s["breaks"])
     rep = s.get("replace", {})
     for n, g in enumerate(s["segments"]):
         h = g.get("h", sh); w = g.get("w") or round(h * 9 / 16 / 2) * 2
@@ -73,17 +74,19 @@ def main(spec_path):
         cy = s.get("cap_y_by_seg", {}).get(str(n), s.get("cap_y", 1150))
         seg_words = [wd for wd in words if g["a"] - 0.05 <= wd["s"] < g["b"] - 0.1 and round(wd["s"], 1) not in drop]
         cur = []
-        for wd in seg_words:
+        for i_w, wd in enumerate(seg_words):
             cur.append(wd)
             txt = wd["w"]
-            if len(cur) == 3 or txt.endswith((".", "?", "!", ",")) or wd is seg_words[-1]:
+            gap = seg_words[i_w + 1]["s"] - wd["s"] > 0.55 if i_w + 1 < len(seg_words) else True  # 31 Dec: a pause starts a new chunk
+            brk = s.get("breaks")  # 31 Dec: optional explicit phrase ends (source word times, 0.1 s), so a phrase never restarts mid-way
+            if (round(wd["s"], 1) in brk or wd is seg_words[-1]) if brk else (len(cur) == 3 or txt.endswith((".", "?", "!", ",")) or gap):
                 a = cur[0]["s"] - g["a"] + t_out
-                chunks.append({"a": a, "words": [(c["w"], c["s"] - g["a"] + t_out) for c in cur], "y": cy})
+                chunks.append({"a": a, "words": [(c["w"], c["s"] - g["a"] + t_out) for c in cur], "y": cy, "seg_end": t_out + g["b"] - g["a"]})
                 cur = []
         t_out += g["b"] - g["a"]
     total = t_out
     for i, c in enumerate(chunks):
-        c["b"] = min(chunks[i + 1]["a"] if i + 1 < len(chunks) else total, c["a"] + 2.2)
+        c["b"] = min(chunks[i + 1]["a"] if i + 1 < len(chunks) else total, c["a"] + (3.0 if s.get("breaks") else 2.2), c.get("seg_end", total))  # 31 Dec: a caption never runs into the next segment
     kw = s.get("keywords", {})
     lines = ["[Script Info]", "ScriptType: v4.00+", f"PlayResX: {W}", f"PlayResY: {H}", "", "[V4+ Styles]",
              "Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding",
