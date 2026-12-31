@@ -1,0 +1,59 @@
+{
+ "off": 1798681051,
+ "a": 1798681051,
+ "b": 1798681062,
+ "views": 1549,
+ "fan_titles": [
+  "1549: HELP"
+ ],
+ "fan_clip": "https://www.twitch.tv/stableronaldo/clip/BadSmilingShrimpPraiseIt-ysiJ-5mY5Kmvd6dd",
+ "file": "stableronaldo-06.mp4",
+ "section_start_in_vod": 1798681051,
+ "section_end_in_vod": 1798681062,
+ "fan_moment_in_section": 0,
+ "vod_page": "https://www.twitch.tv/stableronaldo/clips",
+ "stream_title": "fan clips",
+ "streamer_channel": "stableronaldo",
+ "words": [
+  {
+   "w": "Help",
+   "s": 0.05,
+   "e": 0.69
+  },
+  {
+   "w": "me!",
+   "s": 0.69,
+   "e": 1.21
+  },
+  {
+   "w": "Can",
+   "s": 2.91,
+   "e": 3.37
+  },
+  {
+   "w": "anyone",
+   "s": 3.37,
+   "e": 3.71
+  },
+  {
+   "w": "hear",
+   "s": 3.71,
+   "e": 4.27
+  },
+  {
+   "w": "me?",
+   "s": 4.27,
+   "e": 4.81
+  },
+  {
+   "w": "Help!",
+   "s": 7.52,
+   "e": 7.52
+  },
+  {
+   "w": "Help!",
+   "s": 10.26,
+   "e": 10.46
+  }
+ ]
+}
