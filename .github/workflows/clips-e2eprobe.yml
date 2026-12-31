@@ -13,9 +13,32 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-      - name: Which Kick channels have a recent non-gambling VOD with a source
+      - name: Kick VOD source fields (run 2)
         run: |
-          for s in iceposeidon adinross cuffem jynxzi kingkenny bennyirl suspendas sneako; do
-            echo "=== $s"; timeout 90 python lab/clips/find.py resolve --platform kick --slug $s --out /tmp/$s.json 2>&1 | tail -12 || true
-            [ -f /tmp/$s.json ] && jq -c '.vod | {title, duration, src: (.source|tostring|.[0:60])}' /tmp/$s.json
-          done
+          python - <<'PY'
+          import json, sys, urllib.request, urllib.error
+          sys.path.insert(0, "lab/clips"); from find import UA
+          def g(u):
+              try:
+                  r = urllib.request.urlopen(urllib.request.Request(u, headers=UA), timeout=30); b = r.read()
+                  return r.status, b[:4000].decode("utf-8", "replace")
+              except urllib.error.HTTPError as e:
+                  return e.code, e.read()[:300].decode("utf-8", "replace")
+              except Exception as e:
+                  return type(e).__name__, ""
+          for slug in ("n3on", "cuffem"):
+              st, b = g(f"https://kick.com/api/v2/channels/{slug}/videos")
+              print("==", slug, st)
+              try:
+                  vods = json.loads(b + "" ) if False else None
+              except Exception:
+                  pass
+              u = urllib.request.urlopen(urllib.request.Request(f"https://kick.com/api/v2/channels/{slug}/videos", headers=UA), timeout=30).read()
+              vods = json.loads(u); vods = vods if isinstance(vods, list) else vods.get("data", vods)
+              for v in vods[:4]:
+                  uu = (v.get("video") or {}).get("uuid")
+                  print(" keys", sorted(v.keys())[:40]); print(" video keys", sorted((v.get("video") or {}).keys()))
+                  print(" source", repr(v.get("source"))[:100], "| title", v.get("session_title"), "| live", v.get("is_live"))
+                  for ep in (f"https://kick.com/api/v1/video/{uu}", f"https://kick.com/api/v2/video/{uu}"):
+                      st, b = g(ep); print("  ", ep, st, b[:300].replace("\n", " "))
+          PY
