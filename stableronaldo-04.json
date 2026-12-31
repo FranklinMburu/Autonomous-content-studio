@@ -1,0 +1,110 @@
+{
+ "off": 1798728775,
+ "a": 1798728719,
+ "b": 1798728791,
+ "views": 8,
+ "fan_titles": [
+  "6: waking up randomly",
+  "2: ron in white room"
+ ],
+ "fan_clip": "https://www.twitch.tv/stableronaldo/clip/AstuteNiceGoldfishWutFace-EdPWGDUZrZeNgikt",
+ "file": "stableronaldo-04.mp4",
+ "section_start_in_vod": 1798728719,
+ "section_end_in_vod": 1798728791,
+ "fan_moment_in_section": 0,
+ "vod_page": "https://www.twitch.tv/stableronaldo/clips",
+ "stream_title": "fan clips",
+ "streamer_channel": "stableronaldo",
+ "words": [
+  {
+   "w": "Need",
+   "s": 2.99,
+   "e": 3.55
+  },
+  {
+   "w": "a",
+   "s": 3.55,
+   "e": 3.67
+  },
+  {
+   "w": "reset,",
+   "s": 3.67,
+   "e": 4.03
+  },
+  {
+   "w": "I",
+   "s": 4.03,
+   "e": 5.49
+  },
+  {
+   "w": "don't",
+   "s": 5.49,
+   "e": 5.63
+  },
+  {
+   "w": "know",
+   "s": 5.63,
+   "e": 5.81
+  },
+  {
+   "w": "what",
+   "s": 5.81,
+   "e": 6.05
+  },
+  {
+   "w": "happened",
+   "s": 6.05,
+   "e": 6.47
+  },
+  {
+   "w": "getting",
+   "s": 6.47,
+   "e": 7.99
+  },
+  {
+   "w": "up",
+   "s": 7.99,
+   "e": 8.23
+  },
+  {
+   "w": "that",
+   "s": 8.23,
+   "e": 8.47
+  },
+  {
+   "w": "quick",
+   "s": 8.47,
+   "e": 8.83
+  },
+  {
+   "w": "just",
+   "s": 8.83,
+   "e": 9.99
+  },
+  {
+   "w": "made",
+   "s": 9.99,
+   "e": 10.25
+  },
+  {
+   "w": "me",
+   "s": 10.25,
+   "e": 10.43
+  },
+  {
+   "w": "almost",
+   "s": 10.43,
+   "e": 10.79
+  },
+  {
+   "w": "throw",
+   "s": 10.79,
+   "e": 11.09
+  },
+  {
+   "w": "up",
+   "s": 11.09,
+   "e": 11.43
+  }
+ ]
+}
