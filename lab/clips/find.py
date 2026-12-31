@@ -58,12 +58,25 @@ def resolve(a):
         for v in vods[:8]:
             print(f"  VOD {v.get('start_time')} {v['duration']/3.6e6:.1f} h  {(v.get('video') or {}).get('uuid')}  "
                   f"{(v.get('session_title') or '')[:50]!r} [{cats(v)}] {why_not(v) and 'SKIP: ' + why_not(v)}")
+        def source(v):                       # 31 Dec: older VODs come back from the list with no "source"; the run then
+            if v.get("source"):              # died at the download ("'' is not a valid URL"). Ask the VOD's own page.
+                return v["source"]
+            u = (v.get("video") or {}).get("uuid")
+            try:
+                s = get(f"https://kick.com/api/v1/video/{u}").get("source") if u else None
+            except Exception as e:  # noqa: BLE001
+                print(f"  no source for {u}: {type(e).__name__}")
+                s = None
+            v["source"] = s
+            return s
         if a.uuid:
             v = next((v for v in vods if a.uuid in json.dumps(v)), None)
+            if v and not source(v):
+                sys.exit(f"VOD {a.uuid} has no playable source")
         else:
-            v = next((v for v in vods if not why_not(v)), None)
+            v = next((v for v in vods if not why_not(v) and source(v)), None)
             if not v:
-                sys.exit(f"no recent {a.slug} VOD passes the niche filter (no gambling, at least {a.min_hours} h)")
+                sys.exit(f"no recent {a.slug} VOD passes the niche filter (no gambling, at least {a.min_hours} h) with a playable source")
         if not v:
             sys.exit(f"VOD {a.uuid} not in {a.slug}'s list ({len(vods)} VODs)")
         uuid = a.uuid or (v.get("video") or {}).get("uuid") or ""
