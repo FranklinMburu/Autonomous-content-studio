@@ -432,15 +432,8 @@
     "xfade": true
    },
    {
-    "name": "pages",
-    "at": "wrote#1",
-    "prompt": "close-up, two hands stacking freshly typed pages beside a typewriter, 1980s study, warm lamp light",
-    "check": "Are hands stacking pages?",
-    "move": "right"
-   },
-   {
     "name": "book",
-    "at": "called#2",
+    "at": "book#1",
     "who": "author",
     "prompt": "close-up, a smiling plump man holding up a plain hardback book, he is {author}, 1980s Nairobi study, warm lamp light",
     "check": "Is a man holding up a book?",
