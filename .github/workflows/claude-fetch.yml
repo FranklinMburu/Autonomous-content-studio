@@ -19,12 +19,10 @@ jobs:
       fail-fast: false
       matrix:
         include:
-          - name: e31b-stableronaldo
-            args: twitch --channel stableronaldo --top 8 --use-clips --range 24hr --from-s 1798704000 --to-s 1e13
-          - name: e31b-lacy
-            args: twitch --channel lacy --top 5 --use-clips --range 24hr --from-s 1798704000 --to-s 1e13
-          - name: e31b-jynxzi
-            args: twitch --channel jynxzi --top 4 --use-clips --range 24hr --from-s 1798704000 --to-s 1e13
+          - name: e31c-rona
+            args: twitch --channel stableronaldo --top 4 --use-clips --urls MildBoldWaterTwitchRaid-lIsc2eSKMNvbdWU_,ComfortableRacyDeerImGlitch-19glbJJ_MPltMizJ,BadSmilingShrimpPraiseIt-ysiJ-5mY5Kmvd6dd,AssiduousSweetYamDatSheffy-39NehN5tSG3SAbtf
+          - name: e31c-ronb
+            args: twitch --channel stableronaldo --top 4 --use-clips --urls ToughFragilePlumHeyGuys-0eh-BSrIPE5m7o9D,BlatantCallousHeronUnSane-fm6PjVLcIZUu7ZBc,SingleRoundMagpieMrDestructoid-MX67YasLwFZFdbic
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5

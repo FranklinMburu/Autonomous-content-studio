@@ -29,7 +29,8 @@ def ts(s):
 def twitch_clips(a):
     v = ytj(a.vod) if a.vod else {"timestamp": 0, "duration": 1e12, "title": "fan clips"}; t0, dur = v["timestamp"], v["duration"]
     urls = subprocess.run(["yt-dlp", "--flat-playlist", "--playlist-end", "300" if (a.title_re or a.range != "7d") else "150", "--print", "%(url)s",
-                           f"https://www.twitch.tv/{a.channel}/clips?filter=clips&range={a.range}"], capture_output=True, text=True).stdout.split()
+                           f"https://www.twitch.tv/{a.channel}/clips?filter=clips&range={a.range}"], capture_output=True, text=True).stdout.split() if not a.urls else \
+        [f"https://clips.twitch.tv/{u}" for u in a.urls.split(",")]
     with ThreadPoolExecutor(12) as ex:
         ds = list(ex.map(ytj, urls))
     print(len(urls), "clips listed; sample titles:", [d.get("title") for d in ds[:8]])
@@ -98,7 +99,7 @@ def moments(clips, lo, hi, top):
 def main():
     ap = argparse.ArgumentParser(); ap.add_argument("platform"); ap.add_argument("--vod"); ap.add_argument("--channel")
     ap.add_argument("--slug"); ap.add_argument("--uuid"); ap.add_argument("--from-s", type=float, default=0)
-    ap.add_argument("--to-s", type=float, default=1e9); ap.add_argument("--top", type=int, default=10); ap.add_argument("--use-clips", action="store_true", help="download the fan clips themselves (fast; for long/live VODs)"); ap.add_argument("--out", default="out"); ap.add_argument("--title-re", default=""); ap.add_argument("--range", default="7d", help="Twitch clip list range: 24hr/7d/30d (31 Dec: 7d top-150 hides today's clips)")
+    ap.add_argument("--to-s", type=float, default=1e9); ap.add_argument("--top", type=int, default=10); ap.add_argument("--use-clips", action="store_true", help="download the fan clips themselves (fast; for long/live VODs)"); ap.add_argument("--out", default="out"); ap.add_argument("--title-re", default=""); ap.add_argument("--urls", default="", help="comma list of Twitch clip slugs to fetch as-is (31 Dec)"); ap.add_argument("--range", default="7d", help="Twitch clip list range: 24hr/7d/30d (31 Dec: 7d top-150 hides today's clips)")
     a = ap.parse_args(); out = Path(a.out); out.mkdir(parents=True, exist_ok=True)
     src, clips = twitch_clips(a) if a.platform == "twitch" else kick_clips(a)
     print(f"{len(clips)} fan clips in the stream")
