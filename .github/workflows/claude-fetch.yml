@@ -20,9 +20,9 @@ jobs:
       matrix:
         include:
           - name: e31c-rona
-            args: twitch --channel stableronaldo --top 4 --use-clips --urls MildBoldWaterTwitchRaid-lIsc2eSKMNvbdWU_,ComfortableRacyDeerImGlitch-19glbJJ_MPltMizJ,BadSmilingShrimpPraiseIt-ysiJ-5mY5Kmvd6dd,AssiduousSweetYamDatSheffy-39NehN5tSG3SAbtf
+            args: twitch --channel stableronaldo --top 4 --use-clips --urls MildBoldWaterTwitchRaid-lIsc2eSKMNvbdWU_,ComfortableRacyDeerImGlitch-19glbJJ_MPltMizJ,BadSmilingShrimpPraiseIt-ysiJ-5mY5Kmvd6dd,AssiduousSweetYamDatSheffy-39NehN5tSG3SAbtf --from-s 0 --to-s 1e13
           - name: e31c-ronb
-            args: twitch --channel stableronaldo --top 4 --use-clips --urls ToughFragilePlumHeyGuys-0eh-BSrIPE5m7o9D,BlatantCallousHeronUnSane-fm6PjVLcIZUu7ZBc,SingleRoundMagpieMrDestructoid-MX67YasLwFZFdbic
+            args: twitch --channel stableronaldo --top 4 --use-clips --urls ToughFragilePlumHeyGuys-0eh-BSrIPE5m7o9D,BlatantCallousHeronUnSane-fm6PjVLcIZUu7ZBc,SingleRoundMagpieMrDestructoid-MX67YasLwFZFdbic --from-s 0 --to-s 1e13
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
