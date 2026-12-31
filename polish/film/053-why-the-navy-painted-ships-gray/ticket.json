@@ -3,8 +3,9 @@
  "draft": "draft-053-why-the-navy-painted-ships-gray-run293",
  "episode": "episodes/hidden_reasons/053-why-the-navy-painted-ships-gray",
  "opened": "2026-12-31T00:27:19+00:00",
- "status": "accepted",
- "checked": "2026-12-31T10:00:46+00:00",
+ "status": "making",
+ "checked": "2026-12-31T21:44:16+00:00",
  "last_answer_by": "pull request #411 by FranklinMburu",
- "tries": 0
+ "tries": 1,
+ "started": "2026-12-31T21:44:16+00:00"
 }
