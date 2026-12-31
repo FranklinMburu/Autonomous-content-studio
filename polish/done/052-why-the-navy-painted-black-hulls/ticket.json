@@ -3,9 +3,10 @@
  "draft": "draft-052-why-the-navy-painted-black-hulls-run271",
  "episode": "episodes/hidden_reasons/052-why-the-navy-painted-black-hulls",
  "opened": "2026-12-26T18:16:44+00:00",
- "status": "making",
- "checked": "2026-12-31T01:49:25+00:00",
+ "status": "done",
+ "checked": "2026-12-31T02:34:35+00:00",
  "last_answer_by": "pull request #364 by FranklinMburu",
  "tries": 1,
- "started": "2026-12-31T01:49:25+00:00"
+ "started": "2026-12-31T01:49:25+00:00",
+ "video": "https://github.com/FranklinMburu/Autonomous-content-studio/releases/tag/film-052-why-the-navy-painted-black-hulls-run307"
 }
