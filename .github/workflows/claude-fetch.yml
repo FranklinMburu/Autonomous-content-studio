@@ -1,5 +1,6 @@
 name: Claude clips, raw footage fetch (no AI)
 
+# 31 Dec 2026 19:30 Nairobi: top fan clips since 31 Dec 08:00 UTC (Ron white room, ending watch).
 # 31 Dec 2026 11:30 Nairobi: top fan clips since 30 Dec 16:00 UTC (Ron white room final day).
 # 1 Dec 2026 07:30 Nairobi: most-viewed fan clips since 29 Nov 18:00 UTC, no title filter (Clip Room loop; trend: Agent00 cheats 707K, money glitch patch).
 # 19 Nov 2026, Franklin: his pipeline is paused; Claude makes the GTA 6 Shorts by hand.
@@ -18,22 +19,18 @@ jobs:
       fail-fast: false
       matrix:
         include:
-          - name: d31-stableronaldo
-            args: twitch --channel stableronaldo --top 6 --use-clips --from-s 1798646400 --to-s 1e13
-          - name: d31-lacy
-            args: twitch --channel lacy --top 6 --use-clips --from-s 1798646400 --to-s 1e13
-          - name: d31-kaicenat
-            args: twitch --channel kaicenat --top 4 --use-clips --from-s 1798646400 --to-s 1e13
-          - name: d31-dukedennis
-            args: twitch --channel dukedennis --top 4 --use-clips --from-s 1798646400 --to-s 1e13
-          - name: d31-agent00
-            args: twitch --channel agent00 --top 4 --use-clips --from-s 1798646400 --to-s 1e13
-          - name: d31-fanum
-            args: twitch --channel fanum --top 4 --use-clips --from-s 1798646400 --to-s 1e13
-          - name: d31-caseoh
-            args: twitch --channel caseoh_ --top 4 --use-clips --from-s 1798646400 --to-s 1e13
-          - name: d31-plaqueboymax
-            args: twitch --channel plaqueboymax --top 4 --use-clips --from-s 1798646400 --to-s 1e13
+          - name: e31-stableronaldo
+            args: twitch --channel stableronaldo --top 8 --use-clips --from-s 1798704000 --to-s 1e13
+          - name: e31-lacy
+            args: twitch --channel lacy --top 6 --use-clips --from-s 1798704000 --to-s 1e13
+          - name: e31-jynxzi
+            args: twitch --channel jynxzi --top 4 --use-clips --from-s 1798704000 --to-s 1e13
+          - name: e31-kaicenat
+            args: twitch --channel kaicenat --top 4 --use-clips --from-s 1798704000 --to-s 1e13
+          - name: e31-fanum
+            args: twitch --channel fanum --top 4 --use-clips --from-s 1798704000 --to-s 1e13
+          - name: e31-joebartolozzi
+            args: twitch --channel joe_bartolozzi --top 4 --use-clips --from-s 1798704000 --to-s 1e13
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
