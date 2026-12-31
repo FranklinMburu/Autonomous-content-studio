@@ -1,0 +1,89 @@
+{
+ "off": 1798680667,
+ "a": 1798680667,
+ "b": 1798680682,
+ "views": 1508,
+ "fan_titles": [
+  "1508: where she at"
+ ],
+ "fan_clip": "https://clips.twitch.tv/ToughFragilePlumHeyGuys-0eh-BSrIPE5m7o9D",
+ "file": "stableronaldo-01.mp4",
+ "section_start_in_vod": 1798680667,
+ "section_end_in_vod": 1798680682,
+ "fan_moment_in_section": 0,
+ "vod_page": "https://www.twitch.tv/stableronaldo/clips",
+ "stream_title": "fan clips",
+ "streamer_channel": "stableronaldo",
+ "words": [
+  {
+   "w": "Your",
+   "s": 3.6,
+   "e": 4.12
+  },
+  {
+   "w": "baby",
+   "s": 4.12,
+   "e": 4.5
+  },
+  {
+   "w": "mama",
+   "s": 4.5,
+   "e": 4.92
+  },
+  {
+   "w": "ain't",
+   "s": 4.92,
+   "e": 5.36
+  },
+  {
+   "w": "even",
+   "s": 5.36,
+   "e": 5.54
+  },
+  {
+   "w": "post",
+   "s": 5.54,
+   "e": 5.88
+  },
+  {
+   "w": "a",
+   "s": 5.88,
+   "e": 6.18
+  },
+  {
+   "w": "single",
+   "s": 6.18,
+   "e": 6.7
+  },
+  {
+   "w": "damn.",
+   "s": 6.7,
+   "e": 7.34
+  },
+  {
+   "w": "Where's",
+   "s": 7.46,
+   "e": 8.16
+  },
+  {
+   "w": "she",
+   "s": 8.16,
+   "e": 8.38
+  },
+  {
+   "w": "at?",
+   "s": 8.38,
+   "e": 8.74
+  },
+  {
+   "w": "Where's",
+   "s": 9.98,
+   "e": 10.28
+  },
+  {
+   "w": "she?",
+   "s": 10.28,
+   "e": 10.48
+  }
+ ]
+}
