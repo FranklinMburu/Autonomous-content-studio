@@ -3,8 +3,9 @@
  "draft": "draft-052-why-seki-invented-determinants-run257",
  "episode": "episodes/hidden_reasons/052-why-seki-invented-determinants",
  "opened": "2026-12-23T22:05:32+00:00",
- "status": "accepted",
- "checked": "2026-12-30T09:54:32+00:00",
+ "status": "making",
+ "checked": "2026-12-31T16:27:19+00:00",
  "last_answer_by": "pull request #346 by FranklinMburu",
- "tries": 0
+ "tries": 1,
+ "started": "2026-12-31T16:27:19+00:00"
 }
