@@ -3,5 +3,8 @@
  "draft": "draft-053-why-vladimir-shukhov-built-curved-towers-run291",
  "episode": "episodes/hidden_reasons/053-why-vladimir-shukhov-built-curved-towers",
  "opened": "2026-12-30T17:28:52+00:00",
- "status": "waiting"
+ "status": "accepted",
+ "checked": "2026-12-31T10:06:21+00:00",
+ "last_answer_by": "pull request #411 by FranklinMburu",
+ "tries": 0
 }
