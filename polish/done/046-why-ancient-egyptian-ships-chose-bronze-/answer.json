@@ -1,0 +1,473 @@
+{
+ "script": {
+  "title": "Why Ancient Egyptian Warships Wore Bronze",
+  "beats": [
+   {
+    "feel": "curiosity",
+    "lines": [
+     "An Egyptian king ordered twelve warships built with bronze noses."
+    ]
+   },
+   {
+    "feel": "wonder",
+    "lines": [
+     "The first Egyptian boats were rafts of papyrus.",
+     "Then Egyptians built the first proper hulls from wooden planks."
+    ]
+   },
+   {
+    "feel": "tension",
+    "lines": [
+     "In the 16th century BC, the king described these warships in detail.",
+     "Each warship had a ram to strike enemy ships.",
+     "A hundred and eight rowers pulled its oars.",
+     "Inside, three partitions kept a rammed ship from sinking.",
+     "Four towers for archers were covered with bronze."
+    ]
+   },
+   {
+    "feel": "intrigue",
+    "lines": [
+     "Why bronze?",
+     "Bronze is copper mixed with tin.",
+     "Tin bronze was stronger and easier to cast than arsenic copper.",
+     "In the New Kingdom, tin bronze was the main practical metal in Egypt."
+    ]
+   },
+   {
+    "feel": "recognition",
+    "lines": [
+     "Bronze oxidizes only on its surface.",
+     "Once a thin copper oxide layer forms, the metal underneath is protected.",
+     "You see, it's like a scab on a scraped knee.",
+     "The crust on top protects the skin underneath."
+    ]
+   },
+   {
+    "feel": "pride",
+    "lines": [
+     "So bronze was tough and resisted salt water.",
+     "That made it especially suitable for ship fittings.",
+     "Under Thutmose III, warships carried catapults with bronze springs."
+    ]
+   },
+   {
+    "feel": "dread",
+    "lines": [
+     "But bronze has one enemy.",
+     "If copper chlorides form, bronze disease destroys it completely."
+    ]
+   },
+   {
+    "feel": "surprise",
+    "lines": [
+     "Today, bronze is still common in ship propellers."
+    ]
+   }
+  ],
+  "key_words": [
+   "bronze",
+   "warships",
+   "papyrus",
+   "planks",
+   "ram",
+   "rowers",
+   "partitions",
+   "archers",
+   "tin",
+   "oxide",
+   "scab",
+   "Thutmose",
+   "catapults",
+   "chlorides",
+   "propellers"
+  ],
+  "claims": [
+   {
+    "claim": "A 16th century BC account describes an order to build twelve warships with rams whose noses were crowned with best bronze.",
+    "url": "https://en.wikipedia.org/wiki/Ancient_Egyptian_technology"
+   },
+   {
+    "claim": "The first Egyptian watercraft were rafts and boats of papyrus.",
+    "url": "https://en.wikipedia.org/wiki/Ancient_Egyptian_technology"
+   },
+   {
+    "claim": "Egyptians were the first to build proper ship hulls by assembling wooden planks.",
+    "url": "https://en.wikipedia.org/wiki/Ancient_Egyptian_technology"
+   },
+   {
+    "claim": "The first detailed description of a large, heavily armed Egyptian ship dates from the 16th century BC.",
+    "url": "https://en.wikipedia.org/wiki/Ancient_Egyptian_technology"
+   },
+   {
+    "claim": "The ships had a hundred and eight rowers and three partitions (bulkheads) so that ramming would not sink them; four towers for archers were covered with bronze.",
+    "url": "https://en.wikipedia.org/wiki/Ancient_Egyptian_technology"
+   },
+   {
+    "claim": "Bronze is an alloy consisting primarily of copper, commonly with tin; tin bronze was stronger and easier to cast than arsenic copper.",
+    "url": "https://en.wikipedia.org/wiki/Bronze"
+   },
+   {
+    "claim": "In the New Kingdom, the predominant practical alloy was tin bronze.",
+    "url": "https://en.wikipedia.org/wiki/Ancient_Egyptian_technology"
+   },
+   {
+    "claim": "Bronze typically oxidizes only superficially; once a copper oxide layer is formed, the underlying metal is protected from further corrosion.",
+    "url": "https://en.wikipedia.org/wiki/Bronze"
+   },
+   {
+    "claim": "Bronze was especially suitable for boat and ship fittings owing to its combination of toughness and resistance to salt water corrosion.",
+    "url": "https://en.wikipedia.org/wiki/Bronze"
+   },
+   {
+    "claim": "Under Thutmose III, warships carried catapults based on bronze springs, called siege crossbows.",
+    "url": "https://en.wikipedia.org/wiki/Ancient_Egyptian_technology"
+   },
+   {
+    "claim": "If copper chlorides are formed, a corrosion mode called bronze disease will eventually destroy bronze completely.",
+    "url": "https://en.wikipedia.org/wiki/Bronze"
+   },
+   {
+    "claim": "Bronze is still commonly used in ship propellers and submerged bearings.",
+    "url": "https://en.wikipedia.org/wiki/Bronze"
+   }
+  ]
+ },
+ "film": {
+  "era": "1500s BC",
+  "cast": {
+   "king": "a 45 year old Egyptian pharaoh with a lean hawk-nosed face, dark kohl-lined eyes, a short braided false beard, a blue and gold striped nemes headdress, a wide gold collar and a white pleated linen kilt, 1500s BC",
+   "shipwright": "a 55 year old Egyptian shipwright with a lined sun-darkened face, a grey stubble beard, a bald head, a wiry build, a plain off-white linen loincloth and a leather tool belt, 1500s BC",
+   "founder": "a 22 year old Egyptian metal caster with a round soot-smudged face, a short black wig cut straight at the jaw, a thick chest, a stained tan leather apron over a short red linen kilt, 1500s BC",
+   "archer": "a 30 year old Nubian archer with very dark skin, close-cropped hair, a thin white headband, a red linen kilt and a leather wristguard, 1500s BC",
+   "boy": "an 8 year old Egyptian boy with a shaved head and one side braid, big brown eyes, a skinny build and a short white linen kilt, 1500s BC",
+   "thutmose": "a 40 year old stocky Egyptian pharaoh with a broad round face, a heavy jaw, a tall blue war crown, a red and white striped linen sash over a gold-scaled bronze corselet, 1400s BC"
+  },
+  "key_words": [
+   "warships#1",
+   "bronze#1",
+   "papyrus#1",
+   "planks#1",
+   "ram#1",
+   "rowers#1",
+   "partitions#1",
+   "archers#1",
+   "tin#1",
+   "oxide#1",
+   "scab#1",
+   "Thutmose#1",
+   "catapults#1",
+   "chlorides#1",
+   "propellers#1"
+  ],
+  "music": "epic",
+  "shots": [
+   {
+    "name": "hook",
+    "at": 0,
+    "prompt": "medium shot, a pharaoh pointing at a gleaming bronze ram on the prow of a wooden warship, he is {king}, Nile riverbank shipyard, golden morning sun",
+    "check": "Is a man pointing at a ship?",
+    "clip": true,
+    "motion": "he thrusts his arm toward the ship, slow camera push in",
+    "who": "king"
+   },
+   {
+    "name": "nose",
+    "at": "with#1",
+    "prompt": "close-up of a gleaming bronze ram nose on the prow of a long wooden warship, river water below, golden morning sun",
+    "check": "Is there a bronze ram on a ship's prow?",
+    "move": "push"
+   },
+   {
+    "name": "rafts",
+    "at": "boats#1",
+    "prompt": "wide shot of small rafts of bundled papyrus reeds floating on a calm green river, tall reeds on the bank, soft morning haze",
+    "check": "Are there reed rafts on a river?",
+    "move": "right"
+   },
+   {
+    "name": "reeds",
+    "at": "papyrus#1",
+    "prompt": "close-up, two hands tying a rope around a thick bundle of papyrus reeds on a muddy riverbank, bright sun",
+    "check": "Are hands tying a bundle of reeds?",
+    "clip": true,
+    "motion": "the hands pull the rope tight, slow camera push in"
+   },
+   {
+    "name": "hull",
+    "at": "built#2",
+    "prompt": "medium shot, an old shipwright hammering a wooden peg into the plank hull of a half-built boat, he is {shipwright}, open-air shipyard, dusty sunlight",
+    "check": "Is a man hammering a wooden boat hull?",
+    "clip": true,
+    "motion": "he swings the mallet down, slow camera pan right",
+    "who": "shipwright"
+   },
+   {
+    "name": "planks",
+    "at": "hulls#1",
+    "prompt": "close-up, two workers pushing a long curved wooden plank against the side of a boat hull, sawdust in the air, warm sunlight",
+    "check": "Are men pushing a wooden plank onto a hull?",
+    "clip": true,
+    "motion": "they press the plank into place, slow camera push in"
+   },
+   {
+    "name": "fleet",
+    "at": "In#1",
+    "prompt": "wide shot of a long row of wooden warships with tall sails moored along a wide river at dawn, palm trees on the bank",
+    "check": "Are there wooden warships on a river?",
+    "move": "pull",
+    "xfade": true
+   },
+   {
+    "name": "decree",
+    "at": "king#2",
+    "prompt": "medium shot, a pharaoh raising one hand in command in a columned stone palace hall, he is {king}, shafts of afternoon light",
+    "check": "Is a man raising his hand in a hall?",
+    "clip": true,
+    "motion": "he lifts his hand slowly, slow camera push in",
+    "who": "king"
+   },
+   {
+    "name": "warship",
+    "at": "Each#1",
+    "prompt": "wide shot of a long wooden warship with a bronze ram at the bow gliding on a river, two rows of oars out, bright midday sun",
+    "check": "Is there a long wooden warship?",
+    "move": "left"
+   },
+   {
+    "name": "strike",
+    "at": "strike#1",
+    "prompt": "close-up, a bronze ram smashing into the wooden side of an enemy boat, splinters flying, river spray, harsh sunlight",
+    "check": "Is a ram smashing into a wooden boat?",
+    "clip": true,
+    "motion": "splinters burst outward, slow camera push in",
+    "hit": "strike#1"
+   },
+   {
+    "name": "oars",
+    "at": "hundred#1",
+    "prompt": "high angle of many rowers in two rows pulling long oars together on a warship deck, bright sun",
+    "check": "Are many men rowing?",
+    "clip": true,
+    "motion": "the rowers pull the oars back together, slow camera pull back"
+   },
+   {
+    "name": "rower",
+    "at": "rowers#1",
+    "prompt": "close-up, a sweating muscular rower pulling hard on a wooden oar, teeth gritted, bright sun",
+    "check": "Is a man pulling an oar?",
+    "clip": true,
+    "motion": "he heaves the oar back, slow camera push in"
+   },
+   {
+    "name": "walls",
+    "at": "Inside#1",
+    "prompt": "medium shot of thick wooden partition walls dividing the dark inside of a ship's hull, thin beams of light through gaps",
+    "check": "Is there a wooden wall inside a ship's hull?",
+    "move": "push"
+   },
+   {
+    "name": "leak",
+    "at": "rammed#1",
+    "prompt": "close-up, river water gushing through a broken hole in a wooden ship hull, dim light inside the hull",
+    "check": "Is water gushing through a hole?",
+    "clip": true,
+    "motion": "water sprays in through the hole, slow camera push in",
+    "hit": "rammed#1"
+   },
+   {
+    "name": "tower",
+    "at": "Four#1",
+    "prompt": "low angle of a small wooden archer tower on a ship's deck covered in shining bronze plates, blue sky",
+    "check": "Is there a tower covered in bronze plates?",
+    "move": "up"
+   },
+   {
+    "name": "archer",
+    "at": "archers#1",
+    "prompt": "medium shot, an archer drawing a bow on top of a bronze-covered ship tower, he is {archer}, blue sky, bright sun",
+    "check": "Is a man drawing a bow?",
+    "clip": true,
+    "motion": "he pulls the bowstring back, slow camera push in",
+    "who": "archer"
+   },
+   {
+    "name": "plate",
+    "at": "Why#1",
+    "prompt": "extreme close-up of a polished golden bronze plate shining in sunlight, tiny hammer marks across its surface",
+    "check": "Is there a shiny bronze plate?",
+    "move": "push",
+    "xfade": true
+   },
+   {
+    "name": "melt",
+    "at": "copper#1",
+    "prompt": "close-up, a hand dropping a dull grey lump into a clay pot of glowing orange molten copper, dark foundry, fire glow",
+    "check": "Is a hand dropping a lump into molten metal?",
+    "clip": true,
+    "motion": "the lump sinks and the metal ripples, slow camera push in"
+   },
+   {
+    "name": "cast",
+    "at": "Tin#2",
+    "prompt": "medium shot, a young metal caster lifting a new bronze axe head from a stone mould, he is {founder}, smoky foundry, orange fire glow",
+    "check": "Is a man lifting an axe head from a mould?",
+    "clip": true,
+    "motion": "he raises the axe head to look at it, slow camera push in",
+    "who": "founder"
+   },
+   {
+    "name": "pour",
+    "at": "cast#1",
+    "prompt": "close-up, bright molten bronze pouring from a clay pot into a stone mould, sparks rising, dark foundry",
+    "check": "Is molten metal pouring into a mould?",
+    "clip": true,
+    "motion": "the glowing metal flows into the mould, slow camera pull back"
+   },
+   {
+    "name": "workshop",
+    "at": "New#1",
+    "prompt": "wide shot of a busy Egyptian craft workshop yard with men at furnaces and anvils, mud-brick walls, hazy sunlight",
+    "check": "Is there a busy workshop with furnaces?",
+    "move": "right"
+   },
+   {
+    "name": "tools",
+    "at": "practical#1",
+    "prompt": "medium shot, an Egyptian worker carrying an armful of bronze chisels and saws across a mud-brick yard, bright sun",
+    "check": "Is a man carrying tools?",
+    "clip": true,
+    "motion": "he walks a few steps forward, slow camera pan left"
+   },
+   {
+    "name": "film",
+    "at": "oxidizes#1",
+    "prompt": "extreme close-up of a bronze surface covered with a thin dull brown film, soft side light",
+    "check": "Is there a dull brown metal surface?",
+    "move": "push",
+    "xfade": true
+   },
+   {
+    "name": "drops",
+    "at": "thin#1",
+    "prompt": "close-up of water drops beading on a dark brown bronze ram, river light reflecting",
+    "check": "Are there water drops on dark metal?",
+    "clip": true,
+    "motion": "a drop rolls down the metal, slow camera push in"
+   },
+   {
+    "name": "scratch",
+    "at": "underneath#1",
+    "prompt": "extreme close-up of a deep scratch in dark brown bronze showing bright golden metal underneath, soft light",
+    "check": "Is there a scratch showing bright metal?",
+    "move": "pull"
+   },
+   {
+    "name": "knee",
+    "at": "You#1",
+    "prompt": "medium shot, a boy sitting on stone steps looking down at his scraped knee, he is {boy}, sunny courtyard",
+    "check": "Is a boy looking at his knee?",
+    "clip": true,
+    "motion": "he bends closer to his knee, slow camera push in",
+    "who": "boy"
+   },
+   {
+    "name": "scab",
+    "at": "scab#1",
+    "prompt": "extreme close-up of a dark scab on a child's knee, a small finger touching it gently, sunny courtyard",
+    "check": "Is there a scab on a knee?",
+    "clip": true,
+    "motion": "the finger taps the scab gently, slow camera push in"
+   },
+   {
+    "name": "crust",
+    "at": "crust#1",
+    "prompt": "close-up, river water splashing over a dark brown crusted bronze ram on a ship's prow, bright spray",
+    "check": "Is water splashing over a metal ram?",
+    "clip": true,
+    "motion": "water splashes over the ram, slow camera push in"
+   },
+   {
+    "name": "sea",
+    "at": "So#1",
+    "prompt": "wide shot of a wooden warship with a square sail ploughing through salty blue sea waves, white foam, bright sun",
+    "check": "Is a ship sailing through waves?",
+    "move": "left"
+   },
+   {
+    "name": "spray",
+    "at": "salt#1",
+    "prompt": "close-up, salty sea spray crashing over the bronze-covered bow of a wooden ship, sunlight sparkling",
+    "check": "Is sea spray crashing on a ship's bow?",
+    "clip": true,
+    "motion": "the spray bursts over the bow, slow camera push in"
+   },
+   {
+    "name": "fittings",
+    "at": "especially#1",
+    "prompt": "close-up of gleaming bronze rings with ropes running through them on a ship's wooden rail, bright sun",
+    "check": "Are there bronze rings with ropes?",
+    "move": "right"
+   },
+   {
+    "name": "thutmose",
+    "at": "Thutmose#1",
+    "prompt": "medium shot, a stocky pharaoh pointing forward from the bow of a warship, he is {thutmose}, open sea, golden late light",
+    "check": "Is a man pointing from a ship?",
+    "clip": true,
+    "motion": "he points ahead firmly, slow camera push in",
+    "who": "thutmose",
+    "xfade": true
+   },
+   {
+    "name": "bow",
+    "at": "catapults#1",
+    "prompt": "medium shot, two soldiers pulling back a huge wooden siege bow on a ship's deck, golden late light",
+    "check": "Are men pulling back a huge bow?",
+    "clip": true,
+    "motion": "they strain to pull the bow back, slow camera pull back"
+   },
+   {
+    "name": "spots",
+    "at": "But#1",
+    "prompt": "close-up of an old bronze plate with pale green powdery spots, dim storeroom light",
+    "check": "Are there green spots on a metal plate?",
+    "move": "push",
+    "xfade": true,
+    "hit": "enemy#2"
+   },
+   {
+    "name": "powder",
+    "at": "chlorides#1",
+    "prompt": "extreme close-up of pale green powder eating into a pitted bronze surface, dim light",
+    "check": "Is there green powder on pitted metal?",
+    "move": "push"
+   },
+   {
+    "name": "crumble",
+    "at": "destroys#1",
+    "prompt": "close-up of a green corroded bronze blade crumbling apart, flakes falling off, dim storeroom light",
+    "check": "Is a green metal blade crumbling?",
+    "clip": true,
+    "motion": "flakes fall from the blade, slow camera push in",
+    "hit": "destroys#1"
+   },
+   {
+    "name": "hull_below",
+    "at": "Today#1",
+    "prompt": "wide underwater view looking up at a big ship's hull, sunbeams through blue water",
+    "check": "Is there a ship's hull seen from underwater?",
+    "move": "up",
+    "xfade": true
+   },
+   {
+    "name": "propeller",
+    "at": "propellers#1",
+    "prompt": "close-up of a large golden bronze ship propeller turning underwater, bubbles, blue light",
+    "check": "Is there a bronze propeller underwater?",
+    "clip": true,
+    "motion": "the propeller turns slowly, slow camera push in"
+   }
+  ]
+ }
+}

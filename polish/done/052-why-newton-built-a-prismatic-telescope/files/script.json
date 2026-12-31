@@ -1,0 +1,84 @@
+{
+ "title": "Why Newton Built a Prismatic Telescope",
+ "channel": "Hidden Reasons",
+ "topic": "Why Sir Isaac Newton built a \"prismatic telescope\" (London, 1668) to reduce chromatic aberration in his observations of the heavens",
+ "voice": "af_heart",
+ "speed": 1.15,
+ "pace": {
+  "gap_line": 0.22,
+  "gap_beat": 0.42,
+  "lead_in": 0.08,
+  "tail": 0.7,
+  "trim_tail": 0.06
+ },
+ "beats": [
+  {
+   "feel": "curiosity",
+   "lines": [
+    "Newton smashed a glass lens with his hammer, sparks flying.",
+    "He shouted the broken glass would ruin his sky dreams."
+   ]
+  },
+  {
+   "feel": "skepticism",
+   "lines": [
+    "His peers laughed, saying a broken lens could never see stars.",
+    "They claimed the heavens would remain a blurry rainbow."
+   ]
+  },
+  {
+   "feel": "determination",
+   "lines": [
+    "Undeterred, Newton forged a polished metal mirror.",
+    "He shaped it from speculum metal, testing it with rings.",
+    "He placed the mirror in a short wooden tube.",
+    "He pointed it at Jupiter and saw four moons clearly."
+   ]
+  },
+  {
+   "feel": "recognition",
+   "lines": [
+    "You see, it’s like trying to read a rainbow through grime.",
+    "The colors never line up, blurring the picture."
+   ]
+  },
+  {
+   "feel": "awe",
+   "lines": [
+    "The real reason: lenses bend each color differently, spreading them apart.",
+    "That effect is called chromatic aberration, a permanent color fringe.",
+    "A mirror reflects all wavelengths the same, so no fringe appears.",
+    "Thus the image stays sharp, just like a perfect eye."
+   ]
+  },
+  {
+   "feel": "surprise",
+   "lines": [
+    "Ironically, that ‘prismatic’ telescope inspired modern mirrors that capture distant galaxies.",
+    "Today we photograph the cosmos without a single color fringe."
+   ]
+  }
+ ],
+ "claims": [
+  {
+   "claim": "Newton built the first functional reflecting telescope in late 1668 to avoid chromatic aberration caused by dispersion in lenses.",
+   "url": "https://en.wikipedia.org/wiki/Isaac_Newton"
+  },
+  {
+   "claim": "Chromatic aberration occurs because a lens’s refractive index varies with wavelength, spreading colors apart; mirrors have no such dispersion.",
+   "url": "https://en.wikipedia.org/wiki/Chromatic_aberration"
+  }
+ ],
+ "key_words": [
+  "mirror",
+  "chromatic",
+  "aberration",
+  "dispersion",
+  "reflecting",
+  "telescope",
+  "Newton",
+  "sharp",
+  "colors",
+  "rainbow"
+ ]
+}

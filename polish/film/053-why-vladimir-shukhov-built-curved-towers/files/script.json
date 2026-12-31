@@ -1,0 +1,78 @@
+{
+ "title": "Why Vladimir Shukhov Built Curved Towers",
+ "channel": "Hidden Reasons",
+ "topic": "Why the Soviet engineer Vladimir Shukhov built hyperboloid water towers (Moscow, 1899) – to achieve strength with minimal material and resist wind loads",
+ "voice": "af_heart",
+ "speed": 1.15,
+ "pace": {
+  "gap_line": 0.22,
+  "gap_beat": 0.42,
+  "lead_in": 0.08,
+  "tail": 0.7,
+  "trim_tail": 0.06
+ },
+ "beats": [
+  {
+   "feel": "curiosity",
+   "lines": [
+    "Engineer Vladimir Shukhov stacked straight steel beams into a bizarre twisting cage.",
+    "He built an unorthodox water-tower in 1896."
+   ]
+  },
+  {
+   "feel": "frustration",
+   "lines": [
+    "Standard construction methods required massive amounts of metal and heavy materials.",
+    "Traditional building ways proved expensive and inefficient for large structures."
+   ]
+  },
+  {
+   "feel": "dread",
+   "lines": [
+    "Heavy traditional structures demanded immense quantities of metal to stay upright against loads.",
+    "Building massive towers meant high costs and heavy material weight."
+   ]
+  },
+  {
+   "feel": "recognition",
+   "lines": [
+    "You see, holding a wide umbrella in a strong gust teaches you that flat surfaces catch the wind while open shapes let air through.",
+    "Shukhov used hyperbolic geometry to design a new family of curved structural forms."
+   ]
+  },
+  {
+   "feel": "awe",
+   "lines": [
+    "Straight steel beams built a doubly ruled surface.",
+    "This produced a strong structure at a lower cost.",
+    "The hyperboloid design achieved strength with minimal material."
+   ]
+  },
+  {
+   "feel": "surprise",
+   "lines": [
+    "That single unorthodox water-tower became a model for more than 30 similar structures in Imperial Russia.",
+    "Thousands of similar towers now stand all over the world."
+   ]
+  }
+ ],
+ "claims": [
+  {
+   "claim": "Vladimir Shukhov designed an unorthodox water-tower for the All-Russia Exhibition in Nizhny Novgorod of 1896 that served as a model for more than 30 similar structures built in Imperial Russia.",
+   "url": "https://en.wikipedia.org/wiki/Vladimir_Shukhov"
+  },
+  {
+   "claim": "A hyperboloid is a doubly ruled surface; thus, it can be built with straight steel beams, producing a strong structure at a lower cost than other methods.",
+   "url": "https://en.wikipedia.org/wiki/Hyperboloid"
+  }
+ ],
+ "key_words": [
+  "Shukhov",
+  "steel",
+  "beams",
+  "water-tower",
+  "hyperboloid",
+  "strength",
+  "material"
+ ]
+}

@@ -1,0 +1,440 @@
+{
+ "script": {
+  "title": "Why Ferris Built a Giant Wheel",
+  "beats": [
+   {
+    "feel": "curiosity",
+    "lines": [
+     "A bridge builder hung 36 giant cars on a spinning steel wheel."
+    ]
+   },
+   {
+    "feel": "rivalry",
+    "lines": [
+     "Paris had built the Eiffel Tower for its 1889 fair.",
+     "In 1891, Chicago's fair directors challenged American engineers to beat the tower.",
+     "They wanted something original, daring and unique."
+    ]
+   },
+   {
+    "feel": "ambition",
+    "lines": [
+     "George Ferris tested metals for railroads and bridge builders in Pittsburgh.",
+     "He proposed a wheel from which visitors could view the entire fair.",
+     "It would out-Eiffel Eiffel."
+    ]
+   },
+   {
+    "feel": "tension",
+    "lines": [
+     "In a few weeks, Ferris had support from known engineers.",
+     "Local investors covered the $400,000 cost."
+    ]
+   },
+   {
+    "feel": "recognition",
+    "lines": [
+     "You see, it's like climbing a hill for the view.",
+     "Only here, the hill lifts you up and sets you back down."
+    ]
+   },
+   {
+    "feel": "awe",
+    "lines": [
+     "The wheel turned on a 71-ton axle.",
+     "Each car held up to 60 people.",
+     "On June 21, 1893, it opened as the fair's tallest attraction.",
+     "It carried some 38,000 passengers a day."
+    ]
+   },
+   {
+    "feel": "anger",
+    "lines": [
+     "The wheel brought in nearly $750,000 in profit.",
+     "Ferris said the fair's managers robbed him and his investors."
+    ]
+   },
+   {
+    "feel": "sadness",
+    "lines": [
+     "In 1896, Ferris died of typhoid fever.",
+     "His ashes sat at a crematorium for over a year, waiting for someone to take them."
+    ]
+   },
+   {
+    "feel": "irony",
+    "lines": [
+     "In 1906, his wheel was blown up with dynamite.",
+     "Yet in America, every wheel like it still carries his name."
+    ]
+   }
+  ],
+  "key_words": [
+   "Ferris",
+   "wheel",
+   "Eiffel",
+   "Chicago",
+   "axle",
+   "ashes",
+   "dynamite"
+  ],
+  "claims": [
+   {
+    "claim": "In 1891, the Exposition's directors issued a challenge to American engineers to conceive of an attraction for the fair that would surpass the Eiffel Tower, built for the Paris Exposition of 1889; the planners wanted something original, daring, and unique.",
+    "url": "https://en.wikipedia.org/wiki/George_Washington_Gale_Ferris_Jr."
+   },
+   {
+    "claim": "Ferris founded G.W.G. Ferris & Co. in Pittsburgh to test and inspect metals for railroads and bridge builders.",
+    "url": "https://en.wikipedia.org/wiki/George_Washington_Gale_Ferris_Jr."
+   },
+   {
+    "claim": "Ferris proposed a wheel from which visitors could view the entire exhibition, a wheel that would out-Eiffel Eiffel.",
+    "url": "https://en.wikipedia.org/wiki/George_Washington_Gale_Ferris_Jr."
+   },
+   {
+    "claim": "Ferris returned in a few weeks with several respectable endorsements from established engineers, and recruited local investors to cover the $400,000 cost of construction.",
+    "url": "https://en.wikipedia.org/wiki/George_Washington_Gale_Ferris_Jr."
+   },
+   {
+    "claim": "The wheel rotated on a 71-ton axle.",
+    "url": "https://en.wikipedia.org/wiki/Ferris_wheel"
+   },
+   {
+    "claim": "The Ferris Wheel had 36 cars, each able to accommodate up to 60 people; it carried some 38,000 passengers daily.",
+    "url": "https://en.wikipedia.org/wiki/George_Washington_Gale_Ferris_Jr."
+   },
+   {
+    "claim": "It was the tallest attraction at the World's Columbian Exposition in Chicago, where it opened to the public on June 21, 1893.",
+    "url": "https://en.wikipedia.org/wiki/Ferris_wheel"
+   },
+   {
+    "claim": "Ferris claimed the exhibition management had robbed him and his investors of their portion of the nearly $750,000 profit.",
+    "url": "https://en.wikipedia.org/wiki/George_Washington_Gale_Ferris_Jr."
+   },
+   {
+    "claim": "Ferris died on November 22, 1896, of typhoid fever; his ashes remained at a Pittsburgh crematorium for over a year, waiting for someone to take possession of them.",
+    "url": "https://en.wikipedia.org/wiki/George_Washington_Gale_Ferris_Jr."
+   },
+   {
+    "claim": "The wheel was destroyed by controlled demolition using dynamite on May 11, 1906; the generic term Ferris wheel is now used in American English for all such structures.",
+    "url": "https://en.wikipedia.org/wiki/Ferris_wheel"
+   }
+  ]
+ },
+ "film": {
+  "era": "1890s",
+  "cast": {
+   "ferris": "a 34 year old American civil engineer, compact and energetic, a round boyish face with bright blue eyes, short wavy chestnut hair parted on the side, a curled chestnut handlebar moustache, wearing a light tan checked sack suit, a brown bowler hat and a red silk tie, 1890s",
+   "director": "a 62 year old American fair director, very tall and gaunt, a long hollow-cheeked face, snow white hair and a long pointed white goatee, wearing a black tailcoat with a white wing collar and a silver tie pin, 1890s",
+   "worker": "a 25 year old Irish American ironworker, broad and muscular, a ruddy freckled face, red hair under a grey flat cap, a short red beard, wearing a collarless white shirt with brown suspenders and rolled sleeves, 1890s",
+   "rider": "a 30 year old American woman, slim, a heart-shaped face with green eyes, golden blonde hair pinned up, wearing a lavender gown with puffed sleeves and a small straw hat with a white feather, 1890s"
+  },
+  "music": "epic",
+  "key_words": [
+   "Ferris#1",
+   "wheel#1",
+   "Eiffel#1",
+   "Chicago's#1",
+   "axle#1",
+   "ashes#1",
+   "dynamite#1",
+   "Pittsburgh#1"
+  ],
+  "shots": [
+   {
+    "name": "hook",
+    "at": 0,
+    "prompt": "medium shot, a moustached engineer pointing up at huge wooden cars hanging from a giant steel wheel, he is {ferris}, 1890s Chicago fairground, bright summer sky",
+    "check": "Is a man pointing up at a giant wheel?",
+    "clip": true,
+    "motion": "he raises his arm higher as the wheel turns, slow camera push in",
+    "who": "ferris"
+   },
+   {
+    "name": "car",
+    "at": "cars#1",
+    "prompt": "low angle close-up, a large wooden passenger car with many windows hanging from a thin steel rim, bright blue sky, 1890s",
+    "check": "Is there a wooden car hanging from a steel rim?",
+    "move": "up"
+   },
+   {
+    "name": "eiffel",
+    "at": "Paris#1",
+    "prompt": "wide shot, the iron Eiffel Tower rising above crowds and white fair pavilions in Paris, 1889, golden afternoon light",
+    "check": "Is there a tall iron tower above crowds?",
+    "move": "up",
+    "xfade": true
+   },
+   {
+    "name": "paris_crowd",
+    "at": "1889#1",
+    "prompt": "wide shot, crowds in top hats and long dresses strolling past fountains at a grand Paris fair, 1889, warm sunlight",
+    "check": "Are crowds strolling past fountains?",
+    "move": "right"
+   },
+   {
+    "name": "director",
+    "at": "Chicago's#1",
+    "prompt": "medium shot, a tall white-haired man slapping his palm on a long boardroom table, he is {director}, 1890s Chicago office, warm lamp light",
+    "check": "Is a man slapping his palm on a table?",
+    "clip": true,
+    "motion": "his palm comes down on the table, slow camera push in",
+    "who": "director"
+   },
+   {
+    "name": "engineers",
+    "at": "engineers#1",
+    "prompt": "medium shot, a group of engineers in dark suits leaning over large rolled-out drawings on a table, 1890s Chicago office, warm lamp light",
+    "check": "Are men leaning over drawings on a table?",
+    "clip": true,
+    "motion": "one man unrolls a drawing further, slow camera push in"
+   },
+   {
+    "name": "demand",
+    "at": "They#1",
+    "prompt": "medium close-up, a tall white-haired man shaking his head and pushing a drawing away across a table, he is {director}, 1890s boardroom, lamp light",
+    "check": "Is a man pushing a drawing away?",
+    "clip": true,
+    "motion": "he slides the drawing away and shakes his head, slow camera pull",
+    "who": "director"
+   },
+   {
+    "name": "tester",
+    "at": "George#1",
+    "prompt": "medium shot, a moustached engineer tapping a long steel beam with a small hammer and listening closely, he is {ferris}, 1890s Pittsburgh workshop, smoky window light",
+    "check": "Is a man tapping a steel beam with a hammer?",
+    "clip": true,
+    "motion": "he taps the beam and tilts his head, slow camera push in",
+    "who": "ferris",
+    "xfade": true
+   },
+   {
+    "name": "bridge",
+    "at": "railroads#1",
+    "prompt": "wide shot, a steam train crossing a long steel truss bridge over a wide river below smoky hills, 1890s Pittsburgh, hazy light",
+    "check": "Is a train crossing a steel bridge?",
+    "move": "left"
+   },
+   {
+    "name": "sketch",
+    "at": "proposed#1",
+    "prompt": "close-up, a moustached man drawing a huge wheel with a pencil on a large sheet of paper, he is {ferris}, 1890s, warm lamp light",
+    "check": "Is a man drawing a wheel with a pencil?",
+    "clip": true,
+    "motion": "his pencil sweeps a big circle, slow camera push in",
+    "who": "ferris"
+   },
+   {
+    "name": "fair_view",
+    "at": "visitors#1",
+    "prompt": "high angle wide shot, a vast fair of white palaces, lagoons and flag-topped domes seen from high above, 1890s Chicago, bright sunlight",
+    "check": "Is there a vast fair of white palaces?",
+    "move": "down"
+   },
+   {
+    "name": "pitch",
+    "at": "It#1",
+    "prompt": "medium shot, a moustached man in a tan checked suit holding up a big drawing of a wheel to seated men in dark suits, 1890s boardroom, lamp light",
+    "check": "Is a man holding up a big drawing of a wheel?",
+    "clip": true,
+    "motion": "he lifts the drawing higher, slow camera push in"
+   },
+   {
+    "name": "handshake",
+    "at": "few#1",
+    "prompt": "medium shot, two grey-haired engineers in dark suits shaking hands with a moustached man in a tan checked suit, 1890s office, window light",
+    "check": "Are men shaking hands?",
+    "clip": true,
+    "motion": "they shake hands firmly, slow camera push in"
+   },
+   {
+    "name": "nod",
+    "at": "engineers#2",
+    "prompt": "medium close-up, a grey-bearded engineer in round spectacles nodding and signing a sheet of paper with a fountain pen, 1890s office, window light",
+    "check": "Is a man signing a paper with a pen?",
+    "clip": true,
+    "motion": "he signs with a flourish and nods, slow camera push in"
+   },
+   {
+    "name": "money",
+    "at": "investors#1",
+    "prompt": "close-up, hands stacking gold coins and bundles of banknotes on a polished wooden desk, 1890s bank office, warm lamp light",
+    "check": "Are hands stacking coins on a desk?",
+    "clip": true,
+    "motion": "a hand adds a bundle to the pile, slow camera push in"
+   },
+   {
+    "name": "hiker",
+    "at": "You#1",
+    "prompt": "medium shot, a man in a brown wool coat climbing a steep grassy hill with a walking stick, 1890s countryside, bright morning light",
+    "check": "Is a man climbing a grassy hill?",
+    "clip": true,
+    "motion": "he plants the walking stick and steps up, slow camera push in",
+    "xfade": true
+   },
+   {
+    "name": "valley",
+    "at": "hill#1",
+    "prompt": "wide shot, a sweeping view from a grassy hilltop over a green valley and a river far below, bright morning light",
+    "check": "Is there a view over a green valley?",
+    "move": "pull"
+   },
+   {
+    "name": "rising",
+    "at": "Only#1",
+    "prompt": "low angle, a large wooden passenger car rising high along a giant steel wheel against a blue sky, 1890s",
+    "check": "Is a wooden car rising on a giant wheel?",
+    "move": "up"
+   },
+   {
+    "name": "rider",
+    "at": "sets#1",
+    "prompt": "medium shot, a smiling woman stepping out of a wooden wheel car onto a platform, she is {rider}, 1893 Chicago fair, bright sunlight",
+    "check": "Is a woman stepping out of a car?",
+    "clip": true,
+    "motion": "she steps down and smiles, slow camera push in",
+    "who": "rider"
+   },
+   {
+    "name": "spokes",
+    "at": "wheel#3",
+    "prompt": "low angle wide shot, the thin steel spokes of a giant wheel spreading out against a blue sky, 1893, bright sunlight",
+    "check": "Are there steel spokes of a giant wheel?",
+    "move": "up",
+    "xfade": true
+   },
+   {
+    "name": "axle",
+    "at": "axle#1",
+    "prompt": "medium shot, a muscular ironworker guiding a huge steel axle hanging from heavy chains, he is {worker}, 1893 construction site, dusty sunlight",
+    "check": "Is a man guiding a huge axle on chains?",
+    "clip": true,
+    "motion": "he pushes the axle and the chains creak, slow camera push in",
+    "who": "worker"
+   },
+   {
+    "name": "full_car",
+    "at": "60#1",
+    "prompt": "medium shot, men and women in 1890s clothes crowding into a large wooden car with tall windows, Chicago fair, bright sunlight",
+    "check": "Are people crowding into a wooden car?",
+    "clip": true,
+    "motion": "people step inside one by one, slow camera push in"
+   },
+   {
+    "name": "tallest",
+    "at": "opened#1",
+    "prompt": "wide shot, a giant steel wheel towering over white palaces and flags at a huge fair, 1893 Chicago, bright summer sky",
+    "check": "Is a giant wheel towering over a fair?",
+    "move": "push",
+    "hit": "tallest#1"
+   },
+   {
+    "name": "queue",
+    "at": "carried#1",
+    "prompt": "wide shot, a long line of visitors in straw hats and bright dresses waiting at the base of a giant wheel, 1893 Chicago, sunny",
+    "check": "Is there a long line of people at a wheel?",
+    "clip": true,
+    "motion": "the line shuffles forward, slow camera move right"
+   },
+   {
+    "name": "coins",
+    "at": "wheel#4",
+    "prompt": "close-up, hands pouring silver coins onto a big pile on a wooden counter, 1893 ticket booth, warm light",
+    "check": "Are hands pouring coins onto a pile?",
+    "clip": true,
+    "motion": "the coins clatter onto the pile, slow camera push in",
+    "xfade": true
+   },
+   {
+    "name": "angry",
+    "at": "Ferris#3",
+    "prompt": "medium shot, a moustached engineer slamming his fist on a desk covered in papers, he is {ferris}, 1890s office, harsh window light",
+    "check": "Is a man slamming his fist on a desk?",
+    "clip": true,
+    "motion": "his fist comes down hard on the desk, slow camera push in",
+    "who": "ferris",
+    "hit": "robbed#1"
+   },
+   {
+    "name": "cold",
+    "at": "robbed#1",
+    "prompt": "medium shot, a tall white-haired man turning his back and folding his arms by a window, he is {director}, 1890s office, cold grey light",
+    "check": "Is a man folding his arms with his back turned?",
+    "clip": true,
+    "motion": "he folds his arms and turns away, slow camera pull",
+    "who": "director"
+   },
+   {
+    "name": "sick",
+    "at": "In#6",
+    "prompt": "medium shot, a pale moustached man lying in a white hospital bed, eyes half closed, he is {ferris}, 1896 Pittsburgh hospital ward, dim grey light",
+    "check": "Is a pale man lying in a hospital bed?",
+    "clip": true,
+    "motion": "his chest rises slowly as he breathes, slow camera push in",
+    "who": "ferris",
+    "xfade": true
+   },
+   {
+    "name": "urn",
+    "at": "His#2",
+    "prompt": "close-up, a small plain metal urn standing alone on a dusty wooden shelf, dim light from a high window",
+    "check": "Is there a small metal urn on a shelf?",
+    "move": "push"
+   },
+   {
+    "name": "hall",
+    "at": "crematorium#1",
+    "prompt": "wide shot, a dim empty stone hall lined with wooden shelves of small urns, 1890s, thin grey window light",
+    "check": "Is there a hall with shelves of urns?",
+    "move": "left"
+   },
+   {
+    "name": "dust",
+    "at": "waiting#1",
+    "prompt": "extreme close-up, dust drifting down onto the lid of a small metal urn with a cobweb across it, dim grey light",
+    "check": "Is there a dusty urn with a cobweb?",
+    "clip": true,
+    "motion": "dust drifts slowly through the light, slow camera push in"
+   },
+   {
+    "name": "blast",
+    "at": "In#7",
+    "prompt": "wide shot, a huge cloud of smoke and dust bursting up from the base of a giant steel wheel, 1906 fairground, grey sky",
+    "check": "Is smoke bursting up from a giant wheel?",
+    "clip": true,
+    "motion": "smoke billows upward, slow camera pull",
+    "xfade": true,
+    "hit": "dynamite#1"
+   },
+   {
+    "name": "rubble",
+    "at": "blown#1",
+    "prompt": "close-up, twisted steel beams lying in smoking rubble on the ground, 1906, grey hazy light",
+    "check": "Are there twisted steel beams in rubble?",
+    "move": "down"
+   },
+   {
+    "name": "small_wheel",
+    "at": "Yet#1",
+    "prompt": "wide shot, a small wooden wheel with swinging seats turning at a country fair at sunset, crowds below",
+    "check": "Is there a small wheel at a fair?",
+    "move": "pull"
+   },
+   {
+    "name": "kids",
+    "at": "wheel#6",
+    "prompt": "close-up, two laughing children holding the bar of a swinging seat on a fair wheel, warm sunset light",
+    "check": "Are two children laughing on a swinging seat?",
+    "clip": true,
+    "motion": "the seat sways gently, slow camera push in"
+   },
+   {
+    "name": "hub",
+    "at": "carries#1",
+    "prompt": "low angle close-up, the hub and spokes of a fair wheel turning against a pink sunset sky",
+    "check": "Is there a wheel hub against a sunset?",
+    "move": "up"
+   }
+  ]
+ }
+}

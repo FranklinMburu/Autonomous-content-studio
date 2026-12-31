@@ -1,0 +1,85 @@
+{
+ "title": "Why Eiffel Built the Tower of Lattice",
+ "channel": "Hidden Reasons",
+ "topic": "Why the French engineer Gustave Eiffel used an internal lattice structure for the Eiffel Tower (Paris, 1889) to minimize wind load and material weight",
+ "voice": "af_heart",
+ "speed": 1.15,
+ "pace": {
+  "gap_line": 0.22,
+  "gap_beat": 0.42,
+  "lead_in": 0.08,
+  "tail": 0.7,
+  "trim_tail": 0.06
+ },
+ "beats": [
+  {
+   "feel": "curiosity",
+   "lines": [
+    "Maurice Koechlin sketched a pylon with lattice girders at home in 1884."
+   ]
+  },
+  {
+   "feel": "sympathy",
+   "lines": [
+    "Artists and intellectuals published furious protests against the monstrous tower.",
+    "Lurid headlines declared Gustave Eiffel had gone mad and been confined in an asylum."
+   ]
+  },
+  {
+   "feel": "dread",
+   "lines": [
+    "Building works stopped when critics attacked the design.",
+    "Eiffel faced intense controversy over whether the structure was feasible.",
+    "He needed a design that could withstand heavy wind forces without collapsing."
+   ]
+  },
+  {
+   "feel": "recognition",
+   "lines": [
+    "You see, it is like holding a wide board against a gale compared to a wire fence."
+   ]
+  },
+  {
+   "feel": "awe",
+   "lines": [
+    "Eiffel was selected because of his experience with wind stresses, devising a structure consisting of a four legged pylon.",
+    "The puddle iron wrought iron framework weighs 7,300 tonnes.",
+    "The tower sways by up to 9 cm in the wind."
+   ]
+  },
+  {
+   "feel": "surprise",
+   "lines": [
+    "The controversial exhibition centrepiece became the tallest human-made structure in the world.",
+    "Eiffel later used the tower to perform experiments on air resistance."
+   ]
+  }
+ ],
+ "claims": [
+  {
+   "claim": "Maurice Koechlin made a sketch of a great pylon consisting of four lattice girders standing apart at home in May 1884.",
+   "url": "https://en.wikipedia.org/wiki/Eiffel_Tower"
+  },
+  {
+   "claim": "Eiffel was selected because of his experience with wind stresses, devising a structure consisting of a four legged pylon.",
+   "url": "https://en.wikipedia.org/wiki/Gustave_Eiffel"
+  },
+  {
+   "claim": "The puddle iron wrought iron of the Eiffel Tower weighs 7,300 tonnes.",
+   "url": "https://en.wikipedia.org/wiki/Eiffel_Tower"
+  },
+  {
+   "claim": "The Eiffel Tower sways by up to 9 cm in the wind.",
+   "url": "https://en.wikipedia.org/wiki/Eiffel_Tower"
+  }
+ ],
+ "key_words": [
+  "lattice",
+  "iron",
+  "wind",
+  "pylon",
+  "tower",
+  "structure",
+  "weight"
+ ]
+}

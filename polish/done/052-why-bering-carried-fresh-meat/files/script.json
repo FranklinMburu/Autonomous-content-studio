@@ -1,0 +1,76 @@
+{
+ "title": "Why Bering Carried Fresh Meat",
+ "channel": "Hidden Reasons",
+ "topic": "Why the Russian explorer Vitus Bering carried fresh reindeer meat on his Pacific voyages (St. Petersburg, 1741)",
+ "voice": "af_heart",
+ "speed": 1.15,
+ "pace": {
+  "gap_line": 0.22,
+  "gap_beat": 0.42,
+  "lead_in": 0.08,
+  "tail": 0.7,
+  "trim_tail": 0.06
+ },
+ "beats": [
+  {
+   "feel": "curiosity",
+   "lines": [
+    "Bering slung a slab of fresh reindeer meat onto the deck."
+   ]
+  },
+  {
+   "feel": "skepticism",
+   "lines": [
+    "His officers scoffed, convinced only salted provisions could survive the months.",
+    "They warned that any fresh food would quickly turn to rot."
+   ]
+  },
+  {
+   "feel": "tension",
+   "lines": [
+    "The fleet pushed out of St. Petersburg, the cold wind biting the rigging.",
+    "Weeks later the galley held only hardtack and dried fish.",
+    "The expedition involved over three thousand men, all dependent on the supplies."
+   ]
+  },
+  {
+   "feel": "recognition",
+   "lines": [
+    "You see, it feels like packing a fresh sandwich for a marathon.",
+    "You’ll never finish it before the next port."
+   ]
+  },
+  {
+   "feel": "awe",
+   "lines": [
+    "Sailors on long voyages often fell ill with scurvy.",
+    "Scurvy is caused by lack of vitamin C.",
+    "Without it, crews could lose teeth, bleed from gums, and die.",
+    "By the time they reached the Pacific, many had already shown signs."
+   ]
+  },
+  {
+   "feel": "surprise",
+   "lines": [
+    "Fresh meat was one of the few portable sources of that nutrient.",
+    "So Bering kept it aboard despite doubts.",
+    "The Siberian cold slowed spoilage, letting the meat last weeks."
+   ]
+  }
+ ],
+ "claims": [
+  {
+   "claim": "Scurvy is caused by a lack of vitamin C and was a major problem on long sea voyages.",
+   "url": "https://openalex.org/W1564423581"
+  }
+ ],
+ "key_words": [
+  "Bering",
+  "fresh",
+  "reindeer",
+  "meat",
+  "scurvy",
+  "vitamin C",
+  "Pacific"
+ ]
+}

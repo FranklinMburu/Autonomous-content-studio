@@ -1,0 +1,79 @@
+{
+ "title": "Why Kekulé’s Snake Dream Mapped Benzene",
+ "channel": "Hidden Reasons",
+ "topic": "Why the German chemist August Kekulé dreamed of a snake biting its tail (Bonn, 1865) leading to the discovery of the benzene ring structure",
+ "voice": "af_heart",
+ "speed": 1.15,
+ "pace": {
+  "gap_line": 0.22,
+  "gap_beat": 0.42,
+  "lead_in": 0.08,
+  "tail": 0.7,
+  "trim_tail": 0.06
+ },
+ "beats": [
+  {
+   "feel": "curiosity",
+   "lines": [
+    "August Kekulé spun a coil of rope around his lab bench, eyes wild."
+   ]
+  },
+  {
+   "feel": "skepticism",
+   "lines": [
+    "Colleagues scoffed, insisting chemistry never relied on day‑dreams."
+   ]
+  },
+  {
+   "feel": "frustration",
+   "lines": [
+    "He wrestled with carbon formulas that refused to lock.",
+    "Every sketch left a gap where a bond should sit."
+   ]
+  },
+  {
+   "feel": "recognition",
+   "lines": [
+    "You see, it feels like trying to close a circle with a missing piece."
+   ]
+  },
+  {
+   "feel": "awe",
+   "lines": [
+    "Kekulé recalled his half‑asleep vision of a snake biting its own tail.",
+    "The loop suggested six carbon atoms linked in a ring, each able to bond to four neighbours.",
+    "He drew alternating single and double bonds, matching the formula C6H6.",
+    "The ring explained why every single‑substituted benzene shows one isomer and why disubstituted compounds give exactly three patterns – ortho, meta, para.",
+    "He had just shown that carbon can form four bonds, allowing the ring to close."
+   ]
+  },
+  {
+   "feel": "surprise",
+   "lines": [
+    "That simple ouroboros sketch became the foundation for plastics, dyes and modern chemistry.",
+    "Today every plastic bottle traces its shape back to that night."
+   ]
+  }
+ ],
+ "claims": [
+  {
+   "claim": "Kekulé reported a reverie of a snake biting its own tail that led to the benzene ring idea.",
+   "url": "https://en.wikipedia.org/wiki/August_Kekul%C3%A9"
+  },
+  {
+   "claim": "Benzene’s formula C6H6 required a structure where six carbons are equivalent, which the ring model satisfies and explains isomer patterns.",
+   "url": "https://en.wikipedia.org/wiki/Benzene"
+  }
+ ],
+ "key_words": [
+  "snake",
+  "dream",
+  "benzene",
+  "ring",
+  "isomer",
+  "carbon",
+  "Kekulé",
+  "hexagon",
+  "ouroboros"
+ ]
+}

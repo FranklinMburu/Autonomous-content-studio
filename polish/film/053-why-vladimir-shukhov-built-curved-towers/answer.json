@@ -1,0 +1,442 @@
+{
+ "script": {
+  "title": "Why Vladimir Shukhov Built Curved Towers",
+  "beats": [
+   {
+    "feel": "curiosity",
+    "lines": [
+     "An engineer built a curved tower out of perfectly straight steel beams."
+    ]
+   },
+   {
+    "feel": "frustration",
+    "lines": [
+     "As a schoolboy, Vladimir Shukhov showed his class an original proof of the Pythagorean theorem.",
+     "The teacher praised his skills.",
+     "But Shukhov failed the grade for breaking the textbook's guidelines."
+    ]
+   },
+   {
+    "feel": "determination",
+    "lines": [
+     "Later, his teacher Pafnuty Chebyshev offered him a job teaching mathematics.",
+     "Shukhov chose engineering instead.",
+     "At a railroad office, standard and routine engineering frustrated him.",
+     "So he quit."
+    ]
+   },
+   {
+    "feel": "pride",
+    "lines": [
+     "Shukhov designed oil barges that used less than half of the metal previously required."
+    ]
+   },
+   {
+    "feel": "recognition",
+    "lines": [
+     "You see, hold a bundle of straight sticks and twist it.",
+     "Each stick stays straight, but the bundle pinches into a curved waist."
+    ]
+   },
+   {
+    "feel": "awe",
+    "lines": [
+     "Shukhov used hyperbolic geometry to invent a new family of curved shapes.",
+     "This shape, a hyperboloid, can be built with straight steel beams.",
+     "That makes a strong structure at a lower cost than other methods."
+    ]
+   },
+   {
+    "feel": "triumph",
+    "lines": [
+     "In 1896, at the All-Russia Exhibition in Nizhny Novgorod, Shukhov raised an unorthodox water tower.",
+     "It became a model for more than 30 similar towers in Imperial Russia.",
+     "His most famous, the Shukhov Tower in Moscow, is 160 meters high."
+    ]
+   },
+   {
+    "feel": "surprise",
+    "lines": [
+     "Today, the giant cooling towers of power stations use the same curved shape."
+    ]
+   }
+  ],
+  "key_words": [
+   "straight",
+   "curved",
+   "failed",
+   "metal",
+   "twist",
+   "hyperboloid",
+   "1896",
+   "cooling"
+  ],
+  "claims": [
+   {
+    "claim": "In high school Shukhov demonstrated an original proof of the Pythagorean theorem; the teacher praised his skills but he failed the grade for violating the textbook's guidelines.",
+    "url": "https://en.wikipedia.org/wiki/Vladimir_Shukhov"
+   },
+   {
+    "claim": "Chebyshev offered him a job as a lecturer in mathematics, but Shukhov sought a job in the engineering industry instead.",
+    "url": "https://en.wikipedia.org/wiki/Vladimir_Shukhov"
+   },
+   {
+    "claim": "Shukhov's frustration with standard and routine engineering made him abandon the railroad drafting office.",
+    "url": "https://en.wikipedia.org/wiki/Vladimir_Shukhov"
+   },
+   {
+    "claim": "His oil-tanker barges used less than half of the metal previously required.",
+    "url": "https://en.wikipedia.org/wiki/Vladimir_Shukhov"
+   },
+   {
+    "claim": "Shukhov invented a new family of doubly curved structural forms based on hyperbolic geometry, hyperboloids of revolution.",
+    "url": "https://en.wikipedia.org/wiki/Vladimir_Shukhov"
+   },
+   {
+    "claim": "A hyperboloid can be built with straight steel beams, producing a strong structure at a lower cost than other methods; examples include cooling towers of power stations.",
+    "url": "https://en.wikipedia.org/wiki/Hyperboloid"
+   },
+   {
+    "claim": "His unorthodox water-tower at the All-Russia Exhibition in Nizhny Novgorod of 1896 served as a model for more than 30 similar structures built in Imperial Russia.",
+    "url": "https://en.wikipedia.org/wiki/Vladimir_Shukhov"
+   },
+   {
+    "claim": "The Shukhov Tower in Moscow (1922) is 160 meters high.",
+    "url": "https://en.wikipedia.org/wiki/Vladimir_Shukhov"
+   }
+  ]
+ },
+ "film": {
+  "era": "1890s",
+  "music": "curious",
+  "key_words": [
+   "straight",
+   "curved",
+   "failed",
+   "quit",
+   "twist",
+   "hyperboloid",
+   "1896",
+   "160",
+   "cooling"
+  ],
+  "cast": {
+   "shukhov": "a 40 year old Russian engineer, slim and upright, a narrow pale face with a high forehead and calm grey eyes, short neatly combed light brown hair, a trimmed light brown beard and moustache, wearing a dark burgundy wool frock coat over a fawn waistcoat with a white wing collar, 1890s",
+   "boy": "a 14 year old Russian schoolboy, small and thin, a pale oval face with big serious grey eyes, short cropped light brown hair, wearing a dark green gymnasium tunic with brass buttons and a black leather belt, 1860s",
+   "teacher": "a 55 year old Russian school teacher, tall and stooped, a long sallow face with a hooked nose, a bald head with grey side tufts, small gold pince-nez, wearing a black uniform frock coat with silver buttons, 1860s",
+   "chebyshev": "a 55 year old Russian mathematician, heavyset, a broad pale face with a bushy grey beard and thick swept back grey hair, dark eyes under heavy brows, wearing a dark brown academic frock coat with a black silk cravat, 1870s"
+  },
+  "shots": [
+   {
+    "name": "hook",
+    "at": 0,
+    "prompt": "medium shot, an engineer guiding a straight steel beam into place on a tall curved lattice tower frame, he is {shukhov}, open building site, bright morning",
+    "check": "Is a man guiding a steel beam onto a tower?",
+    "clip": true,
+    "motion": "he pushes the beam into place, slow camera push in",
+    "who": "shukhov"
+   },
+   {
+    "name": "tower",
+    "at": "curved#1",
+    "prompt": "low angle wide shot of a tall steel lattice tower with a narrow pinched waist rising into a pale blue sky, 1890s",
+    "check": "Is there a tall lattice tower with a narrow waist?",
+    "move": "up"
+   },
+   {
+    "name": "beams",
+    "at": "straight#1",
+    "prompt": "close-up of straight riveted steel beams crossing each other diagonally against a bright sky",
+    "check": "Are there straight steel beams crossing?",
+    "move": "push"
+   },
+   {
+    "name": "boy",
+    "at": "schoolboy#1",
+    "prompt": "medium shot, a schoolboy standing at a blackboard drawing a big right triangle in chalk, he is {boy}, 1860s classroom, window light",
+    "check": "Is a boy drawing on a blackboard?",
+    "clip": true,
+    "motion": "he draws a chalk line, slow camera push in",
+    "who": "boy",
+    "xfade": true
+   },
+   {
+    "name": "class",
+    "at": "class#1",
+    "prompt": "wide shot, rows of boys in dark green tunics at wooden desks leaning forward to watch, 1860s classroom, window light",
+    "check": "Are boys at desks leaning forward?",
+    "clip": true,
+    "motion": "the boys lean forward, slow camera pan"
+   },
+   {
+    "name": "proof",
+    "at": "proof#1",
+    "prompt": "extreme close-up, a small hand drawing a chalk square on one side of a chalk triangle on a blackboard",
+    "check": "Is a hand drawing with chalk?",
+    "clip": true,
+    "motion": "the chalk moves along the board, slow camera push in"
+   },
+   {
+    "name": "praise",
+    "at": "teacher#1",
+    "prompt": "medium close-up, a teacher nodding and smiling slowly, he is {teacher}, 1860s classroom, window light",
+    "check": "Is a man nodding and smiling?",
+    "clip": true,
+    "motion": "he nods slowly, slow camera push in",
+    "who": "teacher"
+   },
+   {
+    "name": "failed",
+    "at": "but#1",
+    "prompt": "close-up, a schoolboy lowering his head sadly at a wooden desk, he is {boy}, 1860s classroom, dim light",
+    "check": "Is a boy lowering his head sadly?",
+    "clip": true,
+    "motion": "he lowers his head, slow camera push in",
+    "who": "boy",
+    "hit": "failed#1"
+   },
+   {
+    "name": "book",
+    "at": "breaking#1",
+    "prompt": "close-up, a teacher's finger tapping hard on a thick closed leather-bound book on a wooden desk",
+    "check": "Is a finger tapping a thick book?",
+    "clip": true,
+    "motion": "the finger taps the book, slow camera push in"
+   },
+   {
+    "name": "school",
+    "at": "later#1",
+    "prompt": "wide shot of a large pale yellow school building with white columns on a snowy Moscow street, 1870s, winter afternoon",
+    "check": "Is there a large building with columns?",
+    "clip": true,
+    "motion": "snow falls gently, slow camera pan left",
+    "xfade": true
+   },
+   {
+    "name": "offer",
+    "at": "offered#1",
+    "prompt": "medium shot, an old professor holding out a rolled paper with one hand, he is {chebyshev}, wood-panelled study, lamp light",
+    "check": "Is a man holding out a rolled paper?",
+    "clip": true,
+    "motion": "he holds the roll out, slow camera push in",
+    "who": "chebyshev"
+   },
+   {
+    "name": "chose",
+    "at": "chose#1",
+    "prompt": "medium shot, a young engineer unrolling large bridge plans on a drafting table, he is {shukhov}, workshop, window light",
+    "check": "Is a man unrolling large plans?",
+    "clip": true,
+    "motion": "he smooths the plans flat, slow camera push in",
+    "who": "shukhov"
+   },
+   {
+    "name": "office",
+    "at": "railroad#1",
+    "prompt": "wide shot of a long drafting office with rows of clerks bent over desks, 1870s, grey window light",
+    "check": "Are clerks bent over desks?",
+    "clip": true,
+    "motion": "the clerks scratch with pens, slow camera pan right"
+   },
+   {
+    "name": "tired",
+    "at": "routine#1",
+    "prompt": "close-up, an engineer rubbing his tired eyes at a cluttered drafting desk, he is {shukhov}, grey window light",
+    "check": "Is a man rubbing his eyes?",
+    "clip": true,
+    "motion": "he rubs his eyes, slow camera push in",
+    "who": "shukhov"
+   },
+   {
+    "name": "quit",
+    "at": "so#1",
+    "prompt": "medium shot, an engineer lifting his coat from a wall hook beside an office door, he is {shukhov}, grey light",
+    "check": "Is a man lifting a coat from a hook?",
+    "clip": true,
+    "motion": "he lifts the coat off the hook, slow camera push in",
+    "who": "shukhov",
+    "hit": "quit#1"
+   },
+   {
+    "name": "barge",
+    "at": "oil#1",
+    "prompt": "wide shot of a long flat steel oil barge floating on a wide calm river, 1880s, golden evening light",
+    "check": "Is there a long flat barge on a river?",
+    "move": "left",
+    "xfade": true
+   },
+   {
+    "name": "rivet",
+    "at": "half#1",
+    "prompt": "close-up, a worker hammering a rivet into a thin steel plate on a barge hull, riverside shipyard, warm light",
+    "check": "Is a worker hammering a steel plate?",
+    "clip": true,
+    "motion": "he swings the hammer once, slow camera push in"
+   },
+   {
+    "name": "bundle",
+    "at": "see#1",
+    "prompt": "close-up, two hands holding a straight bundle of thin wooden sticks upright on a plain wooden table, soft daylight",
+    "check": "Are hands holding a bundle of sticks?",
+    "clip": true,
+    "motion": "the hands grip the bundle, slow camera push in",
+    "xfade": true
+   },
+   {
+    "name": "twist",
+    "at": "twist#1",
+    "prompt": "close-up, two hands twisting a bundle of thin wooden sticks so it pinches in the middle, plain wooden table, soft daylight",
+    "check": "Are hands twisting a bundle of sticks?",
+    "clip": true,
+    "motion": "the hands twist the bundle slowly, slow camera push in"
+   },
+   {
+    "name": "stick",
+    "at": "straight#3",
+    "prompt": "extreme close-up of one thin straight wooden stick inside a twisted bundle of sticks, soft daylight",
+    "check": "Is there a straight wooden stick?",
+    "move": "push"
+   },
+   {
+    "name": "waist",
+    "at": "pinches#1",
+    "prompt": "close-up of a twisted bundle of straight sticks standing on a table, shaped like an hourglass with a narrow waist",
+    "check": "Is there a bundle of sticks shaped like an hourglass?",
+    "move": "pull"
+   },
+   {
+    "name": "compass",
+    "at": "shukhov#5",
+    "prompt": "medium close-up, an engineer drawing a long curve with a brass compass on a large sheet of paper, he is {shukhov}, study, lamp light",
+    "check": "Is a man drawing with a compass?",
+    "clip": true,
+    "motion": "the compass sweeps a curve, slow camera push in",
+    "who": "shukhov"
+   },
+   {
+    "name": "model",
+    "at": "new#1",
+    "prompt": "close-up, a hand setting a small curved wire model down on a desk beside brass drawing tools, lamp light",
+    "check": "Is a hand setting down a wire model?",
+    "clip": true,
+    "motion": "the hand sets the model down, slow camera push in"
+   },
+   {
+    "name": "hyper",
+    "at": "shape#1",
+    "prompt": "close-up of a small hourglass shaped model made of straight crossed wires standing on a desk, lamp light",
+    "check": "Is there an hourglass shaped wire model?",
+    "move": "left"
+   },
+   {
+    "name": "haul",
+    "at": "straight#4",
+    "prompt": "wide shot, workers hauling a straight steel beam up on a rope beside a rising lattice tower, building site, morning",
+    "check": "Are workers hauling a steel beam on a rope?",
+    "clip": true,
+    "motion": "the beam rises slowly, slow camera tilt up"
+   },
+   {
+    "name": "strong",
+    "at": "strong#1",
+    "prompt": "low angle shot of a finished steel lattice tower standing firm against dark grey storm clouds",
+    "check": "Is there a steel lattice tower?",
+    "move": "up"
+   },
+   {
+    "name": "coins",
+    "at": "lower#1",
+    "prompt": "close-up, a hand placing a few silver coins on a rolled engineering plan on a desk, lamp light",
+    "check": "Is a hand placing coins on a desk?",
+    "clip": true,
+    "motion": "the hand sets the coins down, slow camera push in"
+   },
+   {
+    "name": "expo",
+    "at": "1896#1",
+    "prompt": "wide shot of a busy Russian exhibition fairground with large pavilions and crowds in long coats, 1890s, sunny day",
+    "check": "Is there a crowded fairground with pavilions?",
+    "clip": true,
+    "motion": "flags flutter above the crowd, slow camera pan right",
+    "xfade": true
+   },
+   {
+    "name": "proud",
+    "at": "nizhny#1",
+    "prompt": "medium shot, an engineer pointing up proudly, he is {shukhov}, sunny exhibition fairground, bright light",
+    "check": "Is a man pointing up?",
+    "clip": true,
+    "motion": "he raises his arm to point, slow camera push in",
+    "who": "shukhov"
+   },
+   {
+    "name": "watertower",
+    "at": "water#1",
+    "prompt": "low angle wide shot of a curved steel lattice water tower with a large round tank on top, sunny sky, 1890s",
+    "check": "Is there a lattice tower with a round tank on top?",
+    "move": "up"
+   },
+   {
+    "name": "many",
+    "at": "model#1",
+    "prompt": "wide shot of several curved lattice water towers rising over a snowy Russian town, winter sky",
+    "check": "Are there several lattice towers?",
+    "move": "right"
+   },
+   {
+    "name": "train",
+    "at": "towers#1",
+    "prompt": "wide shot, a steam train puffing past a curved lattice water tower at a country station, 1900s, cloudy day",
+    "check": "Is a steam train passing a lattice tower?",
+    "clip": true,
+    "motion": "steam drifts from the train, slow camera pan"
+   },
+   {
+    "name": "moscow",
+    "at": "his#4",
+    "prompt": "wide shot of snowy Moscow rooftops and onion domes at dawn, 1920s",
+    "check": "Are there rooftops and onion domes?",
+    "move": "right"
+   },
+   {
+    "name": "shtower",
+    "at": "shukhov#7",
+    "prompt": "low angle wide shot of a very tall tiered steel lattice tower rising over city rooftops, 1920s, clear sky",
+    "check": "Is there a very tall lattice tower?",
+    "move": "up",
+    "hit": "160#1"
+   },
+   {
+    "name": "top",
+    "at": "160#1",
+    "prompt": "extreme low angle shot looking straight up the inside of a tall steel lattice tower to the sky",
+    "check": "Is this looking up inside a lattice tower?",
+    "move": "up"
+   },
+   {
+    "name": "cooling",
+    "at": "today#1",
+    "prompt": "wide shot of a power station with giant curved concrete cooling towers releasing white steam, 1930s, dusk",
+    "check": "Are there giant cooling towers?",
+    "clip": true,
+    "motion": "white steam rises slowly, slow camera pull back",
+    "xfade": true
+   },
+   {
+    "name": "steam",
+    "at": "power#1",
+    "prompt": "close-up of white steam billowing over the curved rim of a huge concrete cooling tower, dusk",
+    "check": "Is there steam over a cooling tower?",
+    "clip": true,
+    "motion": "the steam billows upward, slow camera tilt up"
+   },
+   {
+    "name": "last",
+    "at": "same#1",
+    "prompt": "low angle shot of the narrow curved waist of a steel lattice tower glowing orange at sunset",
+    "check": "Is there a lattice tower with a narrow waist?",
+    "move": "up"
+   }
+  ]
+ }
+}

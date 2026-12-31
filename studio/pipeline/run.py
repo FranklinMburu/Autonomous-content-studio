@@ -17,11 +17,11 @@ from . import gates, polish, store
 
 CONFIG = store.ROOT / "pipeline" / "config.json"
 DEFAULTS = {"buffer_target": 5, "drafts_per_run": 2, "produce_per_run": 3, "max_unsupported_in_draft": 2,
-            "draft_models": ["groq:openai/gpt-oss-120b", "google:gemini-3.6-flash", "nvidia:minimaxai/minimax-m3.1-flash"],
+            "draft_models": ["groq:openai/gpt-oss-120b", "google:gemini-3.6-flash", "google:gemma-4-31b-it"],
             "lane": None, "owner_logins": ["FranklinMburu"],
             "retry_attention_once": True, "polish_stall_hours": 48, "backup_polish_after_hours": 72,
             "backup_polish_models": ["groq:openai/gpt-oss-120b", "google:gemini-3.6-flash",
-                                     "nvidia:minimaxai/minimax-m3.1-flash"]}
+                                     "google:gemma-4-31b-it"]}
 RETRYABLE = ("drafting failed", "draft has")
 # who signs the pipeline's own state commits; also needed when a rejected push is rebased (a rebase re-commits)
 GIT_IDENTITY = ("-c", "user.name=Franklin Mburu", "-c",
