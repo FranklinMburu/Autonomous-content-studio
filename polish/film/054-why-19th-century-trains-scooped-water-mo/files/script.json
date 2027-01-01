@@ -1,0 +1,93 @@
+{
+ "title": "Why 19th Century Trains Scooped Water Moving",
+ "channel": "Hidden Reasons",
+ "topic": "Why the 19th‑century American railroad installed water troughs along its tracks (USA, 1869) to allow steam locomotives to refill without stopping",
+ "voice": "af_heart",
+ "speed": 1.15,
+ "pace": {
+  "gap_line": 0.22,
+  "gap_beat": 0.42,
+  "lead_in": 0.08,
+  "tail": 0.7,
+  "trim_tail": 0.06
+ },
+ "beats": [
+  {
+   "feel": "curiosity",
+   "lines": [
+    "A fireman dropped a metal scoop between the train tracks at full speed.",
+    "If the scoop hit an obstruction, the metal piece tore right off."
+   ]
+  },
+  {
+   "feel": "frustration",
+   "lines": [
+    "Steam locomotives burned through thousands of gallons of water on long trips.",
+    "Traditional station stops limited how far trains could run without pausing.",
+    "Locomotives could only carry limited water inside their tender tanks."
+   ]
+  },
+  {
+   "feel": "tension",
+   "lines": [
+    "Railroads needed express trains to run long distances without stopping.",
+    "So workers built long water troughs right between the track rails.",
+    "On American railroads, illuminated trackside signals guided crews at night."
+   ]
+  },
+  {
+   "feel": "recognition",
+   "lines": [
+    "You see, it is like catching water from a stream while running past it."
+   ]
+  },
+  {
+   "feel": "awe",
+   "lines": [
+    "As the engine sped over the trough, the fireman lowered the scoop.",
+    "The train's forward motion forced water up a pipe and into the tender tank.",
+    "The locomotive refueled its water supply without slowing down a single bit."
+   ]
+  },
+  {
+   "feel": "surprise",
+   "lines": [
+    "If the fireman failed to raise the scoop promptly, water blasted out and drenched the footplate.",
+    "In cold weather, the water froze solid unless heating systems kept the troughs melted."
+   ]
+  }
+ ],
+ "claims": [
+  {
+   "claim": "Water troughs allowed steam locomotives to replenish water supplies while in motion via a scoop lowered into a trough between rails.",
+   "url": "https://en.wikipedia.org/wiki/Water_trough"
+  },
+  {
+   "claim": "If the scoop hit an obstruction, it was designed to tear away to prevent serious damage.",
+   "url": "https://en.wikipedia.org/wiki/Water_trough"
+  },
+  {
+   "claim": "American railroads used illuminated trackside signals at night to mark the location of track pans.",
+   "url": "https://en.wikipedia.org/wiki/Water_trough"
+  },
+  {
+   "claim": "Failure to raise the scoop promptly when full resulted in water being expelled from vents, soaking the tender and footplate.",
+   "url": "https://en.wikipedia.org/wiki/Water_trough"
+  },
+  {
+   "claim": "In very cold weather, trough water would freeze unless a heating apparatus was installed.",
+   "url": "https://en.wikipedia.org/wiki/Water_trough"
+  }
+ ],
+ "key_words": [
+  "fireman",
+  "scoop",
+  "tracks",
+  "speed",
+  "locomotives",
+  "troughs",
+  "signals",
+  "tender",
+  "drenched"
+ ]
+}

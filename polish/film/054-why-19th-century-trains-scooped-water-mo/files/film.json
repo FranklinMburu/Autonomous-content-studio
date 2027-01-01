@@ -1,0 +1,295 @@
+{
+ "era": "1890s",
+ "cast": {
+  "fireman": "a 28 year old train fireman, lean build, soot-dusted cheeks, short curly dark hair under a dark flat cap, clean shaven, wearing a denim blue work shirt with rolled sleeves, dark red suspenders, and brown wool trousers, 1890s",
+  "driver": "a 52 year old locomotive driver, stout build, broad weathered face, thick white mustache, silver hair under a dark striped engineer cap, wearing a navy blue canvas jacket over a grey wool vest, 1890s",
+  "trackman": "a 45 year old railway maintenance worker, tall build, tanned face, bushy black beard, wearing a heavy tan duck canvas jacket, dark grey trousers, and a battered brown felt hat, 1890s"
+ },
+ "music": "curious",
+ "key_words": [
+  "speed#1",
+  "tore#1",
+  "gallons#1",
+  "troughs#1",
+  "lowered#1",
+  "drenched#1",
+  "froze#1"
+ ],
+ "shots": [
+  {
+   "name": "drop",
+   "at": 0,
+   "who": "fireman",
+   "clip": true,
+   "prompt": "medium shot, a young fireman lowering a long metal scoop down toward wooden railway ties from a steam locomotive cab, he is {fireman}, 1890s railway, bright daylight",
+   "motion": "he lowers the metal scoop down rapidly, steam puffs, slow camera push in",
+   "check": "Is a man lowering a scoop?"
+  },
+  {
+   "name": "speed",
+   "at": "at#1",
+   "move": "push",
+   "prompt": "wide shot of a massive black steam locomotive racing at full speed across an open grassy plain, dark smoke billowing from the tall stack, 1890s",
+   "check": "Is there a steam locomotive racing?"
+  },
+  {
+   "name": "hit",
+   "at": "If#1",
+   "clip": true,
+   "prompt": "extreme close-up of a heavy metal scoop striking a raised iron bolt between wooden train tracks, sparks flying, bright daylight",
+   "motion": "the metal scoop strikes the bolt and sparks fly, slow camera push in",
+   "hit": "hit#1",
+   "check": "Is a metal scoop striking a track?"
+  },
+  {
+   "name": "tore",
+   "at": "tore#1",
+   "clip": true,
+   "prompt": "close-up of a bent metal bar snapping and tearing off a steel bracket on a wooden railway tie, sparks, daylight",
+   "motion": "the metal bar tears completely off the bracket, slow camera push in",
+   "hit": "tore#1",
+   "check": "Is a metal piece tearing off?"
+  },
+  {
+   "name": "steam",
+   "at": "Steam#1",
+   "clip": true,
+   "prompt": "medium shot, {fireman} shoveling glowing coal into the open iron firebox of a steam locomotive, bright orange fire light, dark 1890s cab",
+   "motion": "he heaves the heavy shovel of coal into the firebox, slow camera push in",
+   "check": "Is a man shoveling coal?"
+  },
+  {
+   "name": "burned",
+   "at": "burned#1",
+   "prompt": "close-up of a massive brass pressure gauge with a black needle quivering against red numbers, 1890s locomotive cab, warm lamp light",
+   "move": "push",
+   "check": "Is there a brass pressure gauge?"
+  },
+  {
+   "name": "gallons",
+   "at": "gallons#1",
+   "prompt": "wide shot of a large brick water tower beside a long railway line, steam rising from a pipe, grey sky, 1890s",
+   "move": "push",
+   "check": "Is there a tall brick water tower?"
+  },
+  {
+   "name": "station",
+   "at": "station#1",
+   "prompt": "wide shot of a busy railway station platform with passengers in top hats waiting beside a heavy steam train, 1890s",
+   "move": "left",
+   "check": "Are there people on a station platform?"
+  },
+  {
+   "name": "limited",
+   "at": "limited#1",
+   "who": "driver",
+   "clip": true,
+   "prompt": "medium shot, {driver} looking down at his pocket watch with a serious expression, steam rising past the window, 1890s cab",
+   "motion": "he checks the watch and shakes his head, slow camera push in",
+   "check": "Is a man looking at a pocket watch?"
+  },
+  {
+   "name": "pausing",
+   "at": "pausing#1",
+   "prompt": "wide shot of a massive steam locomotive standing idle on a lonely desert track, thick white steam drifting, 1890s",
+   "move": "push",
+   "check": "Is there a steam train stopped on tracks?"
+  },
+  {
+   "name": "tanks",
+   "at": "tanks#1",
+   "clip": true,
+   "prompt": "close-up of a heavy steel water hatch on top of a locomotive tender being slammed shut by a worker's hand, 1890s",
+   "motion": "the heavy steel hatch slams shut, slow camera push in",
+   "check": "Is there a metal hatch on a tank?"
+  },
+  {
+   "name": "need",
+   "at": "Railroads#1",
+   "who": "driver",
+   "clip": true,
+   "prompt": "medium shot, {driver} pulling a heavy brass throttle lever inside a roaring steam locomotive cab, bright glowing firebox light, 1890s",
+   "motion": "he pulls the brass lever firmly, the fire glows brighter, slow camera push in",
+   "check": "Is a man pulling a lever in a train?"
+  },
+  {
+   "name": "express",
+   "at": "express#1",
+   "prompt": "wide shot of a sleek black steam locomotive rushing fast past a quiet green countryside on a bright sunny day, white steam billowing",
+   "move": "push",
+   "check": "Is a steam train running on tracks?"
+  },
+  {
+   "name": "distance",
+   "at": "distances#1",
+   "prompt": "wide shot of twin steel railway tracks stretching far away across a flat desert horizon under a vast open sky, sunny day",
+   "move": "right",
+   "check": "Are there railway tracks stretching into the distance?"
+  },
+  {
+   "name": "build",
+   "at": "So#1",
+   "who": "trackman",
+   "clip": true,
+   "prompt": "medium shot, {trackman} driving a long metal spike into a wooden railway tie with a heavy iron sledgehammer, ballast stone ground, 1890s",
+   "motion": "he swings the heavy hammer down onto the spike, slow camera push in",
+   "hit": "built#1",
+   "check": "Is a man hitting a spike with a hammer?"
+  },
+  {
+   "name": "trough",
+   "at": "water#3",
+   "prompt": "close-up of a long narrow metal water trough fixed flat between two parallel steel railway tracks, sunlight reflecting on the water surface, 1890s",
+   "move": "push",
+   "check": "Is there a water trough between rails?"
+  },
+  {
+   "name": "trough_b",
+   "at": "track#1",
+   "prompt": "medium close-up of a metal water trough resting on wooden railway ties, clear water shining under the sun, 1890s",
+   "move": "push",
+   "check": "Is there a metal water trough near railway tracks?"
+  },
+  {
+   "name": "signal",
+   "at": "illuminated#1",
+   "prompt": "medium shot, a tall mechanical railway signal post with a bright glowing red lamp casting light on a metal arm at dusk, dark sky",
+   "motion": "the red lamp glows and flickers, slow camera push in",
+   "hit": "signals#1",
+   "check": "Is there a glowing railway signal lamp?",
+   "move": "push"
+  },
+  {
+   "name": "night",
+   "at": "guided#1",
+   "prompt": "wide shot of a steam train with glowing headlights running past a lit trackside signal post in deep blue night darkness, sparks flying",
+   "move": "push",
+   "check": "Is a train running past a signal at night?"
+  },
+  {
+   "name": "stream",
+   "at": "You#1",
+   "who": "fireman",
+   "clip": true,
+   "prompt": "medium close-up, a man holding a tin cup and catching a sparkling stream of fresh water falling from a rocky spring, he is {fireman}, green ferns, bright sunlight",
+   "motion": "he catches the water in the cup and smiles, slow camera push in",
+   "check": "Is a man catching water in a cup?"
+  },
+  {
+   "name": "running",
+   "at": "while#1",
+   "prompt": "wide shot of a clear rushing mountain stream flowing rapidly over smooth grey river stones through a lush green valley, sparkling sunlight",
+   "hit": "running#1",
+   "move": "right",
+   "check": "Is there a rushing stream?"
+  },
+  {
+   "name": "speed_20",
+   "at": "As#1",
+   "who": "fireman",
+   "clip": true,
+   "prompt": "medium shot, {fireman} leaning out of a steam locomotive cab holding a metal handle, rushing past blurred tracks, 1890s, bright sunlight",
+   "motion": "he pulls the handle down firmly, wind blowing his hair, slow camera push in",
+   "check": "Is a man holding a metal handle in a train cab?"
+  },
+  {
+   "name": "lever",
+   "at": "fireman#2",
+   "who": "fireman",
+   "clip": true,
+   "prompt": "close-up, {fireman} pushing a heavy iron lever forward inside a dark locomotive cab, glowing firebox light, 1890s",
+   "motion": "his hands push the heavy iron lever forward, fire flickers, slow camera push in",
+   "hit": "lowered#1",
+   "check": "Is a man pushing an iron lever?"
+  },
+  {
+   "name": "scoop",
+   "at": "scoop#3",
+   "clip": true,
+   "prompt": "extreme close-up of a curved metal scoop dropping down between wooden train tracks, splashing water spray, sunny day",
+   "motion": "the metal scoop cuts through the water, spray flies, slow camera push in",
+   "check": "Is a metal scoop dropping between train tracks?"
+  },
+  {
+   "name": "pipe",
+   "at": "pipe#1",
+   "clip": true,
+   "prompt": "close-up of a thick metal pipe vibrating as clear water gushes upward inside it, warm daylight, 1890s train",
+   "motion": "water rushes rapidly up through the pipe, slow camera push in",
+   "check": "Is water gushing up a metal pipe?"
+  },
+  {
+   "name": "tender",
+   "at": "tender#2",
+   "clip": true,
+   "prompt": "medium shot, water pouring into a large metal tender tank behind a steam locomotive tender, bright sunny day",
+   "motion": "water streams heavily into the open tank, slow camera push in",
+   "xfade": true,
+   "check": "Is water pouring into a large tank?"
+  },
+  {
+   "name": "fast",
+   "at": "without#3",
+   "who": "driver",
+   "prompt": "medium shot, {driver} smiling calmly while resting his hand on the throttle inside a moving train cab, countryside rushing past the window, 1890s",
+   "hit": "slowing#1",
+   "move": "push",
+   "check": "Is an older man resting his hand on a train throttle?",
+   "clip": true,
+   "motion": "they breathe and blink, a small natural movement, slow camera push in"
+  },
+  {
+   "name": "fail",
+   "at": "If#2",
+   "who": "fireman",
+   "clip": true,
+   "prompt": "medium close-up, {fireman} frantically pulling a heavy iron lever inside a swaying steam train cab, soot-stained face, warm fire glow",
+   "motion": "he pulls the lever hard with both hands, the cab shakes, slow camera push in",
+   "xfade": true,
+   "hit": "failed#1",
+   "check": "Is a man pulling a lever inside a train cab?"
+  },
+  {
+   "name": "blast",
+   "at": "water#7",
+   "clip": true,
+   "prompt": "extreme close-up of a massive jet of white water blasting upward through a metal floor grate inside a steam train cab, dark floor",
+   "motion": "the water blasts furiously upward through the grate, slow camera push in",
+   "hit": "blasted#1",
+   "check": "Is there water blasting upward through a floor grate?"
+  },
+  {
+   "name": "drench",
+   "at": "and#2",
+   "who": "fireman",
+   "clip": true,
+   "prompt": "medium shot, {fireman} soaked from head to toe in water, standing inside a wet steam train cab, wiping water from his eyes, warm fire glow",
+   "motion": "he wipes the water from his face and coughs, slow camera push in",
+   "check": "Is a soaked man standing inside a train cab?"
+  },
+  {
+   "name": "cold",
+   "at": "In#1",
+   "prompt": "wide shot of a dark winter landscape with snow-covered train tracks stretching into a foggy grey horizon, frosty pine trees, cold blue light",
+   "move": "push",
+   "check": "Are there snowy train tracks in a winter landscape?"
+  },
+  {
+   "name": "freeze",
+   "at": "the#15",
+   "clip": true,
+   "prompt": "close-up of thick jagged grey ice completely filling a long wooden water trough between two steel train rails, winter daylight",
+   "motion": "frost glimmers on the solid ice surface, slow camera push in",
+   "hit": "froze#1",
+   "check": "Is there ice filling a wooden trough between rails?"
+  },
+  {
+   "name": "heat",
+   "at": "unless#1",
+   "clip": true,
+   "prompt": "medium close-up of iron steam pipes glowing dull red under a wooden water trough, melting the surrounding ice and hissing with steam, snow",
+   "motion": "steam rises from the hot pipes into the cold air, slow camera push in",
+   "check": "Are there glowing steam pipes near a trough?"
+  }
+ ]
+}
