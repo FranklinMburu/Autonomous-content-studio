@@ -1,5 +1,6 @@
 name: Claude clips, raw footage fetch (no AI)
 
+# 1 Jan 2027 12:50 Nairobi: Ron's white-room exit + today's top clips (24 h).
 # 31 Dec 2026 19:30 Nairobi: top fan clips since 31 Dec 08:00 UTC (Ron white room, ending watch).
 # 31 Dec 2026 11:30 Nairobi: top fan clips since 30 Dec 16:00 UTC (Ron white room final day).
 # 1 Dec 2026 07:30 Nairobi: most-viewed fan clips since 29 Nov 18:00 UTC, no title filter (Clip Room loop; trend: Agent00 cheats 707K, money glitch patch).
@@ -19,10 +20,10 @@ jobs:
       fail-fast: false
       matrix:
         include:
-          - name: e31c-rona
-            args: twitch --channel stableronaldo --top 4 --use-clips --urls MildBoldWaterTwitchRaid-lIsc2eSKMNvbdWU_,ComfortableRacyDeerImGlitch-19glbJJ_MPltMizJ,BadSmilingShrimpPraiseIt-ysiJ-5mY5Kmvd6dd,AssiduousSweetYamDatSheffy-39NehN5tSG3SAbtf --from-s 0 --to-s 1e13
-          - name: e31c-ronb
-            args: twitch --channel stableronaldo --top 4 --use-clips --urls ToughFragilePlumHeyGuys-0eh-BSrIPE5m7o9D,BlatantCallousHeronUnSane-fm6PjVLcIZUu7ZBc,SingleRoundMagpieMrDestructoid-MX67YasLwFZFdbic --from-s 0 --to-s 1e13
+          - name: j01-rona
+            args: twitch --channel stableronaldo --top 4 --use-clips --urls BovineSecretiveWoodpeckerResidentSleeper-wONu-9xccsvozPyX,KawaiiPrettiestKiwiWholeWheat-oiySyWwfAr3kiUie,BumblingAliveFlyBlargNaut-QqSiRfciVSvGg1v-,CaringUnsightlyCheesecakeBleedPurple-dspqn3Kt9VKTTF_l --from-s 0 --to-s 1e13
+          - name: j01-ronb
+            args: twitch --channel stableronaldo --top 4 --use-clips --urls BlightedCreativeShrimpRitzMitz-L1fQr87pTtmX6mbP,ExpensiveTalentedCasetteTheThing-wrT9O1PtG7VlxS9_,KawaiiLazyStrawberryKippa-jHz30GZ205ewxjGK,BrightBusyLegArgieB8-RfprNeqS4V8_jMYY --from-s 0 --to-s 1e13
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
