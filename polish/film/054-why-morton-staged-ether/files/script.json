@@ -1,0 +1,93 @@
+{
+ "title": "Why Morton Staged Ether",
+ "channel": "Hidden Reasons",
+ "topic": "Why the American dentist William Morton demonstrated ether anesthesia publicly (Boston, 1846) to prove its safety and gain acceptance",
+ "voice": "af_heart",
+ "speed": 1.15,
+ "pace": {
+  "gap_line": 0.22,
+  "gap_beat": 0.42,
+  "lead_in": 0.08,
+  "tail": 0.7,
+  "trim_tail": 0.06
+ },
+ "beats": [
+  {
+   "feel": "curiosity",
+   "lines": [
+    "A dentist brandishes a trembling bottle of ether in the Ether Dome.",
+    "He knows the crowd watches, waiting for disaster."
+   ]
+  },
+  {
+   "feel": "skepticism",
+   "lines": [
+    "Surgeons scoff, muttering that a sweet smell cannot halt pain.",
+    "Patients shiver, fearing another blood‑soaked operation.",
+    "Colleagues warn that any mistake could kill the patient."
+   ]
+  },
+  {
+   "feel": "tension",
+   "lines": [
+    "Morton steadies the etherizer, lifts the glass, and pours vapor.",
+    "He places the mouthpiece on young printer Abbott’s lips.",
+    "Within minutes Abbott’s eyes flutter closed, silent as a statue."
+   ]
+  },
+  {
+   "feel": "recognition",
+   "lines": [
+    "You see, it feels like finally switching off a blaring alarm."
+   ]
+  },
+  {
+   "feel": "awareness",
+   "lines": [
+    "The audience watches, waiting for the surgeon’s blade to bite.",
+    "When the cut comes, no scream rises from the patient."
+   ]
+  },
+  {
+   "feel": "awe",
+   "lines": [
+    "Morton staged the show to prove ether does not kill.",
+    "He needed undeniable proof so doctors would adopt painless surgery."
+   ]
+  },
+  {
+   "feel": "surprise",
+   "lines": [
+    "The triumph earned him fame, but also a bitter fight over credit.",
+    "In the end, his name faded while others claimed the glory.",
+    "His demonstration still echoes in every modern operating room."
+   ]
+  }
+ ],
+ "claims": [
+  {
+   "claim": "William T. G. Morton publicly demonstrated ether anesthesia on October 16, 1846 in Boston’s Ether Dome.",
+   "url": "https://en.wikipedia.org/wiki/Ether_Dome"
+  },
+  {
+   "claim": "Morton’s goal was to prove ether’s safety and gain acceptance for surgical anesthesia.",
+   "url": "https://en.wikipedia.org/wiki/Ether_Dome"
+  },
+  {
+   "claim": "Morton was an American dentist who became the first to use ether publicly.",
+   "url": "https://en.wikipedia.org/wiki/William_Morton"
+  }
+ ],
+ "key_words": [
+  "ether",
+  "Morton",
+  "public",
+  "demonstration",
+  "safety",
+  "acceptance",
+  "pain",
+  "Boston",
+  "dentist",
+  "surgery"
+ ]
+}
