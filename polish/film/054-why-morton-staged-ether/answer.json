@@ -1,0 +1,493 @@
+{
+ "script": {
+  "title": "Why Morton Staged Ether",
+  "beats": [
+   {
+    "feel": "curiosity",
+    "lines": [
+     "A dentist pressed a glass mouthpiece to a tied-up man's lips."
+    ]
+   },
+   {
+    "feel": "dread",
+    "lines": [
+     "Surgeons prided themselves on how fast they could amputate a leg.",
+     "Ninety seconds was a good time.",
+     "Operating rooms sat on the top floor, which helped muffle the screams."
+    ]
+   },
+   {
+    "feel": "shame",
+    "lines": [
+     "In 1845, dentist Horace Wells tried laughing gas in Boston.",
+     "His patient cried out.",
+     "Doctors dismissed it as humbug."
+    ]
+   },
+   {
+    "feel": "hope",
+    "lines": [
+     "Wells's former partner, William Morton, tried ether instead.",
+     "Morton persuaded surgeon John Collins Warren to let him try it on a patient."
+    ]
+   },
+   {
+    "feel": "tension",
+    "lines": [
+     "On October 16, 1846, printer Gilbert Abbott had a tumor on his neck.",
+     "He was tied to his chair, so he would not choke on his own blood."
+    ]
+   },
+   {
+    "feel": "recognition",
+    "lines": [
+     "You see, it's like falling asleep on a long car ride.",
+     "You hear everything, then nothing."
+    ]
+   },
+   {
+    "feel": "awe",
+    "lines": [
+     "Morton held the mouthpiece to Abbott's lips.",
+     "Abbott breathed deeply and slowly.",
+     "Within three to four minutes, he fell into a sleeplike state.",
+     "The first cut went into his neck.",
+     "Abbott did not react."
+    ]
+   },
+   {
+    "feel": "relief",
+    "lines": [
+     "Abbott woke feeling a scratching, but no pain.",
+     "Warren told the watchers this was no humbug."
+    ]
+   },
+   {
+    "feel": "irony",
+    "lines": [
+     "Morton and Charles Jackson fought over the credit for 20 years.",
+     "Morton died in 1868, after reading that Jackson deserved most of it.",
+     "Yet a monument says that before Morton, surgery was agony."
+    ]
+   }
+  ],
+  "key_words": [
+   "dentist",
+   "surgeons",
+   "screams",
+   "Wells",
+   "humbug",
+   "Morton",
+   "ether",
+   "Abbott",
+   "tied",
+   "asleep",
+   "pain",
+   "credit",
+   "agony"
+  ],
+  "claims": [
+   {
+    "claim": "Surgeons of the day prided themselves on the speed in which they could amputate an arm or a leg; ninety seconds was considered a good time.",
+    "url": "https://en.wikipedia.org/wiki/Ether_Dome"
+   },
+   {
+    "claim": "Operating rooms were on the top floor; before anesthesia the location helped muffle the screams of patients.",
+    "url": "https://en.wikipedia.org/wiki/Ether_Dome"
+   },
+   {
+    "claim": "In 1845 Horace Wells demonstrated nitrous oxide (laughing gas) at Massachusetts General Hospital in Boston; it was dismissed as humbug because the patient cried out.",
+    "url": "https://en.wikipedia.org/wiki/Ether_Dome"
+   },
+   {
+    "claim": "William T.G. Morton, a former partner in Wells' practice, demonstrated ether anesthesia in October 1846.",
+    "url": "https://en.wikipedia.org/wiki/Ether_Dome"
+   },
+   {
+    "claim": "With the help of Henry Jacob Bigelow, Morton persuaded surgeon John Collins Warren to allow him to try his technique on a surgical patient.",
+    "url": "https://en.wikipedia.org/wiki/Ether_Dome"
+   },
+   {
+    "claim": "On October 16, 1846, the patient was a young printer named Gilbert Abbott, who had a vascular neck tumor and was tied to his chair so that he would not choke on his own blood.",
+    "url": "https://en.wikipedia.org/wiki/Ether_Dome"
+   },
+   {
+    "claim": "Morton held the mouthpiece to Abbott's lips and told him to breathe deeply and slowly; Abbott fell into an unconscious, sleeplike state within three to four minutes and did not react to the first incision in his neck.",
+    "url": "https://en.wikipedia.org/wiki/Ether_Dome"
+   },
+   {
+    "claim": "Upon awakening Abbott said he had felt a scratching sensation but no pain; Warren told the observers 'Gentlemen, this is no humbug.'",
+    "url": "https://en.wikipedia.org/wiki/Ether_Dome"
+   },
+   {
+    "claim": "Jackson and Morton tangled in a bitter legal dispute that lasted 20 years; in 1868 Morton read a newspaper item asserting that Jackson deserved the lion's share of credit and died soon thereafter.",
+    "url": "https://en.wikipedia.org/wiki/Ether_Dome"
+   },
+   {
+    "claim": "Monuments at Mt. Auburn Cemetery commemorate Morton with epitaphs such as 'BEFORE WHOM in all time Surgery was Agony'.",
+    "url": "https://doi.org/10.1097/00000542-200411000-00050"
+   }
+  ]
+ },
+ "film": {
+  "era": "1840s",
+  "music": "tense",
+  "cast": {
+   "morton": "a 27 year old American dentist, tall and lean, a long narrow face, clean shaven, thick dark wavy hair swept back, dark brown eyes, wearing a black frock coat, a mustard yellow silk waistcoat and a black bow cravat, 1840s",
+   "abbott": "a 21 year old American printer, thin, a round freckled face with light blue eyes, curly ginger hair, wearing a loose white linen shirt open at the collar and ink stained brown trousers with braces, 1840s",
+   "wells": "a 30 year old American dentist, stocky, a square face with a short brown beard along the jaw and no moustache, wavy light brown hair, wearing a bottle green frock coat over a cream waistcoat, 1840s",
+   "warren": "a 68 year old Boston surgeon, thin and upright, a long stern deeply wrinkled face, white hair brushed forward, clean shaven, wearing a black tailcoat with a high white collar and white neckcloth, 1840s",
+   "jackson": "a 41 year old American chemist, heavy set, a round fleshy face, bushy black sideburns and a black moustache, receding black hair, wearing a brown checked frock coat over a plum waistcoat, 1840s"
+  },
+  "key_words": [
+   "dentist",
+   "screams",
+   "humbug",
+   "ether",
+   "Abbott",
+   "asleep",
+   "pain",
+   "agony"
+  ],
+  "shots": [
+   {
+    "name": "hook",
+    "at": 0,
+    "prompt": "close-up, a hand pressing a round glass inhaler with a brass mouthpiece to a young man's lips, skylit wooden operating theatre, 1840s",
+    "check": "Is a glass inhaler at a man's lips?",
+    "clip": true,
+    "motion": "the hand presses the mouthpiece closer, slow camera push in",
+    "hit": "pressed#1"
+   },
+   {
+    "name": "tied",
+    "at": "a#3",
+    "prompt": "medium shot, a young man with ropes around his arms straining in a wooden armchair, he is {abbott}, skylit wooden operating theatre, 1840s",
+    "check": "Is a man tied to a chair?",
+    "clip": true,
+    "motion": "he pulls against the ropes, slow camera push in",
+    "who": "abbott"
+   },
+   {
+    "name": "saw",
+    "at": "Surgeons#1",
+    "prompt": "medium shot, a proud surgeon in a black frock coat rolling up his sleeves beside a wooden operating table, dim candle light, 1840s",
+    "check": "Is a man rolling up his sleeves?",
+    "clip": true,
+    "motion": "he rolls up one sleeve, slow camera push in",
+    "xfade": true
+   },
+   {
+    "name": "bonesaw",
+    "at": "fast#1",
+    "prompt": "close-up, a large steel bone saw lifted above a wooden operating table, dim candle light, 1840s",
+    "check": "Is there a large steel saw?",
+    "clip": true,
+    "motion": "the saw rises slowly, slow camera push in"
+   },
+   {
+    "name": "watch",
+    "at": "Ninety#1",
+    "prompt": "close-up, a gold pocket watch lying open in a man's palm, the second hand ticking, candle light",
+    "check": "Is there a pocket watch in a hand?",
+    "hit": "Ninety#1",
+    "move": "push"
+   },
+   {
+    "name": "dome",
+    "at": "Operating#1",
+    "prompt": "wide shot, a grand grey granite hospital with a glass dome on its roof, Boston, grey morning, 1840s",
+    "check": "Is there a building with a dome?",
+    "move": "up"
+   },
+   {
+    "name": "grip",
+    "at": "which#1",
+    "prompt": "close-up, a patient's hand clenching the edge of a wooden operating table in pain, dim candle light",
+    "check": "Is a hand gripping a table?",
+    "clip": true,
+    "motion": "the fingers clench tightly, slow camera push in",
+    "hit": "screams#1"
+   },
+   {
+    "name": "wells",
+    "at": "In#1",
+    "prompt": "medium shot, a stocky dentist holding up a leather gas bag with a wooden tube, he is {wells}, skylit wooden operating theatre, 1840s",
+    "check": "Is a man holding up a leather bag?",
+    "clip": true,
+    "motion": "he lifts the bag higher, slow camera push in",
+    "who": "wells",
+    "xfade": true
+   },
+   {
+    "name": "gas",
+    "at": "laughing#1",
+    "prompt": "close-up, a man breathing through a wooden tube from a leather gas bag, eyes wide open, skylit wooden operating theatre, 1840s",
+    "check": "Is a man breathing from a tube?",
+    "clip": true,
+    "motion": "the bag slowly shrinks, slow camera push in"
+   },
+   {
+    "name": "cried",
+    "at": "His#1",
+    "prompt": "medium close-up, a man in a chair crying out in pain with his mouth wide open, skylit wooden operating theatre, 1840s",
+    "check": "Is a man crying out in pain?",
+    "clip": true,
+    "motion": "he throws his head back, slow camera push in"
+   },
+   {
+    "name": "jeer",
+    "at": "Doctors#1",
+    "prompt": "wide shot, rows of doctors in dark frock coats jeering and waving their hands from steep wooden tiers, skylight, 1840s",
+    "check": "Are rows of men waving their hands?",
+    "clip": true,
+    "motion": "they wave their hands dismissively, slow camera pull back",
+    "hit": "humbug#1"
+   },
+   {
+    "name": "partner",
+    "at": "Wells's#1",
+    "prompt": "medium shot, two dentists in frock coats leaning over a red velvet dental chair together, 1840s dental office, window light",
+    "check": "Are two men beside a dental chair?",
+    "clip": true,
+    "motion": "they lean over the chair together, slow camera push in"
+   },
+   {
+    "name": "sniff",
+    "at": "tried#2",
+    "prompt": "close-up, a young dentist lifting a small brown glass bottle and sniffing it carefully, he is {morton}, cluttered dental office, window light",
+    "check": "Is a man sniffing a bottle?",
+    "clip": true,
+    "motion": "he raises the bottle to his nose, slow camera push in",
+    "who": "morton"
+   },
+   {
+    "name": "warren",
+    "at": "Morton#2",
+    "prompt": "medium shot, a stern white-haired surgeon listening with folded hands in a wood panelled office, he is {warren}, window light",
+    "check": "Is an old man with folded hands?",
+    "clip": true,
+    "motion": "he nods slowly once, slow camera push in",
+    "who": "warren"
+   },
+   {
+    "name": "theatre",
+    "at": "let#1",
+    "prompt": "wide shot, a steep tiered wooden operating theatre under a glass dome, filled with doctors in dark coats, soft daylight, 1840s",
+    "check": "Is this a room with steep tiered seats?",
+    "move": "push"
+   },
+   {
+    "name": "street",
+    "at": "On#3",
+    "prompt": "wide shot, a Boston street of red brick houses with horse carriages on an autumn morning, falling orange leaves, 1840s",
+    "check": "Is there a street with horse carriages?",
+    "move": "right",
+    "xfade": true
+   },
+   {
+    "name": "printer",
+    "at": "1846#1",
+    "prompt": "medium shot, a young printer pulling the lever of a wooden printing press, he is {abbott}, printing shop, lamp light",
+    "check": "Is a young man at a printing press?",
+    "clip": true,
+    "motion": "he pulls the press lever down, slow camera push in",
+    "who": "abbott"
+   },
+   {
+    "name": "tumor",
+    "at": "tumor#1",
+    "prompt": "close-up, a young man touching a swollen lump on the side of his neck, he is {abbott}, dim window light",
+    "check": "Is a man touching his neck?",
+    "clip": true,
+    "motion": "he presses the lump gently, slow camera push in",
+    "who": "abbott"
+   },
+   {
+    "name": "rope",
+    "at": "He#1",
+    "prompt": "close-up, hands tying a thick rope around a man's wrist on a wooden chair arm, skylight, 1840s",
+    "check": "Is a rope tied around a wrist?",
+    "clip": true,
+    "motion": "the rope is pulled tight, slow camera push in"
+   },
+   {
+    "name": "bound",
+    "at": "chair#1",
+    "prompt": "medium close-up, a young man in a white shirt bound to a wooden armchair, breathing fast, he is {abbott}, skylit wooden operating theatre, 1840s",
+    "check": "Is a man bound to a chair?",
+    "clip": true,
+    "motion": "his chest rises and falls fast, slow camera push in",
+    "who": "abbott"
+   },
+   {
+    "name": "bowl",
+    "at": "choke#1",
+    "prompt": "close-up, a white bowl, folded white cloths and steel knives on a small wooden instrument table, skylight, 1840s",
+    "check": "Is there a white bowl on a table?",
+    "move": "push",
+    "hit": "blood#1"
+   },
+   {
+    "name": "carriage",
+    "at": "You#1",
+    "prompt": "wide shot, a horse carriage rolling along a quiet country road at golden dusk, long shadows",
+    "check": "Is there a horse carriage on a road?",
+    "move": "left",
+    "xfade": true
+   },
+   {
+    "name": "drowsy",
+    "at": "falling#1",
+    "prompt": "medium shot, a small boy falling asleep against his mother's shoulder inside a carriage, soft evening light",
+    "check": "Is a boy asleep on a woman's shoulder?",
+    "clip": true,
+    "motion": "his head sinks onto her shoulder, slow camera push in"
+   },
+   {
+    "name": "sleepboy",
+    "at": "You#2",
+    "prompt": "close-up, a small boy's sleeping face resting on a green velvet cushion, soft golden light",
+    "check": "Is a boy sleeping?",
+    "move": "push"
+   },
+   {
+    "name": "inhaler",
+    "at": "Morton#3",
+    "prompt": "medium close-up, a young dentist holding a round glass inhaler with brass fittings in both hands, he is {morton}, skylit wooden operating theatre, 1840s",
+    "check": "Is a man holding a glass inhaler?",
+    "clip": true,
+    "motion": "he lifts the inhaler forward, slow camera push in",
+    "who": "morton"
+   },
+   {
+    "name": "breathe",
+    "at": "Abbott#2",
+    "prompt": "close-up, a young man breathing slowly through a brass mouthpiece, eyes half closed, he is {abbott}, skylit wooden operating theatre, 1840s",
+    "check": "Is a man breathing through a mouthpiece?",
+    "clip": true,
+    "motion": "his chest rises slowly, slow camera push in",
+    "who": "abbott"
+   },
+   {
+    "name": "hourglass",
+    "at": "Within#1",
+    "prompt": "close-up, sand running through a wooden hourglass on an instrument table, skylight, 1840s",
+    "check": "Is there an hourglass?",
+    "move": "push"
+   },
+   {
+    "name": "asleep",
+    "at": "fell#1",
+    "prompt": "close-up, a young man slumped asleep in a wooden chair, head tilted to one side, he is {abbott}, soft skylight",
+    "check": "Is a young man asleep in a chair?",
+    "clip": true,
+    "motion": "his head sinks slowly, slow camera push in",
+    "who": "abbott",
+    "hit": "sleeplike#1"
+   },
+   {
+    "name": "scalpel",
+    "at": "first#1",
+    "prompt": "close-up, a hand holding an ivory handled scalpel above a sleeping man's neck, skylight, 1840s",
+    "check": "Is a hand holding a scalpel?",
+    "clip": true,
+    "motion": "the scalpel lowers slowly, slow camera push in",
+    "hit": "cut#1"
+   },
+   {
+    "name": "lean",
+    "at": "Abbott#3",
+    "prompt": "wide shot, doctors in dark frock coats leaning forward from steep wooden tiers and staring down, skylit dome, 1840s",
+    "check": "Are rows of men leaning forward?",
+    "move": "push"
+   },
+   {
+    "name": "wake",
+    "at": "Abbott#4",
+    "prompt": "medium close-up, a young man waking in a wooden chair and rubbing his neck, he is {abbott}, bright skylight",
+    "check": "Is a young man rubbing his neck?",
+    "clip": true,
+    "motion": "he blinks and rubs his neck, slow camera push in",
+    "who": "abbott",
+    "xfade": true
+   },
+   {
+    "name": "smile",
+    "at": "scratching#1",
+    "prompt": "close-up, a young man with a white bandage on his neck smiling with relief, he is {abbott}, warm skylight",
+    "check": "Is a man with a bandage smiling?",
+    "clip": true,
+    "motion": "he smiles slowly, slow camera push in",
+    "who": "abbott"
+   },
+   {
+    "name": "speech",
+    "at": "Warren#2",
+    "prompt": "medium close-up, an old white-haired surgeon raising one hand and speaking firmly, he is {warren}, skylit wooden operating theatre, 1840s",
+    "check": "Is an old man raising his hand?",
+    "clip": true,
+    "motion": "he raises his hand higher, slow camera push in",
+    "who": "warren"
+   },
+   {
+    "name": "applause",
+    "at": "this#1",
+    "prompt": "wide shot, doctors in dark frock coats rising from steep wooden tiers and clapping, skylit dome, 1840s",
+    "check": "Are rows of men clapping?",
+    "clip": true,
+    "motion": "they clap their hands, slow camera pull back",
+    "hit": "humbug#2"
+   },
+   {
+    "name": "jackson",
+    "at": "Morton#4",
+    "prompt": "medium shot, a heavy set chemist slamming his fist on a desk piled with papers, he is {jackson}, gaslit study, 1840s",
+    "check": "Is a man slamming his fist on a desk?",
+    "clip": true,
+    "motion": "his fist comes down on the desk, slow camera push in",
+    "who": "jackson"
+   },
+   {
+    "name": "quill",
+    "at": "fought#1",
+    "prompt": "medium shot, a tired dentist writing fast with a quill by candlelight among piles of papers, he is {morton}, dark study",
+    "check": "Is a man writing with a quill?",
+    "clip": true,
+    "motion": "his quill scratches across the page, slow camera push in",
+    "who": "morton"
+   },
+   {
+    "name": "hat",
+    "at": "Morton#5",
+    "prompt": "close-up, a black top hat lying on wet grass beside a dark pond, grey dusk, 1860s",
+    "check": "Is there a top hat on the grass?",
+    "move": "push"
+   },
+   {
+    "name": "paper",
+    "at": "reading#1",
+    "prompt": "close-up, trembling hands gripping a folded newspaper, gaslight, 1860s",
+    "check": "Are hands gripping a newspaper?",
+    "clip": true,
+    "motion": "the hands crumple the paper, slow camera push in"
+   },
+   {
+    "name": "monument",
+    "at": "Yet#1",
+    "prompt": "low angle wide shot, a tall granite monument among old trees in a quiet cemetery, soft morning mist",
+    "check": "Is there a tall stone monument?",
+    "move": "up",
+    "xfade": true
+   },
+   {
+    "name": "relief",
+    "at": "Morton#6",
+    "prompt": "close-up, a carved stone relief of a surgeon bending over a suffering patient, weathered granite, soft light",
+    "check": "Is there a carved stone relief?",
+    "move": "push",
+    "hit": "agony#1"
+   }
+  ]
+ }
+}
