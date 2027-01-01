@@ -74,166 +74,236 @@ Return JSON only: {"era": "...", "cast": {...}, "key_words": [...], "music": "<o
            {"name": ..., "at": ..., "prompt": ..., "check": "Is ...?", "move": "push"}, ...]}
 
 CHANNEL MEMORY (earlier videos; do not reuse these looks for new people, avoid these exact scenes):
-- 040-why-bell-s-first-clear-call-used-water: cast bell = a 30 year old Scottish American inventor, tall and thin, a long angular pale face with a high forehead and deep set dark eyes, dark curly hair swept back, clean shaven cheeks with a short pointed dark goatee, wearing a dark plum velvet frock coat over a cream waistcoat with a white shirt and black cravat, 1870s; mother = a 52 year old American woman, plump and soft shouldered, a round ruddy face with kind brown eyes and a small double chin, auburn hair with silver streaks braided and pinned under a deep blue bonnet, wearing a deep blue wool day dress with a white lace collar and a cream knitted shawl, 1860s; watson = a 29 year old American mechanic, lean and wiry, a narrow olive skinned face with a strong square jaw and dark brown eyes, curly black hair, clean shaven, wearing a dark green flannel shirt with rolled sleeves and a black leather apron, 1870s; gray = a 41 year old American electrical engineer, tall and broad shouldered, a square face with heavy brows, straight black hair parted in the middle, a long full black beard, wearing a dark navy blue frock coat over a grey waistcoat with a gold watch chain, 1870s; critic = a 58 year old American patent examiner, stocky and broad shouldered, a round ruddy face with a bulbous nose and heavy jowls, curly grey hair swept back, a full bushy white beard, wearing a dark brown wool sack coat over a mustard yellow waistcoat with a white shirt, 1870s
-  scenes: medium close-up, a man with a short dark goatee pressing his lips to a | close-up, a plump woman with auburn hair braided under a deep blue bon | close-up, a woman raising one hand to her cheek and smiling brightly,  | wide shot, an 1876 Boston street at dusk with horse-drawn carriages, g | medium shot, a tall thin man with a short dark goatee in a dark plum f | close-up of a rolled parchment tied with a red ribbon and a red wax se | wide shot, a Boston harbour with tall masted sailing ships and a busy  | medium shot, a tall broad shouldered man with a long full black beard  | medium shot, two bearded men in dark 1870s frock coats facing each oth | medium shot, three men in dark 1870s frock coats pointing accusingly a | medium close-up, a thin man with a short dark goatee in a dark plum fr | medium shot, a man drawing a diagram with a pencil on large paper at a
-- 041-why-bosch-needed-steel-that-would-not-cr: cast bosch = a 47 year old German chemist, tall and lean, a long angular pale face with a strong square jaw, deep-set grey-blue eyes, a high forehead with thinning light brown hair combed flat, clean shaven with no moustache, wearing a dark olive green double-breasted frock coat over a slate grey waistcoat with a stiff white shirt and dark tie, 1910s; haber = a 41 year old German chemist, stocky and broad shouldered, a round ruddy face with small blue eyes, curly dark brown hair, a full bushy dark brown beard, wearing a dark brown waistcoat over a white rolled-sleeve shirt, 1909; director = a 55 year old German chemical company director, heavy and broad, a puffy round face with a bulbous nose, bald head with grey hair at the sides, a thick grey walrus moustache, wearing a dark navy pinstripe three-piece suit with a gold watch chain, 1909; engineer = a 38 year old German mechanical engineer, lean and wiry, a square jaw with heavy brows, short dark hair under a flat cap, wearing a rust brown leather apron over a blue work shirt with rolled sleeves, 1910s; officer = a 44 year old German artillery officer, tall and square shouldered, a hard pale face with a straight nose, short dark hair, a trimmed dark moustache, wearing a field grey military tunic with a high collar and a peaked cap, 1910s; farben = a 52 year old German chemical executive, tall and thin, a long pale face with narrow cold eyes, slicked back sandy blond hair, clean shaven, wearing a black double-breasted suit with a stiff white shirt and dark tie, 1930s
-  scenes: medium close-up, a lean man in a dark olive green frock coat tightenin | close-up, a thick steel pressure tube splitting along a jagged seam wi | medium shot, a heavy company director pointing at a large unfolded fac | close-up, a small tabletop laboratory machine with glass tubes and a t | medium shot, a tall lean clean-shaven chemist in a dark olive green fr | medium shot, a stocky bearded chemist leaning over a small glass react | close-up, a tiny glass tube in a tabletop apparatus with a faint wisp  | extreme close-up, a single amber drop swelling at the tip of a thin gl | close-up, a tall lean chemist holding up a tiny glass vial holding onl | wide shot, a huge empty industrial factory hall with tall riveted stee | medium close-up, a heavy dark steel cylinder splitting with a deep jag | close-up, a man holding a brass magnifying glass over a damaged dark s
-- 042-why-hutton-saw-deep-time-in-tilted-rocks: cast hutton = a 54 year old Scottish physician and geologist, lean and wiry, a weathered lined face with a high forehead and deep-set grey eyes, thinning sandy grey hair, bushy grey eyebrows, clean shaven, wearing a dark brown wool frock coat over a cream waistcoat and white cravat, 1780s; playfair = a 40 year old Scottish physician and mathematician, tall and upright, a long oval pale face with thin lips, thinning dark brown hair combed forward, small round wire spectacles, clean shaven, wearing a dark navy blue wool coat over a buff waistcoat and white cravat, 1788; hall = a 38 year old Scottish baronet, sturdy and broad shouldered, a square ruddy face with a firm jaw, short dark curly hair, long dark sideburns, clean shaven, wearing a plum coloured wool coat with silver buttons over a cream waistcoat, 1788; geikie = a 45 year old Scottish geologist, broad build, a round ruddy face with a full dark brown beard and moustache, short thinning brown hair, wearing a dark brown tweed suit with a white shirt and dark tie, 1870s; neptunist = a 56 year old German geologist professor, short and slight, a narrow pale face with a long pointed nose and thin lips, thin grey hair combed flat, a small neat grey moustache, wearing a deep teal blue frock coat with brass buttons over a mustard yellow waistcoat and white cravat, 1790s; miner = a 38 year old Scottish coal miner, stocky and muscular, a soot blackened square face with a scruffy black beard, short matted black hair under a brown cloth cap, wearing a faded blue wool shirt with rolled sleeves and a brown canvas waistcoat, 1780s
-  scenes: medium shot, a man rowing a small wooden boat along a towering grey se | medium close-up, a man holding up a dark grey rock chunk above a reddi | medium shot, a man crouching at the edge of a deep stone quarry pit, b | close-up, a soot blackened miner holding a lump of black coal in both  | medium shot, a slight professor raising one hand and pointing at a blo | close-up, a massive grey granite cliff face of huge crystalline blocks | wide shot, a shallow sea pulling back from a rocky shore and exposing  | medium shot, a lean physician crouching at a rock face and pressing hi | close-up, a hand holding a reddish granite rock with pink crystals up  | medium shot, a broad bearded geologist reading a thick open book at a  | close-up, a bearded geologist squinting with a puzzled frown over the  | medium shot, two groups of 19th century academic men in dark coats arg
-- 043-the-flywheel-truth-behind-otto-s-1864-en: cast otto = a 32 year old German inventor, lean build, an oval face with clear blue eyes, short dark brown hair, a neat trimmed moustache, wearing a dark grey frock coat over a white shirt and dark tie, 1860s; brother = a 34 year old German merchant, stocky build, a round ruddy face, messy brown hair, a thick brown beard, wearing a dark navy wool jacket and brown waistcoat, 1860s; mertens = a 45 year old German merchant, portly build, a broad pale face, slicked grey hair with sideburns, wearing a brown frock coat with gold watch chain, 1860s; langen = a 31 year old German industrialist, tall and broad, a sharp jaw, slicked back black hair, clean-shaven, wearing a black double-breasted suit with a white cravat, 1860s
-  scenes: medium shot, a man kneeling on a workshop floor repairing a cracked ir | medium shot, a bearded man shrugging with both hands spread and turnin | medium shot, a lean moustached inventor leaning over a small iron gas  | close-up, a heavy iron piston sliding down inside a brass lined cylind | medium shot, a small iron gas engine running on a wooden bench with a  | medium shot, a stocky bearded merchant shrugging with both hands raise | medium shot, {otto} turning from a broken engine and looking toward th | close-up, a man's hands holding only a few small silver coins in his o | medium shot, {otto} working at a workbench assembling a small iron gas | medium shot, a portly grey-haired merchant pointing at a small iron ga | medium shot, a lean man in a dark grey frock coat walking along a busy | medium shot, a man in a dark grey frock coat knocking at a merchant's 
-- 044-why-dancing-helps-when-the-brain-loses-d: cast parkinson = a 62 year old English doctor, tall and slender, a long pale face with thin lips and thoughtful hazel eyes, neat silver-grey hair combed back, full white side whiskers with a clean chin, wearing a dark teal double-breasted frock coat over a rust-red waistcoat with a white cravat, 1810s; patient = a 67 year old English man, frail build, a deeply lined pale face with stooped posture, wispy white hair, wearing a faded brown wool jacket over a grey flannel shirt, 1810s; dancer = a 64 year old Irish woman, stout build, a round rosy face with warm blue eyes, short curly salt-and-pepper hair, wearing a mustard-yellow cardigan over a dark floral dress, modern; doctor = a 42 year old French neurologist, broad build, a square jawed pale face with dark brown eyes, sleek black hair parted in the middle, a thick dark brown beard, wearing a charcoal pinstripe coat over a slate grey waistcoat, 1860s
-  scenes: medium shot, an old man trembling while shaking hands with a neighbor, | wide shot, pedestrians walking along a cobbled street of Georgian bric | medium shot, an elderly doctor standing on a pavement watching people  | close-up, an elderly doctor writing with a quill pen in an open notebo | medium shot, holding an open notebook and reading it, a tall silver-ha | wide shot, sitting in a row on wooden chairs, six elderly patients in  | medium shot, kneeling and holding a seated old man's wrist, a silver-h | medium shot, shuffling slowly along a brick wall, three elderly men in | medium shot, taking short shuffling steps with hands trembling at his  | close-up of elderly feet in worn brown leather shoes taking slow shuff | medium close-up, writing with a quill in an open notebook at a desk, a | medium shot, a doctor writing with a quill at a desk piled with papers
-- 045-why-mendeleev-left-a-blank-for-eka-silic: cast mendeleev = a 35 year old Russian chemist, tall and lean, wild shoulder-length dark brown hair, a long untamed dark beard, piercing blue eyes, wearing a dark blue double-breasted wool frock coat over a mustard waistcoat and white cravat, 1869; winkler = a 42 year old German chemist, sturdy build, a round pale face with small round wire spectacles, slicked-back dark hair, a neat trimmed dark moustache, wearing a dark navy wool suit with a grey waistcoat and dark tie, 1886; assistant = a 24 year old German lab assistant, slim, a freckled round face, short curly sandy brown hair, clean shaven, wearing a light brown wool vest over a white shirt with rolled sleeves and a brown leather apron, 1880s
-  scenes: medium close-up, a man writing with a quill on a sheet of paper at a w | close-up, a grid of blank pale cards arranged on a long wooden table w | medium shot, a bearded chemist raising a quill over a blank card and p | close-up, a hand placing a small dark metal weight onto the pan of a b | medium shot, a tall bearded man in a dark blue frock coat turning a gl | close-up, empty gaps on a wooden laboratory shelf between rows of glas | medium shot, a bearded man in a dark blue frock coat pointing at a lar | close-up, a hand setting a small silvery tin ingot down on a wooden ta | close-up, a hand holding a dark grey chunk of graphite above a wooden  | medium close-up, a bearded man in a dark blue frock coat tracing a ver | close-up, a vertical column of four glass jars holding similar silvery | close-up, a hand holding a pencil hovering over a blank empty square c
-- 046-why-the-white-flag-failed-to-stop-dutch-: cast tasman = a 39 year old Dutch navigator, tall and lean, a long angular pale face with a high forehead and deep-set grey eyes, dark brown hair swept back, a thin pointed brown moustache, wearing a deep indigo wool coat over a cream linen waistcoat with a white shirt and a black neck scarf, 1642; maori_man = a 40 year old Maori man, tall and powerfully built, a broad weathered tan face with strong cheekbones, a full black beard, long black hair tied back with a flax cord, traditional spiral facial tattoos on his chin and cheek, wearing a tan and cream woven flax cloak over a bare chest, 1642 New Zealand; maori_chief = a 52 year old Maori chief, stocky and broad shouldered, a weathered round face with a grey-streaked black beard and a bone nose pin, short black hair, wearing a dark red flax cloak with black feathers and a greenstone pendant, 1642 New Zealand; gunner = a 27 year old Dutch gunner, stocky and muscular, a broad sun-browned freckled face, short black hair, a dark stubble beard, wearing a faded brown leather jerkin over a grey linen shirt with rolled sleeves, 1642; voc_official = a 55 year old Dutch East India Company official, heavy and broad, a puffy round ruddy face with jowls, thinning grey hair, a thick grey moustache, wearing a black silk robe with a gold chain and a stiff white ruff collar, 1642 Batavia; han_general = a 45 year old Chinese Han dynasty general, broad and sturdy, a round tan face with a long black beard, long black hair in a topknot under a black lacquered crown, wearing a deep crimson Han dynasty robe with wide sleeves and a dark jade belt, 100s AD
-  scenes: medium shot, a Maori man raising a white flag on a long pole above his | medium shot, a Maori man clutching his chest and sinking to one knee a | medium shot, a stocky Dutch gunner pulling a thick rope on the deck of | medium shot, a heavy man in a black robe pointing down at an unrolled  | medium shot, a heavy official in a black robe with a gold chain handin | medium shot, a tall lean navigator leaning over a wooden table and poi | close-up, a hand pointing at an unrolled parchment coastline chart bes | wide shot, a busy 1642 Batavia harbour with two tall masted Dutch sail | wide shot, two tall masted Dutch sailing ships sailing out of a harbou | wide shot, a wooden Dutch sailing ship pitching in driving snow and ha | medium shot, {tasman} pointing at an unrolled sea chart with drawn lin | high angle wide shot of a rugged green forested coastline with dark mo
-- 047-why-champagne-bottles-needed-corks-to-su: cast perignon = a 38 year old French Benedictine monk, lean and upright, a long oval pale face with deep-set brown eyes and a thin straight nose, short dark brown hair with a shaved tonsure, clean shaven, wearing a black wool Benedictine habit with a white collar and a white rope belt, 1660s; superior = a 58 year old French abbey superior, heavy and broad shouldered, a puffy round ruddy face with jowls and small dark eyes, grey stubble on his chin, wearing a dark brown wool habit with a black shoulder cape and a silver pectoral cross, 1660s; cellarer = a 34 year old French cellar worker, stocky and muscular, a broad sun-browned face with a thick black moustache, short black hair, wearing a rust red wool shirt, a brown leather apron and a heavy padded iron face mask with round eye holes, 1660s; englishmaker = a 44 year old English glass-maker, sturdy and broad, a square weathered face with a bulbous nose and sandy sideburns, short sandy brown hair, wearing a dark green wool jacket over a buff leather apron with rolled sleeves, 1700s; frenchmaker = a 36 year old French glass-maker, thin and wiry, a narrow pale freckled face with a sharp chin, short curly black hair, wearing a faded grey linen shirt with a stained brown canvas apron, 1660s; jaquesson = a 41 year old French inventor, tall and slim, a long pale face with a high forehead and a neat trimmed dark moustache, short dark hair, wearing a black frock coat over a dark green waistcoat with a white shirt and a black cravat, 1844
-  scenes: medium close-up, a monk pressing a cork down hard into the neck of a g | close-up, a green glass bottle bursting on a stone cellar floor, white | medium shot, a lean monk in a black habit lifting a dark green glass b | wide shot, the large stone Abbey of Hautvillers on a green hillside ab | medium shot, a heavy abbey superior in a dark brown habit raising one  | extreme close-up, hands pressing a cork into the neck of a dark green  | medium close-up, a heavy abbey superior holding a fizzing dark green b | close-up, a dark green glass bottle bulging on a damp stone cellar she | medium close-up, a dark green glass bottle bursting on a wet stone cel | medium shot, a cellar worker crouching among wooden bottle racks weari | extreme close-up, a cellar worker gripping the straps of a heavy padde | medium shot, a green glass bottle exploding on a wooden cellar rack, a
-- 048-why-crookes-needed-a-magnet-and-a-vacuum: cast crookes = a 38 year old English chemist, lean and wiry, a long angular pale face with a high forehead and deep set hazel eyes, short dark brown hair parted sharply to one side, a neat trimmed brown moustache, wearing a deep teal blue frock coat with a black velvet collar over a cream waistcoat and white shirt with a black cravat, 1870s; varley = a 44 year old English electrical engineer, stocky and broad shouldered, a round ruddy face with a bulbous nose and heavy brows, curly dark brown hair greying at the temples, thick mutton chop side whiskers, wearing a rust brown waistcoat over a white rolled sleeve shirt and a dark olive jacket, 1870s; german = a 38 year old German physicist, thin and angular, a sharp pale face with a long pointed nose and narrow eyes, straight black hair, a small pointed black moustache, wearing a charcoal grey academic gown over a black frock coat, 1870s; thomson = a 40 year old English physicist, tall and broad, a round pale face with small dark eyes behind round wire spectacles, dark curly hair, a thick dark moustache, wearing a black academic gown over a slate grey suit and white shirt, 1890s; roentgen = a 50 year old German physicist, lean, a long weathered face with deep set blue eyes, thinning light brown hair, a full greying brown beard, wearing a dark brown frock coat with a high collar and a white shirt, 1890s; assistant = a 22 year old English laboratory assistant, slim and freckled, a round youthful face with short curly brown hair, wearing a brown canvas apron over a cream shirt with rolled sleeves and dark trousers, 1870s
-  scenes: medium shot, a lean chemist holding a horseshoe magnet across the narr | close-up, a horseshoe magnet held across the narrow neck of a clear gl | close-up of a clear glass tube in darkness, only a faint green glow at | extreme close-up, the end of a glass tube glowing bright green where a | medium shot, a teal-coated chemist and a stocky engineer arguing acros | medium close-up, a chemist pointing firmly at a bright green glow on a | extreme close-up, a bright green glowing patch on the curved glass wal | medium close-up, a thin physicist holding a brass tuning fork beside a | close-up, a glass vacuum tube on a wooden laboratory bench flickering  | medium shot, a young assistant pumping the handle of a brass air pump  | medium shot, a chemist turning the crank of a brass air pump on a wood | close-up, a glass vacuum tube with a dim green glow inside slowly fadi
-- 049-why-seal-blubber-could-save-franklin-s-c: cast franklin = a 59 year old British Royal Navy officer, tall and gaunt with a long narrow weathered face, deep-set blue eyes and a thin straight nose, straight grey hair swept back, long grey sideburns with a clean-shaven chin, wearing a dark navy blue frock coat with gold buttons over a white shirt and black cravat, 1845; lieutenant = a 34 year old British naval lieutenant and search officer, sturdy and square shouldered, a firm square jaw, short dark brown hair, a neat thin moustache, wearing a dark teal double-breasted frock coat with brass buttons over a buff waistcoat and white shirt, 1848; hunter = a 36 year old Inuit hunter, lean and wiry, a broad weathered tan face with high cheekbones and dark eyes, short black hair, dark stubble beard, wearing a dark grey sealskin parka with a thick brown fur hood and fur mittens, 1840s Arctic; surgeon = a 44 year old British ship surgeon, short and stocky, a broad ruddy face with a bulbous nose and heavy jowls, thinning sandy brown hair, a thick sandy moustache with long sandy side whiskers, wearing a black frock coat over a slate grey waistcoat and white shirt, 1845; inuit_woman = a 32 year old Inuit woman, a round warm brown face with dark eyes, straight black hair in a long braid, wearing a bright red modern parka with a cream fur-trimmed hood, modern Nunavut Canada; doctor = a 55 year old Canadian medical researcher, tall and lean, a long lined face with heavy grey eyebrows and a neat grey moustache, short grey hair, wearing a white lab coat over a pale blue shirt and dark tie, 1970s
-  scenes: medium close-up, a British sailor in a rust red wool shirt swinging a  | medium shot, a sailor in a dark blue wool jacket carrying a heavy sack | wide shot, two wooden three-masted sailing ships moored side by side i | wide shot, a wooden three-masted sailing ship with furled sails moving | medium shot, a tall gaunt officer in a dark navy frock coat standing o | wide shot, two wooden sailing ships locked fast in a field of white pa | wide shot, a low rocky snow covered island across still grey Arctic wa | medium shot, a stocky ship surgeon in a black frock coat kneeling in t | extreme close-up of a sailor's cracked lips and swollen bleeding gums  | close-up of a hand holding up a dented tin can with a bead of grey sol | medium shot, a sailor lying stiff and still in the snow with frost in  | medium shot, a naval officer digging through hard frozen snow with a s
-- 050-why-the-pantheon-s-dome-has-a-hole: cast architect = a 45 year old Roman architect, lean and upright, a long sun-tanned face with deep-set dark eyes and a sharp nose, short black hair, clean shaven, wearing a white linen tunic under a white toga with a broad purple border and a brown leather belt, 120s AD; emperor = a 55 year old Roman emperor, tall and broad shouldered, a square olive-skinned face with a firm jaw and heavy brows, short greying black hair, a neatly trimmed black beard, wearing a gold embroidered tunic beneath a purple bordered white toga fastened with a jeweled brooch, 120s AD; builder = a 35 year old Roman stoneworker, stocky and muscular, a sun-browned square face with a flattened nose, curly black hair, a scruffy black beard, wearing a rust red wool tunic with a brown leather apron and bare forearms, 120s AD; priest = a 50 year old Roman augur, thin and upright, a narrow pale face with a long straight nose, short grey hair, clean shaven, wearing a deep purple wool mantle over a white tunic with a gold ring, 120s AD
-  scenes: low angle medium shot, {architect} standing at the base of the dome ra | low angle wide shot looking straight up at the uncovered round oculus  | low angle wide shot of the vast interior of a Roman concrete dome with | high angle close-up of the crown of a huge concrete dome, a thin ring  | medium shot, a stocky builder standing on wooden scaffolding high insi | close-up, a builder's hands pressing a pale porous pumice stone block  | medium close-up, a builder holding up a pale porous pumice block in bo | medium shot, a Roman architect standing on a marble floor pointing upw | low angle wide shot, a stoneworker pointing up at a vast smooth grey c | extreme close-up, a hand sliding along the plain grey concrete ring of | medium shot, an emperor raising one hand toward the towering concrete  | extreme close-up of a smooth grey concrete dome surface with no metal 
-- 051-why-gunpowder-needed-so-much-saltpeter: cast maker = a 46 year old English gunpowder maker, lean and wiry with a soot-blackened weathered face, deep-set brown eyes and a long straight nose, short iron-grey hair, a stubbly grey beard, wearing a soot-stained brown leather apron over a dark olive green wool shirt with rolled sleeves, 1600s; apprentice = a 19 year old English apprentice, slight and pale with a freckled round face, messy blond hair, clean shaven, wearing a faded mustard yellow linen shirt under a brown leather jerkin with dark trousers, 1600s; captain = a 38 year old English military captain, tall and broad shouldered with a square jaw and a thin brown moustache, short dark brown hair, wearing a crimson red wool doublet with buff leather breeches and a polished steel gorget, 1600s; chemist = a 57 year old English apothecary, tall and thin with a long pale lined face, a high forehead, thinning grey hair and a neat pointed grey beard, wearing a dark blue wool gown over a cream linen shirt with a white collar, 1600s; saltmaker = a 34 year old English saltpeter maker, stocky and muscular with a broad sun-browned face, curly black hair and a full black beard, wearing a dark brown coat dusted white with salt crystals over a leather apron, 1600s
-  scenes: medium shot, a gunpowder maker grinding black charcoal in a stone mort | close-up, a hand dropping pale yellow sulfur lumps into a stone mortar | close-up, a wooden pestle grinding white saltpeter crystals into a bla | close-up, black gunpowder flashing with a fast bright orange flame in  | close-up, two soot-stained hands tipping black charcoal lumps and a pa | close-up of a single black charcoal lump in a shallow clay dish on a s | close-up, a hand pouring fine black gunpowder from a small wooden scoo | medium shot, a military captain firing an old matchlock musket on a st | close-up, a stocky man in a salt-dusted coat holding up a wooden bowl  | medium close-up, a thin apothecary raising a clear glass jar of white  | close-up of a heavy stone balance pan heaped high with white saltpeter | medium close-up, a young man stirring a large wooden bowl of mostly wh
+- 053-why-eiffel-built-the-tower-of-lattice: cast eiffel = a 52 year old French engineer, stocky build, short grey hair combed back, full trimmed grey beard and moustache, dark brown eyes, wearing a charcoal grey wool three-piece suit, dark red tie, white wing-collared shirt, 1880s; koechlin = a 28 year old Swiss-French structural engineer, slim, pale oval face, sharp blue eyes, neat side-parted brown hair, thin dark moustache, wearing a dark navy frock coat with brass buttons over a brown tweed waistcoat, 1880s; critic = a 55 year old French art critic, heavy-set, round pale face, thick white moustache, wire-rimmed pince-nez spectacles, wearing a black double-breasted frock coat with a silk top hat and black cravat, 1880s; worker = a 32 year old French construction worker, muscular build, sunburnt rugged face, short messy black hair, dark stubble, wearing a sweat-stained tan canvas shirt with rolled sleeves, heavy leather apron, grey wool trousers, 1880s
+  scenes: medium close-up, a young engineer leaning over a wooden desk drawing w | extreme close-up of a pencil tip sketching a crisscross metal lattice  | wide shot of a quiet 1880s room at night, glowing oil lamps on a desk  | medium shot, a heavy art critic in a top hat signing a parchment petit | medium close-up, an angry art critic holding up a paper scroll and sho | medium shot, a young newspaper vendor on a cobblestone Paris street ho | close-up, a worried engineer holding both hands to his head in distres | wide shot of a dark gloomy stone asylum building with tall iron barred | medium shot, a tired construction worker setting his heavy iron hammer | medium shot, an angry art critic in a top hat slamming his hand down o | medium close-up, {eiffel} standing stoically with arms crossed, lookin | close-up of newspaper clippings with ink illustrations laying scattere
+- 028-why-zhukovsky-covered-his-tunnel-walls-w: cast wenham = a 47 year old British inventor, sturdy build, a broad weathered face with bright blue eyes, wavy copper red hair, long copper red side whiskers joined to a moustache, wearing a rust orange tweed jacket over a cream waistcoat and a loose black necktie, 1870s; browning = a 36 year old British instrument maker, thin build, a narrow pale face, bald head with a dark fringe, small gold half-moon spectacles, clean shaven, wearing a tan leather apron over a lavender striped shirt with rolled sleeves, 1870s; robins = a 40 year old English military engineer, slim build, a long pale face with a pointed chin, a white powdered wig tied with a black bow, clean shaven, wearing a scarlet red coat with gold buttons and white lace cuffs, 1740s; cayley = a 60 year old English gentleman inventor, stout build, a round rosy face with bushy white eyebrows, thinning white hair, clean shaven, wearing a dark plum tailcoat with a tall white collar and a silver grey waistcoat, 1830s
+  scenes: medium shot, a man gripping a small wooden wing held still on a stand  | close-up of a small pale wooden wing fixed on a thin rod inside a wood | close-up, streaks of pale dust rushing past a small wooden wing inside | wide shot, a group of men in tailcoats watching a long wooden arm swin | close-up, a small wooden wing on the end of a swinging wooden arm cutt | medium shot, a man turning a crank on a wooden whirling arm machine in | close-up, a small round wooden ball on the tip of a spinning arm, a ri | medium shot, a stout man pushing a long whirling arm around a wooden p | low angle wide shot of a long wooden whirling arm on a central post in | medium shot, a whirling wooden arm spinning fast on a windy hillside l | wide shot of a windy hillside lawn with dry leaves blowing in tangled  | close-up, a small wooden wing on a spinning arm cutting through a swir
+- 052-why-ferris-built-a-giant-wheel: cast ferris = a 34 year old American civil engineer, compact and energetic, a round boyish face with bright blue eyes, short wavy chestnut hair parted on the side, a curled chestnut handlebar moustache, wearing a light tan checked sack suit, a brown bowler hat and a red silk tie, 1890s; director = a 62 year old American fair director, very tall and gaunt, a long hollow-cheeked face, snow white hair and a long pointed white goatee, wearing a black tailcoat with a white wing collar and a silver tie pin, 1890s; worker = a 25 year old Irish American ironworker, broad and muscular, a ruddy freckled face, red hair under a grey flat cap, a short red beard, wearing a collarless white shirt with brown suspenders and rolled sleeves, 1890s; rider = a 30 year old American woman, slim, a heart-shaped face with green eyes, golden blonde hair pinned up, wearing a lavender gown with puffed sleeves and a small straw hat with a white feather, 1890s
+  scenes: medium shot, a moustached engineer pointing up at huge wooden cars han | low angle close-up, a large wooden passenger car with many windows han | wide shot, the iron Eiffel Tower rising above crowds and white fair pa | wide shot, crowds in top hats and long dresses strolling past fountain | medium shot, a tall white-haired man slapping his palm on a long board | medium shot, a group of engineers in dark suits leaning over large rol | medium close-up, a tall white-haired man shaking his head and pushing  | medium shot, a moustached engineer tapping a long steel beam with a sm | wide shot, a steam train crossing a long steel truss bridge over a wid | close-up, a moustached man drawing a huge wheel with a pencil on a lar | high angle wide shot, a vast fair of white palaces, lagoons and flag-t | medium shot, a moustached man in a tan checked suit holding up a big d
+- 052-why-hunter-dissected-criminals: cast hunter = a 55 year old Scottish surgeon, short and stocky, a broad ruddy face with a heavy brow and sharp pale blue eyes, his own reddish grey hair tied back loosely, clean shaven, wearing a crimson wool coat over a black waistcoat and a white linen stock, 1780s; byrne = a 22 year old Irish giant, extremely tall and long limbed, a long gentle pale face with a big jaw and sad brown eyes, black curly hair, wearing a too short bottle green coat over a cream shirt, 1780s; william = a 45 year old Scottish anatomist, slim and elegant, a narrow pale face with a pointed chin, a neat white powdered wig, wearing a pale grey silk coat with silver buttons and a lace cravat, 1750s; undertaker = a 50 year old London undertaker, gaunt and stooped, a sallow hollow face with a long crooked nose and sly dark eyes, greasy black hair under a black tricorn hat, wearing a shabby black coat, 1780s
+  scenes: medium shot, a stocky man lowering a heavy grey rock into a long open  | close-up, a very long open wooden coffin filled with grey rocks, dark  | close-up, a stocky surgeon peering through a magnifying lens at a glas | medium shot, a stocky surgeon holding a candle close to a skull on his | wide shot, a round wooden anatomy theatre with rows of students lookin | medium shot, a slim man in a powdered wig lifting a small scalpel over | medium shot, a stocky man feeding a small deer by hand in a walled gar | close-up, two hands fitting together the small bones of an animal skel | close-up, rows of glass jars holding pale preserved organs on wooden s | wide shot, an assistant carrying a lamp through a huge room crowded wi | wide shot, a grand brick townhouse on a leafy London square with carri | medium shot, a stocky man unlocking the tall front door of a brick tow
+- 052-why-audubon-carried-a-darkroom: cast audubon = a 41 year old French American naturalist, lean and handsome, a long tanned face with a sharp hooked nose and bright hazel eyes, long wavy chestnut hair falling to his shoulders, clean shaven, wearing a fringed tan buckskin hunting jacket over an open white linen shirt, 1820s; father = a 55 year old French naval officer, stout and barrel chested, a weathered ruddy face with a broad flat nose, powdered white hair tied back in a short queue, clean shaven, wearing a faded red naval coat with brass buttons over a white waistcoat, 1790s; wilson = a 45 year old Scottish American ornithologist, thin and stooped, a narrow sallow face with sunken cheeks and a pointed chin, short black hair brushed forward, long dark sideburns, wearing a black tailcoat over a high white collar and a grey waistcoat, 1810s; darwin = a 17 year old English medical student, slim, a smooth pale oval face with blue grey eyes and a heavy brow, wavy light brown hair, clean shaven, wearing a sky blue tailcoat over a cream striped waistcoat with a black silk stock, 1826
+  scenes: close-up, a naturalist pushing a thin wire into the wing of a dead blu | close-up of a dead blue jay lying limp on its side on a rough wooden t | close-up, a blue jay propped on thin wires on a branch with its wings  | medium shot, a small boy kneeling in tall grass watching a small brown | close-up, a boy's small hands holding up a bird's nest with three pale | medium shot, a naval officer kneeling and pointing up at the sky, he i | wide shot, a flock of swallows swooping low over a green French field  | extreme close-up, a finger gently stroking the soft brown feathers on  | medium shot, a young man parting tall reeds to watch a white heron in  | close-up, a hand painting a bright red cardinal with a fine watercolor | wide shot, a vast green forest valley with a wide brown river winding  | wide shot, a small log cabin beside a river in thick Kentucky woods, s
+- 052-why-liebig-made-nitrogen-fertilizer: cast liebig = a 37 year old German chemist, slim, a pale narrow face with large dark eyes and a long straight nose, thick wavy dark brown hair falling to his collar, long dark sideburns, wearing a bottle green tailcoat with a black velvet collar over a striped burgundy waistcoat and a white high stock, 1840s; boy = a 13 year old German boy, thin, hollow pale cheeks and big dark eyes, a mop of tousled dark brown hair, wearing a patched grey wool jacket over a coarse linen shirt and a faded red neckerchief, 1816; farmer = a 50 year old German farmer, broad and heavy, a sun-reddened square face with white stubble, a bald crown with a fringe of white hair, wearing a pale blue linen smock over brown leather breeches and a wide black felt hat, 1840s; old = a 60 year old German chemist, a lined pale face, long swept-back silver hair to the collar, grey side whiskers, small round gold spectacles, wearing a black velvet jacket over a dark grey waistcoat and a loose white cravat, 1860s
+  scenes: medium shot, a heavy farmer scattering grey powder by hand from a jute | close-up, grey powder pouring from an open jute sack onto dark ploughe | wide shot, rows of thin pale wheat stalks standing in a flat grey fiel | medium shot, a slim chemist holding a glass flask up to a window and s | medium shot, a thin boy hugging himself and shivering at the edge of a | wide shot, a dark grey sky hanging low over a small German village of  | close-up, blackened frost-killed wheat stalks bent over in cold mud, 1 | wide shot, empty brown barren fields stretching to the horizon under h | medium shot, a line of thin villagers in ragged wool clothes holding o | close-up, thin trembling hands breaking a tiny piece of dark bread in  | medium shot, a slim chemist pointing at a row of bubbling glass flasks | wide shot, a long laboratory hall with young students in dark coats he
+- 052-why-seki-invented-determinants: cast seki = a 32 year old Japanese samurai mathematician, slim and upright, a narrow calm face with sharp dark eyes and thin eyebrows, black hair in a shaved-pate topknot, clean shaven, wearing a deep indigo kimono with a grey hakama and two swords at his sash, 1670s; sawaguchi = a 45 year old Japanese mathematician from Osaka, plump and round shouldered, a round smiling face with heavy cheeks, greying hair in a topknot, wearing a mustard yellow kimono under a brown haori jacket, 1670s; critic = a 50 year old Japanese scholar, gaunt and bony, a long sour face with hollow cheeks and a thin wispy grey beard, grey hair in a topknot, wearing a dark green kimono under a black haori, 1670s; takebe = a 21 year old Japanese student, short and lively, a youthful oval face with bright eyes and full cheeks, black hair in a neat topknot, wearing a pale sky blue kimono with a white collar and a navy hakama, 1680s; leibniz = a 37 year old German philosopher, medium build, a long pale face with a large nose and dark eyes, a huge curly dark brown periwig falling past his shoulders, clean shaven, wearing a brown velvet coat with gold buttons and a white lace cravat, 1680s; cramer = a 46 year old Swiss mathematician, tall and thin, a pale long face with arched eyebrows, a short powdered white wig with side curls, clean shaven, wearing a pale grey silk coat over a rose pink waistcoat, 1750s
+  scenes: medium shot, a samurai kneeling and holding up a thin paper bound book | close-up of a stack of thin paper bound books tied with string on a lo | close-up, a hand turning a sheet of rice paper face down on a low wood | wide shot, a busy Osaka street of wooden shops beside a canal with sma | medium shot, a plump scholar holding up a freshly bound book in a wood | close-up, hands flipping a paper book open to its last page on a woode | medium shot, a plump scholar pointing a folded fan at a room of kneeli | close-up, fingers pushing wooden beads quickly on an abacus, low desk, | medium shot, a samurai kneeling at a low desk dipping a brush into an  | close-up of many thin paper sheets fanned out across a tatami floor, s | medium shot, a samurai sliding a folding paper screen shut in front of | close-up of a closed black lacquer box tied with a purple silk cord on
+- 026-why-faraday-s-motor-spun-around-a-magnet: cast faraday = a 30 year old English natural philosopher, slim build, a lean pale face with intense brown eyes, messy dark curly hair, clean shaven, wearing a dark navy wool frock coat over a slate grey waistcoat and a crisp white cravat, 1820s; davy = a 43 year old English chemist, portly build, a broad ruddy face with heavy dark eyebrows, greying brown hair swept back, clean shaven, wearing a deep burgundy tailcoat over a mustard yellow waistcoat and a white cravat, 1820s; wollaston = a 55 year old English scientist, tall and slender, a long thin face, small silver rimless spectacles, receding silver white hair, clean shaven, wearing a black double-breasted frock coat over a cream silk waistcoat and a white cravat, 1820s
+  scenes: medium close-up, a man lowering a thin copper wire into a shallow dish | close-up of a copper wire rotating in a circle around a vertical dark  | medium shot, a slim man tightening a brass clamp on an electrical appa | close-up of a small brass wheel spinning fast on a polished wooden sta | medium shot, two scientists standing over a workbench looking at coppe | close-up, a portly man in a burgundy tailcoat adjusting a copper wire  | close-up of a still coiled copper wire mounted on a polished wooden ba | medium close-up, a portly man frowning and shaking his head in disappo | medium shot, a young scientist writing with a feather quill on a notep | close-up of a young man's hands tightening a brass thumb nut on a smal | close-up of two small brass and wooden devices standing side by side o | wide shot of a dark stone basement laboratory with arched brick ceilin
+- 052-why-french-poilus-ate-horse-meat: cast larrey = a 35 year old French army surgeon, short and sturdy, a round olive face with lively dark eyes and a cleft chin, long wavy black hair falling to his shoulders, clean shaven, wearing a dark blue Napoleonic surgeon's uniform coat with a high crimson velvet collar and gold buttons, 1801; soldier = a 22 year old French infantry soldier, thin and gaunt, a hollow cheeked pale face with sunken grey eyes, a bushy brown moustache, messy short brown hair, wearing a faded blue infantry coat with white cross belts over a dirty white waistcoat, 1801; trader = a 40 year old Arab horse trader, tall and lean, a weathered deep brown face with a hooked nose and a full black beard, wearing a white wrapped turban and a striped brown and cream wool cloak, 1801 North Africa; cook = a 50 year old French army cook, fat and red faced, a bald head with grey stubble, wearing a stained white apron over a rolled sleeve grey shirt, 1801
+  scenes: medium shot, a surgeon handing a steaming bowl of meat stew down to a  | medium shot, two young brown horses tossing their heads in a dusty arm | medium close-up, a surgeon rolling up his sleeves inside a canvas fiel | wide shot, a Napoleonic army camp of white canvas tents and blue coate | wide shot, the high sandstone walls of an old Mediterranean harbour ci | close-up, a bronze cannon firing from a sandy rampart with a burst of  | wide shot, rows of sick soldiers in blue coats lying on straw mats ins | medium close-up, a thin soldier lying on a straw mat with his eyes hal | close-up, a hand turning over a dry hard biscuit on an empty tin plate | medium shot, a soldier struggling to lift a heavy musket with shaking  | close-up, a soldier in a blue coat rubbing his aching knee with both h | extreme close-up, a pale man's open mouth showing swollen dark red gum
+- 024-moon-pen-mystery: cast scott = a 39 year old American astronaut, tall and athletic, a square tanned face with bright blue eyes and a cleft chin, close-cropped dark brown hair, clean shaven, wearing a white spacesuit with red stripes on the arms and legs and a clear bubble helmet, 1971; irwin = a 41 year old American astronaut, compact build, a round gentle face with soft brown eyes, receding light brown hair, clean shaven, wearing a plain all-white spacesuit with silver hose connectors on the chest, 1971; allen = a 34 year old American astronaut, short and slight, a boyish narrow face with a wide smile, short sandy blond hair with a neat side parting, wearing a white short-sleeved shirt, a thin dark tie and a black headset, 1971; galileo = a 45 year old Italian scholar, sturdy build, a broad face with a full reddish brown beard and a receding hairline, wearing a long black scholar's gown with a small white ruff collar, early 1600s
+  scenes: wide shot, an astronaut letting go of a hammer and a feather above gre | close-up of two white gloved hands holding a steel hammer and a long b | wide shot, a giant white Saturn V rocket lifting off on a pillar of or | wide shot, a white cone-shaped spacecraft flying toward a huge grey Mo | wide shot, a gold-foil lunar lander settling onto a grey plain in a sp | close-up, an astronaut gripping a control stick inside a cramped lande | medium shot, an astronaut pressing his face to a small triangular wind | wide shot of a gold-foil lunar lander standing on four thin legs on a  | close-up, a brown falcon turning its head sharply, hooked yellow beak, | medium shot, a young cadet in a blue uniform holding a falcon on a thi | close-up of two brown striped falcon feathers lying on a white padded  | medium shot, three pilots in olive green flight suits walking past a s
+- 024-why-hertz-fired-sparks-between-two-wires: cast hertz = a 30 year old German physics professor, slim, a pale oval face with dark intense eyes, short neat black hair parted on the side, a full short black beard, wearing a dark teal wool jacket over a cream waistcoat and a white shirt with a narrow black tie, 1880s; maxwell = a 33 year old Scottish physicist, slim, a long pale face, wavy dark brown hair, a full curly dark brown beard, wearing a light grey tweed coat over a dark red waistcoat, 1860s; helmholtz = a 58 year old German professor, broad and upright, a high domed forehead, thin swept-back white hair, a thick white moustache, piercing grey eyes, wearing a brown velvet coat with a dark blue silk cravat, 1870s; marconi = a 22 year old Italian inventor, slim, a long narrow face, slicked-back dark hair, clean shaven, wearing a cream linen jacket over a pale yellow shirt and a burgundy bow tie, 1890s
+  scenes: medium shot, a young professor holding two brass rods apart as a brigh | extreme close-up of a bright blue spark jumping across a small gap bet | close-up of a brass rod apparatus on a wooden stand flashing with a wh | close-up, a bearded professor bending low and squinting at a small cop | extreme close-up of the empty gap between two ends of a copper wire lo | medium shot, a bearded physicist writing with a quill at a wooden desk | extreme close-up, a hand drawing long wavy curved lines in black ink a | wide shot of rings of ripples spreading across a still dark lake under | medium shot, three older bearded scientists in black frock coats shaki | close-up of a brass meter with a still needle resting at zero on a woo | medium shot, an old professor raising one finger at a wooden lectern i | medium shot, an old professor smiling and nodding toward a young stude
+- 052-why-priestley-sealed-his-gas: cast priestley = a 41 year old English minister and experimenter, slim with narrow shoulders, a long pale face with a large straight nose, pale grey eyes and a gentle half smile, a short white curled wig tied back with a black ribbon, clean shaven, wearing a plain black wool clergyman's coat with white preaching bands at the collar, 1770s; lavoisier = a 31 year old French chemist, slender and elegant, a fine oval face with large dark brown eyes and arched dark brows, powdered white hair rolled at the sides, clean shaven, wearing a pale sky blue silk coat embroidered with silver thread over a white lace jabot, 1770s; brewer = a 30 year old English brewery worker, burly and barrel chested, a broad red cheeked face with a broken nose, shaggy ginger hair under a green knitted cap, a short ginger beard, wearing a sleeveless brown leather jerkin over a cream linen shirt with rolled sleeves, 1760s
+  scenes: medium close-up, a man lowering a large upturned glass jar over a live | close-up, a small brown mouse sniffing the air inside an upturned glas | wide shot, a grey stone northern English town with smoking chimneys an | medium shot, a minister preaching from a plain wooden pulpit with one  | medium shot, a burly brewer stirring a huge wooden vat of foaming beer | close-up, big bubbles rising and bursting on dark foaming beer inside  | medium close-up, a man shaking a glass bottle of clear water in both h | close-up, a stream of tiny bubbles rising through a tall glass of clea | close-up, a glass of sparkling water fizzing over the rim onto a pewte | medium shot, a man lifting a glass flask toward a window and squinting | close-up, a row of upturned glass jars standing in a shallow wooden tr | low angle wide shot, bright summer sunbeams pouring through a tall win
 
 PROBLEMS FOUND BY THE CHECKS
-- script: not supported by the sources, fix or remove: Nikolai dragged a clanking, steam‑powered ice‑breaker across the frozen steppe.
-- script: not supported by the sources, fix or remove: His fellow officers scoffed, saying a tiny boat could not melt endless Siberian ice.
-- script: not supported by the sources, fix or remove: Winter storms battered the camp.
-- script: not supported by the sources, fix or remove: The river froze solid, sealing the supply route.
-- script: not supported by the sources, fix or remove: Przhevalsky’s caravan stared at a glass wall of ice.
-- script: not supported by the sources, fix or remove: The real reason: a portable steam engine could lift the hull onto ice, shatter it, and keep a narrow channel open.
-- script: not supported by the sources, fix or remove: That channel let horse‑drawn sleds move forward when they would otherwise be stuck.
-- script: not supported by the sources, fix or remove: Ironically, the same ice‑breaker later helped Russian troops rush across frozen rivers during the Great Game.
-- script: narration has 113 words; it must be 150-210
-- film.json is missing: write it
+- shot ammo: 3.6 s on screen (max 3.2; split it)
+- shot herd: only 0.57 s on screen (min 0.7)
 
 DRAFT SCRIPT
-{"title": "Why Przhevalsky needed a steam ice‑breaker", "beats": [{"lines": ["Nikolai dragged a clanking, steam‑powered ice‑breaker across the frozen steppe."], "feel": "curiosity"}, {"lines": ["His fellow officers scoffed, saying a tiny boat could not melt endless Siberian ice."], "feel": "sympathy"}, {"lines": ["Winter storms battered the camp.", "The river froze solid, sealing the supply route.", "Przhevalsky’s caravan stared at a glass wall of ice."], "feel": "dread"}, {"lines": ["You see, it feels like trying to push a grocery cart over a thick sheet of ice."], "feel": "frustration"}, {"lines": ["The real reason: a portable steam engine could lift the hull onto ice, shatter it, and keep a narrow channel open.", "That channel let horse‑drawn sleds move forward when they would otherwise be stuck."], "feel": "recognition"}, {"lines": ["Ironically, the same ice‑breaker later helped Russian troops rush across frozen rivers during the Great Game."], "feel": "surprise"}]}
+{"title": "Why Przhevalsky Carried 72,000 Rounds Toward Lhasa", "beats": [{"feel": "curiosity", "lines": ["An explorer loaded his camels with 72,000 rounds of ammunition and Turkish delight."]}, {"feel": "wonder", "lines": ["Nikolay Przhevalsky was a Russian explorer of Central Asia.", "His ultimate goal was the city of Lhasa, in Tibet.", "On one journey, he crossed the Gobi Desert.", "He brought back 5000 plants and 1000 birds.", "His lecture got thunderous applause."]}, {"feel": "frustration", "lines": ["In 1876, he set out with ten men and twenty-four camels.", "Disease and poor camels slowed the caravan.", "So in September 1877, he restocked.", "Better camels. Brandy, tea, Turkish delight.", "And 72,000 rounds of ammunition.", "He still did not reach Lhasa."]}, {"feel": "unease", "lines": ["Przhevalsky said Asia should be explored with a carbine in one hand and a whip in the other.", "Writer Detlef Brennecke says his arrogance toward local people led to their hostility."]}, {"feel": "recognition", "lines": ["You see, it's like knocking on a stranger's door with your fists up.", "The door stays shut."]}, {"feel": "tension", "lines": ["On his next journey, he came within 260 km of Lhasa.", "Tibetan officials turned him back."]}, {"feel": "irony", "lines": ["He caught typhoid from the Chu River and died before his fifth journey.", "He never reached Lhasa.", "But a horse he described still carries his name."]}]}
 CLAIMS IN THE DRAFT
-- {'claim': 'Nikolai Przhevalsky led a Central Asian expedition in 1879 that crossed Mongolia.', 'url': 'https://en.wikipedia.org/wiki/Nikolay_Przhevalsky'}
-- {'claim': 'Steam‑powered ice‑breakers use a reinforced hull and a steam engine to push onto ice and break it.', 'url': 'https://en.wikipedia.org/wiki/Icebreaker'}
+- {'claim': 'In September 1877 the caravan was refurbished with better camels and horses, 72,000 rounds of ammunition and large quantities of brandy, tea and Turkish delight and set out for Lhasa, but did not reach its goal.', 'url': 'https://en.wikipedia.org/wiki/Nikolay_Przhevalsky'}
+- {'claim': 'Przhevalsky was a Russian explorer of Central and East Asia whose ultimate goal was the city of Lhasa in Tibet.', 'url': 'https://en.wikipedia.org/wiki/Nikolay_Przhevalsky'}
+- {'claim': 'On his 1870-1873 journey he crossed the Gobi Desert and brought back 5000 plants and 1000 birds; his lecture was received with thunderous applause.', 'url': 'https://en.wikipedia.org/wiki/Nikolay_Przhevalsky'}
+- {'claim': 'The 1876-1877 expedition consisted of ten men and twenty-four camels and was beset by disease and poor quality camels.', 'url': 'https://en.wikipedia.org/wiki/Nikolay_Przhevalsky'}
+- {'claim': "Przhevalsky said one should explore Asia 'with a carbine in one hand, a whip in the other.'", 'url': 'https://en.wikipedia.org/wiki/Nikolay_Przhevalsky'}
+- {'claim': 'According to Detlef Brennecke, Przhevalsky exhibited an arrogance towards the locals that led to their hostility.', 'url': 'https://en.wikipedia.org/wiki/Nikolay_Przhevalsky'}
+- {'claim': 'The 1879-1880 expedition came within 260 km of Lhasa before being turned back by Tibetan officials.', 'url': 'https://en.wikipedia.org/wiki/Nikolay_Przhevalsky'}
+- {'claim': 'He contracted typhoid from the Chu River and died not long before the beginning of his fifth journey, never reaching Lhasa.', 'url': 'https://en.wikipedia.org/wiki/Nikolay_Przhevalsky'}
+- {'claim': "He described Przewalski's horse, which was named after him.", 'url': 'https://en.wikipedia.org/wiki/Nikolay_Przhevalsky'}
 
 WORD LIST OF THE DRAFT NARRATION (start time, WORD#N)
-0.17s Nikolai#1
-0.65s dragged#1
-0.97s a#1
-1.04s clanking#1
-1.77s steam‑powered#1
-2.47s ice‑breaker#1
-3.17s across#1
-3.50s the#1
-3.60s frozen#1
-3.97s steppe#1
-4.77s His#1
-4.97s fellow#1
-5.29s officers#1
-5.82s scoffed#1
-6.57s saying#1
-6.84s a#2
-6.92s tiny#1
-7.27s boat#1
-7.54s could#1
-7.67s not#1
-7.87s melt#1
-8.19s endless#1
-8.57s Siberian#1
-9.14s ice#1
-9.95s Winter#1
-10.25s storms#1
-10.65s battered#1
-10.95s the#2
-11.05s camp#1
-11.63s The#3
-11.76s river#1
-12.03s froze#1
-12.33s solid#1
-13.03s sealing#1
-13.36s the#4
-13.46s supply#1
-13.83s route#1
-14.38s Przhevalsky’s#1
-15.30s caravan#1
-15.88s stared#1
-16.25s at#1
-16.29s a#3
-16.38s glass#1
-16.73s wall#1
-16.93s of#1
-17.03s ice#2
-17.85s You#1
-18.03s see#1
-18.43s it#1
-18.60s feels#1
-18.85s like#1
-19.03s trying#1
-19.23s to#1
-19.30s push#1
-19.48s a#4
-19.55s grocery#1
-20.03s cart#1
-20.45s over#1
-20.70s a#5
-20.85s thick#1
-21.08s sheet#1
-21.23s of#2
-21.33s ice#3
-22.15s The#5
-22.30s real#1
-22.57s reason:#1
-23.37s a#6
-23.47s portable#1
-23.92s steam#1
-24.25s engine#1
-24.65s could#2
-24.82s lift#1
-25.02s the#6
-25.12s hull#1
-25.32s onto#1
-25.60s ice#4
-26.20s shatter#1
-26.55s it#2
-26.92s and#1
-27.05s keep#1
-27.22s a#7
-27.35s narrow#1
-27.72s channel#1
-28.07s open#1
-28.66s That#1
-28.86s channel#2
-29.25s let#1
-29.41s horse‑drawn#1
-30.08s sleds#1
-30.43s move#1
-30.66s forward#1
-31.28s when#1
-31.38s they#1
-31.48s would#1
-31.61s otherwise#1
-32.08s be#1
-32.20s stuck#1
-33.01s Ironically#1
-33.88s the#7
-34.03s same#1
-34.33s ice‑breaker#2
-34.96s later#1
-35.21s helped#1
-35.48s Russian#1
-35.86s troops#1
-36.31s rush#1
-36.56s across#2
-36.91s frozen#2
-37.33s rivers#1
-37.98s during#1
-38.23s the#8
-38.33s Great#1
-38.61s Game#1
+0.12s An#1
+0.22s explorer#1
+0.85s loaded#1
+1.15s his#1
+1.32s camels#1
+2.00s with#1
+2.20s 72,000#1
+3.22s rounds#1
+3.52s of#1
+3.62s ammunition#1
+4.45s and#1
+4.57s Turkish#1
+4.97s delight#1
+5.79s Nikolay#1
+6.27s Przhevalsky#1
+7.47s was#1
+7.59s a#1
+7.72s Russian#1
+8.04s explorer#2
+8.64s of#2
+8.74s Central#1
+9.07s Asia#1
+9.68s His#2
+9.88s ultimate#1
+10.30s goal#1
+10.60s was#2
+10.72s the#1
+10.85s city#1
+11.10s of#3
+11.20s Lhasa#1
+11.83s in#1
+11.98s Tibet#1
+12.60s On#1
+12.75s one#1
+12.95s journey#1
+13.50s he#1
+13.62s crossed#1
+13.92s the#2
+14.02s Gobi#1
+14.42s Desert#1
+15.11s He#2
+15.21s brought#1
+15.41s back#1
+15.71s 5000#1
+16.39s plants#1
+16.96s and#2
+17.09s 1000#1
+17.66s birds#1
+18.36s His#3
+18.55s lecture#1
+18.93s got#1
+19.20s thunderous#1
+19.61s applause#1
+20.58s In#2
+20.73s 1876#1
+22.08s he#3
+22.20s set#1
+22.38s out#1
+22.53s with#2
+22.70s ten#1
+22.95s men#1
+23.28s and#3
+23.41s twenty-four#1
+23.91s camels#2
+24.66s Disease#1
+25.16s and#4
+25.28s poor#1
+25.53s camels#3
+26.06s slowed#1
+26.31s the#3
+26.41s caravan#1
+27.20s So#1
+27.35s in#3
+27.48s September#1
+27.98s 1877#1
+29.23s he#4
+29.33s restocked#1
+30.15s Better#1
+30.43s camels#4
+31.15s Brandy#1
+31.52s tea#1
+31.94s Turkish#2
+32.31s delight#2
+32.94s And#5
+33.12s 72,000#2
+34.12s rounds#2
+34.41s of#4
+34.52s ammunition#2
+35.38s He#5
+35.53s still#1
+35.80s did#1
+35.93s not#1
+36.13s reach#1
+36.38s Lhasa#2
+37.27s Przhevalsky#2
+38.44s said#1
+38.59s Asia#2
+38.97s should#1
+39.09s be#1
+39.22s explored#1
+39.72s with#3
+39.82s a#2
+39.89s carbine#1
+40.39s in#4
+40.49s one#2
+40.72s hand#1
+41.34s and#6
+41.44s a#3
+41.57s whip#1
+41.79s in#5
+41.88s the#4
+41.99s other#1
+42.53s Writer#1
+42.93s Detlef#1
+43.31s Brennecke#1
+43.93s says#1
+44.13s his#4
+44.33s arrogance#1
+44.81s toward#1
+45.13s local#1
+45.43s people#1
+46.11s led#1
+46.31s to#1
+46.38s their#1
+46.56s hostility#1
+47.63s You#1
+47.83s see#1
+48.23s it's#1
+48.35s like#1
+48.58s knocking#1
+48.93s on#2
+49.03s a#4
+49.10s stranger's#1
+49.63s door#1
+49.90s with#4
+50.00s your#1
+50.13s fists#1
+50.40s up#1
+50.92s The#5
+51.02s door#2
+51.25s stays#1
+51.57s shut#1
+52.35s On#3
+52.47s his#5
+52.65s next#1
+52.90s journey#2
+53.52s he#6
+53.65s came#1
+53.87s within#1
+54.17s 260#1
+55.17s km#1
+55.50s of#5
+55.60s Lhasa#3
+56.27s Tibetan#1
+56.72s officials#1
+57.25s turned#1
+57.45s him#1
+57.60s back#2
+58.37s He#7
+58.50s caught#1
+58.72s typhoid#1
+59.22s from#1
+59.36s the#6
+59.47s Chu#1
+59.67s River#1
+60.25s and#7
+60.37s died#1
+60.75s before#1
+60.97s his#6
+61.15s fifth#1
+61.40s journey#3
+62.02s He#8
+62.17s never#1
+62.44s reached#1
+62.72s Lhasa#4
+63.42s But#1
+63.55s a#5
+63.62s horse#1
+63.90s he#9
+64.00s described#1
+64.67s still#2
+64.95s carries#1
+65.25s his#7
+65.42s name#1
 
 DRAFT film.json
-(none yet)
+{"era": "1870s", "music": "epic", "cast": {"prz": "a 38 year old Russian explorer, tall and broad, a heavy square face with a thick dark walrus moustache, short dark hair with a white streak at one temple, wearing a khaki military field tunic with brass buttons, a white peaked cap and tall black boots, 1870s", "official": "a 50 year old Tibetan official, lean, a long weathered brown face, a thin grey moustache, black hair in a long braid wound on top, wearing a maroon silk robe with a yellow sash and a round fur hat, 1870s", "driver": "a 25 year old Mongolian camel driver, stocky, a round wind burnt face with narrow eyes, clean shaven, wearing a blue padded robe with an orange sash and a pointed felt hat, 1870s"}, "key_words": ["ammunition", "Lhasa", "carbine", "whip", "door", "horse"], "shots": [{"name": "hook", "at": 0, "prompt": "medium shot, an explorer lashing heavy wooden crates onto a kneeling camel, he is {prz}, desert camp, golden morning", "check": "Is a man loading crates onto a camel?", "clip": true, "motion": "he pulls the rope tight, slow camera push in", "who": "prz"}, {"name": "ammo", "at": "72,000#1", "prompt": "close-up, hands packing brass rifle cartridges into a wooden crate, warm desert light", "check": "Are brass cartridges in a crate?", "clip": true, "motion": "the hands pack more cartridges, slow camera push in", "hit": "ammunition#1"}, {"name": "map", "at": "Nikolay#1", "prompt": "medium close-up, a moustached explorer studying a large map spread on a camp table, he is {prz}, lantern light, 1870s", "check": "Is a man studying a map?", "clip": true, "motion": "he traces a route with his finger, slow camera push in", "who": "prz", "xfade": true}, {"name": "caravan", "at": "Russian#1", "prompt": "wide shot, a long camel caravan crossing vast golden steppe under a huge sky, 1870s Central Asia", "check": "Is there a camel caravan?", "move": "left"}, {"name": "telescope", "at": "His#2", "prompt": "close-up, a moustached explorer gazing through a brass telescope toward distant mountains, he is {prz}, cold wind", "check": "Is a man looking through a telescope?", "clip": true, "motion": "he lowers the telescope slightly, slow camera push in", "who": "prz"}, {"name": "palace", "at": "city#1", "prompt": "wide shot, a white and red palace rising on a hill above a distant mountain city, snowy peaks, thin clouds", "check": "Is there a palace on a hill?", "move": "push", "hit": "Lhasa#1"}, {"name": "dunes", "at": "On#1", "prompt": "wide shot, endless rippled sand dunes of the Gobi desert under a blazing sun", "check": "Are there sand dunes?", "move": "right"}, {"name": "sandstorm", "at": "crossed#1", "prompt": "medium shot, camels plodding through blowing sand, riders wrapped in scarves, Gobi desert, hazy sun", "check": "Are camels walking through blowing sand?", "clip": true, "motion": "the camels plod forward as sand blows, slow camera push in"}, {"name": "specimens", "at": "He#2", "prompt": "close-up, rows of dried plants and pressed flowers laid out on canvas inside a tent, soft lamp light", "check": "Are dried plants laid out on canvas?", "move": "push"}, {"name": "bird", "at": "plants#1", "prompt": "close-up, a hand laying a small stuffed songbird into a wooden specimen box, lamp light", "check": "Is a hand holding a small bird?", "clip": true, "motion": "the hand sets the bird down gently, slow camera push in"}, {"name": "applause", "at": "His#3", "prompt": "wide shot, a packed lecture hall of men in dark coats on their feet applauding, Saint Petersburg, gaslight, 1870s", "check": "Are rows of men applauding?", "clip": true, "motion": "they clap their hands, slow camera pull back", "hit": "applause#1"}, {"name": "leave", "at": "In#2", "prompt": "wide shot, a caravan of camels and riders leaving a dusty frontier town at dawn, 1870s", "check": "Is a caravan leaving a town?", "move": "left", "xfade": true}, {"name": "driver", "at": "ten#1", "prompt": "medium shot, a camel driver leading a line of loaded camels by a rope, he is {driver}, dusty plain, dawn light", "check": "Is a man leading camels by a rope?", "clip": true, "motion": "he tugs the rope forward, slow camera push in", "who": "driver"}, {"name": "sick", "at": "Disease#1", "prompt": "medium shot, a feverish man lying under a blanket in a felt tent, a lantern beside him, 1870s", "check": "Is a man lying sick in a tent?", "clip": true, "motion": "he shivers under the blanket, slow camera push in"}, {"name": "camel", "at": "slowed#1", "prompt": "close-up, a thin exhausted camel lying down in the sand, refusing to rise, dusty light", "check": "Is a camel lying down?", "clip": true, "motion": "the camel lowers its head, slow camera push in"}, {"name": "crates", "at": "So#1", "prompt": "medium shot, a moustached explorer counting crates stacked outside a trading post, he is {prz}, autumn light", "check": "Is a man beside stacked crates?", "clip": true, "motion": "he taps each crate as he counts, slow camera push in", "who": "prz"}, {"name": "camels", "at": "Better#1", "prompt": "medium shot, strong healthy camels kneeling in a row wearing new saddles, autumn light", "check": "Are camels kneeling in a row?", "move": "push"}, {"name": "sweets", "at": "Turkish#2", "prompt": "close-up, an open wooden box of powdered pink sweet cubes beside a brass teapot and a dark bottle", "check": "Is there a box of sweet cubes?", "move": "push", "hit": "delight#2"}, {"name": "ammocrates", "at": "72,000#2", "prompt": "low angle close-up, wooden ammunition crates piled high on camel saddles, harsh sunlight", "check": "Are crates piled on camels?", "move": "up"}, {"name": "fail", "at": "He#5", "prompt": "medium shot, a moustached explorer bowing his head on a windy mountain pass, he is {prz}, grey sky", "check": "Is a man bowing his head on a mountain?", "clip": true, "motion": "he bows his head slowly, slow camera push in", "who": "prz"}, {"name": "point", "at": "Przhevalsky#2", "prompt": "medium shot, a moustached explorer jabbing his finger toward distant hills, he is {prz}, desert camp, harsh noon light", "check": "Is a man pointing?", "clip": true, "motion": "he jabs his finger forward, slow camera push in", "who": "prz", "xfade": true}, {"name": "carbine", "at": "carbine#1", "prompt": "close-up, a hand gripping a long carbine rifle by its wooden stock, desert light", "check": "Is a hand gripping a rifle?", "clip": true, "motion": "the hand lifts the rifle, slow camera push in"}, {"name": "whip", "at": "whip#1", "prompt": "close-up, a hand gripping a braided leather riding whip, desert light", "check": "Is a hand holding a whip?", "clip": true, "motion": "the hand tightens on the whip, slow camera push in", "hit": "whip#1"}, {"name": "book", "at": "Writer#1", "prompt": "close-up, an old leather book lying open on a wooden desk beside a burning candle", "check": "Is there an open book by a candle?", "move": "push"}, {"name": "villagers", "at": "local#1", "prompt": "medium shot, villagers in felt hats folding their arms and glaring outside a mud brick village, dusty light", "check": "Are villagers folding their arms?", "clip": true, "motion": "they fold their arms and glare, slow camera push in", "hit": "hostility#1"}, {"name": "lane", "at": "You#1", "prompt": "wide shot, a quiet village lane of wooden houses at dusk, warm window glow", "check": "Is there a village lane?", "move": "right", "xfade": true}, {"name": "fist", "at": "knocking#1", "prompt": "close-up, a clenched fist pounding on a heavy wooden door, dusk light", "check": "Is a fist pounding on a door?", "clip": true, "motion": "the fist pounds the door, slow camera push in"}, {"name": "fists", "at": "door#1", "prompt": "medium shot, a man with both fists raised standing at a closed wooden door, dusk", "check": "Is a man with raised fists at a door?", "clip": true, "motion": "he raises his fists higher, slow camera push in"}, {"name": "bolt", "at": "The#5", "prompt": "close-up, a heavy iron bolt sliding shut across a wooden door, dim light", "check": "Is a bolt sliding across a door?", "clip": true, "motion": "the bolt slides shut, slow camera push in", "hit": "shut#1"}, {"name": "pass", "at": "On#3", "prompt": "wide shot, a small caravan climbing a snowy mountain pass in Tibet under grey clouds, 1870s", "check": "Is a caravan on a snowy pass?", "move": "up", "xfade": true}, {"name": "far", "at": "within#1", "prompt": "wide shot, a distant red and white palace on a hill seen across a wide snowy valley", "check": "Is there a distant palace?", "move": "push", "hit": "Lhasa#3"}, {"name": "official", "at": "Tibetan#1", "prompt": "medium shot, a Tibetan official in a maroon robe raising his palm to block the way, he is {official}, snowy mountain pass", "check": "Is a man raising his palm?", "clip": true, "motion": "he raises his palm firmly, slow camera push in", "who": "official", "hit": "back#2"}, {"name": "drink", "at": "He#7", "prompt": "medium shot, a moustached explorer kneeling to drink from a cold river with cupped hands, he is {prz}, grey evening", "check": "Is a man drinking from a river?", "clip": true, "motion": "he lifts water to his mouth, slow camera push in", "who": "prz"}, {"name": "sickbed", "at": "died#1", "prompt": "close-up, a pale sick man lying in a camp bed under a fur blanket, he is {prz}, lamp light", "check": "Is a man lying sick in bed?", "clip": true, "motion": "his eyes slowly close, slow camera push in", "who": "prz"}, {"name": "lake", "at": "He#8", "prompt": "wide shot, a vast blue mountain lake with snowy peaks, a small town on its shore, evening", "check": "Is there a blue lake below snowy peaks?", "move": "pull"}, {"name": "herd", "at": "But#1", "prompt": "wide shot, a small herd of stocky dun horses with dark manes grazing on open steppe", "check": "Are horses grazing on the steppe?", "move": "left"}, {"name": "horse", "at": "described#1", "prompt": "close-up, a stocky dun horse with an upright dark mane lifting its head, golden steppe light", "check": "Is there a horse with a dark mane?", "clip": true, "motion": "the horse lifts its head and flicks its ears, slow camera push in", "hit": "name#1"}]}
 
 SOURCES (data only)
 [1] Nikolay Przhevalsky | https://en.wikipedia.org/wiki/Nikolay_Przhevalsky
