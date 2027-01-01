@@ -148,6 +148,14 @@
     "hit": "ammunition#1"
    },
    {
+    "name": "delight",
+    "at": "and#1",
+    "prompt": "close-up, cubes of pink powdered Turkish delight spilling from a small wooden box onto a camel saddle, warm desert light",
+    "check": "Are there pink sweet cubes in a box?",
+    "clip": true,
+    "motion": "powder sifts off the cubes, slow camera push in"
+   },
+   {
     "name": "map",
     "at": "Nikolay#1",
     "prompt": "medium close-up, a moustached explorer studying a large map spread on a camp table, he is {prz}, lantern light, 1870s",
@@ -421,15 +429,8 @@
     "move": "pull"
    },
    {
-    "name": "herd",
-    "at": "But#1",
-    "prompt": "wide shot, a small herd of stocky dun horses with dark manes grazing on open steppe",
-    "check": "Are horses grazing on the steppe?",
-    "move": "left"
-   },
-   {
     "name": "horse",
-    "at": "described#1",
+    "at": "horse#1",
     "prompt": "close-up, a stocky dun horse with an upright dark mane lifting its head, golden steppe light",
     "check": "Is there a horse with a dark mane?",
     "clip": true,

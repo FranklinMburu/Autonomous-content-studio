@@ -11,7 +11,7 @@
    {
     "feel": "dread",
     "lines": [
-     "Surgeons raced to cut off a leg.",
+     "Surgeons prided themselves on how fast they could amputate a leg.",
      "Ninety seconds was a good time.",
      "Operating rooms sat on the top floor, which helped muffle the screams."
     ]
@@ -21,7 +21,7 @@
     "lines": [
      "In 1845, dentist Horace Wells tried laughing gas in Boston.",
      "His patient cried out.",
-     "The doctors dismissed it as humbug."
+     "Doctors dismissed it as humbug."
     ]
    },
    {
@@ -34,7 +34,7 @@
    {
     "feel": "tension",
     "lines": [
-     "On October 16, 1846, young printer Gilbert Abbott had a tumor on his neck.",
+     "On October 16, 1846, printer Gilbert Abbott had a tumor on his neck.",
      "He was tied to his chair, so he would not choke on his own blood."
     ]
    },
@@ -58,7 +58,7 @@
    {
     "feel": "relief",
     "lines": [
-     "When he woke, Abbott felt a scratching, but no pain.",
+     "Abbott woke feeling a scratching, but no pain.",
      "Warren told the watchers this was no humbug."
     ]
    },
@@ -171,11 +171,19 @@
    {
     "name": "saw",
     "at": "Surgeons#1",
-    "prompt": "medium shot, a surgeon in a black frock coat gripping a large steel bone saw beside a wooden table, dim candle light, 1840s",
-    "check": "Is a man holding a saw?",
+    "prompt": "medium shot, a proud surgeon in a black frock coat rolling up his sleeves beside a wooden operating table, dim candle light, 1840s",
+    "check": "Is a man rolling up his sleeves?",
     "clip": true,
-    "motion": "he lifts the saw slowly, slow camera push in",
+    "motion": "he rolls up one sleeve, slow camera push in",
     "xfade": true
+   },
+   {
+    "name": "bonesaw",
+    "at": "fast#1",
+    "prompt": "close-up, a large steel bone saw lifted above a wooden operating table, dim candle light, 1840s",
+    "check": "Is there a large steel saw?",
+    "clip": true,
+    "motion": "the saw rises slowly, slow camera push in"
    },
    {
     "name": "watch",
@@ -229,7 +237,7 @@
    },
    {
     "name": "jeer",
-    "at": "The#3",
+    "at": "Doctors#1",
     "prompt": "wide shot, rows of doctors in dark frock coats jeering and waving their hands from steep wooden tiers, skylight, 1840s",
     "check": "Are rows of men waving their hands?",
     "clip": true,
@@ -279,7 +287,7 @@
    },
    {
     "name": "printer",
-    "at": "young#1",
+    "at": "printer#1",
     "prompt": "medium shot, a young printer pulling the lever of a wooden printing press, he is {abbott}, printing shop, lamp light",
     "check": "Is a young man at a printing press?",
     "clip": true,
@@ -305,7 +313,7 @@
    },
    {
     "name": "bound",
-    "at": "so#1",
+    "at": "chair#1",
     "prompt": "medium close-up, a young man in a white shirt bound to a wooden armchair, breathing fast, he is {abbott}, skylit wooden operating theatre, 1840s",
     "check": "Is a man bound to a chair?",
     "clip": true,
@@ -380,12 +388,12 @@
    },
    {
     "name": "scalpel",
-    "at": "The#5",
+    "at": "first#1",
     "prompt": "close-up, a hand holding an ivory handled scalpel above a sleeping man's neck, skylight, 1840s",
     "check": "Is a hand holding a scalpel?",
     "clip": true,
     "motion": "the scalpel lowers slowly, slow camera push in",
-    "hit": "cut#2"
+    "hit": "cut#1"
    },
    {
     "name": "lean",
@@ -396,7 +404,7 @@
    },
    {
     "name": "wake",
-    "at": "When#1",
+    "at": "Abbott#4",
     "prompt": "medium close-up, a young man waking in a wooden chair and rubbing his neck, he is {abbott}, bright skylight",
     "check": "Is a young man rubbing his neck?",
     "clip": true,
