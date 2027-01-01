@@ -1,0 +1,455 @@
+{
+ "script": {
+  "title": "Why One Doctor Watched Two Presidents Die",
+  "beats": [
+   {
+    "feel": "curiosity",
+    "lines": [
+     "An army surgeon kept watch beside two dying American presidents."
+    ]
+   },
+   {
+    "feel": "sympathy",
+    "lines": [
+     "Joseph Barnes joined the army as an assistant surgeon in 1840.",
+     "In Florida, there were too few medical officers.",
+     "He served at eight posts in two years.",
+     "Often he cared for two posts at the same time."
+    ]
+   },
+   {
+    "feel": "admiration",
+    "lines": [
+     "In the war with Mexico, he was chief surgeon of a cavalry brigade.",
+     "He took part in battle after battle, up to the capture of Mexico City."
+    ]
+   },
+   {
+    "feel": "pride",
+    "lines": [
+     "In Washington, Secretary of War Edwin Stanton quickly formed a high opinion of him.",
+     "In 1864, Barnes became Surgeon General of the Army."
+    ]
+   },
+   {
+    "feel": "dread",
+    "lines": [
+     "On April 14, 1865, President Lincoln was assassinated.",
+     "Barnes attended his deathbed.",
+     "That night, he also helped Secretary of State William Seward recover from an attack.",
+     "The next morning, Barnes oversaw Lincoln's autopsy in the White House."
+    ]
+   },
+   {
+    "feel": "recognition",
+    "lines": [
+     "You see, it's like the one mechanic a whole town trusts.",
+     "Every emergency ends up at his door."
+    ]
+   },
+   {
+    "feel": "sorrow",
+    "lines": [
+     "In 1881, President James Garfield was shot.",
+     "For weeks, Barnes served in the dying president's room.",
+     "The strain took a heavy toll on his health."
+    ]
+   },
+   {
+    "feel": "irony",
+    "lines": [
+     "In 1882, a new law forced retirement by age, and Barnes was nearly a year past it.",
+     "And the science society he co-founded later moved into Ford's Theater."
+    ]
+   }
+  ],
+  "key_words": [
+   "surgeon",
+   "presidents",
+   "Barnes",
+   "Florida",
+   "Mexico",
+   "Stanton",
+   "Lincoln",
+   "Seward",
+   "autopsy",
+   "Garfield",
+   "health",
+   "Ford's"
+  ],
+  "claims": [
+   {
+    "claim": "Barnes was commissioned an assistant surgeon on June 15, 1840.",
+    "url": "https://en.wikipedia.org/wiki/Joseph_Barnes_%28American_physician%29"
+   },
+   {
+    "claim": "In Florida, for two years he served at eight posts, often serving two or more posts at the same time, owing to the shortage of medical officers.",
+    "url": "https://en.wikipedia.org/wiki/Joseph_Barnes_%28American_physician%29"
+   },
+   {
+    "claim": "In the Mexican-American War he was chief surgeon of the cavalry brigade and took part in battles up to the capture of the capital.",
+    "url": "https://en.wikipedia.org/wiki/Joseph_Barnes_%28American_physician%29"
+   },
+   {
+    "claim": "In Washington, Secretary of War Edwin M. Stanton quickly gained a highly favorable impression of him.",
+    "url": "https://en.wikipedia.org/wiki/Joseph_Barnes_%28American_physician%29"
+   },
+   {
+    "claim": "On August 22, 1864, he was advanced to the position of Surgeon General.",
+    "url": "https://en.wikipedia.org/wiki/Joseph_Barnes_%28American_physician%29"
+   },
+   {
+    "claim": "On April 14, 1865, at the assassination of Lincoln and the attempted assassination of Seward, Barnes attended the death bed of Lincoln and ministered to the successful restoration of Seward.",
+    "url": "https://en.wikipedia.org/wiki/Joseph_Barnes_%28American_physician%29"
+   },
+   {
+    "claim": "The morning after Lincoln's death, an autopsy overseen by Barnes was performed in the White House.",
+    "url": "https://en.wikipedia.org/wiki/Joseph_Barnes_%28American_physician%29"
+   },
+   {
+    "claim": "In 1881, after President Garfield was shot, Barnes served for weeks in the chamber of the dying president, which took a heavy toll on his health.",
+    "url": "https://en.wikipedia.org/wiki/Joseph_Barnes_%28American_physician%29"
+   },
+   {
+    "claim": "An Act of Congress passed June 30, 1882 providing compulsory retirement for age found Barnes nearly a year past the statutory age.",
+    "url": "https://en.wikipedia.org/wiki/Joseph_Barnes_%28American_physician%29"
+   },
+   {
+    "claim": "In 1871 Barnes co-founded the Philosophical Society of Washington, which met in the annex of the Surgeon General's office before moving to Ford's Theater.",
+    "url": "https://en.wikipedia.org/wiki/Joseph_Barnes_%28American_physician%29"
+   }
+  ]
+ },
+ "film": {
+  "era": "1860s",
+  "music": "sad",
+  "cast": {
+   "barnes": "a 48 year old American army surgeon, tall and thin, a long oval face with deep set grey eyes, neat grey mutton chop side whiskers joined to a moustache, receding grey hair combed back, wearing a dark blue army frock coat with gold shoulder straps and a green sash, 1860s",
+   "stanton": "a 50 year old American statesman, short and stout, a round face with small round spectacles, a long bushy grey streaked brown beard, dark hair brushed back, wearing a black frock coat over a black waistcoat, 1860s"
+  },
+  "key_words": [
+   "surgeon",
+   "Barnes",
+   "Lincoln",
+   "Garfield",
+   "health",
+   "Ford's"
+  ],
+  "shots": [
+   {
+    "name": "hook",
+    "at": 0,
+    "prompt": "medium shot, an army surgeon in a dark blue coat leaning over a bed to check a pulse, he is {barnes}, dim bedroom, single candle, 1860s",
+    "check": "Is a man leaning over a bed?",
+    "clip": true,
+    "motion": "he presses two fingers to a wrist, slow camera push in",
+    "who": "barnes"
+   },
+   {
+    "name": "candle",
+    "at": "two#1",
+    "prompt": "close-up, a candle burning low on a bedside table beside a glass of water and a folded cloth, night",
+    "check": "Is there a candle on a bedside table?",
+    "move": "push"
+   },
+   {
+    "name": "salute",
+    "at": "Joseph#1",
+    "prompt": "medium shot, a young man in a new blue army uniform saluting in front of a stone fort, bright day, 1840",
+    "check": "Is a man saluting?",
+    "clip": true,
+    "motion": "he raises his hand in a salute, slow camera push in",
+    "xfade": true
+   },
+   {
+    "name": "case",
+    "at": "assistant#1",
+    "prompt": "close-up, hands packing steel surgical tools into a worn leather medical case, window light, 1840s",
+    "check": "Are hands packing a leather case?",
+    "clip": true,
+    "motion": "the hands close the case, slow camera push in"
+   },
+   {
+    "name": "swamp",
+    "at": "In#2",
+    "prompt": "wide shot, a steamy Florida swamp with tall palms and a small wooden army fort, hazy sun, 1840s",
+    "check": "Is there a swamp with palm trees?",
+    "move": "right"
+   },
+   {
+    "name": "cots",
+    "at": "too#1",
+    "prompt": "medium shot, rows of sick soldiers lying on cots in a crowded wooden hut, hot light, 1840s",
+    "check": "Are sick men lying on cots?",
+    "clip": true,
+    "motion": "a soldier turns on his cot, slow camera push in"
+   },
+   {
+    "name": "ride",
+    "at": "He#1",
+    "prompt": "medium shot, a young army doctor riding a horse along a sandy swamp trail under palms, 1840s",
+    "check": "Is a man riding a horse?",
+    "clip": true,
+    "motion": "the horse trots forward, slow camera push in"
+   },
+   {
+    "name": "stockade",
+    "at": "posts#1",
+    "prompt": "wide shot, a log stockade fort beside a swamp river, smoke rising from a chimney, 1840s",
+    "check": "Is there a log fort?",
+    "move": "pull"
+   },
+   {
+    "name": "bandage",
+    "at": "Often#1",
+    "prompt": "close-up, a young doctor's hands bandaging a soldier's arm, hot light, 1840s",
+    "check": "Are hands bandaging an arm?",
+    "clip": true,
+    "motion": "the hands wrap the bandage, slow camera push in"
+   },
+   {
+    "name": "mount",
+    "at": "two#3",
+    "prompt": "medium shot, a tired young doctor in a blue uniform climbing onto a horse outside a fort at dusk, 1840s",
+    "check": "Is a man climbing onto a horse?",
+    "clip": true,
+    "motion": "he swings into the saddle, slow camera push in"
+   },
+   {
+    "name": "cavalry",
+    "at": "In#4",
+    "prompt": "wide shot, a long column of cavalry riding across a dry Mexican plain, dust rising, 1840s",
+    "check": "Is there a column of riders?",
+    "move": "left",
+    "xfade": true
+   },
+   {
+    "name": "tend",
+    "at": "chief#1",
+    "prompt": "medium shot, an army surgeon kneeling to tend a wounded cavalryman beside a horse, dust and smoke, 1840s",
+    "check": "Is a man kneeling by a wounded soldier?",
+    "clip": true,
+    "motion": "he presses a cloth to the wound, slow camera push in"
+   },
+   {
+    "name": "smoke",
+    "at": "He#4",
+    "prompt": "wide shot, cannon smoke drifting over a hillside battlefield, 1840s Mexico",
+    "check": "Is there smoke over a battlefield?",
+    "clip": true,
+    "motion": "smoke rolls across the hill, slow camera push in",
+    "hit": "battle#2"
+   },
+   {
+    "name": "castle",
+    "at": "up#1",
+    "prompt": "low angle wide shot, a stone castle on a rocky hill with flags, smoke curling around its walls, 1840s",
+    "check": "Is there a castle on a hill?",
+    "move": "up"
+   },
+   {
+    "name": "stanton",
+    "at": "In#6",
+    "prompt": "medium shot, a stout bearded statesman in spectacles reading a report at a large desk, he is {stanton}, gaslit office, 1860s",
+    "check": "Is a bearded man reading at a desk?",
+    "clip": true,
+    "motion": "he turns a page, slow camera push in",
+    "who": "stanton",
+    "xfade": true
+   },
+   {
+    "name": "handshake",
+    "at": "quickly#1",
+    "prompt": "medium shot, two men in dark coats shaking hands in a gaslit office, 1860s",
+    "check": "Are two men shaking hands?",
+    "clip": true,
+    "motion": "they shake hands firmly, slow camera push in"
+   },
+   {
+    "name": "capitol",
+    "at": "In#7",
+    "prompt": "wide shot, a white domed government building in Washington under a grey sky, 1860s",
+    "check": "Is there a white domed building?",
+    "move": "push"
+   },
+   {
+    "name": "ledger",
+    "at": "Surgeon#4",
+    "prompt": "medium shot, a grey whiskered army surgeon opening a thick ledger on a big desk, he is {barnes}, gaslit office, 1860s",
+    "check": "Is a man opening a ledger?",
+    "clip": true,
+    "motion": "he opens the ledger, slow camera push in",
+    "who": "barnes"
+   },
+   {
+    "name": "street",
+    "at": "On#1",
+    "prompt": "wide shot, a dark Washington street at night with gas lamps and horse carriages, spring, 1860s",
+    "check": "Is there a street with gas lamps?",
+    "move": "right",
+    "xfade": true
+   },
+   {
+    "name": "hat",
+    "at": "President#1",
+    "prompt": "close-up, a black top hat lying on the red carpet of a theatre box, dim gaslight, 1860s",
+    "check": "Is there a top hat on a carpet?",
+    "move": "push",
+    "hit": "assassinated#1"
+   },
+   {
+    "name": "deathbed",
+    "at": "Barnes#3",
+    "prompt": "medium close-up, a grey whiskered surgeon leaning over a bed in a small crowded bedroom, he is {barnes}, dim lamp light, 1860s",
+    "check": "Is a man leaning over a bed?",
+    "clip": true,
+    "motion": "he bends closer to the bed, slow camera push in",
+    "who": "barnes"
+   },
+   {
+    "name": "house",
+    "at": "That#1",
+    "prompt": "wide shot, a tall brick townhouse at night with one lit upstairs window, gas lamp outside, 1860s",
+    "check": "Is there a brick townhouse at night?",
+    "move": "push"
+   },
+   {
+    "name": "seward",
+    "at": "helped#1",
+    "prompt": "medium shot, a white haired man lying propped on pillows with a bandaged face, dim bedroom, 1860s",
+    "check": "Is a man with bandages lying in bed?",
+    "clip": true,
+    "motion": "he breathes slowly, slow camera push in"
+   },
+   {
+    "name": "wrap",
+    "at": "Seward#1",
+    "prompt": "close-up, a surgeon's hands wrapping a clean bandage around a patient's jaw, lamp light",
+    "check": "Are hands wrapping a bandage?",
+    "clip": true,
+    "motion": "the hands wrap the bandage, slow camera push in"
+   },
+   {
+    "name": "whitehouse",
+    "at": "The#6",
+    "prompt": "wide shot, a white mansion with columns at grey dawn, bare trees and a quiet lawn, 1860s",
+    "check": "Is there a white mansion with columns?",
+    "move": "push"
+   },
+   {
+    "name": "doctors",
+    "at": "Lincoln's#1",
+    "prompt": "medium shot, three doctors in dark coats standing around a covered table in a quiet room, grey morning light",
+    "check": "Are doctors standing around a table?",
+    "clip": true,
+    "motion": "they bow their heads, slow camera push in"
+   },
+   {
+    "name": "town",
+    "at": "You#1",
+    "prompt": "wide shot, a small town main street with a smithy, townsfolk walking, warm afternoon, 1860s",
+    "check": "Is there a small town street?",
+    "move": "left",
+    "xfade": true
+   },
+   {
+    "name": "smith",
+    "at": "mechanic#1",
+    "prompt": "medium shot, a blacksmith hammering a glowing horseshoe on an anvil, sparks flying, warm forge light",
+    "check": "Is a man hammering on an anvil?",
+    "clip": true,
+    "motion": "he strikes the horseshoe, sparks fly, slow camera push in"
+   },
+   {
+    "name": "queue",
+    "at": "Every#1",
+    "prompt": "medium shot, a line of townsfolk waiting at a workshop door holding broken tools, warm light",
+    "check": "Are people waiting at a door?",
+    "clip": true,
+    "motion": "they shuffle forward, slow camera push in"
+   },
+   {
+    "name": "summer",
+    "at": "In#9",
+    "prompt": "wide shot, a white mansion with columns under heavy summer storm clouds, 1880s",
+    "check": "Is there a white mansion under clouds?",
+    "move": "push",
+    "xfade": true,
+    "hit": "shot#1"
+   },
+   {
+    "name": "vigil",
+    "at": "For#2",
+    "prompt": "medium shot, an older grey whiskered surgeon by a sickbed rubbing his tired eyes, he is {barnes}, oil lamp, 1880s",
+    "check": "Is a man rubbing his eyes?",
+    "clip": true,
+    "motion": "he rubs his eyes slowly, slow camera push in",
+    "who": "barnes"
+   },
+   {
+    "name": "hand",
+    "at": "dying#2",
+    "prompt": "close-up, a patient's hand lying limp on a white sheet, summer window light, 1880s",
+    "check": "Is a hand lying on a sheet?",
+    "clip": true,
+    "motion": "the fingers twitch slightly, slow camera push in"
+   },
+   {
+    "name": "cough",
+    "at": "The#10",
+    "prompt": "close-up, a pale grey whiskered surgeon coughing into a white handkerchief, he is {barnes}, dim study, 1880s",
+    "check": "Is a man coughing into a handkerchief?",
+    "clip": true,
+    "motion": "he coughs and lowers the handkerchief, slow camera push in",
+    "who": "barnes"
+   },
+   {
+    "name": "bottle",
+    "at": "toll#1",
+    "prompt": "close-up, a half empty medicine bottle and a spoon on a wooden nightstand, lamp light",
+    "check": "Is there a medicine bottle?",
+    "move": "push"
+   },
+   {
+    "name": "capitol2",
+    "at": "In#11",
+    "prompt": "low angle wide shot, a white domed government building on a bright summer day, 1880s",
+    "check": "Is there a white domed building?",
+    "move": "up"
+   },
+   {
+    "name": "seal",
+    "at": "forced#1",
+    "prompt": "close-up, a hand pressing a red wax seal onto a folded paper, gaslight",
+    "check": "Is a hand pressing a wax seal?",
+    "clip": true,
+    "motion": "the hand presses the seal down, slow camera push in"
+   },
+   {
+    "name": "coat",
+    "at": "Barnes#6",
+    "prompt": "medium shot, an old grey whiskered surgeon folding his blue army coat into a wooden trunk, he is {barnes}, dim office",
+    "check": "Is a man folding a coat?",
+    "clip": true,
+    "motion": "he lays the coat in the trunk, slow camera push in",
+    "who": "barnes"
+   },
+   {
+    "name": "society",
+    "at": "And#2",
+    "prompt": "medium shot, gentlemen in frock coats talking around a long table covered with brass scientific instruments, gaslight, 1870s",
+    "check": "Are men around a table with instruments?",
+    "clip": true,
+    "motion": "a man lifts a brass instrument, slow camera push in"
+   },
+   {
+    "name": "theatre",
+    "at": "moved#1",
+    "prompt": "wide shot, the brick front of an old theatre on a quiet Washington street, evening gas lamps, 1870s",
+    "check": "Is there a brick theatre building?",
+    "move": "push",
+    "hit": "Theater#1"
+   }
+  ]
+ }
+}
