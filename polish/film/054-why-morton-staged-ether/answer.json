@@ -287,7 +287,7 @@
    },
    {
     "name": "printer",
-    "at": "printer#1",
+    "at": "1846#1",
     "prompt": "medium shot, a young printer pulling the lever of a wooden printing press, he is {abbott}, printing shop, lamp light",
     "check": "Is a young man at a printing press?",
     "clip": true,
