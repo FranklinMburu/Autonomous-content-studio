@@ -22,7 +22,11 @@ save_ticket() {   # save_ticket <status> <result-file> [video-url]: record the o
   local t="$dir/$TICKET"
   mkdir -p "$t"
   cp "$result" "$t/result.md"
-  [ -f "$REPLY" ] && [ ! -f "$t/answer.json" ] && cp "$REPLY" "$t/answer.json"
+  # A pull request's answer goes to main only once it is accepted. A copy of one that needs fixes would conflict with
+  # the corrected answer on the same branch, and GitHub doesn't run "pull_request" workflows on a conflicted PR.
+  if [ -f "$REPLY" ] && [ ! -f "$t/answer.json" ] && ! { [ "$status" = needs-fix ] && [[ "$WHO" == "pull request #"* ]]; }; then
+    cp "$REPLY" "$t/answer.json"
+  fi
   python - "$t/ticket.json" "$status" "$url" "$WHO" <<'PY'
 import json, sys, datetime, pathlib
 p = pathlib.Path(sys.argv[1]); t = json.loads(p.read_text()) if p.exists() else {}
@@ -96,7 +100,8 @@ if [ "$ok" = no ]; then
     dir=$(mktemp -d); git clone -q --depth 1 --branch main "https://x-access-token:${GH_TOKEN}@github.com/${GITHUB_REPOSITORY}.git" "$dir" \
       && cp next_prompt.md "$dir/$TICKET/PROMPT.md" \
       && (cd "$dir" && git config user.name "content-studio-bot" && git config user.email "actions@users.noreply.github.com" \
-          && git add -A polish && git commit -qm "Polish ticket $NAME: next prompt" && git push -q origin main) || true
+          && git add -A polish && git commit -qm "Polish ticket $NAME: next prompt" \
+          && for i in 1 2 3 4; do git push -q origin main && break; sleep $((i * 3)); git pull -q --rebase origin main; done) || true
   fi
   exit 2
 fi
