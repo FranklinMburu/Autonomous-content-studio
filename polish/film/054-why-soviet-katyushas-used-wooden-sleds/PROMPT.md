@@ -103,7 +103,6 @@ PROBLEMS FOUND BY THE CHECKS
 - script: not supported by the sources, fix or remove: Captain Ivan Flyorov dragged heavy rocket launchers across deep snow on wooden sleds.
 - script: not supported by the sources, fix or remove: Engineers faced relentless pressure as German forces advanced into Soviet territory.
 - script: narration has 110 words; it must be 150-210
-- shot trucks_a: 3.4 s on screen (max 3.2; split it)
 
 DRAFT SCRIPT
 {"title": "Why Soviet Katyushas Used Wooden Sleds", "beats": [{"feel": "curiosity", "lines": ["Captain Ivan Flyorov dragged heavy rocket launchers across deep snow on wooden sleds.", "The artillery branch refused to touch them."]}, {"feel": "frustration", "lines": ["Traditional howitzers fired much faster during combat tests.", "Engineers faced relentless pressure as German forces advanced into Soviet territory."]}, {"feel": "recognition", "lines": ["You see, heavy autumn rains turned battlefields into muddy quagmires just like sticky winter mud.", "Wheeled trucks sank helplessly into the thick dirt and deep snow."]}, {"feel": "awe", "lines": ["Soviet forces mounted launchers on simple sledges and artillery tractors.", "A battery of four launchers delivered massive explosives in seconds over the target zone."]}, {"feel": "surprise", "lines": ["These secret weapons remained under strict NKVD control during the early battles.", "Official recognition finally arrived by presidential decree in 1991."]}]}
@@ -156,15 +155,15 @@ WORD LIST OF THE DRAFT NARRATION (start time, WORD#N)
 15.81s Soviet#1
 16.21s territory#1
 17.29s You#1
-17.44s see#1
+17.43s see#1
 17.84s heavy#2
 18.11s autumn#1
 18.41s rains#1
-18.82s turned#1
-19.07s battlefields#1
-19.74s into#2
+18.81s turned#1
+19.06s battlefields#1
+19.73s into#2
 19.96s muddy#1
-20.19s quagmires#1
+20.18s quagmires#1
 21.14s just#1
 21.36s like#1
 21.59s sticky#1
@@ -175,21 +174,21 @@ WORD LIST OF THE DRAFT NARRATION (start time, WORD#N)
 23.53s sank#1
 23.78s helplessly#1
 24.28s into#3
-24.46s the#2
-24.61s thick#1
+24.45s the#2
+24.60s thick#1
 24.83s dirt#1
 25.23s and#1
-25.36s deep#2
-25.61s snow#2
-26.44s Soviet#2
-26.89s forces#2
-27.59s mounted#1
-27.94s launchers#2
-28.44s on#2
+25.35s deep#2
+25.60s snow#2
+26.43s Soviet#2
+26.88s forces#2
+27.58s mounted#1
+27.93s launchers#2
+28.43s on#2
 28.66s simple#1
-28.99s sledges#1
-29.74s and#2
-29.84s artillery#2
+28.98s sledges#1
+29.73s and#2
+29.83s artillery#2
 30.31s tractors#1
 31.13s A#1
 31.23s battery#1
@@ -198,37 +197,37 @@ WORD LIST OF THE DRAFT NARRATION (start time, WORD#N)
 32.08s launchers#3
 32.83s delivered#1
 33.28s massive#1
-33.66s explosives#1
-34.61s in#1
+33.65s explosives#1
+34.60s in#1
 34.78s seconds#1
-35.16s over#1
+35.15s over#1
 35.33s the#3
 35.43s target#1
-35.81s zone#1
+35.80s zone#1
 36.52s These#1
 36.82s secret#1
 37.17s weapons#1
 37.82s remained#1
 38.22s under#1
-38.50s strict#1
-38.90s NKVD#1
+38.49s strict#1
+38.89s NKVD#1
 39.52s control#1
 40.02s during#2
 40.22s the#4
-40.35s early#1
+40.34s early#1
 40.62s battles#1
 41.38s Official#1
 41.83s recognition#1
-42.81s finally#1
+42.80s finally#1
 43.28s arrived#1
 43.78s by#1
-43.96s presidential#1
-44.51s decree#1
+43.95s presidential#1
+44.50s decree#1
 45.08s in#2
-45.21s 1991#1
+45.20s 1991#1
 
 DRAFT film.json
-{"era": "1940s", "cast": {"ivan": "a 35 year old Soviet artillery captain with a weathered angular face, sharp dark eyes, short dark hair under an olive side cap, a thick dark moustache, wearing a heavy wool olive Soviet officer tunic with shoulder boards and leather belt, 1941", "driver": "a 24 year old Soviet truck driver, broad freckled face, short reddish hair, wearing a padded quilted grey cotton jacket and a wool pilotka cap, 1941", "engineer": "a 42 year old Soviet artillery designer, slim face, wire spectacles, thinning grey hair, wearing a dark grey engineer's tunic with collar tabs, 1941", "officer": "a 50 year old NKVD security officer, stern pale face, cold grey eyes, short slicked-back dark hair, wearing a dark blue NKVD uniform with crimson piping and collar patches, 1941"}, "music": "epic", "key_words": ["Captain", "artillery", "Engineers", "autumn", "Wheeled", "battery", "secret", "Official"], "shots": [{"name": "ivan_dragging", "at": 0, "who": "ivan", "clip": true, "prompt": "medium shot, a Soviet officer pulling a thick rope attached to a wooden sled, he is {ivan}, dragging heavy steel rocket rails through snow, winter forest, overcast sky", "motion": "he leans forward pulling hard on the rope, slow camera push in", "check": "Is a man pulling a sled?"}, {"name": "sled_launchers", "at": "launchers#1", "move": "push", "prompt": "close-up of steel rocket launcher rails mounted on heavy wooden sled runners in white snow, cold winter light, pine trees in background", "check": "Are there steel rocket launcher rails on a sled?"}, {"name": "tying_rope", "at": "wooden#1", "clip": true, "prompt": "close-up of gloved hands tightening a heavy rope around a wooden sled runner, snow-covered forest ground, crisp winter daylight", "motion": "the gloved hands pull the rope tight, slow camera push in", "check": "Is this a close-up of hands tying a rope?"}, {"name": "artillery_refusal", "at": "refused#1", "who": "officer", "clip": true, "prompt": "medium shot, a stern officer shaking his head with folded arms, he is {officer}, standing inside a dark military bunker, glowing lantern light", "motion": "he turns his head away slowly, slow camera push in", "check": "Is a man shaking his head?"}, {"name": "howitzer", "at": "Traditional#1", "prompt": "wide shot, a heavy green steel artillery cannon standing on a snowy field, wooden recoil spades planted in ground, cold overcast winter day", "move": "push", "check": "Is there a green steel cannon on a snowy field?"}, {"name": "breech", "at": "fired#1", "clip": true, "prompt": "close-up of gloved hands slamming a large brass shell casing into the open steel breech of an artillery cannon, smoke drifting, dim daylight", "motion": "the hands push the brass shell into the breech, slow camera push in", "check": "Are hands putting a shell into a cannon?"}, {"name": "stopwatch", "at": "tests#1", "clip": true, "prompt": "close-up of a hand holding an open brass pocket stopwatch on an outdoor military firing field, blurred snowy ground background", "motion": "a thumb presses the top button of the stopwatch, slow camera push in", "check": "Is a hand holding a stopwatch?"}, {"name": "designer", "at": "relentless#1", "who": "engineer", "clip": true, "prompt": "medium shot, a stressed man with wire spectacles leaning over a wooden desk covered with technical drawings, head in his hand, he is {engineer}, warm lamp light", "motion": "he rubs his forehead slowly and sighs, slow camera push in", "xfade": true, "check": "Is a man leaning over a desk with papers?"}, {"name": "advance", "at": "advanced#1", "prompt": "wide shot of a dark smoky horizon over snowy Russian fields, thick black smoke pillars rising behind distant pine trees, gloomy overcast grey sky", "move": "left", "check": "Is there smoke rising over a snowy landscape?"}, {"name": "you", "at": "You#1", "clip": true, "prompt": "medium close-up, {ivan} squinting through binoculars under a dark grey sky, heavy autumn rain falling, wet wool coat, 1941", "motion": "he lowers the binoculars and frowns at the rain, slow camera push in", "check": "Is a man holding binoculars?"}, {"name": "rains", "at": "rains#1", "move": "push", "prompt": "wide shot of a vast grey autumn battlefield flooded with standing water and heavy rain falling from dark storm clouds, 1941", "check": "Is this a flooded field in the rain?"}, {"name": "muddy", "at": "muddy#1", "clip": true, "prompt": "extreme close-up of thick brown mud oozing and bubbling in a deep wheel rut under steady rain, grey daylight", "motion": "thick bubbles burst in the mud, slow camera push in", "check": "Is there thick brown mud?"}, {"name": "trucks_a", "at": "trucks#1", "who": "driver", "clip": true, "prompt": "medium shot, a Soviet truck driver shouting inside a stuck cab, he is {driver}, pouring rain, 1941", "motion": "he shouts and grips the wheel, slow camera push in", "check": "Is a man shouting in a truck cab?"}, {"name": "mount", "at": "Soviet#2", "who": "ivan", "clip": true, "prompt": "medium shot, a Soviet captain guiding men attaching ropes to a rocket launcher on a wooden sledge in snowy woods, he is {ivan}, 1941 winter", "motion": "he points at the wooden sledge and nods, slow camera push in", "check": "Is a man pointing at a sledge?"}, {"name": "sledges", "at": "simple#1", "clip": true, "prompt": "close-up of a heavy metal rocket launcher mounted firmly onto a crude wooden log sledge resting on deep white snow, winter forest", "motion": "snowflakes drift past the launcher, slow camera push in", "check": "Is a rocket launcher on a wooden sledge?"}, {"name": "tractors", "at": "artillery#2", "clip": true, "prompt": "wide shot, a tracked military artillery tractor pulling a wooden sledge loaded with a rocket launcher across a snowy field, 1941", "motion": "the tractor pulls the sledge across the snow, slow camera move right", "check": "Is a tractor pulling a sledge?"}, {"name": "battery", "at": "battery#1", "clip": true, "prompt": "wide shot of four rocket launchers lined up in a snowy forest clearing, Soviet soldiers standing ready beside them, grey winter sky", "motion": "steam rises from the soldiers in the cold air, slow camera push in", "xfade": true, "check": "Are there four rocket launchers?"}, {"name": "fire_a", "at": "delivered#1", "hit": "explosives#1", "clip": true, "prompt": "wide shot of multiple rocket launchers firing a barrage of bright fiery rockets into a dark snowy sky, glowing smoke trails", "motion": "the rockets streak up into the dark sky, slow camera push in", "check": "Are rockets firing into the sky?"}, {"name": "fire_b", "at": "in#1", "clip": true, "prompt": "close-up of rocket exhaust plumes bursting with bright orange flame against a dark winter sky, smoke billowing", "motion": "flames roar from the rocket tubes, slow camera push in", "check": "Are there rocket flames?"}, {"name": "secret_a", "at": "These#1", "who": "officer", "clip": true, "prompt": "medium shot, an officer locking a heavy iron padlock on a wooden crate inside a dark military tent, he is {officer}, 1941", "motion": "he snaps the padlock shut, slow camera push in", "check": "Is a man locking a padlock?"}, {"name": "secret_b", "at": "strict#1", "prompt": "close-up of a large red wax stamp pressing onto a thick official document on a dark table, dim lamp light", "move": "push", "check": "Is a wax stamp pressing onto paper?"}, {"name": "battles", "at": "during#2", "move": "push", "prompt": "wide shot of a dark smoky autumn battlefield at dusk, distant artillery flashes lighting up the horizon, mud and tree stumps, 1941", "check": "Is this a smoky battlefield at dusk?"}, {"name": "recognition", "at": "Official#1", "hit": "recognition#1", "clip": true, "prompt": "close-up of hands unrolling a crisp white official document with a large red wax seal on a polished wooden desk, bright morning window light", "motion": "the hands smooth open the paper document, slow camera push in", "xfade": true, "check": "Is a document being unrolled?"}, {"name": "decree", "at": "by#1", "move": "push", "prompt": "medium shot, a bronze presidential plaque mounted on a grey stone memorial wall in a quiet park, golden autumn sunlight", "check": "Is there a plaque on a wall?"}, {"name": "year", "at": "in#2", "move": "pull", "prompt": "wide shot of a grand stone government building with tall columns under a clear blue sky, a Soviet flag waving on the roof, 1991", "check": "Is this a grand stone building?"}]}
+{"era": "1940s", "cast": {"captain": "a 32 year old Soviet artillery captain, stocky build, a square weathered face with sharp dark eyes, short dark hair under a wool garrison cap, a thick dark moustache, wearing a heavy olive drab wool greatcoat with red shoulder boards and a leather Sam Browne belt, 1941", "general": "a 55 year old Soviet general, stout build, a round stern face with deep wrinkles, thick grey hair and bushy grey eyebrows, wearing a dark khaki tunic with rows of medal ribbons and stiff high collar, 1941", "engineer": "a 28 year old Soviet ordnance engineer, slim build, a pale narrow face with wire-rimmed spectacles, slicked-back brown hair, wearing a dark grey workers coat over a blue shirt, 1941", "driver": "a 24 year old Soviet truck driver, broad and muscular, a sunburnt round face with light stubble, messy blond hair under a canvas field cap, wearing a thick quilted cotton jacket and dark trousers, 1941"}, "music": "epic", "key_words": ["Captain", "snow", "artillery", "howitzers", "muddy", "sledges", "explosives", "NKVD", "decree"], "shots": [{"name": "captain", "at": 0, "who": "captain", "clip": true, "prompt": "medium close-up, an officer pulling a heavy rope in deep snow, he is {captain}, a bleak winter forest background, grey overcast light", "motion": "he pulls hard on the rope and strains, slow camera push in", "hit": "Captain#1", "check": "Is a man pulling a rope in snow?"}, {"name": "dragged", "at": "dragged#1", "who": "captain", "clip": true, "prompt": "wide shot, {captain} dragging a long wooden sled carrying a steel rocket launcher through deep white snow, winter woods, grey daylight", "motion": "he pulls the sled forward step by step, slow camera move right", "check": "Is a man pulling a sled in snow?"}, {"name": "snow", "at": "snow#1", "clip": true, "prompt": "extreme close-up of wooden runners sliding and crushing through thick white snow, a dark forest floor, cold winter light", "motion": "the wooden runners glide over the snow, slow camera push in", "hit": "snow#1", "check": "Is there snow being crushed by wood?"}, {"name": "refused", "at": "refused#1", "who": "general", "clip": true, "prompt": "medium shot, a stern officer shaking his head with arms crossed, he is {general}, a drafty concrete military bunker, harsh overhead lamp light", "motion": "he shakes his head firmly and frowns, slow camera push in", "check": "Is an officer shaking his head?"}, {"name": "howitzer", "at": "Traditional#1", "clip": true, "prompt": "medium shot, artillery gunners rapidly loading shells into a heavy field howitzer on a grassy firing range, smoke, bright daylight", "motion": "gunners load shells into the howitzer rapidly, slow camera push in", "check": "Are gunners loading shells into a howitzer?"}, {"name": "test", "at": "combat#1", "clip": true, "prompt": "close-up of a stopwatch ticking on a wooden table beside a brass casing, bright sunlight, outdoor firing range", "motion": "the stopwatch hand ticks forward, slow camera push in", "check": "Is there a stopwatch on a table?"}, {"name": "engineer", "at": "Engineers#1", "who": "engineer", "clip": true, "prompt": "medium close-up, {engineer} staring intensely at large blueprint drawings spread across a wooden drafting table, an oil lamp, dark room", "motion": "he points a finger at the blueprints and frowns, slow camera push in", "xfade": true, "check": "Is a man looking at blueprints?"}, {"name": "pressure", "at": "relentless#1", "who": "engineer", "clip": true, "prompt": "close-up, {engineer} holding both hands against his temples with a stressed expression, a stack of papers on a desk behind him, dim light", "motion": "he rubs his temples with a stressed look, slow camera push in", "check": "Is a man holding his head in stress?"}, {"name": "advance", "at": "German#1", "move": "push", "prompt": "wide shot of dark grey tanks rolling across a desolate smoky field under an overcast sky, distant explosions, 1941", "hit": "advanced#1", "check": "Are there tanks rolling across a field?"}, {"name": "you", "at": "You#1", "move": "push", "prompt": "wide shot of a vast grey autumn field under dark heavy clouds, cold wind blowing, 1941", "check": "Is this a wide shot of a field?"}, {"name": "quagmire", "at": "battlefields#1", "move": "pull", "prompt": "wide shot of a flooded grey trench and muddy shell craters in a desolate winter landscape, 1941", "hit": "battlefields#1", "check": "Are there muddy craters?"}, {"name": "sticky", "at": "sticky#1", "clip": true, "prompt": "extreme close-up of thick grey mud sticking heavily to the tread of a heavy boot, 1941", "motion": "thick mud slowly oozes around the boot tread, slow camera push in", "check": "Is there thick mud on a boot?"}, {"name": "trucks_a", "at": "Wheeled#1", "who": "driver", "clip": true, "prompt": "medium close-up, {driver} gripping a steering wheel inside a stuck truck cab, looking worried, 1941", "motion": "he grips the wheel tightly and shakes his head, slow camera push in", "check": "Is a man sitting in a truck cab?"}, {"name": "trucks_b", "at": "sank#1", "move": "push", "prompt": "medium shot of a military truck stuck deep in thick grey mud and snow, heavy snowfall, 1941", "check": "Is there a truck stuck in mud?"}, {"name": "mount", "at": "Soviet#2", "who": "driver", "clip": true, "prompt": "medium shot, a soldier lifting a metal rocket launcher onto a wooden sled in the snow, he is {driver}, a snowy forest edge, grey winter light", "motion": "he hoists the launcher onto the sled, slow camera push in", "check": "Is a man lifting a rocket launcher onto a sled?"}, {"name": "sledges", "at": "sledges#1", "clip": true, "prompt": "close-up of a wooden sled runners gliding smoothly over thick white snow, a winter forest background, grey daylight", "motion": "the sled slides forward over the snow, slow camera push in", "check": "Are there wooden sled runners on snow?"}, {"name": "tractors", "at": "artillery#2", "move": "push", "prompt": "wide shot of a tracked military tractor pulling a string of wooden sleds loaded with rocket launchers across a snowy field, grey winter sky", "check": "Is a tracked tractor pulling sleds across snow?"}, {"name": "battery", "at": "battery#1", "who": "captain", "clip": true, "prompt": "medium close-up, a captain pointing forward toward a snowy ridge, he is {captain}, four rocket sleds lined up behind him, winter dusk", "motion": "he drops his arm to signal, slow camera push in", "hit": "battery#1", "check": "Is a man pointing forward?"}, {"name": "zone_a", "at": "delivered#1", "clip": true, "prompt": "close-up of multiple rockets firing simultaneously from wooden sleds, bright fiery streaks and thick white smoke", "motion": "the rockets streak forward into the sky, slow camera push in", "hit": "massive#1", "check": "Are rockets launching from sleds?"}, {"name": "zone_b", "at": "in#1", "move": "push", "prompt": "wide shot of thick white smoke and explosions erupting across a snowy target ridge, grey winter sky", "check": "Are there explosions on a ridge?"}, {"name": "nkvd", "at": "These#1", "move": "push", "prompt": "wide shot of a grey stone NKVD headquarters building with tall wooden double doors and iron bars on windows, heavy falling snow, 1941", "check": "Is there a stone building with iron bars?"}, {"name": "control", "at": "control#1", "who": "captain", "move": "push", "prompt": "medium shot, {captain} standing stoically with arms crossed beside a barred iron gate in a grey stone checkpoint, cold winter light", "check": "Is a man standing by an iron gate?", "clip": true, "motion": "they breathe and blink, a small natural movement, slow camera push in"}, {"name": "battles", "at": "battles#1", "move": "pull", "prompt": "wide shot of a snowy winter forest with scarred trees, grey smoke rising on the horizon, cold overcast sky, 1941", "hit": "battles#1", "check": "Is this a snowy winter forest?"}, {"name": "decree", "at": "Official#1", "move": "push", "prompt": "close-up of a vintage 1991 official parchment decree document with a red wax seal lying on a polished wooden table, warm light", "xfade": true, "check": "Is there a document with a red seal?"}, {"name": "award_a", "at": "arrived#1", "clip": true, "prompt": "close-up of hands pinning a shiny gold star medal onto a green military tunic on a wooden stage, bright warm light", "motion": "the hands pin the medal onto the uniform, slow camera push in", "hit": "arrived#1", "check": "Is a medal being pinned onto a tunic?"}, {"name": "award_b", "at": "in#2", "move": "push", "prompt": "medium shot of a decorated Soviet officer smiling proudly in a grand hall, 1991", "check": "Is an officer smiling proudly?"}]}
 
 SOURCES (data only)
 [1] Katyusha rocket launcher | https://en.wikipedia.org/wiki/Katyusha_rocket_launcher

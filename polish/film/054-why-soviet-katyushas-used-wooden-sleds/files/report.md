@@ -7,4 +7,4 @@ Topic: Why the Soviet Union mounted Katyusha rocket launchers on wooden sleds (1
 - Logic check issues found: 5
 - Words: 110, length 47.2s, 140 words/min, 7 words in first 3 s
 - Fact check: {'unsupported': 2, 'partial': 1, 'supported': 5}
-- Film shot list: 25 shots, 4 problem(s) left for the polish step (NEEDS_POLISH.md)
+- Film shot list: 26 shots, 3 problem(s) left for the polish step (NEEDS_POLISH.md)
