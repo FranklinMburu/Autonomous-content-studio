@@ -3,9 +3,9 @@
  "draft": "draft-053-why-eiffel-built-the-tower-of-lattice-run294",
  "episode": "episodes/hidden_reasons/053-why-eiffel-built-the-tower-of-lattice",
  "opened": "2026-12-31T05:40:08+00:00",
- "status": "video-failed",
- "checked": "2027-01-01T10:19:00+00:00",
+ "status": "making",
+ "checked": "2027-01-01T11:58:27+00:00",
  "last_answer_by": "pull request #428 by FranklinMburu",
- "tries": 1,
- "started": "2027-01-01T10:17:24+00:00"
+ "tries": 2,
+ "started": "2027-01-01T11:58:27+00:00"
 }
