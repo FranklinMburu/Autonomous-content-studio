@@ -1,0 +1,86 @@
+{
+ "title": "Why Soviet Katyushas Used Wooden Sleds",
+ "channel": "Hidden Reasons",
+ "topic": "Why the Soviet Union mounted Katyusha rocket launchers on wooden sleds (1941) to enable rapid movement over snowy terrain",
+ "voice": "af_heart",
+ "speed": 1.15,
+ "pace": {
+  "gap_line": 0.22,
+  "gap_beat": 0.42,
+  "lead_in": 0.08,
+  "tail": 0.7,
+  "trim_tail": 0.06
+ },
+ "beats": [
+  {
+   "feel": "curiosity",
+   "lines": [
+    "Captain Ivan Flyorov dragged heavy rocket launchers across deep snow on wooden sleds.",
+    "The artillery branch refused to touch them."
+   ]
+  },
+  {
+   "feel": "frustration",
+   "lines": [
+    "Traditional howitzers fired much faster during combat tests.",
+    "Engineers faced relentless pressure as German forces advanced into Soviet territory."
+   ]
+  },
+  {
+   "feel": "recognition",
+   "lines": [
+    "You see, heavy autumn rains turned battlefields into muddy quagmires just like sticky winter mud.",
+    "Wheeled trucks sank helplessly into the thick dirt and deep snow."
+   ]
+  },
+  {
+   "feel": "awe",
+   "lines": [
+    "Soviet forces mounted launchers on simple sledges and artillery tractors.",
+    "A battery of four launchers delivered massive explosives in seconds over the target zone."
+   ]
+  },
+  {
+   "feel": "surprise",
+   "lines": [
+    "These secret weapons remained under strict NKVD control during the early battles.",
+    "Official recognition finally arrived by presidential decree in 1991."
+   ]
+  }
+ ],
+ "claims": [
+  {
+   "claim": "Captain Ivan Flyorov commanded the first experimental artillery battery of Katyusha rocket launchers in July 1941.",
+   "url": "https://en.wikipedia.org/wiki/Katyusha_rocket_launcher"
+  },
+  {
+   "claim": "The artillery branch was not fond of the Katyusha because it took up to 50 minutes to load and fire 24 rounds.",
+   "url": "https://en.wikipedia.org/wiki/Katyusha_rocket_launcher"
+  },
+  {
+   "claim": "Heavy autumn rains turned battlefields into muddy quagmires.",
+   "url": "https://en.wikipedia.org/wiki/Soviet_Union_in_World_War_II"
+  },
+  {
+   "claim": "Sledges were used alongside trucks, artillery tractors, tanks, and armoured trains.",
+   "url": "https://en.wikipedia.org/wiki/Katyusha_rocket_launcher"
+  },
+  {
+   "claim": "The multiple rocket launchers were top secret at the beginning of World War II and under NKVD control.",
+   "url": "https://en.wikipedia.org/wiki/Katyusha_rocket_launcher"
+  },
+  {
+   "claim": "The Katyusha rocket launcher received official recognition by presidential decree in 1991.",
+   "url": "https://en.wikipedia.org/wiki/Katyusha_rocket_launcher"
+  }
+ ],
+ "key_words": [
+  "sleds",
+  "artillery",
+  "muddy",
+  "quagmires",
+  "launchers",
+  "secret",
+  "NKVD"
+ ]
+}

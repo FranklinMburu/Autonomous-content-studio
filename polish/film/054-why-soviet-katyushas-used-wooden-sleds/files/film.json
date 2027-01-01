@@ -1,0 +1,225 @@
+{
+ "era": "1940s",
+ "cast": {
+  "ivan": "a 35 year old Soviet artillery captain with a weathered angular face, sharp dark eyes, short dark hair under an olive side cap, a thick dark moustache, wearing a heavy wool olive Soviet officer tunic with shoulder boards and leather belt, 1941",
+  "driver": "a 24 year old Soviet truck driver, broad freckled face, short reddish hair, wearing a padded quilted grey cotton jacket and a wool pilotka cap, 1941",
+  "engineer": "a 42 year old Soviet artillery designer, slim face, wire spectacles, thinning grey hair, wearing a dark grey engineer's tunic with collar tabs, 1941",
+  "officer": "a 50 year old NKVD security officer, stern pale face, cold grey eyes, short slicked-back dark hair, wearing a dark blue NKVD uniform with crimson piping and collar patches, 1941"
+ },
+ "music": "epic",
+ "key_words": [
+  "Captain",
+  "artillery",
+  "Engineers",
+  "autumn",
+  "Wheeled",
+  "battery",
+  "secret",
+  "Official"
+ ],
+ "shots": [
+  {
+   "name": "ivan_dragging",
+   "at": 0,
+   "who": "ivan",
+   "clip": true,
+   "prompt": "medium shot, a Soviet officer pulling a thick rope attached to a wooden sled, he is {ivan}, dragging heavy steel rocket rails through snow, winter forest, overcast sky",
+   "motion": "he leans forward pulling hard on the rope, slow camera push in",
+   "check": "Is a man pulling a sled?"
+  },
+  {
+   "name": "sled_launchers",
+   "at": "launchers#1",
+   "move": "push",
+   "prompt": "close-up of steel rocket launcher rails mounted on heavy wooden sled runners in white snow, cold winter light, pine trees in background",
+   "check": "Are there steel rocket launcher rails on a sled?"
+  },
+  {
+   "name": "tying_rope",
+   "at": "wooden#1",
+   "clip": true,
+   "prompt": "close-up of gloved hands tightening a heavy rope around a wooden sled runner, snow-covered forest ground, crisp winter daylight",
+   "motion": "the gloved hands pull the rope tight, slow camera push in",
+   "check": "Is this a close-up of hands tying a rope?"
+  },
+  {
+   "name": "artillery_refusal",
+   "at": "refused#1",
+   "who": "officer",
+   "clip": true,
+   "prompt": "medium shot, a stern officer shaking his head with folded arms, he is {officer}, standing inside a dark military bunker, glowing lantern light",
+   "motion": "he turns his head away slowly, slow camera push in",
+   "check": "Is a man shaking his head?"
+  },
+  {
+   "name": "howitzer",
+   "at": "Traditional#1",
+   "prompt": "wide shot, a heavy green steel artillery cannon standing on a snowy field, wooden recoil spades planted in ground, cold overcast winter day",
+   "move": "push",
+   "check": "Is there a green steel cannon on a snowy field?"
+  },
+  {
+   "name": "breech",
+   "at": "fired#1",
+   "clip": true,
+   "prompt": "close-up of gloved hands slamming a large brass shell casing into the open steel breech of an artillery cannon, smoke drifting, dim daylight",
+   "motion": "the hands push the brass shell into the breech, slow camera push in",
+   "check": "Are hands putting a shell into a cannon?"
+  },
+  {
+   "name": "stopwatch",
+   "at": "tests#1",
+   "clip": true,
+   "prompt": "close-up of a hand holding an open brass pocket stopwatch on an outdoor military firing field, blurred snowy ground background",
+   "motion": "a thumb presses the top button of the stopwatch, slow camera push in",
+   "check": "Is a hand holding a stopwatch?"
+  },
+  {
+   "name": "designer",
+   "at": "relentless#1",
+   "who": "engineer",
+   "clip": true,
+   "prompt": "medium shot, a stressed man with wire spectacles leaning over a wooden desk covered with technical drawings, head in his hand, he is {engineer}, warm lamp light",
+   "motion": "he rubs his forehead slowly and sighs, slow camera push in",
+   "xfade": true,
+   "check": "Is a man leaning over a desk with papers?"
+  },
+  {
+   "name": "advance",
+   "at": "advanced#1",
+   "prompt": "wide shot of a dark smoky horizon over snowy Russian fields, thick black smoke pillars rising behind distant pine trees, gloomy overcast grey sky",
+   "move": "left",
+   "check": "Is there smoke rising over a snowy landscape?"
+  },
+  {
+   "name": "you",
+   "at": "You#1",
+   "clip": true,
+   "prompt": "medium close-up, {ivan} squinting through binoculars under a dark grey sky, heavy autumn rain falling, wet wool coat, 1941",
+   "motion": "he lowers the binoculars and frowns at the rain, slow camera push in",
+   "check": "Is a man holding binoculars?"
+  },
+  {
+   "name": "rains",
+   "at": "rains#1",
+   "move": "push",
+   "prompt": "wide shot of a vast grey autumn battlefield flooded with standing water and heavy rain falling from dark storm clouds, 1941",
+   "check": "Is this a flooded field in the rain?"
+  },
+  {
+   "name": "muddy",
+   "at": "muddy#1",
+   "clip": true,
+   "prompt": "extreme close-up of thick brown mud oozing and bubbling in a deep wheel rut under steady rain, grey daylight",
+   "motion": "thick bubbles burst in the mud, slow camera push in",
+   "check": "Is there thick brown mud?"
+  },
+  {
+   "name": "trucks_a",
+   "at": "trucks#1",
+   "who": "driver",
+   "clip": true,
+   "prompt": "medium shot, a Soviet truck driver shouting inside a stuck cab, he is {driver}, pouring rain, 1941",
+   "motion": "he shouts and grips the wheel, slow camera push in",
+   "check": "Is a man shouting in a truck cab?"
+  },
+  {
+   "name": "mount",
+   "at": "Soviet#2",
+   "who": "ivan",
+   "clip": true,
+   "prompt": "medium shot, a Soviet captain guiding men attaching ropes to a rocket launcher on a wooden sledge in snowy woods, he is {ivan}, 1941 winter",
+   "motion": "he points at the wooden sledge and nods, slow camera push in",
+   "check": "Is a man pointing at a sledge?"
+  },
+  {
+   "name": "sledges",
+   "at": "simple#1",
+   "clip": true,
+   "prompt": "close-up of a heavy metal rocket launcher mounted firmly onto a crude wooden log sledge resting on deep white snow, winter forest",
+   "motion": "snowflakes drift past the launcher, slow camera push in",
+   "check": "Is a rocket launcher on a wooden sledge?"
+  },
+  {
+   "name": "tractors",
+   "at": "artillery#2",
+   "clip": true,
+   "prompt": "wide shot, a tracked military artillery tractor pulling a wooden sledge loaded with a rocket launcher across a snowy field, 1941",
+   "motion": "the tractor pulls the sledge across the snow, slow camera move right",
+   "check": "Is a tractor pulling a sledge?"
+  },
+  {
+   "name": "battery",
+   "at": "battery#1",
+   "clip": true,
+   "prompt": "wide shot of four rocket launchers lined up in a snowy forest clearing, Soviet soldiers standing ready beside them, grey winter sky",
+   "motion": "steam rises from the soldiers in the cold air, slow camera push in",
+   "xfade": true,
+   "check": "Are there four rocket launchers?"
+  },
+  {
+   "name": "fire_a",
+   "at": "delivered#1",
+   "hit": "explosives#1",
+   "clip": true,
+   "prompt": "wide shot of multiple rocket launchers firing a barrage of bright fiery rockets into a dark snowy sky, glowing smoke trails",
+   "motion": "the rockets streak up into the dark sky, slow camera push in",
+   "check": "Are rockets firing into the sky?"
+  },
+  {
+   "name": "fire_b",
+   "at": "in#1",
+   "clip": true,
+   "prompt": "close-up of rocket exhaust plumes bursting with bright orange flame against a dark winter sky, smoke billowing",
+   "motion": "flames roar from the rocket tubes, slow camera push in",
+   "check": "Are there rocket flames?"
+  },
+  {
+   "name": "secret_a",
+   "at": "These#1",
+   "who": "officer",
+   "clip": true,
+   "prompt": "medium shot, an officer locking a heavy iron padlock on a wooden crate inside a dark military tent, he is {officer}, 1941",
+   "motion": "he snaps the padlock shut, slow camera push in",
+   "check": "Is a man locking a padlock?"
+  },
+  {
+   "name": "secret_b",
+   "at": "strict#1",
+   "prompt": "close-up of a large red wax stamp pressing onto a thick official document on a dark table, dim lamp light",
+   "move": "push",
+   "check": "Is a wax stamp pressing onto paper?"
+  },
+  {
+   "name": "battles",
+   "at": "during#2",
+   "move": "push",
+   "prompt": "wide shot of a dark smoky autumn battlefield at dusk, distant artillery flashes lighting up the horizon, mud and tree stumps, 1941",
+   "check": "Is this a smoky battlefield at dusk?"
+  },
+  {
+   "name": "recognition",
+   "at": "Official#1",
+   "hit": "recognition#1",
+   "clip": true,
+   "prompt": "close-up of hands unrolling a crisp white official document with a large red wax seal on a polished wooden desk, bright morning window light",
+   "motion": "the hands smooth open the paper document, slow camera push in",
+   "xfade": true,
+   "check": "Is a document being unrolled?"
+  },
+  {
+   "name": "decree",
+   "at": "by#1",
+   "move": "push",
+   "prompt": "medium shot, a bronze presidential plaque mounted on a grey stone memorial wall in a quiet park, golden autumn sunlight",
+   "check": "Is there a plaque on a wall?"
+  },
+  {
+   "name": "year",
+   "at": "in#2",
+   "move": "pull",
+   "prompt": "wide shot of a grand stone government building with tall columns under a clear blue sky, a Soviet flag waving on the roof, 1991",
+   "check": "Is this a grand stone building?"
+  }
+ ]
+}
