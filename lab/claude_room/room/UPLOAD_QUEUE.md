@@ -29,3 +29,4 @@ Method notes: click the title box once (real click) before the execCommand fill;
 # 30 Dec 16:23 UTC run: held (below the 8 bar), on shorts/sc: ron-bottle 7.5, ron-tractor 7, lacy-plan 5.5. Upload ron-bottle/ron-tractor only on Franklin's word, and only before the white room ends (~1 Jan); after that they are stale.
 # 31 Dec 08:23 UTC run: ron-jug uploaded (public, see POSTED.md). ron-bottle is now superseded (its Day-1 moment is ron-jug's first 2 s): do not upload it. ron-tractor 7 and lacy-plan 5.5 stay held.
 # 31 Dec 16:23 UTC run: nothing added, nothing uploaded. ron-tractor 7 and lacy-plan 5.5 stay held (stale once the white room ends ~1 Jan 05:00 UTC).
+# 1 Jan 2027 09:40 UTC run: ron-exit uploaded (public, see POSTED.md). The white room has ended, so ron-tractor 7 and lacy-plan 5.5 are now stale: do not upload. Queue: dog-L1 held, k03 held.
