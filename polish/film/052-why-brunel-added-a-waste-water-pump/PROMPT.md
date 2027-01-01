@@ -74,8 +74,6 @@ Return JSON only: {"era": "...", "cast": {...}, "key_words": [...], "music": "<o
            {"name": ..., "at": ..., "prompt": ..., "check": "Is ...?", "move": "push"}, ...]}
 
 CHANNEL MEMORY (earlier videos; do not reuse these looks for new people, avoid these exact scenes):
-- 040-why-bell-s-first-clear-call-used-water: cast bell = a 30 year old Scottish American inventor, tall and thin, a long angular pale face with a high forehead and deep set dark eyes, dark curly hair swept back, clean shaven cheeks with a short pointed dark goatee, wearing a dark plum velvet frock coat over a cream waistcoat with a white shirt and black cravat, 1870s; mother = a 52 year old American woman, plump and soft shouldered, a round ruddy face with kind brown eyes and a small double chin, auburn hair with silver streaks braided and pinned under a deep blue bonnet, wearing a deep blue wool day dress with a white lace collar and a cream knitted shawl, 1860s; watson = a 29 year old American mechanic, lean and wiry, a narrow olive skinned face with a strong square jaw and dark brown eyes, curly black hair, clean shaven, wearing a dark green flannel shirt with rolled sleeves and a black leather apron, 1870s; gray = a 41 year old American electrical engineer, tall and broad shouldered, a square face with heavy brows, straight black hair parted in the middle, a long full black beard, wearing a dark navy blue frock coat over a grey waistcoat with a gold watch chain, 1870s; critic = a 58 year old American patent examiner, stocky and broad shouldered, a round ruddy face with a bulbous nose and heavy jowls, curly grey hair swept back, a full bushy white beard, wearing a dark brown wool sack coat over a mustard yellow waistcoat with a white shirt, 1870s
-  scenes: medium close-up, a man with a short dark goatee pressing his lips to a | close-up, a plump woman with auburn hair braided under a deep blue bon | close-up, a woman raising one hand to her cheek and smiling brightly,  | wide shot, an 1876 Boston street at dusk with horse-drawn carriages, g | medium shot, a tall thin man with a short dark goatee in a dark plum f | close-up of a rolled parchment tied with a red ribbon and a red wax se | wide shot, a Boston harbour with tall masted sailing ships and a busy  | medium shot, a tall broad shouldered man with a long full black beard  | medium shot, two bearded men in dark 1870s frock coats facing each oth | medium shot, three men in dark 1870s frock coats pointing accusingly a | medium close-up, a thin man with a short dark goatee in a dark plum fr | medium shot, a man drawing a diagram with a pencil on large paper at a
 - 041-why-bosch-needed-steel-that-would-not-cr: cast bosch = a 47 year old German chemist, tall and lean, a long angular pale face with a strong square jaw, deep-set grey-blue eyes, a high forehead with thinning light brown hair combed flat, clean shaven with no moustache, wearing a dark olive green double-breasted frock coat over a slate grey waistcoat with a stiff white shirt and dark tie, 1910s; haber = a 41 year old German chemist, stocky and broad shouldered, a round ruddy face with small blue eyes, curly dark brown hair, a full bushy dark brown beard, wearing a dark brown waistcoat over a white rolled-sleeve shirt, 1909; director = a 55 year old German chemical company director, heavy and broad, a puffy round face with a bulbous nose, bald head with grey hair at the sides, a thick grey walrus moustache, wearing a dark navy pinstripe three-piece suit with a gold watch chain, 1909; engineer = a 38 year old German mechanical engineer, lean and wiry, a square jaw with heavy brows, short dark hair under a flat cap, wearing a rust brown leather apron over a blue work shirt with rolled sleeves, 1910s; officer = a 44 year old German artillery officer, tall and square shouldered, a hard pale face with a straight nose, short dark hair, a trimmed dark moustache, wearing a field grey military tunic with a high collar and a peaked cap, 1910s; farben = a 52 year old German chemical executive, tall and thin, a long pale face with narrow cold eyes, slicked back sandy blond hair, clean shaven, wearing a black double-breasted suit with a stiff white shirt and dark tie, 1930s
   scenes: medium close-up, a lean man in a dark olive green frock coat tightenin | close-up, a thick steel pressure tube splitting along a jagged seam wi | medium shot, a heavy company director pointing at a large unfolded fac | close-up, a small tabletop laboratory machine with glass tubes and a t | medium shot, a tall lean clean-shaven chemist in a dark olive green fr | medium shot, a stocky bearded chemist leaning over a small glass react | close-up, a tiny glass tube in a tabletop apparatus with a faint wisp  | extreme close-up, a single amber drop swelling at the tip of a thin gl | close-up, a tall lean chemist holding up a tiny glass vial holding onl | wide shot, a huge empty industrial factory hall with tall riveted stee | medium close-up, a heavy dark steel cylinder splitting with a deep jag | close-up, a man holding a brass magnifying glass over a damaged dark s
 - 042-why-hutton-saw-deep-time-in-tilted-rocks: cast hutton = a 54 year old Scottish physician and geologist, lean and wiry, a weathered lined face with a high forehead and deep-set grey eyes, thinning sandy grey hair, bushy grey eyebrows, clean shaven, wearing a dark brown wool frock coat over a cream waistcoat and white cravat, 1780s; playfair = a 40 year old Scottish physician and mathematician, tall and upright, a long oval pale face with thin lips, thinning dark brown hair combed forward, small round wire spectacles, clean shaven, wearing a dark navy blue wool coat over a buff waistcoat and white cravat, 1788; hall = a 38 year old Scottish baronet, sturdy and broad shouldered, a square ruddy face with a firm jaw, short dark curly hair, long dark sideburns, clean shaven, wearing a plum coloured wool coat with silver buttons over a cream waistcoat, 1788; geikie = a 45 year old Scottish geologist, broad build, a round ruddy face with a full dark brown beard and moustache, short thinning brown hair, wearing a dark brown tweed suit with a white shirt and dark tie, 1870s; neptunist = a 56 year old German geologist professor, short and slight, a narrow pale face with a long pointed nose and thin lips, thin grey hair combed flat, a small neat grey moustache, wearing a deep teal blue frock coat with brass buttons over a mustard yellow waistcoat and white cravat, 1790s; miner = a 38 year old Scottish coal miner, stocky and muscular, a soot blackened square face with a scruffy black beard, short matted black hair under a brown cloth cap, wearing a faded blue wool shirt with rolled sleeves and a brown canvas waistcoat, 1780s
@@ -98,109 +96,227 @@ CHANNEL MEMORY (earlier videos; do not reuse these looks for new people, avoid t
   scenes: low angle medium shot, {architect} standing at the base of the dome ra | low angle wide shot looking straight up at the uncovered round oculus  | low angle wide shot of the vast interior of a Roman concrete dome with | high angle close-up of the crown of a huge concrete dome, a thin ring  | medium shot, a stocky builder standing on wooden scaffolding high insi | close-up, a builder's hands pressing a pale porous pumice stone block  | medium close-up, a builder holding up a pale porous pumice block in bo | medium shot, a Roman architect standing on a marble floor pointing upw | low angle wide shot, a stoneworker pointing up at a vast smooth grey c | extreme close-up, a hand sliding along the plain grey concrete ring of | medium shot, an emperor raising one hand toward the towering concrete  | extreme close-up of a smooth grey concrete dome surface with no metal 
 - 051-why-gunpowder-needed-so-much-saltpeter: cast maker = a 46 year old English gunpowder maker, lean and wiry with a soot-blackened weathered face, deep-set brown eyes and a long straight nose, short iron-grey hair, a stubbly grey beard, wearing a soot-stained brown leather apron over a dark olive green wool shirt with rolled sleeves, 1600s; apprentice = a 19 year old English apprentice, slight and pale with a freckled round face, messy blond hair, clean shaven, wearing a faded mustard yellow linen shirt under a brown leather jerkin with dark trousers, 1600s; captain = a 38 year old English military captain, tall and broad shouldered with a square jaw and a thin brown moustache, short dark brown hair, wearing a crimson red wool doublet with buff leather breeches and a polished steel gorget, 1600s; chemist = a 57 year old English apothecary, tall and thin with a long pale lined face, a high forehead, thinning grey hair and a neat pointed grey beard, wearing a dark blue wool gown over a cream linen shirt with a white collar, 1600s; saltmaker = a 34 year old English saltpeter maker, stocky and muscular with a broad sun-browned face, curly black hair and a full black beard, wearing a dark brown coat dusted white with salt crystals over a leather apron, 1600s
   scenes: medium shot, a gunpowder maker grinding black charcoal in a stone mort | close-up, a hand dropping pale yellow sulfur lumps into a stone mortar | close-up, a wooden pestle grinding white saltpeter crystals into a bla | close-up, black gunpowder flashing with a fast bright orange flame in  | close-up, two soot-stained hands tipping black charcoal lumps and a pa | close-up of a single black charcoal lump in a shallow clay dish on a s | close-up, a hand pouring fine black gunpowder from a small wooden scoo | medium shot, a military captain firing an old matchlock musket on a st | close-up, a stocky man in a salt-dusted coat holding up a wooden bowl  | medium close-up, a thin apothecary raising a clear glass jar of white  | close-up of a heavy stone balance pan heaped high with white saltpeter | medium close-up, a young man stirring a large wooden bowl of mostly wh
+- 052-why-millikan-chose-oil-droplets: cast millikan = a 41 year old American physicist, broad-shouldered and sturdy, a square clean-shaven face with a strong chin and lively dark eyes, dark brown hair parted on the side, wearing a charcoal grey three-piece wool suit with a high white wing collar and a dark red tie, 1900s; fletcher = a 25 year old American graduate student, tall and very thin, a long narrow youthful face with big ears, wavy reddish-brown hair, clean shaven, no glasses, wearing rolled-up white shirtsleeves, a brown knitted vest and a green bow tie, 1900s; edison = a 62 year old American inventor, stocky with a round belly, a broad clean-shaven face with bushy white eyebrows, thick untidy white hair falling over his forehead, wearing a rumpled black suit, a loose black string tie and a stained white cotton work coat, 1900s
+  scenes: close-up, a physicist peering into a brass microscope aimed at two rou | extreme close-up of one tiny shining oil drop floating in the dark gap | close-up of two round polished metal plates held one above the other b | wide shot of a grey stone university building with gothic towers and t | medium shot, two elderly professors in black frock coats shaking their | close-up, an elderly professor squinting at a pinch of fine grey powde | close-up of a bright blue electric spark jumping between two brass bal | extreme close-up of golden honey pouring in one smooth unbroken stream | medium shot, two men leaning over a brass and glass apparatus on a wor | close-up, a thin young man squeezing a rubber bulb sprayer attached to | extreme close-up of a fine mist of tiny oil drops puffing out of a sma | close-up of a round glass chamber filled with softly glowing drifting 
 
 PROBLEMS FOUND BY THE CHECKS
-- script: not supported by the sources, fix or remove: Brunel wrestled a massive iron pump onto a steep hillside.
-- script: not supported by the sources, fix or remove: Engineers laughed, saying the GWR could run without it.
-- script: not supported by the sources, fix or remove: Rain flooded the new line’s low‑lying sections.
-- script: not supported by the sources, fix or remove: Water pooled in the ballast, slowing the trains.
-- script: not supported by the sources, fix or remove: Brunel installed a “waste‑water” pump to lift water out of the track bed, keeping the rails dry and the wheels turning.
-- script: not supported by the sources, fix or remove: The pump, meant for drainage, later powered the very steam engines that hauled his trains.
-- script: narration has 82 words; it must be 150-210
-- film.json is missing: write it
+- shot cut: only 0.50 s on screen (min 0.7)
+- shot crowd: 3.7 s on screen (max 3.2; split it)
+- shot coins: 3.5 s on screen (max 3.2; split it)
 
 DRAFT SCRIPT
-{"title": "Why Brunel Added a Waste‑Water Pump", "beats": [{"feel": "curiosity", "lines": ["Brunel wrestled a massive iron pump onto a steep hillside."]}, {"feel": "skepticism", "lines": ["Engineers laughed, saying the GWR could run without it."]}, {"feel": "tension", "lines": ["Rain flooded the new line’s low‑lying sections.", "Water pooled in the ballast, slowing the trains."]}, {"feel": "recognition", "lines": ["You see, it’s like trying to run a marathon with soggy shoes."]}, {"feel": "awe", "lines": ["Brunel installed a “waste‑water” pump to lift water out of the track bed, keeping the rails dry and the wheels turning."]}, {"feel": "surprise", "lines": ["The pump, meant for drainage, later powered the very steam engines that hauled his trains."]}]}
+{"title": "Why Brunel Pumped Air to Move Trains", "beats": [{"feel": "curiosity", "lines": ["Brunel hitched a train with no engine to a long pipe."]}, {"feel": "tension", "lines": ["In the 1840s, engineers were desperate to find alternatives to steam engines."]}, {"feel": "intrigue", "lines": ["In September 1844, Brunel and Gooch visited an atmospheric railway in Dún Laoghaire.", "Each train had no engine and was connected to a pipe.", "Huge pumps at each end of the line pushed air through the pipe."]}, {"feel": "recognition", "lines": ["You see, it's like blowing a pea through a straw."]}, {"feel": "hope", "lines": ["Brunel saw his chance on the South Devon Railway.", "Air could take trains up steeper hills, on a more direct route.", "He dreamed of a green railway.", "Passengers would not be bombarded with steam and ash."]}, {"feel": "doubt", "lines": ["George and Robert Stephenson thought it too impractical.", "So did Gooch."]}, {"feel": "pride", "lines": ["The piping was so expensive that Brunel cut it to a single track.", "It opened to Teignmouth on 13 September 1847.", "Pumping stations with square chimneys stood every 2 miles.", "By January 1848, trains ran at about 68 miles per hour."]}, {"feel": "dread", "lines": ["But the valve joining train to pipe leaked constantly.", "In winter, the pipe froze solid.", "Rats ate it."]}, {"feel": "surprise", "lines": ["The last straw was the valve itself.", "Tannin reacted with iron oxide, and it tore from its rivets.", "Replacing it would cost £25,000."]}]}
 CLAIMS IN THE DRAFT
-- {'claim': 'Brunel installed a waste‑water pump on the Great Western Railway in 1841 to remove water from the track bed and keep the line operational.', 'url': 'https://en.wikipedia.org/wiki/Great_Western_Railway'}
-- {'claim': 'Engineers initially dismissed the need for such a pump, believing the line could operate without it.', 'url': 'https://en.wikipedia.org/wiki/Isambard_Kingdom_Brunel'}
+- {'claim': 'In September 1844, Brunel travelled with Gooch to Dún Laoghaire to visit their so-called atmospheric railway, where each train had no engine and was connected to a pipe; air was pushed through the pipe by huge pumps at each end of the line.', 'url': 'https://en.wikipedia.org/wiki/Isambard_Kingdom_Brunel'}
+- {'claim': 'Brunel could use the atmospheric system on the South Devon Railway because it allowed a more direct route with steeper inclines, and he envisaged a green railway in which passengers would not be bombarded with steam and ash.', 'url': 'https://en.wikipedia.org/wiki/Isambard_Kingdom_Brunel'}
+- {'claim': 'George and Robert Stephenson thought it too impractical, as did Gooch.', 'url': 'https://en.wikipedia.org/wiki/Isambard_Kingdom_Brunel'}
+- {'claim': 'The piping was so expensive that Brunel reduced the line to a single track; it opened to Teignmouth on 13 September 1847, with pumping stations at 2-mile intervals with square chimneys.', 'url': 'https://en.wikipedia.org/wiki/Isambard_Kingdom_Brunel'}
+- {'claim': 'By 10 January 1848 trains could run at approximately 68 miles per hour.', 'url': 'https://en.wikipedia.org/wiki/Isambard_Kingdom_Brunel'}
+- {'claim': 'The valve leaked constantly, the pipe froze solid in winter and was eaten by rats, and the valve tore from its rivets due to the reaction of tannin with iron oxide, with an estimated replacement cost of £25,000.', 'url': 'https://en.wikipedia.org/wiki/Isambard_Kingdom_Brunel'}
 
 WORD LIST OF THE DRAFT NARRATION (start time, WORD#N)
 0.12s Brunel#1
-0.47s wrestled#1
-0.82s a#1
-0.95s massive#1
-1.37s iron#1
-1.70s pump#1
-2.10s onto#1
-2.30s a#2
-2.37s steep#1
-2.60s hillside#1
-3.56s Engineers#1
-4.18s laughed#1
-4.83s saying#1
-5.13s the#1
-5.23s GWR#1
-5.93s could#1
-6.11s run#1
-6.33s without#1
-6.66s it#1
-7.21s Rain#1
-7.53s flooded#1
-7.78s the#2
-7.88s new#1
-8.03s line’s#1
-8.53s low‑lying#1
-9.18s sections#1
-10.01s Water#1
-10.33s pooled#1
-10.63s in#1
-10.68s the#3
-10.78s ballast#1
-11.43s slowing#1
-11.76s the#4
-11.86s trains#1
-12.84s You#1
-13.01s see#1
-13.41s it’s#1
-13.54s like#1
-13.69s trying#1
-13.89s to#1
-13.99s run#2
-14.11s a#3
-14.16s marathon#1
-14.71s with#1
-14.89s soggy#1
-15.26s shoes#1
-16.10s Brunel#2
-16.50s installed#1
-16.95s a#4
-17.05s “waste‑water”#1
-17.80s pump#2
-18.17s to#2
-18.30s lift#1
-18.57s water#2
-18.85s out#1
-18.94s of#1
-19.02s the#5
-19.12s track#1
-19.42s bed#1
-20.07s keeping#1
-20.35s the#6
-20.45s rails#1
-20.82s dry#1
-21.37s and#1
-21.47s the#7
-21.57s wheels#1
-21.92s turning#1
-22.80s The#8
-22.90s pump#3
-23.32s meant#1
-23.52s for#1
-23.67s drainage#1
-24.47s later#1
-24.72s powered#1
-25.05s the#9
-25.17s very#1
-25.50s steam#1
-25.82s engines#1
-26.35s that#1
-26.50s hauled#1
-26.75s his#1
-26.92s trains#2
+0.47s hitched#1
+0.72s a#1
+0.80s train#1
+1.27s with#1
+1.45s no#1
+1.67s engine#1
+2.05s to#1
+2.17s a#2
+2.27s long#1
+2.55s pipe#1
+3.31s In#1
+3.56s the#1
+3.91s 1840s#1
+4.66s engineers#1
+5.26s were#1
+5.41s desperate#1
+5.89s to#2
+5.99s find#1
+6.21s alternatives#1
+6.89s to#3
+7.01s steam#1
+7.31s engines#1
+8.27s In#2
+8.42s September#1
+8.97s 1844#1
+10.22s Brunel#2
+10.52s and#1
+10.64s Gooch#1
+11.02s visited#1
+11.37s an#1
+11.52s atmospheric#1
+12.24s railway#1
+12.84s in#3
+12.99s Dún#1
+13.22s Laoghaire#1
+14.03s Each#1
+14.30s train#2
+14.63s had#1
+14.80s no#2
+15.00s engine#2
+15.68s and#2
+15.78s was#1
+15.93s connected#1
+16.40s to#4
+16.50s a#3
+16.58s pipe#2
+17.19s Huge#1
+17.54s pumps#1
+17.89s at#1
+18.01s each#2
+18.21s end#1
+18.34s of#1
+18.40s the#2
+18.51s line#1
+18.96s pushed#1
+19.26s air#1
+19.46s through#1
+19.61s the#3
+19.71s pipe#3
+20.52s You#1
+20.70s see#1
+21.09s it's#1
+21.22s like#1
+21.39s blowing#1
+21.64s a#4
+21.72s pea#1
+21.97s through#2
+22.12s a#5
+22.19s straw#1
+23.00s Brunel#3
+23.36s saw#1
+23.50s his#1
+23.68s chance#1
+24.05s on#1
+24.12s the#4
+24.23s South#1
+24.53s Devon#1
+24.83s Railway#2
+25.52s Air#2
+25.72s could#1
+25.84s take#1
+26.02s trains#1
+26.34s up#1
+26.52s steeper#1
+26.84s hills#1
+27.42s on#2
+27.54s a#6
+27.62s more#1
+27.79s direct#1
+28.17s route#1
+28.78s He#1
+28.91s dreamed#1
+29.23s of#2
+29.29s a#7
+29.41s green#1
+29.71s railway#3
+30.43s Passengers#1
+31.08s would#1
+31.18s not#1
+31.36s be#1
+31.45s bombarded#1
+31.93s with#2
+32.13s steam#2
+32.53s and#3
+32.68s ash#1
+33.48s George#1
+33.86s and#4
+33.98s Robert#1
+34.31s Stephenson#1
+35.16s thought#1
+35.33s it#1
+35.43s too#1
+35.58s impractical#1
+36.53s So#1
+36.66s did#1
+36.84s Gooch#2
+37.70s The#5
+37.80s piping#1
+38.22s was#2
+38.35s so#2
+38.55s expensive#1
+39.40s that#1
+39.55s Brunel#4
+39.92s cut#1
+40.10s it#2
+40.20s to#5
+40.30s a#8
+40.42s single#1
+40.75s track#1
+41.38s It#3
+41.52s opened#1
+41.90s to#6
+42.02s Teignmouth#1
+42.75s on#3
+42.98s 13#1
+43.40s September#2
+43.92s 1847#1
+45.20s Pumping#1
+45.57s stations#1
+46.12s with#3
+46.27s square#1
+46.59s chimneys#1
+47.24s stood#1
+47.52s every#1
+47.82s 2#1
+47.97s miles#1
+48.68s By#1
+48.88s January#1
+49.35s 1848#1
+50.50s trains#2
+50.90s ran#1
+51.20s at#2
+51.28s about#1
+51.58s 68#1
+52.08s miles#2
+52.43s per#1
+52.58s hour#1
+53.32s But#1
+53.45s the#6
+53.55s valve#1
+53.90s joining#1
+54.22s train#3
+54.55s to#7
+54.65s pipe#4
+55.20s leaked#1
+55.50s constantly#1
+56.38s In#4
+56.51s winter#1
+57.02s the#7
+57.12s pipe#5
+57.42s froze#1
+57.70s solid#1
+58.49s Rats#1
+58.79s ate#1
+58.99s it#4
+59.66s The#8
+59.77s last#1
+60.02s straw#2
+60.27s was#3
+60.37s the#9
+60.49s valve#2
+60.77s itself#1
+61.47s Tannin#1
+61.84s reacted#1
+62.29s with#4
+62.49s iron#1
+62.79s oxide#1
+63.62s and#5
+63.72s it#5
+63.82s tore#1
+64.14s from#1
+64.27s its#1
+64.39s rivets#1
+65.10s Replacing#1
+65.63s it#6
+65.70s would#2
+65.83s cost#1
+66.43s £25,000#1
 
 DRAFT film.json
-(none yet)
+{"era": "1840s", "cast": {"brunel": "a 41 year old English engineer, short and slight, a pale clean-shaven face with bright dark eyes, thick dark brown hair with long bushy sideburns, a tall black stovepipe hat, a black frock coat over a plum red waistcoat, 1840s", "gooch": "a 28 year old English railway engineer, tall and broad, a ruddy round face, wavy copper red hair and a short copper red beard, a light grey tweed coat with a dark green cravat, 1840s", "stephenson": "a 41 year old English engineer, heavyset, a broad square face with a strong jaw, receding grey-streaked brown hair, clean shaven, a dark olive green frock coat over a cream waistcoat, 1840s", "driver": "a 50 year old railway driver, stocky, a weathered face with a bushy white beard, a flat blue cloth cap and a sooty brown canvas jacket, 1840s"}, "key_words": ["pipe", "pumps", "straw", "Stephenson", "chimneys", "68", "valve", "rats"], "music": "curious", "shots": [{"name": "hook", "at": 0, "prompt": "medium shot, an engineer kneeling and resting his hand on a long iron pipe laid between railway rails, he is {brunel}, an old wooden carriage behind him, green countryside, grey morning light", "check": "Is a man kneeling beside a pipe on railway tracks?", "clip": true, "motion": "he presses his palm on the pipe and looks along it, slow camera push in", "who": "brunel"}, {"name": "noengine", "at": "engine#1", "prompt": "close-up of an old wooden railway carriage standing alone on rails with nothing in front of it, green fields, grey morning light", "check": "Is there a wooden railway carriage on rails?", "move": "push"}, {"name": "steam", "at": "1840s#1", "prompt": "wide shot of an old steam locomotive puffing thick black smoke beside a crowded brick station platform, 1840s, hazy daylight", "check": "Is a steam locomotive puffing smoke?", "clip": true, "motion": "black smoke billows from its chimney, slow camera pan right", "xfade": true}, {"name": "plans", "at": "alternatives#1", "prompt": "close-up, three engineers in frock coats leaning over large drawings of machines on a wooden table, one pointing, lamp light, 1840s office", "check": "Are men leaning over drawings on a table?", "clip": true, "motion": "one man taps the drawing with his finger, slow camera push in"}, {"name": "harbour", "at": "september#1", "prompt": "wide shot of a small seaside harbour town with grey stone piers and sailing boats on a calm grey sea, 1840s Ireland, soft morning light", "check": "Is there a harbour town by the sea?", "move": "right", "xfade": true}, {"name": "gooch", "at": "gooch#1", "prompt": "medium shot, a tall young engineer tipping his hat on a windy seaside railway platform, he is {gooch}, grey sky", "check": "Is a man tipping his hat?", "clip": true, "motion": "he lifts his hat and smiles, slow camera push in", "who": "gooch"}, {"name": "line", "at": "atmospheric#1", "prompt": "wide shot of a long pipe running between railway rails far into the distance along the coast, a small wooden carriage on the rails, overcast light", "check": "Is a pipe running between railway rails?", "move": "push"}, {"name": "driver", "at": "each#1", "prompt": "medium shot, a railway driver turning a brake wheel on the front of a wooden carriage with no engine, he is {driver}, seaside railway, grey light", "check": "Is a man turning a brake wheel?", "clip": true, "motion": "he turns the brake wheel slowly, slow camera push in", "who": "driver"}, {"name": "pipe", "at": "connected#1", "prompt": "close-up of a thick iron pipe with a long slot along its top lying between wooden railway sleepers, grey light", "check": "Is there a thick iron pipe between railway sleepers?", "move": "left"}, {"name": "pump", "at": "huge#1", "prompt": "close-up of a huge iron steam pump with a big turning flywheel inside a brick engine house, glowing furnace light", "check": "Is there a big iron flywheel?", "clip": true, "motion": "the flywheel turns and pistons move, slow camera push in"}, {"name": "glide", "at": "pushed#1", "prompt": "medium shot, an old wooden railway carriage gliding along rails with no engine and no smoke, green fields, bright morning light", "check": "Is a wooden railway carriage on rails?", "clip": true, "motion": "the carriage rolls slowly forward, slow camera pan left"}, {"name": "straw", "at": "you#1", "prompt": "close-up, a small boy in a brown wool cap blowing hard through a long reed straw, cheeks puffed, sunny cottage garden, 1840s", "check": "Is a boy blowing through a straw?", "clip": true, "motion": "he puffs his cheeks and blows, slow camera push in", "xfade": true}, {"name": "pea", "at": "pea#1", "prompt": "extreme close-up of a small green pea flying out of the end of a reed straw, sunny garden, soft focus background", "check": "Is there a green pea?", "move": "push"}, {"name": "map", "at": "brunel#3", "prompt": "close-up, an engineer pointing at a large map spread on a wooden table, he is {brunel}, candle light, 1840s office", "check": "Is a man pointing at a map?", "clip": true, "motion": "he slides his finger along the map, slow camera push in", "who": "brunel", "xfade": true}, {"name": "devon", "at": "south#1", "prompt": "wide shot of red sandstone cliffs above a sandy Devon beach and a calm blue sea, bright clouds", "check": "Are there red cliffs above a beach?", "move": "right"}, {"name": "hill", "at": "air#2", "prompt": "low angle of a steep railway track climbing a green hillside above the sea, Devon coast, bright clouds", "check": "Is a railway track climbing a steep hill?", "move": "up"}, {"name": "climb", "at": "hills#1", "prompt": "medium shot, a wooden railway carriage with no engine climbing a steep track up a green hill, bright clouds", "check": "Is a wooden railway carriage on a steep track?", "clip": true, "motion": "the carriage creeps slowly uphill, slow camera pan up"}, {"name": "route", "at": "direct#1", "prompt": "high angle of a straight railway line cutting directly through rolling green hills, bright sunshine", "check": "Is a straight railway line cutting through hills?", "move": "pull"}, {"name": "window", "at": "dreamed#1", "prompt": "close-up, an engineer smiling and gazing out of a window at green hills, he is {brunel}, warm afternoon light", "check": "Is a man smiling at a window?", "clip": true, "motion": "he smiles slowly, slow camera push in", "who": "brunel"}, {"name": "ash", "at": "passengers#1", "prompt": "medium shot, passengers in bonnets and top hats coughing as black smoke and ash blow over an open railway carriage, 1840s, hazy light", "check": "Are passengers coughing in smoke?", "clip": true, "motion": "they wave the smoke from their faces, slow camera pan right"}, {"name": "soot", "at": "steam#2", "prompt": "close-up, a woman in a bonnet brushing black ash off her sleeve in an open railway carriage, hazy light", "check": "Is a woman brushing ash off her sleeve?", "clip": true, "motion": "she brushes her sleeve, slow camera push in"}, {"name": "stephenson", "at": "george#1", "prompt": "medium shot, a heavyset engineer shaking his head with his arms folded, he is {stephenson}, wood-panelled meeting room, grey window light", "check": "Is a man shaking his head with arms folded?", "clip": true, "motion": "he shakes his head slowly, slow camera push in", "who": "stephenson"}, {"name": "dismiss", "at": "impractical#1", "prompt": "close-up, a heavyset engineer waving his hand dismissively, he is {stephenson}, wood-panelled meeting room, grey window light", "check": "Is a man waving his hand?", "clip": true, "motion": "he waves his hand away, slow camera push in", "who": "stephenson", "hit": "impractical#1"}, {"name": "goochno", "at": "gooch#2", "prompt": "close-up, a red-bearded young engineer frowning and shaking his head, he is {gooch}, wood-panelled room, grey window light", "check": "Is a man frowning?", "clip": true, "motion": "he frowns and shakes his head, slow camera push in", "who": "gooch"}, {"name": "pipes", "at": "piping#1", "prompt": "wide shot of long rows of heavy iron pipes stacked beside a railway cutting, workmen in caps nearby, grey daylight", "check": "Are there stacked iron pipes?", "move": "left", "xfade": true}, {"name": "cut", "at": "cut#1", "prompt": "close-up, a frowning engineer drawing a line across a big map with a pencil, he is {brunel}, lamp light, 1840s office", "check": "Is a man drawing on a map with a pencil?", "clip": true, "motion": "he draws the pencil across the map, slow camera push in", "who": "brunel"}, {"name": "single", "at": "single#1", "prompt": "high angle of one lonely railway track curving along a red cliff above the sea, bright sunshine", "check": "Is there a railway track along a cliff?", "move": "pull"}, {"name": "crowd", "at": "opened#1", "prompt": "wide shot of a cheering crowd in 1840s clothes waving hats beside a railway in a seaside town, bright sunshine", "check": "Is a crowd waving hats?", "clip": true, "motion": "people wave their hats in the air, slow camera pan right"}, {"name": "station", "at": "pumping#1", "prompt": "wide shot of a stone engine house with a tall square chimney beside a seaside railway, smoke rising, blue sky", "check": "Is there a stone building with a square chimney?", "clip": true, "motion": "smoke drifts from the chimney, slow camera push in"}, {"name": "coast", "at": "every#1", "prompt": "high angle of a long railway along the coast with distant stone engine houses and square chimneys, sunny day", "check": "Is there a railway along the coast?", "move": "pull"}, {"name": "speed", "at": "january#1", "prompt": "medium shot, a wooden railway carriage racing along a seaside track with no engine, sea spray, bright cold light", "check": "Is a wooden railway carriage on a track by the sea?", "clip": true, "motion": "the carriage speeds forward, slow camera pan left"}, {"name": "wind", "at": "68#1", "prompt": "close-up, a laughing woman holding her bonnet on in a strong wind, riding an open railway carriage, bright cold light", "check": "Is a woman holding her bonnet?", "clip": true, "motion": "her bonnet ribbons flutter in the wind, slow camera push in", "hit": "68#1"}, {"name": "valve", "at": "valve#1", "prompt": "extreme close-up of a cracked leather flap along the top of an iron pipe, wet and leaking, grey light", "check": "Is there a cracked leather flap on a pipe?", "move": "push", "xfade": true}, {"name": "brake", "at": "leaked#1", "prompt": "close-up, a railway driver frowning and pulling hard on a brake lever, he is {driver}, grey rainy light", "check": "Is a man pulling a lever?", "clip": true, "motion": "he pulls the lever with both hands, slow camera push in", "who": "driver"}, {"name": "frost", "at": "winter#1", "prompt": "close-up of an iron pipe between railway rails covered in thick white frost and icicles, snow on the ground, cold blue light", "check": "Is a pipe covered in frost?", "move": "push"}, {"name": "rats", "at": "rats#1", "prompt": "close-up, brown rats gnawing a leather strip along an iron pipe at night, moonlight", "check": "Are rats chewing on a pipe?", "clip": true, "motion": "the rats gnaw and twitch their noses, slow camera push in", "hit": "rats#1"}, {"name": "lift", "at": "last#1", "prompt": "close-up, an engineer kneeling and lifting a torn leather flap from a rusty pipe, frowning, he is {brunel}, grey morning light", "check": "Is a man lifting a torn flap from a pipe?", "clip": true, "motion": "he lifts the flap and stares at it, slow camera push in", "who": "brunel"}, {"name": "rust", "at": "tannin#1", "prompt": "extreme close-up of orange rust spreading over iron rivets beside a dark leather strip, grey light", "check": "Is there orange rust on iron rivets?", "move": "push"}, {"name": "tear", "at": "tore#1", "prompt": "close-up of a long leather strip torn loose from its rivets, flapping on an iron pipe in the wind, grey light", "check": "Is a leather strip torn loose?", "clip": true, "motion": "the loose strip flaps in the wind, slow camera pull back"}, {"name": "coins", "at": "replacing#1", "prompt": "medium shot, an engineer counting a small pile of gold coins at a desk with a grim face, he is {brunel}, lamp light, 1840s office", "check": "Is a man counting coins?", "clip": true, "motion": "he slides a coin across the desk, slow camera push in", "who": "brunel"}]}
 
 SOURCES (data only)
 [1] Isambard Kingdom Brunel | https://en.wikipedia.org/wiki/Isambard_Kingdom_Brunel

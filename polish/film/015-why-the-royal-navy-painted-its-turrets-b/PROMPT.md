@@ -74,242 +74,244 @@ Return JSON only: {"era": "...", "cast": {...}, "key_words": [...], "music": "<o
            {"name": ..., "at": ..., "prompt": ..., "check": "Is ...?", "move": "push"}, ...]}
 
 CHANNEL MEMORY (earlier videos; do not reuse these looks for new people, avoid these exact scenes):
-- 012-why-carnot-tracked-heat-instead-of-engin: cast carnot = a 28 year old slim French army engineer with a narrow oval face, dark brown curly hair swept over his forehead, a clean-shaven chin, sharp dark eyes, wearing a dark navy blue military tunic with gold epaulettes and brass buttons, a white leather cross-belt and white trousers, 1820s; british = a 46 year old stocky British steam engineer with a broad ruddy face, a thick curly ginger beard, bushy ginger eyebrows, a soot-streaked dark brown waistcoat over a rolled-sleeve white shirt, 1820s; french = a 39 year old tall lean French engineer with a long pale lined face, dark hair greying at the temples, long dark sideburns, a dark green frock coat over a grey waistcoat and black cravat, 1820s; worker = a 34 year old burly French foundry worker with a square sun-darkened face, black curly hair, a thick black moustache, a brown leather apron over a faded blue shirt, 1820s; woman = a 30 year old French woman with a round face, dark brown hair in a neat bun under a white linen cap, a blue cotton dress with white sleeves and a white apron, 1820s
-  scenes: medium shot, a young French army engineer leaning over a wooden desk d | extreme close-up of a hand-drawn ink diagram of a cylinder steam engin | medium shot, a French army engineer pointing at a hand-drawn engine di | medium shot, a burly foundry worker straining to hoist a heavy black s | medium shot, a young French army engineer pointing at a rolled enginee | medium shot, a stocky British steam engineer gripping a large iron wre | close-up of a polished brass valve wheel on a huge 1820s steam engine, | medium shot, a tall lean French engineer pointing at a small wooden mo | medium shot, a French woman in a blue dress and white apron handing si | medium shot, a young engineer pointing at a large hand-drawn cylinder  | close-up of a red-hot iron billet glowing bright orange on a forge anv | close-up, a hand lowering a glowing red-hot iron bar into a bucket of 
-- 008-gray-hulls-hidden-purpose: cast researcher = a 45 year old woman historian with shoulder-length auburn hair with silver streaks, round tortoiseshell glasses, an olive green cardigan over a cream blouse; painter = a 50 year old broad-shouldered German shipyard painter with grey stubble, a flat cap splashed with paint and blue overalls stained with grey paint, 1940s; reviewer = a 55 year old man with a bald head, a neat grey goatee, a navy blazer and a red bow tie; baker = a 30 year old woman baker with black curly hair under a yellow headscarf, brown skin, a white apron over a teal shirt; reader = a 70 year old man with wild white hair, bushy white eyebrows, a brown corduroy jacket and a red scarf
-  scenes: close-up, a woman pulling old folders from a dusty archive shelf and p | extreme close-up of a steel ship hull painted in grey and blue zigzag  | wide shot of an ancient wooden rowing ship with one square sail on a b | wide shot of a large grey German warship tied up in a harbour, cranes  | medium shot, a painter brushing a pale blue-grey stripe on a steel shi | close-up, a row of open paint cans in grey, blue, green and brown on a | wide shot of a shipyard dock with several warships in different patchy | medium close-up, a woman writing notes in a notebook at a desk piled w | close-up, a hand sorting dozens of small old black and white warship p | close-up of a thick plain hardcover book lying closed on a wooden desk | medium shot, a woman running her finger along a long library shelf and | close-up of a long wooden library shelf of old books with one wide emp
-- 008-why-katyushas-rode-wooden-sleds: cast flyorov = a 30 year old Soviet artillery captain with a lean clean-shaven face, sharp cheekbones, short dark brown hair, a khaki field tunic with a brown leather belt and a khaki peaked cap with a red star, 1940s; crew = a 22 year old Soviet soldier with a round ruddy face, a short red beard, a grey quilted padded jacket, a brown fur hat with ear flaps and green wool mittens, 1940s; officer = a 58 year old heavy-set Soviet artillery general with a shaved head, a thick white handlebar moustache and a dark olive greatcoat with red collar tabs, 1930s; german = a 24 year old German soldier with a thin pale face, sunken blue eyes, a grey steel helmet and a grey-green wool greatcoat, 1940s; woman = a 25 year old Russian village woman with long dark braids, rosy cheeks, a red flowered headscarf and a white embroidered linen blouse, 1940s
-  scenes: close-up, a soldier bolting a rack of long rocket rails onto a low sle | low angle of a rack of long steel rocket rails on a sledge pointing at | wide shot of a group of officers in greatcoats watching a rocket launc | close-up, an artillery general frowning and shaking his head slowly, h | medium shot, a soldier sliding a long rocket onto a steel launcher rai | extreme close-up of a brass pocket watch ticking in a gloved hand, mud | close-up of a full rack of long rockets lined up on launcher rails, co | medium shot, gunners ramming a shell into a big howitzer, smoke drifti | wide shot of a big howitzer firing with a flash and a puff of smoke, m | medium shot, workers welding a steel rocket rail frame in a small dim  | wide shot of grey tanks rolling across a summer wheat field under a du | wide shot of a small Russian town square with wooden houses and a mark
-- 008-why-yokohama-marine-tower-was-built: cast perry = a 59 year old American naval commodore with a stern square jaw, grey bushy sideburns, a dark navy double-breasted coat with gold buttons and a black bicorne hat, 1850s; official = a 48 year old Japanese shogunate official with a shaved forehead and a black topknot, a grey-blue silk robe with stiff winged shoulders and a dark sash, 1850s; fisher = a 22 year old Japanese fisherman with a sun-darkened face, a wide straw hat, a short faded indigo cotton jacket and bare brown legs, 1850s; trader = a 33 year old European trader with slicked blond hair, a thin blond moustache, a bright green waistcoat, a white shirt and a dark blue frock coat, 1860s
-  scenes: medium shot, a naval commodore standing at the rail of a black wooden  | wide shot of a line of black wooden warships with dark smoke on a grey | close-up of a huge shut wooden gate with iron studs in a grey stone wa | medium shot, a fisherman on a pebble beach shading his eyes with one h | medium shot, a naval commodore sitting upright in a wooden rowboat wit | close-up, a commodore jabbing one finger forward, stern face, he is {p | wide shot of a bay with a wooden pier and moored wooden sailing ships  | medium shot, a Japanese official kneeling at a low wooden table slowly | extreme close-up of a hand pressing an ink brush onto a long blank pap | medium shot, an official pointing at a hand-drawn map spread on a low  | wide shot of a dusty street of an old Japanese post town with wooden i | wide shot of a long dirt highway lined with tall pine trees, traveller
-- 008-lead-coffins-why-rome-really-burned-its-: cast sulla = a 60 year old Roman dictator, heavy build, a pale blotchy reddish face, short thin white hair, a heavy jaw, clean shaven, cold pale blue eyes, a white toga with a broad purple border, 1st century BC; marius = a 70 year old Roman general, wiry build, a deeply tanned wrinkled face, close-cropped iron grey hair, a hooked nose, a bronze muscled breastplate and a dark crimson cloak, 1st century BC; undertaker = a 45 year old Roman undertaker, broad shoulders, a shaved head, a thick black beard, a sleeveless rust orange wool tunic and a stained leather apron, 1st century BC; heir = a 22 year old Roman nobleman, slim build, thick black curly hair, a thin beardless olive face, a plain dark grey mourning toga, 1st century BC; caracalla = a 25 year old Roman emperor, stocky build, short tight black curls, a short dark beard, a deep scowl, a gold-trimmed purple cloak over gilded bronze armour, 3rd century AD
-  scenes: close-up, a dead old man lying still on gold cushions with eyes closed | medium shot, Roman soldiers carrying a golden litter with a dead old m | close-up of a tall stacked wooden funeral pyre bursting into bright or | close-up of a great heap of shining gold laurel crowns on red cloth, c | medium shot, older Roman magistrates in white togas with purple border | medium close-up, an old Roman dictator raising one hand to silence a c | wide shot of the Roman forum with marble temples and columns at sunris | wide shot of several funeral pyres burning on a hillside outside tall  | medium shot, a proud Roman noble family in white togas gathering aroun | medium shot, Roman men in togas lowering a body wrapped in white linen | close-up, a young nobleman touching a burning torch to a funeral pyre  | close-up, an old dictator frowning down at a carved stone family tomb,
-- 009-why-the-army-bet-on-camels: cast hartz = a 25 year old US Army lieutenant, slim build, a boyish freckled clean shaven face, short straw blond hair, a dark blue forage cap, a short dark blue shell jacket with yellow trim, sky blue trousers, 1850s; davis = a 45 year old American statesman, gaunt hollow cheeks, high cheekbones, thin lips, clean shaven, short dark brown hair brushed back, cold grey eyes, a black frock coat and a black silk cravat, 1850s; wayne = a 40 year old US Army major, stocky build, a round sunburnt face, sandy hair, a full reddish brown beard, a long dark blue frock coat with two rows of brass buttons and gold shoulder straps, 1850s; beale = a 35 year old American frontier surveyor, tall and lean, long wavy black hair to his collar, a thick black moustache, a wide brimmed tan felt hat, a fringed buckskin jacket over a red flannel shirt, 1850s; driver = a 40 year old Turkish camel driver, a weathered olive face, a thick black moustache, a red felt fez, a striped red and blue vest over a white shirt, baggy brown trousers, 1850s
-  scenes: medium shot, a young army officer leading a line of camels by a rope a | wide shot of a long line of camels walking across a vast dry Texas pla | close-up of an empty tin army canteen lying on hot cracked earth besid | close-up, a young army officer squinting at a camel's face and touchin | medium shot, a gaunt statesman pacing beside a tall window in a Washin | close-up, a gaunt statesman tapping his finger on a big paper map spre | wide shot of an empty red desert with tall mesas and dry brush under a | medium shot, a heavy army supply wagon pulled by tired mules stuck in  | medium shot, a bearded army major gripping the rail of a wooden sailin | medium shot, a bearded army major patting the neck of a tall camel in  | medium shot, a camel stepping down a wooden ramp from a sailing ship o | wide shot of a three masted wooden sailing ship with full white sails 
-- 013-why-smeaton-s-cement-hardened-under-seaw: cast smeaton = a 35 year old English civil engineer with a square sun-lined face, dark brown hair tied back in a short queue, clean shaven, wearing a slate blue wool frock coat, buff waistcoat, white linen cravat and dark knee breeches, 1750s; winstanley = a 50 year old English millwright with a broad ruddy weathered face, long dark brown hair, a heavy brown moustache, wearing a worn brown leather jerkin over a green wool shirt and a muddy canvas apron, 1700s; rudyard = a 45 year old English engineer with a thin pale face, powdered grey wig tied at the nape, a narrow grey moustache, wearing a dark green velvet frock coat with brass buttons and a red waistcoat, 1750s; mason = a 32 year old Cornish stonemason with a deeply tanned square face, short black hair, a heavy jaw, wearing a faded blue wool smock, a brown leather apron and thick boots, 1750s; parker = a 44 year old English clergyman and inventor with a round ruddy face, short grey hair, small round spectacles, wearing a black clerical coat with white neck bands and a dark green waistcoat, 1780s; roman = a 40 year old Roman stone mason with olive skin, short black hair, a full black beard, wearing a red wool tunic with a bronze belt and a leather apron, 1st century AD
-  scenes: medium shot, a man pointing down at wet rock on the Eddystone reef, he | close-up, a mason's hand pressing firm grey wet mortar between two squ | medium shot, a Cornish stonemason kneeling on wet rock lowering a squa | wide shot, the Eddystone reef awash with foaming grey high-tide waves  | wide shot, two ruined old lighthouse remains, a broken stone stump and | medium shot, {winstanley} standing on the Eddystone reef looking up at | wide shot, a huge storm wave swallowing the base of a tall wooden ligh | medium shot, six men in soaked oilskins clinging to a wooden tower gal | wide shot, a tall stone lighthouse tower on the Eddystone reef burning | medium shot, an engineer pointing up at a half-built stone tower on a  | wide shot, a tall stone lighthouse tower with a broad base and a narro | close-up of two grey stone blocks locked together by a toothed dovetai
-- 009-why-eiffel-s-lattice-saves-the-tower: cast eiffel = a 56 year old French engineer, upright build, greying swept-back hair, a neatly trimmed full grey-streaked beard, bright alert eyes, a charcoal grey frock coat, a white wing collar and a black silk cravat, 1880s; garnier = a 61 year old French architect, stout build, wild curly white hair, a bushy white beard, a round red face, a black velvet jacket and a wide floppy crimson bow tie, 1880s; koechlin = a 28 year old slim Swiss engineer, neat short light brown hair, a thin light brown moustache, small wire spectacles, white shirt sleeves rolled up and a tan waistcoat, 1880s
-  scenes: medium shot, a bearded man pulling hard on a rope atop an iron tower,  | close-up, a big red white and blue French flag unfurling on a pole hig | wide shot of a giant iron tower far taller than every church and rooft | medium shot, ironworkers in flat caps hammering rivets on a high iron  | medium shot, angry men in black frock coats and top hats shaking their | close-up, a stout white-bearded architect jabbing his finger in protes | close-up, a hand slapping a long paper petition down on a polished woo | close-up, a white-bearded architect scowling in disgust and turning hi | low angle of a dark iron tower looming over grey Paris rooftops under  | low angle of a gigantic black factory smokestack pouring dark smoke in | wide shot of tall trees bending in strong wind along a Paris boulevard | medium shot, a bearded engineer holding his hat against strong wind on
-- 009-why-the-canal-needed-a-disease-war: cast gorgas = a 50 year old American army doctor, tall and slim, a neat white moustache, thinning white hair, kind blue eyes, a white tropical army uniform with a high collar and brass buttons, 1900s; olddoctor = a 65 year old French doctor, short and plump, a bushy white beard, a bald pink head, a black frock coat and a black top hat in his hand, 1880s; inspector = a 30 year old Panamanian sanitation inspector, lean, light brown skin, a thin black moustache, a wide white straw hat, a khaki shirt with rolled sleeves, 1900s; worker = a 25 year old Black Caribbean canal worker, tall and muscular, a shaved head, a sweat-soaked faded blue cotton shirt and brown work trousers, 1900s; shonts = a 49 year old American businessman, heavy build, dark hair slicked and parted in the middle, a clean-shaven fleshy face, a light grey suit with a white waistcoat, 1900s; roosevelt = a 47 year old American president, stocky and broad-chested, small pince-nez glasses on a black cord, a bushy brown moustache, a wide toothy grin, short brown hair, a black frock coat, 1900s
-  scenes: medium shot, an army doctor lighting a metal pan of yellow sulfur powd | wide shot of grey smoke seeping from the shutters of a row of wooden h | wide shot of a muddy jungle cutting with old steam excavators and work | medium shot, workers in straw hats swinging shovels into thick red mud | close-up, a pale sick worker sweating with fever on a narrow cot, a da | wide shot of rows of simple wooden crosses on a green jungle hillside  | wide shot of a long crowded hospital ward with sick men on cots under  | medium shot, a gravedigger shovelling wet earth in the pouring rain be | medium shot, an old doctor in a black frock coat pointing his cane at  | wide shot of white mist rising over a dark jungle swamp at dawn, tangl | close-up, a scientist peering into a brass microscope at a cluttered l | close-up, a hand holding up a small glass jar with mosquitoes inside t
-- 009-why-trains-refilled-water-without-stoppi: cast fireman = a 30 year old English railway fireman with a soot-blackened round face, heavy black eyebrows, short black hair under a flat cloth cap, a dark green wool jacket with brass buttons and a red neckerchief, 1860s; ramsbottom = a 46 year old English railway engineer with a long narrow face, receding brown hair, a full brown beard, wire spectacles and a dark brown frock coat over a grey waistcoat, 1860s; guard = a 52 year old British railway guard with a ruddy round face, big white mutton-chop whiskers, a black peaked cap and a dark blue frock coat with brass buttons, 1860s; passenger = a 26 year old English woman with copper red hair in a bun under a small dark green bonnet, pale freckled skin, a dark green travelling dress with a white collar, 1860s; manager = a 58 year old British railway manager with a gaunt pale face, a bald head with grey side hair, a long grey goatee, half-moon spectacles, a black frock coat and a grey cravat, 1860s
-  scenes: medium shot, a fireman pulling down a big iron lever in the cab of a s | low angle close-up of a long narrow iron trough full of water lying be | wide shot of a black steam locomotive racing along a coastal railway t | wide shot of a busy 1860s railway station platform with a steam train  | close-up, a porter swinging a heavy canvas mail sack into an open wood | medium shot, an engineer leaning over large paper engine drawings on a | wide shot of a railway line running along the foot of green cliffs bes | close-up of the big spoked iron driving wheels and pistons of a steam  | medium shot, a steam locomotive standing still under a tall iron water | close-up of water gushing from a thick leather hose into an open hatch | medium shot, a fireman kneeling on top of a tender and peering down in | close-up of a steam locomotive chimney puffing thick clouds of white s
-- 009-why-laika-really-went-to-space: cast technician = a 28 year old Soviet technician, stocky build, a round pale face, short cropped brown hair, a small scar on his chin, a white lab coat over a grey wool sweater, 1950s; khrushchev = a 63 year old stout Soviet leader, a completely bald round head, heavy jowls, a wide gap-toothed grin, small blue eyes, a dark grey suit with two gold star medals on the chest, 1950s; korolev = a 50 year old broad-shouldered Soviet rocket designer, a heavy square face, thick dark eyebrows, dark wavy hair combed back, a brown leather jacket over a white open-collared shirt, 1950s; yazdovsky = a 44 year old lean Soviet doctor, a long narrow face, a neat black moustache, thick black hair parted on the side, round wire spectacles, a white lab coat over a dark blue tie, 1950s; gazenko = an 80 year old thin Russian scientist, a long lined face, white hair combed straight back, large square glasses, a navy blue cardigan over a pale blue shirt, 1990s
-  scenes: close-up, a technician bending down and kissing the nose of a small wh | close-up, two gloved hands pushing a round metal hatch shut on a small | wide shot of a lonely rocket launch tower on a flat frozen steppe unde | close-up of a shiny polished metal sphere with four long thin antennas | medium shot, a stout leader pounding his fist on a wide wooden desk in | wide shot of a huge parade of soldiers and red flags marching across a | medium shot, workers in grey overalls welding a metal cone under brigh | medium shot, a broad man leaning over a large paper drawing of a rocke | close-up, a small white mongrel dog with light brown patches on her he | medium shot, engineers in white coats pointing up at a tall silver roc | close-up of an empty round white pilot helmet lying on a steel workben | medium shot, two small dogs in little cloth flight jackets sitting on 
-- 014-why-marsh-lit-arsenic-gas: cast marsh = a 44 year old English chemist, lean and upright, a long narrow pale face with sharp cheekbones, wavy dark brown hair brushed back over his ears, long dark sideburns meeting a clean-shaven chin, wearing a dark plum-brown wool frock coat over a mustard yellow waistcoat, white linen cravat and dark trousers, 1830s; suspect = a 34 year old English woman, a pale oval face with heavy dark eyebrows and a tight mouth, dark brown hair under a plain black bonnet, wearing a plain grey-blue cotton day dress with a white collar and a black shawl, 1830s; juror = a 55 year old English juryman, stocky build, a round ruddy face with a heavy jowl, short grey hair, a thick grey moustache, wearing a black wool coat, white neckcloth and brown waistcoat, 1830s; widow = a 42 year old English widow, a thin pale lined face, straight grey-brown hair pinned under a white lace cap, wearing a faded dark green wool dress with black sleeves and a black shawl, 1840s; daughter = a 14 year old English girl, long dark braids, freckles and a thin pale face, wearing a plain white cotton dress with a blue sash, 1840s; geologist = a 38 year old modern field geologist, tanned skin and short black hair, wearing a khaki field shirt, dark trousers and a wide-brimmed sun hat, 1990s
-  scenes: medium shot, a chemist lighting a glass gas burner with a wooden taper | extreme close-up of a glass gas delivery tube with a yellow-green flam | close-up, a chemist holding a cold glass plate in the yellow flame of  | extreme close-up of a cold glass plate held up to a window, covered wi | medium shot, a chemist lifting a corked glass bottle of dark coffee to | medium shot, a chemist holding up a small glass of dark coffee and fro | close-up of two hands in plum-brown coat sleeves tilting a small glass | extreme close-up of a glass test tube filled with bright yellow liquid | close-up of a cloudy spoiled yellow-brown sample in a glass jar with a | medium shot, a woman in a grey-blue dress and black shawl walking out  | close-up, a chemist scowling with a tight jaw and narrowed eyes at a w | medium close-up, a chemist tipping a brown glass bottle and pouring cl
+- 040-why-bell-s-first-clear-call-used-water: cast bell = a 30 year old Scottish American inventor, tall and thin, a long angular pale face with a high forehead and deep set dark eyes, dark curly hair swept back, clean shaven cheeks with a short pointed dark goatee, wearing a dark plum velvet frock coat over a cream waistcoat with a white shirt and black cravat, 1870s; mother = a 52 year old American woman, plump and soft shouldered, a round ruddy face with kind brown eyes and a small double chin, auburn hair with silver streaks braided and pinned under a deep blue bonnet, wearing a deep blue wool day dress with a white lace collar and a cream knitted shawl, 1860s; watson = a 29 year old American mechanic, lean and wiry, a narrow olive skinned face with a strong square jaw and dark brown eyes, curly black hair, clean shaven, wearing a dark green flannel shirt with rolled sleeves and a black leather apron, 1870s; gray = a 41 year old American electrical engineer, tall and broad shouldered, a square face with heavy brows, straight black hair parted in the middle, a long full black beard, wearing a dark navy blue frock coat over a grey waistcoat with a gold watch chain, 1870s; critic = a 58 year old American patent examiner, stocky and broad shouldered, a round ruddy face with a bulbous nose and heavy jowls, curly grey hair swept back, a full bushy white beard, wearing a dark brown wool sack coat over a mustard yellow waistcoat with a white shirt, 1870s
+  scenes: medium close-up, a man with a short dark goatee pressing his lips to a | close-up, a plump woman with auburn hair braided under a deep blue bon | close-up, a woman raising one hand to her cheek and smiling brightly,  | wide shot, an 1876 Boston street at dusk with horse-drawn carriages, g | medium shot, a tall thin man with a short dark goatee in a dark plum f | close-up of a rolled parchment tied with a red ribbon and a red wax se | wide shot, a Boston harbour with tall masted sailing ships and a busy  | medium shot, a tall broad shouldered man with a long full black beard  | medium shot, two bearded men in dark 1870s frock coats facing each oth | medium shot, three men in dark 1870s frock coats pointing accusingly a | medium close-up, a thin man with a short dark goatee in a dark plum fr | medium shot, a man drawing a diagram with a pencil on large paper at a
+- 041-why-bosch-needed-steel-that-would-not-cr: cast bosch = a 47 year old German chemist, tall and lean, a long angular pale face with a strong square jaw, deep-set grey-blue eyes, a high forehead with thinning light brown hair combed flat, clean shaven with no moustache, wearing a dark olive green double-breasted frock coat over a slate grey waistcoat with a stiff white shirt and dark tie, 1910s; haber = a 41 year old German chemist, stocky and broad shouldered, a round ruddy face with small blue eyes, curly dark brown hair, a full bushy dark brown beard, wearing a dark brown waistcoat over a white rolled-sleeve shirt, 1909; director = a 55 year old German chemical company director, heavy and broad, a puffy round face with a bulbous nose, bald head with grey hair at the sides, a thick grey walrus moustache, wearing a dark navy pinstripe three-piece suit with a gold watch chain, 1909; engineer = a 38 year old German mechanical engineer, lean and wiry, a square jaw with heavy brows, short dark hair under a flat cap, wearing a rust brown leather apron over a blue work shirt with rolled sleeves, 1910s; officer = a 44 year old German artillery officer, tall and square shouldered, a hard pale face with a straight nose, short dark hair, a trimmed dark moustache, wearing a field grey military tunic with a high collar and a peaked cap, 1910s; farben = a 52 year old German chemical executive, tall and thin, a long pale face with narrow cold eyes, slicked back sandy blond hair, clean shaven, wearing a black double-breasted suit with a stiff white shirt and dark tie, 1930s
+  scenes: medium close-up, a lean man in a dark olive green frock coat tightenin | close-up, a thick steel pressure tube splitting along a jagged seam wi | medium shot, a heavy company director pointing at a large unfolded fac | close-up, a small tabletop laboratory machine with glass tubes and a t | medium shot, a tall lean clean-shaven chemist in a dark olive green fr | medium shot, a stocky bearded chemist leaning over a small glass react | close-up, a tiny glass tube in a tabletop apparatus with a faint wisp  | extreme close-up, a single amber drop swelling at the tip of a thin gl | close-up, a tall lean chemist holding up a tiny glass vial holding onl | wide shot, a huge empty industrial factory hall with tall riveted stee | medium close-up, a heavy dark steel cylinder splitting with a deep jag | close-up, a man holding a brass magnifying glass over a damaged dark s
+- 042-why-hutton-saw-deep-time-in-tilted-rocks: cast hutton = a 54 year old Scottish physician and geologist, lean and wiry, a weathered lined face with a high forehead and deep-set grey eyes, thinning sandy grey hair, bushy grey eyebrows, clean shaven, wearing a dark brown wool frock coat over a cream waistcoat and white cravat, 1780s; playfair = a 40 year old Scottish physician and mathematician, tall and upright, a long oval pale face with thin lips, thinning dark brown hair combed forward, small round wire spectacles, clean shaven, wearing a dark navy blue wool coat over a buff waistcoat and white cravat, 1788; hall = a 38 year old Scottish baronet, sturdy and broad shouldered, a square ruddy face with a firm jaw, short dark curly hair, long dark sideburns, clean shaven, wearing a plum coloured wool coat with silver buttons over a cream waistcoat, 1788; geikie = a 45 year old Scottish geologist, broad build, a round ruddy face with a full dark brown beard and moustache, short thinning brown hair, wearing a dark brown tweed suit with a white shirt and dark tie, 1870s; neptunist = a 56 year old German geologist professor, short and slight, a narrow pale face with a long pointed nose and thin lips, thin grey hair combed flat, a small neat grey moustache, wearing a deep teal blue frock coat with brass buttons over a mustard yellow waistcoat and white cravat, 1790s; miner = a 38 year old Scottish coal miner, stocky and muscular, a soot blackened square face with a scruffy black beard, short matted black hair under a brown cloth cap, wearing a faded blue wool shirt with rolled sleeves and a brown canvas waistcoat, 1780s
+  scenes: medium shot, a man rowing a small wooden boat along a towering grey se | medium close-up, a man holding up a dark grey rock chunk above a reddi | medium shot, a man crouching at the edge of a deep stone quarry pit, b | close-up, a soot blackened miner holding a lump of black coal in both  | medium shot, a slight professor raising one hand and pointing at a blo | close-up, a massive grey granite cliff face of huge crystalline blocks | wide shot, a shallow sea pulling back from a rocky shore and exposing  | medium shot, a lean physician crouching at a rock face and pressing hi | close-up, a hand holding a reddish granite rock with pink crystals up  | medium shot, a broad bearded geologist reading a thick open book at a  | close-up, a bearded geologist squinting with a puzzled frown over the  | medium shot, two groups of 19th century academic men in dark coats arg
+- 043-the-flywheel-truth-behind-otto-s-1864-en: cast otto = a 32 year old German inventor, lean build, an oval face with clear blue eyes, short dark brown hair, a neat trimmed moustache, wearing a dark grey frock coat over a white shirt and dark tie, 1860s; brother = a 34 year old German merchant, stocky build, a round ruddy face, messy brown hair, a thick brown beard, wearing a dark navy wool jacket and brown waistcoat, 1860s; mertens = a 45 year old German merchant, portly build, a broad pale face, slicked grey hair with sideburns, wearing a brown frock coat with gold watch chain, 1860s; langen = a 31 year old German industrialist, tall and broad, a sharp jaw, slicked back black hair, clean-shaven, wearing a black double-breasted suit with a white cravat, 1860s
+  scenes: medium shot, a man kneeling on a workshop floor repairing a cracked ir | medium shot, a bearded man shrugging with both hands spread and turnin | medium shot, a lean moustached inventor leaning over a small iron gas  | close-up, a heavy iron piston sliding down inside a brass lined cylind | medium shot, a small iron gas engine running on a wooden bench with a  | medium shot, a stocky bearded merchant shrugging with both hands raise | medium shot, {otto} turning from a broken engine and looking toward th | close-up, a man's hands holding only a few small silver coins in his o | medium shot, {otto} working at a workbench assembling a small iron gas | medium shot, a portly grey-haired merchant pointing at a small iron ga | medium shot, a lean man in a dark grey frock coat walking along a busy | medium shot, a man in a dark grey frock coat knocking at a merchant's 
+- 044-why-dancing-helps-when-the-brain-loses-d: cast parkinson = a 62 year old English doctor, tall and slender, a long pale face with thin lips and thoughtful hazel eyes, neat silver-grey hair combed back, full white side whiskers with a clean chin, wearing a dark teal double-breasted frock coat over a rust-red waistcoat with a white cravat, 1810s; patient = a 67 year old English man, frail build, a deeply lined pale face with stooped posture, wispy white hair, wearing a faded brown wool jacket over a grey flannel shirt, 1810s; dancer = a 64 year old Irish woman, stout build, a round rosy face with warm blue eyes, short curly salt-and-pepper hair, wearing a mustard-yellow cardigan over a dark floral dress, modern; doctor = a 42 year old French neurologist, broad build, a square jawed pale face with dark brown eyes, sleek black hair parted in the middle, a thick dark brown beard, wearing a charcoal pinstripe coat over a slate grey waistcoat, 1860s
+  scenes: medium shot, an old man trembling while shaking hands with a neighbor, | wide shot, pedestrians walking along a cobbled street of Georgian bric | medium shot, an elderly doctor standing on a pavement watching people  | close-up, an elderly doctor writing with a quill pen in an open notebo | medium shot, holding an open notebook and reading it, a tall silver-ha | wide shot, sitting in a row on wooden chairs, six elderly patients in  | medium shot, kneeling and holding a seated old man's wrist, a silver-h | medium shot, shuffling slowly along a brick wall, three elderly men in | medium shot, taking short shuffling steps with hands trembling at his  | close-up of elderly feet in worn brown leather shoes taking slow shuff | medium close-up, writing with a quill in an open notebook at a desk, a | medium shot, a doctor writing with a quill at a desk piled with papers
+- 045-why-mendeleev-left-a-blank-for-eka-silic: cast mendeleev = a 35 year old Russian chemist, tall and lean, wild shoulder-length dark brown hair, a long untamed dark beard, piercing blue eyes, wearing a dark blue double-breasted wool frock coat over a mustard waistcoat and white cravat, 1869; winkler = a 42 year old German chemist, sturdy build, a round pale face with small round wire spectacles, slicked-back dark hair, a neat trimmed dark moustache, wearing a dark navy wool suit with a grey waistcoat and dark tie, 1886; assistant = a 24 year old German lab assistant, slim, a freckled round face, short curly sandy brown hair, clean shaven, wearing a light brown wool vest over a white shirt with rolled sleeves and a brown leather apron, 1880s
+  scenes: medium close-up, a man writing with a quill on a sheet of paper at a w | close-up, a grid of blank pale cards arranged on a long wooden table w | medium shot, a bearded chemist raising a quill over a blank card and p | close-up, a hand placing a small dark metal weight onto the pan of a b | medium shot, a tall bearded man in a dark blue frock coat turning a gl | close-up, empty gaps on a wooden laboratory shelf between rows of glas | medium shot, a bearded man in a dark blue frock coat pointing at a lar | close-up, a hand setting a small silvery tin ingot down on a wooden ta | close-up, a hand holding a dark grey chunk of graphite above a wooden  | medium close-up, a bearded man in a dark blue frock coat tracing a ver | close-up, a vertical column of four glass jars holding similar silvery | close-up, a hand holding a pencil hovering over a blank empty square c
+- 046-why-the-white-flag-failed-to-stop-dutch-: cast tasman = a 39 year old Dutch navigator, tall and lean, a long angular pale face with a high forehead and deep-set grey eyes, dark brown hair swept back, a thin pointed brown moustache, wearing a deep indigo wool coat over a cream linen waistcoat with a white shirt and a black neck scarf, 1642; maori_man = a 40 year old Maori man, tall and powerfully built, a broad weathered tan face with strong cheekbones, a full black beard, long black hair tied back with a flax cord, traditional spiral facial tattoos on his chin and cheek, wearing a tan and cream woven flax cloak over a bare chest, 1642 New Zealand; maori_chief = a 52 year old Maori chief, stocky and broad shouldered, a weathered round face with a grey-streaked black beard and a bone nose pin, short black hair, wearing a dark red flax cloak with black feathers and a greenstone pendant, 1642 New Zealand; gunner = a 27 year old Dutch gunner, stocky and muscular, a broad sun-browned freckled face, short black hair, a dark stubble beard, wearing a faded brown leather jerkin over a grey linen shirt with rolled sleeves, 1642; voc_official = a 55 year old Dutch East India Company official, heavy and broad, a puffy round ruddy face with jowls, thinning grey hair, a thick grey moustache, wearing a black silk robe with a gold chain and a stiff white ruff collar, 1642 Batavia; han_general = a 45 year old Chinese Han dynasty general, broad and sturdy, a round tan face with a long black beard, long black hair in a topknot under a black lacquered crown, wearing a deep crimson Han dynasty robe with wide sleeves and a dark jade belt, 100s AD
+  scenes: medium shot, a Maori man raising a white flag on a long pole above his | medium shot, a Maori man clutching his chest and sinking to one knee a | medium shot, a stocky Dutch gunner pulling a thick rope on the deck of | medium shot, a heavy man in a black robe pointing down at an unrolled  | medium shot, a heavy official in a black robe with a gold chain handin | medium shot, a tall lean navigator leaning over a wooden table and poi | close-up, a hand pointing at an unrolled parchment coastline chart bes | wide shot, a busy 1642 Batavia harbour with two tall masted Dutch sail | wide shot, two tall masted Dutch sailing ships sailing out of a harbou | wide shot, a wooden Dutch sailing ship pitching in driving snow and ha | medium shot, {tasman} pointing at an unrolled sea chart with drawn lin | high angle wide shot of a rugged green forested coastline with dark mo
+- 047-why-champagne-bottles-needed-corks-to-su: cast perignon = a 38 year old French Benedictine monk, lean and upright, a long oval pale face with deep-set brown eyes and a thin straight nose, short dark brown hair with a shaved tonsure, clean shaven, wearing a black wool Benedictine habit with a white collar and a white rope belt, 1660s; superior = a 58 year old French abbey superior, heavy and broad shouldered, a puffy round ruddy face with jowls and small dark eyes, grey stubble on his chin, wearing a dark brown wool habit with a black shoulder cape and a silver pectoral cross, 1660s; cellarer = a 34 year old French cellar worker, stocky and muscular, a broad sun-browned face with a thick black moustache, short black hair, wearing a rust red wool shirt, a brown leather apron and a heavy padded iron face mask with round eye holes, 1660s; englishmaker = a 44 year old English glass-maker, sturdy and broad, a square weathered face with a bulbous nose and sandy sideburns, short sandy brown hair, wearing a dark green wool jacket over a buff leather apron with rolled sleeves, 1700s; frenchmaker = a 36 year old French glass-maker, thin and wiry, a narrow pale freckled face with a sharp chin, short curly black hair, wearing a faded grey linen shirt with a stained brown canvas apron, 1660s; jaquesson = a 41 year old French inventor, tall and slim, a long pale face with a high forehead and a neat trimmed dark moustache, short dark hair, wearing a black frock coat over a dark green waistcoat with a white shirt and a black cravat, 1844
+  scenes: medium close-up, a monk pressing a cork down hard into the neck of a g | close-up, a green glass bottle bursting on a stone cellar floor, white | medium shot, a lean monk in a black habit lifting a dark green glass b | wide shot, the large stone Abbey of Hautvillers on a green hillside ab | medium shot, a heavy abbey superior in a dark brown habit raising one  | extreme close-up, hands pressing a cork into the neck of a dark green  | medium close-up, a heavy abbey superior holding a fizzing dark green b | close-up, a dark green glass bottle bulging on a damp stone cellar she | medium close-up, a dark green glass bottle bursting on a wet stone cel | medium shot, a cellar worker crouching among wooden bottle racks weari | extreme close-up, a cellar worker gripping the straps of a heavy padde | medium shot, a green glass bottle exploding on a wooden cellar rack, a
+- 048-why-crookes-needed-a-magnet-and-a-vacuum: cast crookes = a 38 year old English chemist, lean and wiry, a long angular pale face with a high forehead and deep set hazel eyes, short dark brown hair parted sharply to one side, a neat trimmed brown moustache, wearing a deep teal blue frock coat with a black velvet collar over a cream waistcoat and white shirt with a black cravat, 1870s; varley = a 44 year old English electrical engineer, stocky and broad shouldered, a round ruddy face with a bulbous nose and heavy brows, curly dark brown hair greying at the temples, thick mutton chop side whiskers, wearing a rust brown waistcoat over a white rolled sleeve shirt and a dark olive jacket, 1870s; german = a 38 year old German physicist, thin and angular, a sharp pale face with a long pointed nose and narrow eyes, straight black hair, a small pointed black moustache, wearing a charcoal grey academic gown over a black frock coat, 1870s; thomson = a 40 year old English physicist, tall and broad, a round pale face with small dark eyes behind round wire spectacles, dark curly hair, a thick dark moustache, wearing a black academic gown over a slate grey suit and white shirt, 1890s; roentgen = a 50 year old German physicist, lean, a long weathered face with deep set blue eyes, thinning light brown hair, a full greying brown beard, wearing a dark brown frock coat with a high collar and a white shirt, 1890s; assistant = a 22 year old English laboratory assistant, slim and freckled, a round youthful face with short curly brown hair, wearing a brown canvas apron over a cream shirt with rolled sleeves and dark trousers, 1870s
+  scenes: medium shot, a lean chemist holding a horseshoe magnet across the narr | close-up, a horseshoe magnet held across the narrow neck of a clear gl | close-up of a clear glass tube in darkness, only a faint green glow at | extreme close-up, the end of a glass tube glowing bright green where a | medium shot, a teal-coated chemist and a stocky engineer arguing acros | medium close-up, a chemist pointing firmly at a bright green glow on a | extreme close-up, a bright green glowing patch on the curved glass wal | medium close-up, a thin physicist holding a brass tuning fork beside a | close-up, a glass vacuum tube on a wooden laboratory bench flickering  | medium shot, a young assistant pumping the handle of a brass air pump  | medium shot, a chemist turning the crank of a brass air pump on a wood | close-up, a glass vacuum tube with a dim green glow inside slowly fadi
+- 049-why-seal-blubber-could-save-franklin-s-c: cast franklin = a 59 year old British Royal Navy officer, tall and gaunt with a long narrow weathered face, deep-set blue eyes and a thin straight nose, straight grey hair swept back, long grey sideburns with a clean-shaven chin, wearing a dark navy blue frock coat with gold buttons over a white shirt and black cravat, 1845; lieutenant = a 34 year old British naval lieutenant and search officer, sturdy and square shouldered, a firm square jaw, short dark brown hair, a neat thin moustache, wearing a dark teal double-breasted frock coat with brass buttons over a buff waistcoat and white shirt, 1848; hunter = a 36 year old Inuit hunter, lean and wiry, a broad weathered tan face with high cheekbones and dark eyes, short black hair, dark stubble beard, wearing a dark grey sealskin parka with a thick brown fur hood and fur mittens, 1840s Arctic; surgeon = a 44 year old British ship surgeon, short and stocky, a broad ruddy face with a bulbous nose and heavy jowls, thinning sandy brown hair, a thick sandy moustache with long sandy side whiskers, wearing a black frock coat over a slate grey waistcoat and white shirt, 1845; inuit_woman = a 32 year old Inuit woman, a round warm brown face with dark eyes, straight black hair in a long braid, wearing a bright red modern parka with a cream fur-trimmed hood, modern Nunavut Canada; doctor = a 55 year old Canadian medical researcher, tall and lean, a long lined face with heavy grey eyebrows and a neat grey moustache, short grey hair, wearing a white lab coat over a pale blue shirt and dark tie, 1970s
+  scenes: medium close-up, a British sailor in a rust red wool shirt swinging a  | medium shot, a sailor in a dark blue wool jacket carrying a heavy sack | wide shot, two wooden three-masted sailing ships moored side by side i | wide shot, a wooden three-masted sailing ship with furled sails moving | medium shot, a tall gaunt officer in a dark navy frock coat standing o | wide shot, two wooden sailing ships locked fast in a field of white pa | wide shot, a low rocky snow covered island across still grey Arctic wa | medium shot, a stocky ship surgeon in a black frock coat kneeling in t | extreme close-up of a sailor's cracked lips and swollen bleeding gums  | close-up of a hand holding up a dented tin can with a bead of grey sol | medium shot, a sailor lying stiff and still in the snow with frost in  | medium shot, a naval officer digging through hard frozen snow with a s
+- 050-why-the-pantheon-s-dome-has-a-hole: cast architect = a 45 year old Roman architect, lean and upright, a long sun-tanned face with deep-set dark eyes and a sharp nose, short black hair, clean shaven, wearing a white linen tunic under a white toga with a broad purple border and a brown leather belt, 120s AD; emperor = a 55 year old Roman emperor, tall and broad shouldered, a square olive-skinned face with a firm jaw and heavy brows, short greying black hair, a neatly trimmed black beard, wearing a gold embroidered tunic beneath a purple bordered white toga fastened with a jeweled brooch, 120s AD; builder = a 35 year old Roman stoneworker, stocky and muscular, a sun-browned square face with a flattened nose, curly black hair, a scruffy black beard, wearing a rust red wool tunic with a brown leather apron and bare forearms, 120s AD; priest = a 50 year old Roman augur, thin and upright, a narrow pale face with a long straight nose, short grey hair, clean shaven, wearing a deep purple wool mantle over a white tunic with a gold ring, 120s AD
+  scenes: low angle medium shot, {architect} standing at the base of the dome ra | low angle wide shot looking straight up at the uncovered round oculus  | low angle wide shot of the vast interior of a Roman concrete dome with | high angle close-up of the crown of a huge concrete dome, a thin ring  | medium shot, a stocky builder standing on wooden scaffolding high insi | close-up, a builder's hands pressing a pale porous pumice stone block  | medium close-up, a builder holding up a pale porous pumice block in bo | medium shot, a Roman architect standing on a marble floor pointing upw | low angle wide shot, a stoneworker pointing up at a vast smooth grey c | extreme close-up, a hand sliding along the plain grey concrete ring of | medium shot, an emperor raising one hand toward the towering concrete  | extreme close-up of a smooth grey concrete dome surface with no metal 
+- 051-why-gunpowder-needed-so-much-saltpeter: cast maker = a 46 year old English gunpowder maker, lean and wiry with a soot-blackened weathered face, deep-set brown eyes and a long straight nose, short iron-grey hair, a stubbly grey beard, wearing a soot-stained brown leather apron over a dark olive green wool shirt with rolled sleeves, 1600s; apprentice = a 19 year old English apprentice, slight and pale with a freckled round face, messy blond hair, clean shaven, wearing a faded mustard yellow linen shirt under a brown leather jerkin with dark trousers, 1600s; captain = a 38 year old English military captain, tall and broad shouldered with a square jaw and a thin brown moustache, short dark brown hair, wearing a crimson red wool doublet with buff leather breeches and a polished steel gorget, 1600s; chemist = a 57 year old English apothecary, tall and thin with a long pale lined face, a high forehead, thinning grey hair and a neat pointed grey beard, wearing a dark blue wool gown over a cream linen shirt with a white collar, 1600s; saltmaker = a 34 year old English saltpeter maker, stocky and muscular with a broad sun-browned face, curly black hair and a full black beard, wearing a dark brown coat dusted white with salt crystals over a leather apron, 1600s
+  scenes: medium shot, a gunpowder maker grinding black charcoal in a stone mort | close-up, a hand dropping pale yellow sulfur lumps into a stone mortar | close-up, a wooden pestle grinding white saltpeter crystals into a bla | close-up, black gunpowder flashing with a fast bright orange flame in  | close-up, two soot-stained hands tipping black charcoal lumps and a pa | close-up of a single black charcoal lump in a shallow clay dish on a s | close-up, a hand pouring fine black gunpowder from a small wooden scoo | medium shot, a military captain firing an old matchlock musket on a st | close-up, a stocky man in a salt-dusted coat holding up a wooden bowl  | medium close-up, a thin apothecary raising a clear glass jar of white  | close-up of a heavy stone balance pan heaped high with white saltpeter | medium close-up, a young man stirring a large wooden bowl of mostly wh
 
 PROBLEMS FOUND BY THE CHECKS
-- script: not supported by the sources, fix or remove: A Royal Navy sailor painted a gun turret black to cut blinding glare.
-- script: not supported by the sources, fix or remove: The sailor's gun crew faces Sevastopol's formidable batteries.
-- script: not supported by the sources, fix or remove: The real reason: black paint absorbs light instead of reflecting it.
-- script: not supported by the sources, fix or remove: A pale turret would bounce light straight back at the gun crew.
-- script: not supported by the sources, fix or remove: Black turrets cut the glare around the gun crew.
-- script: not supported by the sources, fix or remove: The irony came in 1856.
-- script: not supported by the sources, fix or remove: A sailor changed a turret.
+- shot fleet: 3.8 s on screen (max 3.2; split it)
+- shot fell: 3.4 s on screen (max 3.2; split it)
 
 DRAFT SCRIPT
-{"title": "Why the Royal Navy Painted Its Turrets Black", "beats": [{"lines": ["A Royal Navy sailor painted a gun turret black to cut blinding glare."], "feel": "curiosity"}, {"lines": ["Britain and France declare war on Russia in March 1854.", "The Royal Navy sends ships into the Black Sea.", "The sailor's gun crew faces Sevastopol's formidable batteries."], "feel": "dread"}, {"lines": ["The Crimean campaign opens in September 1854.", "Ships sail in seven columns, each steamer towing two sailing ships.", "British and French officers sail close in a paddle-wheel ship to check those batteries.", "The sailor's fleet now uses steam ships, metal hulls, and explosive guns."], "feel": "pressure"}, {"lines": ["You see, it is like headlights sweeping your face at night.", "That glare blinds you before you can see anything.", "The Royal Navy wanted that glare gone from the sailor's turret."], "feel": "recognition"}, {"lines": ["The real reason: black paint absorbs light instead of reflecting it.", "A pale turret would bounce light straight back at the gun crew.", "Black turrets cut the glare around the gun crew."], "feel": "clarity"}, {"lines": ["The irony came in 1856.", "The Treaty of Paris forbade Russia from basing warships in the Black Sea.", "Russia could no longer block other warships from passing through.", "A sailor changed a turret. The treaty rewrote the rules of that sea."], "feel": "surprise"}]}
+{"title": "Why Russia Sank Its Own Warships", "beats": [{"feel": "shock", "lines": ["Russian sailors hauled the guns off their own warships, then sank them."]}, {"feel": "pride", "lines": ["In 1853, six Russian ships of the line attacked the harbour at Sinop.", "They destroyed 11 Ottoman warships anchored in port.", "By 28 March 1854, Britain and France had both declared war."]}, {"feel": "dread", "lines": ["In September 1854, 360 ships sailed for Crimea in seven columns.", "Each steamer towed two sailing ships.", "The allies wanted to capture Sevastopol, Russia's main naval base in the Black Sea."]}, {"feel": "tension", "lines": ["But Russia's navy was weak and technologically backward.", "The Russian fleet declined to fight the allies at sea.", "Then the allied armies put Sevastopol under siege."]}, {"feel": "recognition", "lines": ["You see, it's like pushing your heaviest sofa against the front door.", "You lose the sofa, but nobody gets in."]}, {"feel": "resolve", "lines": ["So the Russians stripped their warships of guns and men.", "The guns and men went to reinforce the gun batteries on shore.", "Then the Russians scuttled the empty ships, sinking them on purpose as blockships.", "Russia lost four three-decker ships of the line and twelve 84-gun two-deckers."]}, {"feel": "irony", "lines": ["Sevastopol still fell, in September 1855.", "Then came the peace treaty of 1856.", "It forbade Russia from basing warships in the Black Sea."]}]}
 CLAIMS IN THE DRAFT
-- {'claim': 'Britain and France declared war on Russia in March 1854, after Russia ignored an Anglo-French ultimatum to withdraw from the Danubian Principalities.', 'url': 'https://en.wikipedia.org/wiki/Crimean_War'}
-- {'claim': "The Royal Navy operated in the Black Sea theatre, where Sevastopol's batteries were described as formidable and French and British officers inspected them from the paddle sloop Fury.", 'url': 'https://en.wikipedia.org/wiki/Crimean_War'}
-- {'claim': 'The Crimean campaign opened in September 1854, with ships sailing in seven columns and each steamer towing two sailing ships.', 'url': 'https://en.wikipedia.org/wiki/Crimean_War'}
-- {'claim': 'The Treaty of Paris, signed on 30 March 1856, forbade Russia from basing warships in the Black Sea and deprived Russia of its right to block warships from passing into the Black Sea.', 'url': 'https://en.wikipedia.org/wiki/Crimean_War'}
-- {'claim': 'Naval warfare was transformed by steam propulsion, metal ship construction, and explosive munitions.', 'url': 'https://en.wikipedia.org/wiki/Royal_Navy'}
-- {'claim': 'Source note: the provided sources do not document the black-painted gun turrets; that detail comes from the brief and is used here as the stated premise.', 'url': 'https://en.wikipedia.org/wiki/Royal_Navy'}
+- {'claim': 'A squadron of six Russian ships of the line assaulted the harbour at Sinop on 30 November 1853 and destroyed 11 Ottoman warships while they were anchored in port.', 'url': 'https://en.wikipedia.org/wiki/Crimean_War'}
+- {'claim': 'By 28 March 1854, the United Kingdom and France had both declared war.', 'url': 'https://en.wikipedia.org/wiki/Crimean_War'}
+- {'claim': 'The Crimean campaign opened in September 1854: in seven columns, 360 ships sailed, each steamer towing two sailing ships.', 'url': 'https://en.wikipedia.org/wiki/Crimean_War'}
+- {'claim': "Allied forces landed in Crimea in an attempt to capture Russia's main naval base in the Black Sea, Sevastopol.", 'url': 'https://en.wikipedia.org/wiki/Crimean_War'}
+- {'claim': "Russia's navy was weak and technologically backward.", 'url': 'https://en.wikipedia.org/wiki/Crimean_War'}
+- {'claim': 'The Russian fleet declined to engage the allies, a strategy that failed when Sevastopol came under siege.', 'url': 'https://en.wikipedia.org/wiki/Crimean_War'}
+- {'claim': 'The Russians scuttled their warships as blockships after stripping them of their guns and men to reinforce batteries on shore.', 'url': 'https://en.wikipedia.org/wiki/Crimean_War'}
+- {'claim': 'During the siege, the Russians lost four 110- or 120-gun three-decker ships of the line and twelve 84-gun two-deckers.', 'url': 'https://en.wikipedia.org/wiki/Crimean_War'}
+- {'claim': 'Sevastopol fell in September 1855.', 'url': 'https://en.wikipedia.org/wiki/Crimean_War'}
+- {'claim': 'The Treaty of Paris, signed on 30 March 1856, forbade Russia from basing warships in the Black Sea.', 'url': 'https://en.wikipedia.org/wiki/Crimean_War'}
 
 WORD LIST OF THE DRAFT NARRATION (start time, WORD#N)
-0.14s A#1
-0.27s Royal#1
-0.62s Navy#1
-0.97s sailor#1
-1.54s painted#1
-1.84s a#2
-1.97s gun#1
-2.22s turret#1
-2.54s black#1
-3.02s to#1
-3.12s cut#1
-3.35s blinding#1
-3.75s glare#1
-4.52s Britain#1
-4.84s and#1
-4.99s France#1
-5.52s declare#1
-5.92s war#1
-6.14s on#1
-6.32s Russia#1
-6.87s in#1
-6.99s March#1
-7.32s 1854#1
-8.50s The#1
-8.60s Royal#2
-8.90s Navy#2
-9.33s sends#1
-9.60s ships#1
-9.85s into#1
-10.03s the#2
-10.13s Black#2
-10.45s Sea#1
-10.96s The#3
-11.12s sailor's#1
-11.56s gun#2
-11.79s crew#1
-12.27s faces#1
-12.77s Sevastopol's#1
-13.54s formidable#1
-13.99s batteries#1
-15.02s The#4
-15.12s Crimean#1
-15.62s campaign#1
-16.25s opens#1
-16.87s in#2
-17.02s September#1
-17.52s 1854#2
-18.75s Ships#2
-19.00s sail#1
-19.30s in#3
-19.48s seven#1
-19.78s columns#1
-20.55s each#1
-20.75s steamer#1
-21.13s towing#1
-21.50s two#1
-21.70s sailing#1
-22.10s ships#3
-22.70s British#1
-23.08s and#2
-23.23s French#1
-23.50s officers#1
-24.30s sail#2
-24.53s close#1
-24.83s in#4
-24.91s a#3
-24.98s paddle-wheel#1
-25.61s ship#1
-26.05s to#2
-26.16s check#1
-26.38s those#1
-26.61s batteries#2
-27.45s The#5
-27.58s sailor's#2
-27.98s fleet#1
-28.23s now#1
-28.43s uses#1
-28.73s steam#1
-29.08s ships#4
-29.68s metal#1
-29.98s hulls#1
-30.48s and#3
-30.58s explosive#1
-31.10s guns#1
-31.98s You#1
-32.15s see#1
-32.55s it#1
-32.63s is#1
-32.73s like#1
-32.90s headlights#1
-33.35s sweeping#1
-33.68s your#1
-33.80s face#1
-34.05s at#1
-34.13s night#1
-34.67s That#1
-34.87s glare#2
-35.22s blinds#1
-35.60s you#2
-35.77s before#1
-36.05s you#3
-36.15s can#1
-36.30s see#2
-36.45s anything#1
-37.11s The#6
-37.21s Royal#3
-37.51s Navy#3
-38.09s wanted#1
-38.41s that#2
-38.61s glare#3
-38.91s gone#1
-39.19s from#1
-39.30s the#7
-39.41s sailor's#3
-39.81s turret#2
-40.69s The#8
-40.81s real#1
-41.09s reason:#1
-41.84s black#3
-42.14s paint#1
-42.49s absorbs#1
-42.99s light#1
-43.31s instead#1
-43.61s of#1
-43.69s reflecting#1
-44.19s it#2
-44.61s A#4
-44.71s pale#1
-45.04s turret#3
-45.44s would#1
-45.56s bounce#1
-45.96s light#2
-46.24s straight#1
-46.54s back#1
-46.76s at#2
-46.84s the#9
-46.94s gun#3
-47.16s crew#2
-47.67s Black#4
-48.00s turrets#1
-48.42s cut#2
-48.55s the#10
-48.65s glare#4
-48.95s around#1
-49.17s the#11
-49.27s gun#4
-49.52s crew#3
-50.23s The#12
-50.41s irony#1
-50.84s came#1
-51.03s in#5
-51.16s 1856#1
-52.40s The#13
-52.50s Treaty#1
-52.80s of#2
-52.90s Paris#1
-53.45s forbade#1
-53.88s Russia#2
-54.35s from#2
-54.50s basing#1
-54.90s warships#1
-55.35s in#6
-55.41s the#14
-55.53s Black#5
-55.83s Sea#2
-56.37s Russia#3
-56.79s could#1
-56.89s no#1
-57.04s longer#1
-57.37s block#1
-57.67s other#1
-57.87s warships#2
-58.34s from#3
-58.49s passing#1
-58.92s through#1
-59.42s A#5
-59.55s sailor#2
-59.97s changed#1
-60.32s a#6
-60.40s turret#4
-61.12s The#15
-61.22s treaty#2
-61.62s rewrote#1
-62.00s the#16
-62.12s rules#1
-62.42s of#3
-62.52s that#3
-62.77s sea#3
+0.15s Russian#1
+0.55s sailors#1
+1.00s hauled#1
+1.22s the#1
+1.32s guns#1
+1.65s off#1
+1.82s their#1
+1.92s own#1
+2.07s warships#1
+2.87s then#1
+3.12s sank#1
+3.40s them#1
+4.08s In#1
+4.23s 1853#1
+5.50s six#1
+5.86s Russian#2
+6.25s ships#1
+6.46s of#1
+6.52s the#2
+6.63s line#1
+7.00s attacked#1
+7.38s the#3
+7.48s harbour#1
+7.83s at#1
+7.93s Sinop#1
+8.51s They#1
+8.61s destroyed#1
+9.11s 11#1
+9.53s Ottoman#1
+9.88s warships#2
+10.43s anchored#1
+10.73s in#2
+10.83s port#1
+11.30s By#1
+11.47s 28#1
+11.97s March#1
+12.30s 1854#1
+13.50s Britain#1
+13.80s and#1
+13.95s France#1
+14.32s had#1
+14.52s both#1
+14.82s declared#1
+15.25s war#1
+16.04s In#3
+16.19s September#1
+16.74s 1854#2
+17.99s 360#1
+18.96s ships#2
+19.41s sailed#1
+19.71s for#1
+19.86s Crimea#1
+20.36s in#4
+20.54s seven#1
+20.89s columns#1
+21.66s Each#1
+21.91s steamer#1
+22.32s towed#1
+22.54s two#1
+22.71s sailing#1
+23.07s ships#3
+23.62s The#4
+23.80s allies#1
+24.25s wanted#1
+24.47s to#1
+24.57s capture#1
+25.00s Sevastopol#1
+26.12s Russia's#1
+26.55s main#1
+26.82s naval#1
+27.15s base#1
+27.50s in#5
+27.57s the#5
+27.70s Black#1
+28.00s Sea#1
+28.67s But#1
+28.82s Russia's#2
+29.25s navy#1
+29.65s was#1
+29.87s weak#1
+30.37s and#2
+30.50s technologically#1
+31.32s backward#1
+32.06s The#6
+32.18s Russian#3
+32.61s fleet#1
+32.98s declined#1
+33.38s to#2
+33.51s fight#1
+33.73s the#7
+33.86s allies#2
+34.21s at#2
+34.33s sea#2
+34.83s Then#2
+35.01s the#8
+35.18s allied#1
+35.56s armies#1
+35.96s put#1
+36.11s Sevastopol#2
+36.78s under#1
+37.03s siege#1
+37.91s You#1
+38.09s see#1
+38.49s it's#1
+38.61s like#1
+38.79s pushing#1
+39.14s your#1
+39.26s heaviest#1
+39.71s sofa#1
+40.09s against#1
+40.39s the#9
+40.49s front#1
+40.69s door#1
+41.28s You#2
+41.41s lose#1
+41.63s the#10
+41.73s sofa#2
+42.31s but#2
+42.46s nobody#1
+42.88s gets#1
+43.11s in#6
+43.84s So#1
+43.96s the#11
+44.06s Russians#1
+44.64s stripped#1
+44.94s their#2
+45.11s warships#3
+45.56s of#2
+45.69s guns#2
+46.04s and#3
+46.16s men#1
+46.71s The#12
+46.84s guns#3
+47.19s and#4
+47.31s men#2
+47.79s went#1
+47.94s to#3
+48.06s reinforce#1
+48.69s the#13
+48.79s gun#1
+49.04s batteries#1
+49.41s on#1
+49.61s shore#1
+50.20s Then#3
+50.32s the#14
+50.42s Russians#2
+50.97s scuttled#1
+51.34s the#15
+51.47s empty#1
+51.80s ships#4
+52.45s sinking#1
+52.72s them#2
+52.84s on#2
+52.99s purpose#1
+53.47s as#1
+53.62s blockships#1
+54.50s Russia#1
+54.87s lost#1
+55.25s four#1
+55.52s three-decker#1
+56.00s ships#5
+56.20s of#3
+56.37s the#16
+57.05s line#2
+57.17s and#5
+57.45s twelve#1
+57.72s 84-gun#1
+58.15s two-deckers#1
+59.24s Sevastopol#3
+59.97s still#1
+60.24s fell#1
+60.80s in#7
+60.95s September#2
+61.42s 1855#1
+62.65s Then#4
+62.90s came#1
+63.10s the#17
+63.20s peace#1
+63.48s treaty#1
+63.93s of#4
+64.03s 1856#1
+65.27s It#1
+65.40s forbade#1
+65.82s Russia#2
+66.32s from#1
+66.47s basing#1
+66.87s warships#4
+67.32s in#8
+67.37s the#18
+67.47s Black#2
+67.77s Sea#3
 
 DRAFT film.json
-{"era": "1850s", "cast": {"sailor": "a 24 year old lean British Royal Navy sailor, sun-tanned face, short curly brown hair, clean-shaven, wearing a dark blue wool sailor jacket with white collar trim, dark blue trousers and a black silk neckerchief, 1850s", "officer": "a 42 year old British naval captain, tall and broad-shouldered, sharp jaw, neat dark brown moustache, greying sideburns, wearing a navy blue double-breasted officer coat with gold epaulettes and brass buttons, 1850s", "diplomat": "a 58 year old French diplomat, slender build, long pale face, thin white hair combed back, full white goatee beard, wire spectacles, wearing a black wool frock coat with a bright red silk cravat and grey waistcoat, 1850s"}, "music": "epic", "key_words": ["sailor", "painted", "turret", "black", "glare", "Britain", "Russia", "1854", "ships", "Sea", "batteries", "Crimean", "columns", "steamer", "officers", "paddle-wheel", "steam", "metal", "headlights", "night", "blinds", "absorbs", "reflecting", "bounce", "irony", "1856", "Treaty", "Paris", "rules"], "shots": [{"name": "paint_turret", "at": 0, "who": "sailor", "clip": true, "prompt": "medium shot, a sailor brushing black paint onto a curved iron gun turret on a warship deck, he is {sailor}, bright sunlight, blue sea in background", "motion": "he brushes black paint across the iron surface carefully, slow camera push in", "check": "Is a man painting a gun turret?"}, {"name": "blinding_glare", "at": "black#1", "clip": true, "prompt": "close-up of blinding sunlight reflecting off a smooth pale iron turret panel, harsh light flare, ocean waves drifting in background", "motion": "intense sun glare flares across the pale metal, slow camera pull back", "hit": "glare#1", "check": "Is there bright light reflecting off metal?"}, {"name": "declaration", "at": "Britain#1", "xfade": true, "who": "diplomat", "clip": true, "prompt": "medium shot, a diplomat standing beside an ornate table and stamping an official parchment document with a wax seal, he is {diplomat}, grand 1850s hall, morning light", "motion": "he presses the heavy metal seal into red wax, slow camera push in", "check": "Is a man stamping a document?"}, {"name": "war_proclamation", "at": "war#1", "hit": "war#1", "who": "officer", "clip": true, "prompt": "medium shot, a naval officer unrolling a large parchment map across a wooden table, he is {officer}, brass nautical instruments, cabin of a warship, lantern light", "motion": "he unrolls the map across the table, lantern light flickers, slow camera push in", "check": "Is a man unrolling a map?"}, {"name": "year_1854", "at": "1854#1", "move": "right", "prompt": "wide shot of a busy 1850s naval harbour at sunrise with wooden steam warships moored along stone docks, smoke rising from funnels, golden morning light", "check": "Are there warships in a harbour?"}, {"name": "black_sea_fleet", "at": "ships#1", "move": "push", "prompt": "wide shot of several dark wooden warships sailing in formation across choppy sea under grey storm clouds, white spray, distant coastline", "check": "Are there warships sailing on the sea?"}, {"name": "sailor_gun_crew", "at": "sailor's#1", "who": "sailor", "clip": true, "prompt": "medium shot, a young sailor pulling a heavy iron cannon rope inside a dim gun deck, he is {sailor}, other sailors working around a heavy black gun, lantern light", "motion": "he pulls hard on the rope and leans back, slow camera push in", "check": "Is a sailor pulling a rope?"}, {"name": "sevastopol_batteries", "at": "Sevastopol's#1", "hit": "batteries#1", "clip": true, "prompt": "low angle, massive stone artillery fortress embrasures on a coastal cliff with black cannon barrels pointing out over the sea, puff of smoke, harsh sunlight", "motion": "smoke drifts from the cannon embrasures, slow camera push in", "check": "Is there a stone fortress with cannons?"}, {"name": "campaign", "at": "The#4", "move": "push", "prompt": "wide shot of British soldiers in red coats disembarking from wooden rowboats onto a stony shoreline under grey skies, 1854", "xfade": true, "check": "Are there soldiers landing from boats?"}, {"name": "september_1854", "at": "September#1", "move": "left", "prompt": "wide shot of a golden autumn landscape near a coastal bay with military tents pitched on the grass, 1854", "check": "Are there military tents on grass?"}, {"name": "columns", "at": "Ships#2", "move": "right", "prompt": "wide shot of a vast naval fleet of dark wooden warships sailing in long orderly lines across grey open sea, 1850s", "check": "Are there many ships sailing on the sea?"}, {"name": "towing", "at": "steamer#1", "clip": true, "prompt": "close-up of a thick wet hawser rope straining under tension on an iron deck cleat of a steamship, ocean spray", "motion": "the rope vibrates under heavy tension as ocean spray drifts, slow camera push in", "check": "Is there a thick rope under tension?"}, {"name": "officers", "at": "officers#1", "who": "officer", "clip": true, "prompt": "medium shot, a naval officer raising a brass telescope to his eye on a ship deck, he is {officer}, beside a French officer in dark blue, windy sea", "motion": "he adjusts his brass telescope and peers forward, slow camera push in", "check": "Is a man holding a telescope?"}, {"name": "paddle", "at": "paddle-wheel#1", "clip": true, "prompt": "close-up of a giant iron paddle wheel splashing violently into sea water, churning white foam along a ship hull, 1850s", "motion": "the paddle wheel rotates quickly through foaming sea water, slow camera push in", "check": "Is there a rotating paddle wheel in water?"}, {"name": "batteries", "at": "batteries#2", "move": "up", "prompt": "low angle of heavy black iron cannons on a high stone fortress wall overlooking the sea, 1850s", "check": "Are there cannons on a stone wall?"}, {"name": "steamships", "at": "fleet#1", "clip": true, "prompt": "wide shot of steam warships with tall black funnels pouring grey smoke into the sky as they cut through sea waves, 1850s", "motion": "dark smoke pours from funnels into the wind, slow camera move right", "check": "Are there steamships emitting smoke?"}, {"name": "metal_hulls", "at": "hulls#1", "clip": true, "prompt": "close-up of dark riveted iron plates on a warship hull with ocean waves splashing against the metal seam, sea spray", "motion": "waves crash against the iron hull plates, slow camera push in", "check": "Are there iron plates on a ship hull?"}, {"name": "headlights", "at": "You#1", "who": "sailor", "clip": true, "prompt": "close-up, a man raising one arm to shield his eyes from a bright yellow beam of light, squinting in pain, he is {sailor}, dark wooden ship deck at night", "motion": "he shields his eyes from the beam of light, slow camera push in", "check": "Is a man shielding his eyes from light?"}, {"name": "blinded", "at": "That#1", "clip": true, "hit": "blinds#1", "prompt": "extreme close-up of a man's brown eye wincing and blinking in intense white light, harsh glare reflecting in his pupil, dark surrounding background", "motion": "the eye winces and blinks rapidly in bright glare, slow camera push in", "check": "Is this a close-up of an eye?"}, {"name": "navy_plan", "at": "The#6", "who": "officer", "xfade": true, "clip": true, "prompt": "medium shot, a naval captain pointing his finger at a large white drawing of a gun turret spread on a wooden desk, he is {officer}, oil lamp lit cabin", "motion": "he points at the drawing firmly, oil lamp light flickers, slow camera push in", "check": "Is a man pointing at a drawing?"}, {"name": "paint_away", "at": "glare#3", "clip": true, "prompt": "close-up of a wide paintbrush applying thick black oil paint over a shiny pale iron metal plate, warm sunlight", "motion": "the paintbrush sweeps down coating the shiny metal in black paint, slow camera push in", "check": "Is a paintbrush applying black paint?"}, {"name": "black_turret", "at": "sailor's#3", "who": "sailor", "move": "push", "prompt": "medium shot, a young sailor resting his hand against a huge matte black iron gun turret on a ship deck, he is {sailor}, sunny sea view behind him", "check": "Is a sailor standing by a black turret?"}, {"name": "reason", "at": "The#8", "clip": true, "prompt": "close-up of a hand dipping a broad paint brush into a bucket of dark black paint, sunny ship deck background", "motion": "the hand dips the brush into the bucket, slow camera push in", "check": "Is a hand holding a paint brush?"}, {"name": "absorbs", "at": "black#3", "who": "sailor", "clip": true, "prompt": "medium close-up, a sailor resting his hand flat against a dull black metal gun turret wall under bright sunlight, he is {sailor}, warship deck", "motion": "he rests his hand on the dark wall, slow camera push in", "check": "Is a sailor touching a metal wall?"}, {"name": "pale", "at": "pale#1", "who": "sailor", "clip": true, "prompt": "medium close-up, a sailor wincing and raising his arm to block intense sun glare reflecting off a white metal turret, he is {sailor}, warship deck", "motion": "he winces and raises his arm, slow camera push in", "check": "Is a sailor shielding his eyes?"}, {"name": "black_turrets", "at": "Black#4", "move": "push", "prompt": "low angle shot of a massive dark black gun turret mounted on the wooden deck of a Royal Navy warship, ocean horizon, bright sky", "check": "Is there a dark gun turret?"}, {"name": "crew_glare", "at": "glare#4", "who": "sailor", "clip": true, "prompt": "medium shot, a sailor pulling a heavy hemp rope beside a dark iron gun turret on deck, he is {sailor}, bright sea sunlight", "motion": "he pulls the rope with steady strength, slow camera push in", "check": "Is a sailor pulling a rope?"}, {"name": "irony_diplomat", "at": "The#12", "who": "diplomat", "xfade": true, "clip": true, "prompt": "medium close-up, dipping a quill pen into a glass inkwell, a diplomat sitting at a gilded desk, he is {diplomat}, warm chandelier light", "motion": "he dips the quill into the inkwell slowly, camera push in", "check": "Is a diplomat dipping a quill pen into an inkwell?"}, {"name": "treaty_signing", "at": "Treaty#1", "clip": true, "prompt": "close-up of hands pressing a heavy brass seal into bright red wax on an old parchment document, polished mahogany desk, warm indoor light", "motion": "the hands press the brass seal into the red wax, camera push in", "check": "Are hands pressing a seal into red wax?"}, {"name": "empty_black_sea", "at": "warships#1", "move": "right", "prompt": "wide shot of gentle sea waves splashing against dark rocky shoreline cliffs, empty horizon under blue skies, bright daylight", "check": "Are ocean waves splashing against dark cliffs?"}, {"name": "fleet_sailing", "at": "block#1", "clip": true, "prompt": "wide shot of three wooden warships with full white sails gliding across open blue water, coastal hills in background, bright sunlight", "motion": "the warships glide smoothly across the water, camera push in", "check": "Are wooden warships sailing on open water?"}, {"name": "strait_passing", "at": "passing#1", "move": "push", "prompt": "medium wide shot of a naval vessel sailing past a stone fortress tower at the entrance of a narrow sea strait, clear daylight", "check": "Is a ship sailing past a stone fortress?"}, {"name": "sailor_turret", "at": "sailor#2", "who": "sailor", "clip": true, "prompt": "medium shot, painting a curved metal gun turret with black paint, a young sailor holding a wide brush on a wooden deck, he is {sailor}, sunny day", "motion": "he sweeps the brush with black paint across the metal, camera push in", "check": "Is a sailor painting a metal turret black?"}, {"name": "map_treaty", "at": "treaty#2", "move": "push", "prompt": "close-up of a large printed paper map of the Black Sea lying on a wooden desk next to a signed treaty parchment, warm side lighting", "check": "Is there a paper map on a wooden desk?"}]}
+{"era": "1850s", "cast": {"sailor": "a 26 year old Russian navy sailor, stocky build, a broad flat face, short straw-blond hair, a short pale blond beard, a white canvas sailor shirt over a blue and white striped undershirt, a flat black sailor cap with two black ribbons, 1850s", "captain": "a 45 year old Russian naval captain, tall and gaunt, clean-shaven hollow cheeks, slicked-back jet black hair, dark deep-set eyes, a dark green double-breasted naval coat with silver buttons and a white peaked cap, 1850s", "admiral": "a 60 year old British admiral, short and round, a pink clean-shaven double chin, a bald head with a fringe of red-grey hair, small round eyes, a navy blue tailcoat with heavy gold epaulettes and a cocked hat under his arm, 1850s", "diplomat": "a 55 year old French diplomat, slim and upright, glossy black hair with a centre parting, a waxed black moustache and a pointed black goatee, a black tailcoat with a wide red silk sash across the chest, 1850s"}, "music": "tense", "key_words": ["sank", "Sinop", "360", "Sevastopol", "siege", "sofa", "scuttled", "blockships", "forbade"], "shots": [{"name": "hook", "at": 0, "who": "sailor", "clip": true, "prompt": "medium shot, a sailor hauling a heavy black iron cannon on a thick rope across the wooden deck of a warship, he is {sailor}, grey harbour behind, cold morning light", "motion": "he leans back and pulls the rope hard, slow camera push in", "check": "Is a man pulling a cannon on a rope?"}, {"name": "slide", "at": "own#1", "clip": true, "prompt": "close-up of a black iron cannon on wooden wheels sliding across wet deck planks, pulled by a taut rope, grey daylight", "motion": "the cannon rolls forward a little, slow camera push in", "check": "Is there an iron cannon on a deck?"}, {"name": "sank", "at": "sank#1", "clip": true, "hit": "sank#1", "prompt": "wide shot of a big three-masted wooden warship sinking low in a grey harbour, water over its lower deck, masts tilting, overcast sky", "motion": "the ship settles lower into the water, slow camera pull back", "check": "Is a wooden ship sinking?"}, {"name": "squadron", "at": "1853#1", "xfade": true, "move": "right", "prompt": "wide shot of a line of huge wooden sailing warships with three gun decks under full white sails on a rough grey sea, 1850s, stormy light", "check": "Are there big sailing warships at sea?"}, {"name": "attack", "at": "attacked#1", "clip": true, "hit": "attacked#1", "prompt": "medium shot, a row of cannons firing from the side of a wooden warship with bright flashes and thick white smoke, choppy sea, late afternoon", "motion": "smoke bursts from the cannon ports and drifts, slow camera push in", "check": "Are cannons firing from a ship?"}, {"name": "destroyed", "at": "destroyed#1", "clip": true, "prompt": "close-up of a burning wooden ship hull with smashed planks and orange flames, black smoke rising, harbour water below", "motion": "flames flicker along the broken planks, slow camera push in", "check": "Is a wooden ship hull burning?"}, {"name": "anchored", "at": "anchored#1", "move": "left", "prompt": "wide shot of several wooden frigates burning at anchor in a small harbour below green hills, a stone town on the shore, smoky orange sky", "check": "Are ships burning in a harbour?"}, {"name": "british", "at": "by#1", "xfade": true, "clip": true, "prompt": "medium shot, British soldiers in red coats and white cross-belts marching up a wooden gangplank onto a ship, busy stone dock, bright morning", "motion": "the soldiers march forward up the gangplank, slow camera move right", "check": "Are soldiers in red coats marching?"}, {"name": "french", "at": "britain#1", "clip": true, "prompt": "medium shot, French soldiers in dark blue coats and red trousers carrying wooden crates onto a ship at a stone quay, sunny harbour", "motion": "a soldier lifts a crate onto his shoulder, slow camera push in", "check": "Are soldiers carrying crates?"}, {"name": "fleet", "at": "in#3", "xfade": true, "move": "push", "prompt": "wide shot of a huge fleet of steamships and sailing ships crossing a calm blue sea in long parallel lines, smoke from funnels, golden light", "check": "Is there a huge fleet of ships at sea?"}, {"name": "crimea", "at": "crimea#1", "move": "right", "prompt": "wide shot of a sandy bay with low brown cliffs and dry grassy hills under a pale autumn sky, small waves on the beach", "check": "Is there a sandy bay with cliffs?"}, {"name": "tow", "at": "each#1", "clip": true, "prompt": "medium shot, a black paddle steamer with a tall smoking funnel pulling a wooden sailing ship behind it on a thick rope, calm sea", "motion": "the paddle wheel churns white foam, slow camera move left", "check": "Is a steamship pulling a sailing ship?"}, {"name": "plan", "at": "allies#1", "who": "admiral", "clip": true, "prompt": "medium shot, an admiral jabbing his finger at a large paper sea chart spread on a table in a ship's cabin, he is {admiral}, lamp light through a porthole", "motion": "he taps the chart twice with his finger, slow camera push in", "check": "Is a man pointing at a chart?"}, {"name": "sevastopol", "at": "sevastopol#1", "move": "push", "prompt": "wide shot of a white stone harbour city with round forts on both sides of a deep bay, tall warships at anchor, clear morning", "check": "Is there a harbour city with stone forts?"}, {"name": "base", "at": "naval#1", "clip": true, "prompt": "medium shot, Russian sailors in white shirts coiling ropes on the deck of a big moored wooden warship, stone docks behind, soft daylight", "motion": "a sailor coils a rope in loops, slow camera move right", "check": "Are sailors coiling ropes on a ship?"}, {"name": "weak", "at": "but#1", "who": "captain", "clip": true, "prompt": "medium shot, a naval captain frowning and running his hand over a cracked old wooden ship rail, he is {captain}, grey harbour behind him", "motion": "he slides his hand along the cracked rail and frowns, slow camera push in", "check": "Is a man touching a wooden rail?"}, {"name": "old_sails", "at": "technologically#1", "move": "up", "prompt": "low angle of tall wooden masts with old patched canvas sails and tangled rigging on a sailing warship, cloudy sky", "check": "Are there wooden masts with sails?"}, {"name": "stay_in", "at": "fleet#1", "move": "left", "prompt": "wide shot of many wooden warships anchored close together deep inside a harbour, sails furled, stone forts on the shore, grey dusk", "check": "Are many ships anchored in a harbour?"}, {"name": "waiting", "at": "allies#2", "move": "push", "prompt": "wide shot of a line of black steam warships with smoking funnels waiting far out on a dark sea, low clouds", "check": "Are there steamships on the sea?"}, {"name": "trenches", "at": "then#2", "clip": true, "prompt": "wide shot of soldiers digging long trenches with shovels on a bare brown hillside above a distant white city, cold grey light", "motion": "the soldiers swing shovels of earth, slow camera move right", "check": "Are soldiers digging trenches?"}, {"name": "siege", "at": "sevastopol#2", "clip": true, "hit": "siege#1", "prompt": "medium shot, a big siege cannon firing from behind earth walls with a burst of flame and white smoke, gunners covering their ears, hillside", "motion": "smoke bursts from the cannon mouth, slow camera push in", "check": "Is a cannon firing?"}, {"name": "knock", "at": "you#1", "xfade": true, "clip": true, "prompt": "medium shot, a young man in a nightshirt turning in alarm toward a wooden front door in a candle-lit cottage hallway", "motion": "he turns his head sharply toward the door, slow camera push in", "check": "Is a man looking at a door?"}, {"name": "push_sofa", "at": "pushing#1", "clip": true, "prompt": "medium shot, a young man in a nightshirt shoving a heavy green velvet sofa across a wooden floor toward a front door, candle light", "motion": "he leans in and pushes the sofa forward, slow camera move left", "check": "Is a man pushing a sofa?"}, {"name": "blocked", "at": "door#1", "move": "push", "prompt": "close-up of a heavy green velvet sofa jammed hard against a closed wooden front door, candle light on the floorboards", "check": "Is a sofa against a door?"}, {"name": "holds", "at": "nobody#1", "clip": true, "prompt": "close-up of a brass door handle turning and rattling on a closed wooden door that does not open, warm candle light", "motion": "the handle jerks down and up, slow camera push in", "check": "Is there a door handle?"}, {"name": "order", "at": "so#1", "who": "captain", "clip": true, "prompt": "medium shot, a naval captain pointing sharply at a row of cannons on a ship deck, he is {captain}, sailors waiting behind him, cold daylight", "motion": "he points down the row of cannons, slow camera push in", "check": "Is a man pointing at cannons?"}, {"name": "lower_gun", "at": "guns#2", "clip": true, "prompt": "medium shot, a heavy black cannon hanging from ropes being swung over the side of a wooden warship into a rowboat, sailors steadying it", "motion": "the cannon sways gently on the ropes, slow camera move down", "check": "Is a cannon hanging from ropes?"}, {"name": "haul_up", "at": "guns#3", "who": "sailor", "clip": true, "prompt": "medium shot, a sailor pushing a cannon on wooden wheels up a dirt slope toward a stone fort, he is {sailor}, windy grey day", "motion": "he leans his shoulder into the wheel and pushes, slow camera push in", "check": "Is a man pushing a cannon?"}, {"name": "battery", "at": "batteries#1", "move": "up", "prompt": "low angle of a long stone fort wall on a sea shore with many black cannons pointing out to sea, grey clouds", "check": "Is there a stone wall with cannons?"}, {"name": "leave", "at": "then#3", "who": "sailor", "clip": true, "prompt": "medium shot, a sailor climbing down a rope ladder from the side of an empty wooden warship into a rowboat, he is {sailor}, grey water", "motion": "he steps down one rung of the ladder, slow camera move down", "check": "Is a man on a rope ladder?"}, {"name": "sinking", "at": "sinking#1", "clip": true, "hit": "sinking#1", "prompt": "wide shot of a big wooden warship sinking at the mouth of a harbour, only the top decks and masts above the water, cold dusk", "motion": "the hull slips lower into the water, slow camera pull back", "check": "Is a ship sinking?"}, {"name": "masts", "at": "russia#1", "move": "right", "prompt": "wide shot of a row of bare ship masts sticking straight up out of calm grey water across a harbour entrance, stone forts on both shores", "check": "Are masts sticking out of the water?"}, {"name": "wreck", "at": "line#2", "clip": true, "prompt": "close-up of the top of a broken wooden mast with torn ropes rising out of grey water, small waves lapping, overcast", "motion": "small waves lap around the mast, slow camera push in", "check": "Is a mast sticking out of water?"}, {"name": "fell", "at": "sevastopol#3", "xfade": true, "clip": true, "hit": "fell#1", "prompt": "wide shot of a ruined stone fort on a hill above a harbour with smoke rising from broken walls, soldiers climbing over rubble, autumn light", "motion": "smoke drifts up from the broken walls, slow camera pull back", "check": "Is there a ruined stone fort?"}, {"name": "treaty", "at": "then#4", "who": "diplomat", "clip": true, "prompt": "close-up, a diplomat signing a long parchment with a feather quill at a gilded table, he is {diplomat}, chandelier light in a grand hall", "motion": "his quill moves across the parchment, slow camera push in", "check": "Is a man signing with a quill?"}, {"name": "seal", "at": "it#1", "clip": true, "prompt": "close-up of a hand pressing a brass seal into red wax on a parchment on a gilded table, warm chandelier light", "motion": "the seal presses down into the wax, slow camera push in", "check": "Is a hand pressing a seal into wax?"}, {"name": "empty_sea", "at": "black#2", "move": "pull", "prompt": "wide shot of a calm empty dark sea at dusk with no ships at all, a pale low sun over the horizon", "check": "Is there an empty sea?"}]}
 
 SOURCES (data only)
 [1] Royal Navy | https://en.wikipedia.org/wiki/Royal_Navy

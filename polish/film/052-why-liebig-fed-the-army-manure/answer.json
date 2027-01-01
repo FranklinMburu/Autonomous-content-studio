@@ -1,0 +1,469 @@
+{
+ "script": {
+  "title": "Why Liebig Measured What 855 Soldiers Ate",
+  "beats": [
+   {
+    "feel": "curiosity",
+    "lines": [
+     "A chemist measured everything 855 soldiers ate, and everything that came out."
+    ]
+   },
+   {
+    "feel": "intrigue",
+    "lines": [
+     "Justus von Liebig called the blood the body's chemical factory.",
+     "French chemists said animals could not build complex substances themselves.",
+     "In their view, animals only took sugars, proteins and fats from plants."
+    ]
+   },
+   {
+    "feel": "defiance",
+    "lines": [
+     "Liebig disagreed.",
+     "His experiments convinced him that animals make fat from sugars and starches.",
+     "His method was to measure what went into the body, and what came out."
+    ]
+   },
+   {
+    "feel": "determination",
+    "lines": [
+     "Liebig also studied the bodyguard of the Grand Duke of Hessen-Darmstadt.",
+     "Liebig measured the food and waste of 855 soldiers for an entire month."
+    ]
+   },
+   {
+    "feel": "recognition",
+    "lines": [
+     "He also sorted food into two groups.",
+     "You see, it's like bricks and firewood.",
+     "Some food builds the body.",
+     "Some food burns to make heat."
+    ]
+   },
+   {
+    "feel": "pride",
+    "lines": [
+     "Liebig wrote equations for how protein breaks down in a healthy body.",
+     "If the balance failed, he said, illness could follow."
+    ]
+   },
+   {
+    "feel": "scorn",
+    "lines": [
+     "Critics attacked the model.",
+     "The great chemist Berzelius said this chemistry was created at the writing table.",
+     "In 1846, the last edition of the book dropped the equations."
+    ]
+   },
+   {
+    "feel": "surprise",
+    "lines": [
+     "But Liebig also found a way to make beef extract.",
+     "A company named after him later made the Oxo beef cube."
+    ]
+   }
+  ],
+  "key_words": [
+   "855 soldiers",
+   "chemical factory",
+   "fat",
+   "bodyguard",
+   "Hessen-Darmstadt",
+   "bricks",
+   "firewood",
+   "protein",
+   "Berzelius",
+   "writing table",
+   "beef extract",
+   "Oxo"
+  ],
+  "claims": [
+   {
+    "claim": "Liebig measured the ingesta and excreta of 855 soldiers, a bodyguard of the Grand Duke of Hessen-Darmstadt, for an entire month.",
+    "url": "https://en.wikipedia.org/wiki/Justus_von_Liebig"
+   },
+   {
+    "claim": "Liebig identified the blood as the site of the body's chemical factory.",
+    "url": "https://en.wikipedia.org/wiki/Justus_von_Liebig"
+   },
+   {
+    "claim": "French researchers believed animals assimilated sugars, proteins and fats from plant materials and could not synthesize complex molecules.",
+    "url": "https://en.wikipedia.org/wiki/Justus_von_Liebig"
+   },
+   {
+    "claim": "His experiments on fat metabolism convinced him that animals must be able to synthesize fats from sugars and starches.",
+    "url": "https://en.wikipedia.org/wiki/Justus_von_Liebig"
+   },
+   {
+    "claim": "The techniques involved controlling and measuring diet and analyzing the products of animal metabolism.",
+    "url": "https://en.wikipedia.org/wiki/Justus_von_Liebig"
+   },
+   {
+    "claim": "He categorized foods into nitrogenous materials used to build animal tissue and non-nitrogenous materials used for respiration and generation of heat.",
+    "url": "https://en.wikipedia.org/wiki/Justus_von_Liebig"
+   },
+   {
+    "claim": "He proposed equations for how protein degradation might balance in a healthy body and become imbalanced in illness; the model was criticized.",
+    "url": "https://en.wikipedia.org/wiki/Justus_von_Liebig"
+   },
+   {
+    "claim": "Berzelius stated that this facile kind of physiological chemistry is created at the writing table; the third and last edition of Animal Chemistry (1846) did not include the equations.",
+    "url": "https://en.wikipedia.org/wiki/Justus_von_Liebig"
+   },
+   {
+    "claim": "He developed a manufacturing process for beef extracts; the Liebig Extract of Meat Company later introduced the Oxo brand beef bouillon cube.",
+    "url": "https://en.wikipedia.org/wiki/Justus_von_Liebig"
+   }
+  ]
+ },
+ "film": {
+  "era": "1840s",
+  "cast": {
+   "liebig": "a 37 year old German chemist, slim, a pale narrow face with large dark eyes and a long straight nose, thick wavy dark brown hair falling to his collar, long dark sideburns, wearing a bottle green tailcoat with a black velvet collar over a striped burgundy waistcoat and a white high stock, 1840s",
+   "soldier": "a 23 year old Hessian guardsman, tall and broad shouldered, a fresh pink square face with a cleft chin, short straw blond hair, a thin blond moustache, wearing a dark green uniform tunic with a red high collar, white cross belts and a black leather helmet with a brass spike, 1840s",
+   "berzelius": "a 62 year old Swedish chemist, heavy and round shouldered, a broad fleshy face with a double chin and small sharp grey eyes, thin white hair combed over a bald crown, clean shaven, wearing a black frock coat with a silver star medal and a white cravat, 1840s",
+   "assistant": "a 20 year old German laboratory student, short and wiry, a freckled round face with a snub nose, short curly ginger hair, clean shaven, wearing a brown canvas apron over a cream shirt with rolled sleeves and a blue neckerchief, 1840s"
+  },
+  "key_words": [
+   "855 soldiers",
+   "blood",
+   "bricks",
+   "firewood",
+   "Berzelius",
+   "beef cube"
+  ],
+  "music": "curious",
+  "shots": [
+   {
+    "name": "hook",
+    "at": 0,
+    "prompt": "close-up, a chemist setting a tin bowl of soldier's stew on a brass balance scale, he is {liebig}, barracks kitchen, grey morning light",
+    "check": "Is a man putting a bowl on a balance scale?",
+    "clip": true,
+    "motion": "he lowers the bowl and the scale dips, slow camera push in",
+    "who": "liebig"
+   },
+   {
+    "name": "mess",
+    "at": "soldiers#1",
+    "prompt": "wide shot, rows of soldiers in dark green uniforms eating from tin bowls at long wooden tables, stone barracks hall, morning light",
+    "check": "Are soldiers eating at long tables?",
+    "move": "left"
+   },
+   {
+    "name": "jars",
+    "at": "everything#2",
+    "prompt": "close-up, a hand pressing a lid onto a heavy clay jar on a crowded laboratory shelf, dim window light",
+    "check": "Is a hand putting a lid on a clay jar?",
+    "clip": true,
+    "motion": "the hand presses the lid down, slow camera push in"
+   },
+   {
+    "name": "flask",
+    "at": "justus#1",
+    "prompt": "medium shot, a chemist lifting a glass flask up to the window light, he is {liebig}, cluttered 1840s laboratory, bright daylight",
+    "check": "Is a man holding up a glass flask?",
+    "clip": true,
+    "motion": "he tilts the flask toward the light, slow camera push in",
+    "who": "liebig"
+   },
+   {
+    "name": "blood",
+    "at": "blood#1",
+    "prompt": "extreme close-up, dark red blood swirling inside a round glass flask, laboratory window light",
+    "check": "Is there red blood in a glass flask?",
+    "clip": true,
+    "motion": "the blood swirls slowly, slow camera push in"
+   },
+   {
+    "name": "french",
+    "at": "french#1",
+    "prompt": "medium shot, two grey haired chemists in black coats shaking their heads across a laboratory table, Paris, cool daylight",
+    "check": "Are two men shaking their heads?",
+    "clip": true,
+    "motion": "they shake their heads slowly, slow camera push in"
+   },
+   {
+    "name": "cow",
+    "at": "build#1",
+    "prompt": "close-up, a brown cow tearing up a mouthful of green grass in a sunny pasture",
+    "check": "Is a cow eating grass?",
+    "clip": true,
+    "motion": "the cow chews and pulls the grass, slow camera push in"
+   },
+   {
+    "name": "pig",
+    "at": "view#1",
+    "prompt": "close-up, a pink pig eating turnips from a wooden trough in a muddy farmyard, soft morning light",
+    "check": "Is a pig eating from a trough?",
+    "clip": true,
+    "motion": "the pig munches and nudges a turnip, slow camera push in"
+   },
+   {
+    "name": "crops",
+    "at": "sugars#1",
+    "prompt": "close-up of a farm basket heaped with wheat ears, beans and sugar beets on a wooden table, warm daylight",
+    "check": "Is there a basket of wheat and beans?",
+    "move": "push"
+   },
+   {
+    "name": "disagree",
+    "at": "liebig#2",
+    "prompt": "medium close-up, a chemist shaking his head firmly with his arms crossed, he is {liebig}, laboratory, warm lamp light",
+    "check": "Is a man shaking his head?",
+    "clip": true,
+    "motion": "he shakes his head once, slow camera push in",
+    "who": "liebig",
+    "hit": "disagreed#1"
+   },
+   {
+    "name": "heat",
+    "at": "his#1",
+    "prompt": "medium shot, a chemist heating a glass flask over a small flame in a cluttered laboratory, he is {liebig}, lamp light",
+    "check": "Is a man heating a flask over a flame?",
+    "clip": true,
+    "motion": "the flame flickers under the flask, slow camera push in",
+    "who": "liebig"
+   },
+   {
+    "name": "fat",
+    "at": "fat#1",
+    "prompt": "close-up of a lump of pale yellow fat beside a heap of white sugar on a stone laboratory bench, lamp light",
+    "check": "Is there a lump of yellow fat?",
+    "move": "push"
+   },
+   {
+    "name": "ladle",
+    "at": "his#2",
+    "prompt": "close-up, a hand ladling porridge into a tin bowl sitting on a brass scale, barracks kitchen, steam rising",
+    "check": "Is a hand ladling porridge into a bowl?",
+    "clip": true,
+    "motion": "the ladle tips and porridge pours, slow camera push in"
+   },
+   {
+    "name": "assistant",
+    "at": "went#1",
+    "prompt": "medium shot, a young assistant pouring liquid from a jar into a glass beaker, he is {assistant}, laboratory bench, window light",
+    "check": "Is a young man pouring liquid into a beaker?",
+    "clip": true,
+    "motion": "he pours slowly and watches, slow camera push in",
+    "who": "assistant"
+   },
+   {
+    "name": "shelfjars",
+    "at": "came#2",
+    "prompt": "close-up of a row of sealed glass jars of cloudy liquid on a wooden laboratory shelf, cool window light",
+    "check": "Is there a row of sealed glass jars?",
+    "move": "left"
+   },
+   {
+    "name": "palace",
+    "at": "also#1",
+    "prompt": "wide shot, a grand pale stone palace with soldiers lined up in its courtyard, 1840s German town, clear morning",
+    "check": "Is there a large palace with soldiers?",
+    "move": "push",
+    "xfade": true
+   },
+   {
+    "name": "guard",
+    "at": "bodyguard#1",
+    "prompt": "medium shot, a tall guardsman saluting at a palace gate, he is {soldier}, clear morning light",
+    "check": "Is a soldier saluting?",
+    "clip": true,
+    "motion": "he raises his hand to salute, slow camera push in",
+    "who": "soldier"
+   },
+   {
+    "name": "bread",
+    "at": "liebig#4",
+    "prompt": "medium shot, a chemist weighing a loaf of dark bread on a brass balance in a barracks kitchen, he is {liebig}, morning light",
+    "check": "Is a man weighing a loaf of bread?",
+    "clip": true,
+    "motion": "he sets the loaf down gently, slow camera push in",
+    "who": "liebig"
+   },
+   {
+    "name": "bucket",
+    "at": "waste#1",
+    "prompt": "close-up, a soldier carrying a covered wooden bucket across a muddy barracks yard, grey morning light",
+    "check": "Is a soldier carrying a wooden bucket?",
+    "clip": true,
+    "motion": "the bucket swings a little, slow camera pull back"
+   },
+   {
+    "name": "parade",
+    "at": "soldiers#2",
+    "prompt": "wide shot, hundreds of soldiers in dark green uniforms standing in long rows on a parade ground, morning mist",
+    "check": "Are many soldiers standing in rows?",
+    "move": "up",
+    "hit": "soldiers#2"
+   },
+   {
+    "name": "sort",
+    "at": "sorted#1",
+    "prompt": "medium shot, a chemist pushing a pile of potatoes to one end of a long wooden table, he is {liebig}, laboratory, window light",
+    "check": "Is a man pushing potatoes along a table?",
+    "clip": true,
+    "motion": "he slides the potatoes aside, slow camera push in",
+    "who": "liebig"
+   },
+   {
+    "name": "meat",
+    "at": "two#1",
+    "prompt": "close-up of a piece of raw red meat on a scrubbed wooden board, laboratory table, window light",
+    "check": "Is there a piece of raw meat?",
+    "move": "push"
+   },
+   {
+    "name": "bricks",
+    "at": "like#1",
+    "prompt": "close-up of red clay bricks stacked in a neat pile in a builder's yard, warm sunlight",
+    "check": "Are there stacked red bricks?",
+    "move": "pull",
+    "xfade": true
+   },
+   {
+    "name": "logs",
+    "at": "firewood#1",
+    "prompt": "close-up of a pile of split firewood logs beside a stone hearth, warm light",
+    "check": "Is there a pile of firewood logs?",
+    "move": "right"
+   },
+   {
+    "name": "mason",
+    "at": "builds#1",
+    "prompt": "medium shot, a bricklayer pressing a red brick onto a growing wall, building site, warm sunlight",
+    "check": "Is a man laying a brick on a wall?",
+    "clip": true,
+    "motion": "he presses the brick into the mortar, slow camera push in"
+   },
+   {
+    "name": "fire",
+    "at": "some#2",
+    "prompt": "close-up, logs burning with bright orange flames in a stone fireplace, dark room",
+    "check": "Are logs burning in a fireplace?",
+    "clip": true,
+    "motion": "the flames flicker and rise, slow camera push in",
+    "hit": "burns#1"
+   },
+   {
+    "name": "quill",
+    "at": "liebig#5",
+    "prompt": "medium close-up, a chemist scratching with a quill on a sheet of paper by candle light, he is {liebig}, night study",
+    "check": "Is a man using a quill pen?",
+    "clip": true,
+    "motion": "the quill moves across the paper, slow camera push in",
+    "who": "liebig"
+   },
+   {
+    "name": "beef",
+    "at": "protein#1",
+    "prompt": "close-up, a hand cutting a slice of boiled beef on a wooden board, barracks kitchen, warm light",
+    "check": "Is a hand cutting beef?",
+    "clip": true,
+    "motion": "the knife slices down, slow camera push in"
+   },
+   {
+    "name": "strong",
+    "at": "healthy#1",
+    "prompt": "medium shot, a strong guardsman lifting a heavy wooden chest onto his shoulder, he is {soldier}, barracks yard, sunlight",
+    "check": "Is a soldier lifting a wooden chest?",
+    "clip": true,
+    "motion": "he heaves the chest up, slow camera push in",
+    "who": "soldier"
+   },
+   {
+    "name": "scale",
+    "at": "balance#1",
+    "prompt": "close-up, a brass balance scale tipping sharply to one side on a laboratory bench, lamp light",
+    "check": "Is a brass scale tipping?",
+    "clip": true,
+    "motion": "one pan sinks slowly, slow camera push in"
+   },
+   {
+    "name": "sick",
+    "at": "illness#1",
+    "prompt": "medium shot, a pale young soldier lying sick in a narrow barracks bed under a grey blanket, dim light",
+    "check": "Is a man lying sick in bed?",
+    "clip": true,
+    "motion": "he turns his head weakly, slow camera push in"
+   },
+   {
+    "name": "critics",
+    "at": "critics#1",
+    "prompt": "medium shot, a group of professors in black coats frowning and waving papers in a wooden lecture hall, cold daylight",
+    "check": "Are men in black coats frowning?",
+    "clip": true,
+    "motion": "they wave the papers angrily, slow camera push in",
+    "xfade": true
+   },
+   {
+    "name": "berzelius",
+    "at": "great#1",
+    "prompt": "medium shot, a heavy old chemist waving one hand dismissively with a sneer, he is {berzelius}, Stockholm study, grey daylight",
+    "check": "Is an old man waving his hand?",
+    "clip": true,
+    "motion": "he flicks his hand away, slow camera push in",
+    "who": "berzelius"
+   },
+   {
+    "name": "desk",
+    "at": "created#1",
+    "prompt": "close-up of a quill and an inkpot on a tidy wooden desk beside a frosted window, Stockholm study, grey light",
+    "check": "Is there a quill on a desk?",
+    "move": "push",
+    "hit": "table#1"
+   },
+   {
+    "name": "close",
+    "at": "1846#1",
+    "prompt": "close-up, a hand closing a thick leather bound book on a wooden desk, lamp light",
+    "check": "Is a hand closing a book?",
+    "clip": true,
+    "motion": "the cover swings shut, slow camera push in"
+   },
+   {
+    "name": "crumple",
+    "at": "book#1",
+    "prompt": "close-up, a hand crumpling a sheet of paper and dropping it into a wicker basket, study, lamp light",
+    "check": "Is a hand crumpling paper?",
+    "clip": true,
+    "motion": "the hand squeezes the paper, slow camera push in"
+   },
+   {
+    "name": "broth",
+    "at": "liebig#6",
+    "prompt": "medium shot, a chemist stirring a big copper pot of simmering brown broth, he is {liebig}, laboratory kitchen, steam rising",
+    "check": "Is a man stirring a big copper pot?",
+    "clip": true,
+    "motion": "he stirs slowly as steam rises, slow camera push in",
+    "who": "liebig",
+    "xfade": true
+   },
+   {
+    "name": "extract",
+    "at": "beef#1",
+    "prompt": "extreme close-up, thick dark brown extract dripping from a spoon into a small glass jar, warm light",
+    "check": "Is brown liquid dripping from a spoon?",
+    "clip": true,
+    "motion": "a thick drop falls from the spoon, slow camera push in"
+   },
+   {
+    "name": "factory",
+    "at": "company#1",
+    "prompt": "wide shot, a large brick factory with tall smoking chimneys beside a wide river, 1860s, hazy sunlight",
+    "check": "Is there a brick factory with chimneys?",
+    "move": "right"
+   },
+   {
+    "name": "cube",
+    "at": "oxo#1",
+    "prompt": "close-up, a hand dropping a small brown cube into a steaming cup of hot water, kitchen table, warm light",
+    "check": "Is a hand dropping a cube into a cup?",
+    "clip": true,
+    "motion": "the cube drops and the water ripples, slow camera push in",
+    "hit": "cube#1"
+   }
+  ]
+ }
+}

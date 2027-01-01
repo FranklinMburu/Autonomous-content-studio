@@ -1,0 +1,417 @@
+{
+ "script": {
+  "title": "Why French Soldiers Ate Horse Meat",
+  "beats": [
+   {
+    "feel": "curiosity",
+    "lines": [
+     "An army surgeon fed his soldiers fresh meat from young horses."
+    ]
+   },
+   {
+    "feel": "intrigue",
+    "lines": [
+     "His name was Baron Dominique-Jean Larrey.",
+     "He was surgeon-in-chief of Napoleon's army.",
+     "In 1801, that army was at the Siege of Alexandria."
+    ]
+   },
+   {
+    "feel": "dread",
+    "lines": [
+     "Then an epidemic of scurvy broke out.",
+     "Scurvy comes from a lack of vitamin C.",
+     "First come weakness and sore arms and legs.",
+     "Then the gums go bad, and teeth loosen.",
+     "Wounds stop healing.",
+     "In the end, it kills."
+    ]
+   },
+   {
+    "feel": "tension",
+    "lines": [
+     "In the 18th century, scurvy killed more British sailors than wartime enemy action."
+    ]
+   },
+   {
+    "feel": "recognition",
+    "lines": [
+     "You see, it's like a crisp fresh apple next to a stewed one: heat takes some goodness away."
+    ]
+   },
+   {
+    "feel": "revelation",
+    "lines": [
+     "Uncooked fresh meat holds enough vitamin C to prevent scurvy.",
+     "But cooking often lowers the vitamin C in food.",
+     "Larrey's horse meat was cooked.",
+     "Yet it was fresh, from young horses bought from Arabs.",
+     "And it still worked."
+    ]
+   },
+   {
+    "feel": "surprise",
+    "lines": [
+     "Larrey wrote that horse meat helped the French curb the epidemic.",
+     "It also helped start the 19th-century tradition of eating horse meat in France."
+    ]
+   }
+  ],
+  "key_words": [
+   "Larrey",
+   "horse",
+   "scurvy",
+   "Alexandria",
+   "vitamin",
+   "fresh",
+   "Arabs",
+   "tradition"
+  ],
+  "claims": [
+   {
+    "claim": "The surgeon-in-chief of Napoleon's army at the Siege of Alexandria (1801), Baron Dominique-Jean Larrey, wrote in his memoirs that the consumption of horse meat helped the French to curb an epidemic of scurvy.",
+    "url": "https://en.wikipedia.org/wiki/Scurvy"
+   },
+   {
+    "claim": "The meat was cooked but was freshly obtained from young horses bought from Arabs, and was nevertheless effective.",
+    "url": "https://en.wikipedia.org/wiki/Scurvy"
+   },
+   {
+    "claim": "This helped to start the 19th-century tradition of horse meat consumption in France.",
+    "url": "https://en.wikipedia.org/wiki/Scurvy"
+   },
+   {
+    "claim": "Scurvy is a deficiency disease resulting from a lack of vitamin C. Early symptoms include weakness, fatigue, and sore arms and legs; later gum disease, loosening of teeth, poor wound healing, and finally death.",
+    "url": "https://en.wikipedia.org/wiki/Scurvy"
+   },
+   {
+    "claim": "During the 18th century, scurvy killed more British sailors than wartime enemy action.",
+    "url": "https://en.wikipedia.org/wiki/Scurvy"
+   },
+   {
+    "claim": "Uncooked fresh meat from animals contains enough vitamin C to prevent scurvy.",
+    "url": "https://en.wikipedia.org/wiki/Scurvy"
+   },
+   {
+    "claim": "Cooking often decreases the residual amount of vitamin C in foods.",
+    "url": "https://en.wikipedia.org/wiki/Scurvy"
+   },
+   {
+    "claim": "Poilu is an informal term for a late 18th century to early 20th century French infantryman.",
+    "url": "https://en.wikipedia.org/wiki/Poilu"
+   }
+  ]
+ },
+ "film": {
+  "era": "1800s",
+  "music": "tense",
+  "cast": {
+   "larrey": "a 35 year old French army surgeon, short and sturdy, a round olive face with lively dark eyes and a cleft chin, long wavy black hair falling to his shoulders, clean shaven, wearing a dark blue Napoleonic surgeon's uniform coat with a high crimson velvet collar and gold buttons, 1801",
+   "soldier": "a 22 year old French infantry soldier, thin and gaunt, a hollow cheeked pale face with sunken grey eyes, a bushy brown moustache, messy short brown hair, wearing a faded blue infantry coat with white cross belts over a dirty white waistcoat, 1801",
+   "trader": "a 40 year old Arab horse trader, tall and lean, a weathered deep brown face with a hooked nose and a full black beard, wearing a white wrapped turban and a striped brown and cream wool cloak, 1801 North Africa",
+   "cook": "a 50 year old French army cook, fat and red faced, a bald head with grey stubble, wearing a stained white apron over a rolled sleeve grey shirt, 1801"
+  },
+  "key_words": [
+   "horses#1",
+   "larrey#1",
+   "alexandria#1",
+   "scurvy#1",
+   "gums#1",
+   "kills#1",
+   "apple#1",
+   "cooked#1",
+   "arabs#1",
+   "worked#1",
+   "epidemic#2",
+   "tradition#1"
+  ],
+  "shots": [
+   {
+    "name": "hook",
+    "who": "larrey",
+    "clip": true,
+    "prompt": "medium shot, a surgeon handing a steaming bowl of meat stew down to a thin soldier on a straw mat, he is {larrey}, army field tent, warm lamp light",
+    "motion": "he holds out the bowl, slow camera push in",
+    "check": "Is a man handing a bowl of stew?",
+    "at": 0
+   },
+   {
+    "name": "horses",
+    "move": "right",
+    "prompt": "medium shot, two young brown horses tossing their heads in a dusty army camp beside a stone wall, hot afternoon sun",
+    "check": "Are there two young horses?",
+    "at": "fresh#1"
+   },
+   {
+    "name": "larrey",
+    "who": "larrey",
+    "clip": true,
+    "prompt": "medium close-up, a surgeon rolling up his sleeves inside a canvas field tent, he is {larrey}, lamp light",
+    "motion": "he rolls up one sleeve, slow camera push in",
+    "check": "Is a man rolling up his sleeves?",
+    "at": "his#2"
+   },
+   {
+    "name": "camp",
+    "move": "left",
+    "prompt": "wide shot, a Napoleonic army camp of white canvas tents and blue coated soldiers on sandy ground, palm trees, hot sun, 1801",
+    "check": "Is this a camp of white tents?",
+    "at": "he#1"
+   },
+   {
+    "name": "walls",
+    "xfade": true,
+    "move": "push",
+    "prompt": "wide shot, the high sandstone walls of an old Mediterranean harbour city under drifting cannon smoke, palm trees, 1801, hazy sun",
+    "check": "Are there high stone city walls?",
+    "at": "in#1"
+   },
+   {
+    "name": "cannon",
+    "clip": true,
+    "hit": "siege#1",
+    "prompt": "close-up, a bronze cannon firing from a sandy rampart with a burst of white smoke, 1801, hazy sun",
+    "motion": "smoke bursts from the barrel, slow camera push in",
+    "check": "Is a cannon firing?",
+    "at": "at#1"
+   },
+   {
+    "name": "ward",
+    "xfade": true,
+    "move": "left",
+    "prompt": "wide shot, rows of sick soldiers in blue coats lying on straw mats inside a long canvas tent, dim lamp light",
+    "check": "Are sick men lying on mats in a tent?",
+    "at": "then#1"
+   },
+   {
+    "name": "sick",
+    "who": "soldier",
+    "clip": true,
+    "prompt": "medium close-up, a thin soldier lying on a straw mat with his eyes half closed, he is {soldier}, canvas tent, dim light",
+    "motion": "he breathes slowly and blinks, slow camera push in",
+    "check": "Is a thin man lying on a mat?",
+    "at": "scurvy#2"
+   },
+   {
+    "name": "biscuit",
+    "clip": true,
+    "prompt": "close-up, a hand turning over a dry hard biscuit on an empty tin plate, wooden table, dim tent light",
+    "motion": "the hand turns the biscuit over, slow camera push in",
+    "check": "Is there a hard biscuit on a tin plate?",
+    "at": "a#1"
+   },
+   {
+    "name": "weak",
+    "who": "soldier",
+    "clip": true,
+    "prompt": "medium shot, a soldier struggling to lift a heavy musket with shaking arms, he is {soldier}, sandy camp, hot sun",
+    "motion": "his arms tremble as he lifts, slow camera push in",
+    "check": "Is a man lifting a musket?",
+    "at": "first#1"
+   },
+   {
+    "name": "sore",
+    "clip": true,
+    "prompt": "close-up, a soldier in a blue coat rubbing his aching knee with both hands, sitting on a straw mat, dim tent light",
+    "motion": "he rubs his knee slowly, slow camera push in",
+    "check": "Is a man rubbing his knee?",
+    "at": "sore#1"
+   },
+   {
+    "name": "gums",
+    "hit": "gums#1",
+    "move": "push",
+    "prompt": "extreme close-up, a pale man's open mouth showing swollen dark red gums, dim lamp light",
+    "check": "Is there an open mouth with red gums?",
+    "at": "then#2"
+   },
+   {
+    "name": "tooth",
+    "clip": true,
+    "prompt": "close-up, a gaunt soldier touching a loose front tooth with one finger and wincing, dim tent light",
+    "motion": "he winces as he touches the tooth, slow camera push in",
+    "check": "Is a man touching his tooth?",
+    "at": "teeth#1"
+   },
+   {
+    "name": "wound",
+    "move": "push",
+    "prompt": "close-up, an open unhealed cut on a thin forearm beside a loose dirty bandage, dim lamp light",
+    "check": "Is there a cut on an arm?",
+    "at": "wounds#1"
+   },
+   {
+    "name": "grave",
+    "hit": "kills#1",
+    "move": "down",
+    "prompt": "wide shot, a small wooden cross over a fresh sandy grave at dusk, palm trees in silhouette, orange sky",
+    "check": "Is there a wooden cross on a grave?",
+    "at": "in#2"
+   },
+   {
+    "name": "ship",
+    "xfade": true,
+    "move": "right",
+    "prompt": "wide shot, a tall wooden three masted warship sailing on a rough grey sea, 1700s, stormy light",
+    "check": "Is there a tall sailing ship?",
+    "at": "in#3"
+   },
+   {
+    "name": "hammock",
+    "clip": true,
+    "prompt": "medium shot, two sailors lowering a sick sailor in a canvas hammock below deck of a wooden ship, lantern light",
+    "motion": "the hammock sways gently, slow camera push in",
+    "check": "Is a sick man in a hammock?",
+    "at": "scurvy#3"
+   },
+   {
+    "name": "broadside",
+    "clip": true,
+    "prompt": "close-up, a ship's cannon firing through a gun port with an orange flash and grey smoke, 1700s",
+    "motion": "smoke rolls out of the gun port, slow camera pull back",
+    "check": "Is a cannon firing from a ship?",
+    "at": "than#1"
+   },
+   {
+    "name": "tree",
+    "xfade": true,
+    "move": "down",
+    "prompt": "close-up, a leafy apple tree branch heavy with shiny red apples swaying in sunlight, blue sky",
+    "check": "Are there red apples on a branch?",
+    "at": "you#1"
+   },
+   {
+    "name": "apple",
+    "clip": true,
+    "prompt": "close-up, a hand lifting a crisp shiny red apple from a wooden bowl, bright kitchen window light",
+    "motion": "the hand lifts the apple, slow camera push in",
+    "check": "Is a hand holding a red apple?",
+    "at": "crisp#1"
+   },
+   {
+    "name": "stewed",
+    "clip": true,
+    "prompt": "close-up, soft brown stewed apple slices bubbling in a small black iron pot, steam rising",
+    "motion": "the slices bubble and steam rises, slow camera push in",
+    "check": "Are there stewed apples in a pot?",
+    "at": "a#3"
+   },
+   {
+    "name": "flame",
+    "move": "up",
+    "prompt": "close-up, orange flames licking the bottom of a black iron pot over a wood fire",
+    "check": "Are flames under an iron pot?",
+    "at": "heat#1"
+   },
+   {
+    "name": "raw",
+    "xfade": true,
+    "move": "push",
+    "prompt": "close-up, a thick slab of fresh raw red meat on a wooden butcher's board, daylight",
+    "check": "Is there raw red meat on a board?",
+    "at": "uncooked#1"
+   },
+   {
+    "name": "slice",
+    "clip": true,
+    "prompt": "close-up, a hand slicing fresh raw red meat with a long knife on a wooden board, daylight",
+    "motion": "the knife slides through the meat, slow camera push in",
+    "check": "Is a hand slicing raw meat?",
+    "at": "vitamin#2"
+   },
+   {
+    "name": "cook",
+    "who": "cook",
+    "clip": true,
+    "prompt": "medium shot, a fat army cook stirring a big iron pot over a campfire with a long ladle, he is {cook}, sandy camp, evening light",
+    "motion": "he stirs the pot slowly, slow camera push in",
+    "check": "Is a man stirring a big pot over a fire?",
+    "at": "but#1"
+   },
+   {
+    "name": "stew",
+    "move": "push",
+    "prompt": "close-up, a thick meat stew bubbling in a big iron pot with steam rising, firelight",
+    "check": "Is there stew bubbling in a pot?",
+    "at": "the#5"
+   },
+   {
+    "name": "taste",
+    "who": "larrey",
+    "clip": true,
+    "prompt": "medium shot, a surgeon tasting stew from a wooden spoon beside a campfire, he is {larrey}, army camp at dusk",
+    "motion": "he lifts the spoon to his lips, slow camera push in",
+    "check": "Is a man tasting from a wooden spoon?",
+    "at": "larrey's#1"
+   },
+   {
+    "name": "trader",
+    "who": "trader",
+    "clip": true,
+    "prompt": "medium shot, a horse trader holding the rope of a young brown horse on sand, he is {trader}, palm trees, bright sun",
+    "motion": "the horse shakes its head, slow camera push in",
+    "check": "Is a man holding a young horse by a rope?",
+    "at": "yet#1"
+   },
+   {
+    "name": "coins",
+    "clip": true,
+    "prompt": "close-up, a hand dropping silver coins into an open brown palm, bright sunlight, sandy ground below",
+    "motion": "the coins drop into the palm, slow camera push in",
+    "check": "Are coins dropping into a hand?",
+    "at": "from#3"
+   },
+   {
+    "name": "better",
+    "who": "soldier",
+    "clip": true,
+    "hit": "worked#1",
+    "prompt": "medium shot, a thin soldier sitting up on his straw mat and smiling as he eats from a bowl, he is {soldier}, canvas tent, morning light",
+    "motion": "he lifts the spoon and smiles, slow camera push in",
+    "check": "Is a man eating from a bowl and smiling?",
+    "at": "and#4"
+   },
+   {
+    "name": "journal",
+    "xfade": true,
+    "who": "larrey",
+    "clip": true,
+    "prompt": "medium close-up, a surgeon writing with a quill in a leather journal by candle light, he is {larrey}, canvas tent at night",
+    "motion": "the quill moves across the page, slow camera push in",
+    "check": "Is a man writing with a quill?",
+    "at": "larrey#2"
+   },
+   {
+    "name": "cheer",
+    "clip": true,
+    "prompt": "medium shot, a group of French soldiers in blue coats raising their hats and cheering in a sandy camp, bright sun, 1801",
+    "motion": "they wave their hats, slow camera pull back",
+    "check": "Are soldiers raising their hats?",
+    "at": "helped#1"
+   },
+   {
+    "name": "paris",
+    "move": "left",
+    "prompt": "wide shot, a busy cobbled Paris market street with shop fronts and shoppers in early 1800s clothes, grey morning light",
+    "check": "Is this a busy market street?",
+    "at": "it#4"
+   },
+   {
+    "name": "butcher",
+    "clip": true,
+    "prompt": "medium shot, a butcher in a white apron hanging a large cut of red meat on a hook in his shop, early 1800s Paris, morning light",
+    "motion": "he lifts the meat onto the hook, slow camera push in",
+    "check": "Is a butcher hanging meat on a hook?",
+    "at": "tradition#1"
+   },
+   {
+    "name": "dinner",
+    "clip": true,
+    "prompt": "close-up, hands passing a platter of roast meat across a candlelit family dinner table, early 1800s France",
+    "motion": "the platter moves across the table, slow camera push in",
+    "check": "Is a platter of roast meat being passed?",
+    "at": "horse#3"
+   }
+  ]
+ }
+}

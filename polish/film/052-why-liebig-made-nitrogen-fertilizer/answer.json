@@ -1,0 +1,441 @@
+{
+ "script": {
+  "title": "Why Liebig's Own Fertilizer Did Nothing",
+  "beats": [
+   {
+    "feel": "curiosity",
+    "lines": [
+     "A farmer spread a famous chemist's fertilizer on his field. Nothing changed."
+    ]
+   },
+   {
+    "feel": "dread",
+    "lines": [
+     "The chemist was Justus von Liebig.",
+     "At 13, he lived through the year without a summer.",
+     "Most food crops in the Northern Hemisphere were destroyed.",
+     "Germany was among the hardest hit by the famine."
+    ]
+   },
+   {
+    "feel": "determination",
+    "lines": [
+     "Liebig grew up and taught chemistry at Giessen.",
+     "In 1840, he named what plants need: nitrogen, phosphorus and potassium.",
+     "He argued that crops needed nitrogen fertilizer.",
+     "He believed chemicals could replace animal dung."
+    ]
+   },
+   {
+    "feel": "recognition",
+    "lines": [
+     "You see, it's like a bucket with one short side.",
+     "Fill it, and the water spills out at the lowest edge.",
+     "A plant grows only as far as its scarcest nutrient allows."
+    ]
+   },
+   {
+    "feel": "doubt",
+    "lines": [
+     "Then Liebig changed his mind.",
+     "He decided ammonia falling from the sky gave plants enough nitrogen.",
+     "For many years, he argued hard against nitrogen fertilizer."
+    ]
+   },
+   {
+    "feel": "shock",
+    "lines": [
+     "So his own fertilizer had almost no nitrogen.",
+     "In the farmer's field, it had no real effect.",
+     "His mix was missing its own short side."
+    ]
+   },
+   {
+    "feel": "humility",
+    "lines": [
+     "Later, Liebig admitted some mistakes.",
+     "He said nitrogen fertilizer was helpful, even necessary."
+    ]
+   },
+   {
+    "feel": "irony",
+    "lines": [
+     "Today, nitrogen fertilizers are used all over the world.",
+     "And the man who once fought them is called the father of the fertilizer industry."
+    ]
+   }
+  ],
+  "key_words": [
+   "Liebig",
+   "fertilizer",
+   "nitrogen",
+   "famine",
+   "bucket",
+   "ammonia",
+   "farmer"
+  ],
+  "claims": [
+   {
+    "claim": "When tested in a farmer's field, Liebig's manure was found to have no appreciable effect.",
+    "url": "https://en.wikipedia.org/wiki/Justus_von_Liebig"
+   },
+   {
+    "claim": "At the age of 13, Liebig lived through the year without a summer, when the majority of food crops in the Northern Hemisphere were destroyed; Germany was among the hardest-hit nations in the famine.",
+    "url": "https://en.wikipedia.org/wiki/Justus_von_Liebig"
+   },
+   {
+    "claim": "As a professor at the University of Giessen, Liebig devised the modern laboratory-oriented teaching method.",
+    "url": "https://en.wikipedia.org/wiki/Justus_von_Liebig"
+   },
+   {
+    "claim": "Liebig identified nitrogen, phosphorus and potassium as essential to plant growth; in the 1840 and 1842 editions he argued that nitrogen-based fertilizer was needed, and recognized the possibility of substituting chemical fertilizers for animal dung.",
+    "url": "https://en.wikipedia.org/wiki/Justus_von_Liebig"
+   },
+   {
+    "claim": "The law of the minimum: plant growth is limited by the scarcest available resource, visualized as Liebig's barrel where liquid spills out at the shortest stave.",
+    "url": "https://en.wikipedia.org/wiki/Justus_von_Liebig"
+   },
+   {
+    "claim": "He later became convinced that nitrogen was sufficiently supplied by precipitation of ammonia from the atmosphere, and argued vehemently against nitrogen-based fertilizers for many years.",
+    "url": "https://en.wikipedia.org/wiki/Justus_von_Liebig"
+   },
+   {
+    "claim": "An early commercial attempt to produce his own fertilizers was unsuccessful, due to lack of nitrogen in the mixtures.",
+    "url": "https://en.wikipedia.org/wiki/Justus_von_Liebig"
+   },
+   {
+    "claim": "By the seventh German edition he admitted some mistakes, returning to the position that nitrogen-based fertilizers were beneficial or even necessary.",
+    "url": "https://en.wikipedia.org/wiki/Justus_von_Liebig"
+   },
+   {
+    "claim": "Nitrogen fertilizers are now widely used throughout the world; Liebig has been described as the father of the fertilizer industry.",
+    "url": "https://en.wikipedia.org/wiki/Justus_von_Liebig"
+   }
+  ]
+ },
+ "film": {
+  "era": "1840s",
+  "cast": {
+   "liebig": "a 37 year old German chemist, slim, a pale narrow face with large dark eyes and a long straight nose, thick wavy dark brown hair falling to his collar, long dark sideburns, wearing a bottle green tailcoat with a black velvet collar over a striped burgundy waistcoat and a white high stock, 1840s",
+   "boy": "a 13 year old German boy, thin, hollow pale cheeks and big dark eyes, a mop of tousled dark brown hair, wearing a patched grey wool jacket over a coarse linen shirt and a faded red neckerchief, 1816",
+   "farmer": "a 50 year old German farmer, broad and heavy, a sun-reddened square face with white stubble, a bald crown with a fringe of white hair, wearing a pale blue linen smock over brown leather breeches and a wide black felt hat, 1840s",
+   "old": "a 60 year old German chemist, a lined pale face, long swept-back silver hair to the collar, grey side whiskers, small round gold spectacles, wearing a black velvet jacket over a dark grey waistcoat and a loose white cravat, 1860s"
+  },
+  "music": "curious",
+  "key_words": [
+   "Liebig#1",
+   "fertilizer#1",
+   "nitrogen#1",
+   "famine#1",
+   "bucket#1",
+   "ammonia#1",
+   "farmer's#1",
+   "father#1"
+  ],
+  "shots": [
+   {
+    "name": "hook",
+    "at": 0,
+    "prompt": "medium shot, a heavy farmer scattering grey powder by hand from a jute sack over a ploughed field, he is {farmer}, 1840s German countryside, flat morning light",
+    "check": "Is a man scattering powder over a field?",
+    "clip": true,
+    "motion": "his arm swings and the powder fans out, slow camera push in",
+    "who": "farmer"
+   },
+   {
+    "name": "powder",
+    "at": "fertilizer#1",
+    "prompt": "close-up, grey powder pouring from an open jute sack onto dark ploughed soil, 1840s farm field, soft daylight",
+    "check": "Is grey powder pouring onto soil?",
+    "clip": true,
+    "motion": "the powder streams down onto the soil, slow camera push in"
+   },
+   {
+    "name": "nothing",
+    "at": "Nothing#1",
+    "prompt": "wide shot, rows of thin pale wheat stalks standing in a flat grey field under an overcast sky, 1840s German farmland",
+    "check": "Are there rows of thin wheat stalks?",
+    "move": "push",
+    "hit": "Nothing#1"
+   },
+   {
+    "name": "chemist",
+    "at": "Justus#1",
+    "prompt": "medium shot, a slim chemist holding a glass flask up to a window and studying it, he is {liebig}, 1840s wooden laboratory full of glassware, bright window light",
+    "check": "Is a man holding up a glass flask?",
+    "clip": true,
+    "motion": "he tilts the flask slowly in the light, slow camera push in",
+    "who": "liebig"
+   },
+   {
+    "name": "boy",
+    "at": "At#1",
+    "prompt": "medium shot, a thin boy hugging himself and shivering at the edge of a dead grey wheat field, he is {boy}, 1816 German village, cold misty light",
+    "check": "Is a boy hugging himself and shivering?",
+    "clip": true,
+    "motion": "he shivers and pulls his jacket tighter, slow camera push in",
+    "who": "boy",
+    "xfade": true
+   },
+   {
+    "name": "dark_sky",
+    "at": "year#1",
+    "prompt": "wide shot, a dark grey sky hanging low over a small German village of timber houses in cold mist, 1816, dim gloomy light",
+    "check": "Is there a dark sky over a village?",
+    "move": "left"
+   },
+   {
+    "name": "dead_crops",
+    "at": "Food#1",
+    "prompt": "close-up, blackened frost-killed wheat stalks bent over in cold mud, 1816 German field, grey light",
+    "check": "Are there blackened dead wheat stalks?",
+    "move": "down"
+   },
+   {
+    "name": "barren",
+    "at": "Northern#1",
+    "prompt": "wide shot, empty brown barren fields stretching to the horizon under heavy clouds, 1816 Europe, cold grey light",
+    "check": "Are there empty brown fields?",
+    "move": "pull"
+   },
+   {
+    "name": "bowls",
+    "at": "Germany#1",
+    "prompt": "medium shot, a line of thin villagers in ragged wool clothes holding out empty wooden bowls, 1816 German village square, cold grey light",
+    "check": "Are people holding out empty wooden bowls?",
+    "clip": true,
+    "motion": "they hold the bowls out a little higher, slow camera push in"
+   },
+   {
+    "name": "bread",
+    "at": "hardest#1",
+    "prompt": "close-up, thin trembling hands breaking a tiny piece of dark bread in half, 1816 cottage, dim candle light",
+    "check": "Are hands breaking a small piece of bread?",
+    "clip": true,
+    "motion": "the hands slowly pull the bread apart, slow camera push in",
+    "hit": "famine#1"
+   },
+   {
+    "name": "teacher",
+    "at": "Liebig#2",
+    "prompt": "medium shot, a slim chemist pointing at a row of bubbling glass flasks on a long bench, he is {liebig}, 1840s university laboratory, warm window light",
+    "check": "Is a man pointing at glass flasks?",
+    "clip": true,
+    "motion": "he points along the flasks, slow camera push in",
+    "who": "liebig",
+    "xfade": true
+   },
+   {
+    "name": "students",
+    "at": "Giessen#1",
+    "prompt": "wide shot, a long laboratory hall with young students in dark coats heating glass flasks over small flames, 1840s German university, warm light",
+    "check": "Are students heating glass flasks?",
+    "move": "push"
+   },
+   {
+    "name": "sprouts",
+    "at": "plants#1",
+    "prompt": "close-up, two hands lifting a clay pot of young green wheat sprouts toward a window, 1840s laboratory, soft daylight",
+    "check": "Are hands lifting a pot of green sprouts?",
+    "clip": true,
+    "motion": "the hands raise the pot slowly, slow camera push in"
+   },
+   {
+    "name": "crystals",
+    "at": "He#3",
+    "prompt": "medium shot, a slim chemist holding up a small glass jar of white crystals beside a potted plant, he is {liebig}, 1840s laboratory, bright window light",
+    "check": "Is a man holding up a jar of white crystals?",
+    "clip": true,
+    "motion": "he lifts the jar and turns it, slow camera push in",
+    "who": "liebig"
+   },
+   {
+    "name": "wheat_field",
+    "at": "needed#1",
+    "prompt": "wide shot, a green wheat field rippling in the wind beside a timber farmhouse, 1840s German countryside, warm afternoon light",
+    "check": "Is there a green wheat field?",
+    "move": "right"
+   },
+   {
+    "name": "pouring",
+    "at": "chemicals#1",
+    "prompt": "close-up, a hand pouring white crystals from a glass jar into a clay bowl of dark soil, 1840s laboratory bench, warm light",
+    "check": "Is a hand pouring white crystals into a bowl?",
+    "clip": true,
+    "motion": "the crystals trickle into the soil, slow camera push in"
+   },
+   {
+    "name": "set_bucket",
+    "at": "You#1",
+    "prompt": "medium close-up, a hand setting an old wooden bucket down on a stone barn floor, soft daylight through a doorway",
+    "check": "Is a hand setting down a wooden bucket?",
+    "clip": true,
+    "motion": "the bucket settles onto the floor, slow camera push in",
+    "xfade": true
+   },
+   {
+    "name": "bucket",
+    "at": "short#1",
+    "prompt": "close-up, an old wooden bucket with one wooden stave much shorter than the others, standing on a stone floor, soft barn light",
+    "check": "Is there a wooden bucket with one short stave?",
+    "move": "push"
+   },
+   {
+    "name": "fill",
+    "at": "Fill#1",
+    "prompt": "close-up, a hand pouring water from a clay jug into a wooden bucket, stone barn floor, soft daylight",
+    "check": "Is water being poured into a wooden bucket?",
+    "clip": true,
+    "motion": "the water pours in a steady stream, slow camera push in"
+   },
+   {
+    "name": "spill",
+    "at": "spills#1",
+    "prompt": "extreme close-up, water spilling out over the lowest short stave of a wooden bucket onto a stone floor, soft daylight",
+    "check": "Is water spilling over the edge of a bucket?",
+    "clip": true,
+    "motion": "water trickles over the low edge, slow camera move down",
+    "hit": "spills#1"
+   },
+   {
+    "name": "seedling",
+    "at": "plant#1",
+    "prompt": "close-up, a small thin wheat seedling with one yellowing leaf in dry cracked soil, soft daylight",
+    "check": "Is there a thin seedling in dry soil?",
+    "move": "up"
+   },
+   {
+    "name": "pinch",
+    "at": "scarcest#1",
+    "prompt": "close-up, fingers gently lifting the yellow drooping leaf of a weak young plant, 1840s garden bed, soft light",
+    "check": "Are fingers lifting a yellow leaf?",
+    "clip": true,
+    "motion": "the fingers lift the leaf and let it drop, slow camera push in"
+   },
+   {
+    "name": "change",
+    "at": "Then#1",
+    "prompt": "medium shot, a slim chemist frowning and turning away from a potted plant at a rainy window, he is {liebig}, 1840s study, grey rainy light",
+    "check": "Is a man turning away from a window?",
+    "clip": true,
+    "motion": "he turns his head away from the window, slow camera pull",
+    "who": "liebig",
+    "xfade": true
+   },
+   {
+    "name": "rain",
+    "at": "ammonia#1",
+    "prompt": "wide shot, rain falling in grey streaks over a green field and a line of trees, 1840s German countryside, stormy light",
+    "check": "Is rain falling over a field?",
+    "move": "down"
+   },
+   {
+    "name": "drops",
+    "at": "plants#2",
+    "prompt": "close-up, raindrops landing on broad green leaves and running off, soft grey light",
+    "check": "Are raindrops falling on green leaves?",
+    "clip": true,
+    "motion": "drops hit the leaves and roll off, slow camera push in"
+   },
+   {
+    "name": "lecture",
+    "at": "argued#2",
+    "prompt": "medium shot, a slim chemist raising one hand firmly as he lectures to farmers in a wooden hall, he is {liebig}, 1840s, warm lamp light",
+    "check": "Is a man raising one hand while speaking?",
+    "clip": true,
+    "motion": "he raises his hand firmly, slow camera push in",
+    "who": "liebig"
+   },
+   {
+    "name": "sack",
+    "at": "So#1",
+    "prompt": "close-up, a man's hands tying the top of a full jute sack of grey powder in a storeroom, 1840s, dim window light",
+    "check": "Are hands tying a jute sack?",
+    "clip": true,
+    "motion": "the hands pull the cord tight, slow camera push in"
+   },
+   {
+    "name": "soil",
+    "at": "nitrogen#5",
+    "prompt": "close-up, grey powder lying in small heaps on dark ploughed soil, 1840s farm field, flat grey light",
+    "check": "Is grey powder lying on soil?",
+    "move": "push"
+   },
+   {
+    "name": "pull_stalk",
+    "at": "field#2",
+    "prompt": "medium shot, a heavy farmer kneeling in a field and pulling up a thin weak wheat stalk, frowning, he is {farmer}, 1840s German farmland, overcast light",
+    "check": "Is a man kneeling and pulling up a stalk?",
+    "clip": true,
+    "motion": "he lifts the stalk and stares at it, slow camera push in",
+    "who": "farmer"
+   },
+   {
+    "name": "thin_rows",
+    "at": "effect#1",
+    "prompt": "wide shot, long rows of short pale wheat in a grey field with bare patches of soil, 1840s German farmland, overcast light",
+    "check": "Are there rows of short pale wheat?",
+    "move": "left",
+    "hit": "effect#1"
+   },
+   {
+    "name": "short_stave",
+    "at": "missing#1",
+    "prompt": "close-up, a wooden bucket with one short stave holding only a little water, stone floor, dim light",
+    "check": "Is there a wooden bucket with little water?",
+    "move": "pull"
+   },
+   {
+    "name": "quill",
+    "at": "Later#1",
+    "prompt": "medium shot, a grey-haired chemist writing with a quill at a candlelit desk piled with books, he is {old}, 1860s study, warm candle light",
+    "check": "Is a man writing with a quill?",
+    "clip": true,
+    "motion": "his quill moves across the page, slow camera push in",
+    "who": "old",
+    "xfade": true
+   },
+   {
+    "name": "soil_hand",
+    "at": "said#1",
+    "prompt": "medium shot, a grey-haired chemist lifting a handful of dark soil and nodding, he is {old}, 1860s garden behind a stone house, soft daylight",
+    "check": "Is a man holding a handful of soil?",
+    "clip": true,
+    "motion": "he nods slowly as soil crumbles from his hand, slow camera push in",
+    "who": "old"
+   },
+   {
+    "name": "golden",
+    "at": "Today#1",
+    "prompt": "wide shot, endless golden wheat fields rippling in the wind under a bright blue sky, summer light",
+    "check": "Are there golden wheat fields?",
+    "move": "pull"
+   },
+   {
+    "name": "granules",
+    "at": "used#1",
+    "prompt": "close-up, a hand scattering small white granules between rows of bright green shoots, sunny farm field",
+    "check": "Is a hand scattering white granules?",
+    "clip": true,
+    "motion": "the granules fall between the shoots, slow camera push in"
+   },
+   {
+    "name": "ripe",
+    "at": "man#1",
+    "prompt": "medium shot, a grey-haired chemist running his hand over ripe wheat ears in a sunny field, he is {old}, 1860s German farmland, golden light",
+    "check": "Is a man touching ripe wheat?",
+    "clip": true,
+    "motion": "his hand brushes the wheat ears, slow camera pull",
+    "who": "old"
+   },
+   {
+    "name": "ears",
+    "at": "father#1",
+    "prompt": "close-up, heavy golden wheat ears swaying against a clear sky, warm evening light",
+    "check": "Are there golden wheat ears?",
+    "move": "up",
+    "hit": "father#1"
+   }
+  ]
+ }
+}

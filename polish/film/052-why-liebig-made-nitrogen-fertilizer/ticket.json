@@ -3,5 +3,8 @@
  "draft": "draft-052-why-liebig-made-nitrogen-fertilizer-run241",
  "episode": "episodes/hidden_reasons/052-why-liebig-made-nitrogen-fertilizer",
  "opened": "2026-12-20T17:36:22+00:00",
- "status": "waiting"
+ "status": "accepted",
+ "checked": "2026-12-30T09:53:53+00:00",
+ "last_answer_by": "pull request #340 by FranklinMburu",
+ "tries": 0
 }

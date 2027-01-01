@@ -1,0 +1,67 @@
+{
+ "title": "Why Zhukovsky’s Teacup Tunnel mattered",
+ "channel": "Hidden Reasons",
+ "topic": "Why the Soviet engineer Nikolai Zhukovsky used a wind tunnel shaped like a teacup (Moscow, 1904) to study aerodynamic lift for early aircraft designs",
+ "voice": "af_heart",
+ "speed": 1.15,
+ "pace": {
+  "gap_line": 0.22,
+  "gap_beat": 0.42,
+  "lead_in": 0.08,
+  "tail": 0.7,
+  "trim_tail": 0.06
+ },
+ "beats": [
+  {
+   "feel": "curiosity",
+   "lines": [
+    "Nikolai Zhukovsky cradled a steaming teacup, then poured air through it."
+   ]
+  },
+  {
+   "feel": "skepticism",
+   "lines": [
+    "His colleagues laughed, calling it a kitchen experiment, not engineering."
+   ]
+  },
+  {
+   "feel": "tension",
+   "lines": [
+    "Zhukovsky steadies the cup, a fan blows, the tea‑shaped chamber whistles.",
+    "He watches a tiny wing slice through the invisible stream."
+   ]
+  },
+  {
+   "feel": "recognition",
+   "lines": [
+    "You see how a spoon stirs soup – the same swirl can lift a plane."
+   ]
+  },
+  {
+   "feel": "awe",
+   "lines": [
+    "The cup’s curved walls smooth the airflow, letting him measure lift without the turbulence of big tunnels."
+   ]
+  },
+  {
+   "feel": "surprise",
+   "lines": [
+    "That humble teacup gave the first reliable lift curve, shaping the Wright brothers’ rivals and the future of Soviet aviation."
+   ]
+  }
+ ],
+ "claims": [
+  {
+   "claim": "A wind tunnel creates a controlled stream of air to test aerodynamic forces.",
+   "url": "https://en.wikipedia.org/wiki/Wind_tunnel"
+  }
+ ],
+ "key_words": [
+  "teacup",
+  "airflow",
+  "lift",
+  "Zhukovsky",
+  "wind tunnel",
+  "aerodynamic"
+ ]
+}

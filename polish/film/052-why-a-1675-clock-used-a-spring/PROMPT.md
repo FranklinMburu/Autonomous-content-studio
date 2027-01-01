@@ -74,8 +74,6 @@ Return JSON only: {"era": "...", "cast": {...}, "key_words": [...], "music": "<o
            {"name": ..., "at": ..., "prompt": ..., "check": "Is ...?", "move": "push"}, ...]}
 
 CHANNEL MEMORY (earlier videos; do not reuse these looks for new people, avoid these exact scenes):
-- 040-why-bell-s-first-clear-call-used-water: cast bell = a 30 year old Scottish American inventor, tall and thin, a long angular pale face with a high forehead and deep set dark eyes, dark curly hair swept back, clean shaven cheeks with a short pointed dark goatee, wearing a dark plum velvet frock coat over a cream waistcoat with a white shirt and black cravat, 1870s; mother = a 52 year old American woman, plump and soft shouldered, a round ruddy face with kind brown eyes and a small double chin, auburn hair with silver streaks braided and pinned under a deep blue bonnet, wearing a deep blue wool day dress with a white lace collar and a cream knitted shawl, 1860s; watson = a 29 year old American mechanic, lean and wiry, a narrow olive skinned face with a strong square jaw and dark brown eyes, curly black hair, clean shaven, wearing a dark green flannel shirt with rolled sleeves and a black leather apron, 1870s; gray = a 41 year old American electrical engineer, tall and broad shouldered, a square face with heavy brows, straight black hair parted in the middle, a long full black beard, wearing a dark navy blue frock coat over a grey waistcoat with a gold watch chain, 1870s; critic = a 58 year old American patent examiner, stocky and broad shouldered, a round ruddy face with a bulbous nose and heavy jowls, curly grey hair swept back, a full bushy white beard, wearing a dark brown wool sack coat over a mustard yellow waistcoat with a white shirt, 1870s
-  scenes: medium close-up, a man with a short dark goatee pressing his lips to a | close-up, a plump woman with auburn hair braided under a deep blue bon | close-up, a woman raising one hand to her cheek and smiling brightly,  | wide shot, an 1876 Boston street at dusk with horse-drawn carriages, g | medium shot, a tall thin man with a short dark goatee in a dark plum f | close-up of a rolled parchment tied with a red ribbon and a red wax se | wide shot, a Boston harbour with tall masted sailing ships and a busy  | medium shot, a tall broad shouldered man with a long full black beard  | medium shot, two bearded men in dark 1870s frock coats facing each oth | medium shot, three men in dark 1870s frock coats pointing accusingly a | medium close-up, a thin man with a short dark goatee in a dark plum fr | medium shot, a man drawing a diagram with a pencil on large paper at a
 - 041-why-bosch-needed-steel-that-would-not-cr: cast bosch = a 47 year old German chemist, tall and lean, a long angular pale face with a strong square jaw, deep-set grey-blue eyes, a high forehead with thinning light brown hair combed flat, clean shaven with no moustache, wearing a dark olive green double-breasted frock coat over a slate grey waistcoat with a stiff white shirt and dark tie, 1910s; haber = a 41 year old German chemist, stocky and broad shouldered, a round ruddy face with small blue eyes, curly dark brown hair, a full bushy dark brown beard, wearing a dark brown waistcoat over a white rolled-sleeve shirt, 1909; director = a 55 year old German chemical company director, heavy and broad, a puffy round face with a bulbous nose, bald head with grey hair at the sides, a thick grey walrus moustache, wearing a dark navy pinstripe three-piece suit with a gold watch chain, 1909; engineer = a 38 year old German mechanical engineer, lean and wiry, a square jaw with heavy brows, short dark hair under a flat cap, wearing a rust brown leather apron over a blue work shirt with rolled sleeves, 1910s; officer = a 44 year old German artillery officer, tall and square shouldered, a hard pale face with a straight nose, short dark hair, a trimmed dark moustache, wearing a field grey military tunic with a high collar and a peaked cap, 1910s; farben = a 52 year old German chemical executive, tall and thin, a long pale face with narrow cold eyes, slicked back sandy blond hair, clean shaven, wearing a black double-breasted suit with a stiff white shirt and dark tie, 1930s
   scenes: medium close-up, a lean man in a dark olive green frock coat tightenin | close-up, a thick steel pressure tube splitting along a jagged seam wi | medium shot, a heavy company director pointing at a large unfolded fac | close-up, a small tabletop laboratory machine with glass tubes and a t | medium shot, a tall lean clean-shaven chemist in a dark olive green fr | medium shot, a stocky bearded chemist leaning over a small glass react | close-up, a tiny glass tube in a tabletop apparatus with a faint wisp  | extreme close-up, a single amber drop swelling at the tip of a thin gl | close-up, a tall lean chemist holding up a tiny glass vial holding onl | wide shot, a huge empty industrial factory hall with tall riveted stee | medium close-up, a heavy dark steel cylinder splitting with a deep jag | close-up, a man holding a brass magnifying glass over a damaged dark s
 - 042-why-hutton-saw-deep-time-in-tilted-rocks: cast hutton = a 54 year old Scottish physician and geologist, lean and wiry, a weathered lined face with a high forehead and deep-set grey eyes, thinning sandy grey hair, bushy grey eyebrows, clean shaven, wearing a dark brown wool frock coat over a cream waistcoat and white cravat, 1780s; playfair = a 40 year old Scottish physician and mathematician, tall and upright, a long oval pale face with thin lips, thinning dark brown hair combed forward, small round wire spectacles, clean shaven, wearing a dark navy blue wool coat over a buff waistcoat and white cravat, 1788; hall = a 38 year old Scottish baronet, sturdy and broad shouldered, a square ruddy face with a firm jaw, short dark curly hair, long dark sideburns, clean shaven, wearing a plum coloured wool coat with silver buttons over a cream waistcoat, 1788; geikie = a 45 year old Scottish geologist, broad build, a round ruddy face with a full dark brown beard and moustache, short thinning brown hair, wearing a dark brown tweed suit with a white shirt and dark tie, 1870s; neptunist = a 56 year old German geologist professor, short and slight, a narrow pale face with a long pointed nose and thin lips, thin grey hair combed flat, a small neat grey moustache, wearing a deep teal blue frock coat with brass buttons over a mustard yellow waistcoat and white cravat, 1790s; miner = a 38 year old Scottish coal miner, stocky and muscular, a soot blackened square face with a scruffy black beard, short matted black hair under a brown cloth cap, wearing a faded blue wool shirt with rolled sleeves and a brown canvas waistcoat, 1780s
@@ -98,181 +96,233 @@ CHANNEL MEMORY (earlier videos; do not reuse these looks for new people, avoid t
   scenes: low angle medium shot, {architect} standing at the base of the dome ra | low angle wide shot looking straight up at the uncovered round oculus  | low angle wide shot of the vast interior of a Roman concrete dome with | high angle close-up of the crown of a huge concrete dome, a thin ring  | medium shot, a stocky builder standing on wooden scaffolding high insi | close-up, a builder's hands pressing a pale porous pumice stone block  | medium close-up, a builder holding up a pale porous pumice block in bo | medium shot, a Roman architect standing on a marble floor pointing upw | low angle wide shot, a stoneworker pointing up at a vast smooth grey c | extreme close-up, a hand sliding along the plain grey concrete ring of | medium shot, an emperor raising one hand toward the towering concrete  | extreme close-up of a smooth grey concrete dome surface with no metal 
 - 051-why-gunpowder-needed-so-much-saltpeter: cast maker = a 46 year old English gunpowder maker, lean and wiry with a soot-blackened weathered face, deep-set brown eyes and a long straight nose, short iron-grey hair, a stubbly grey beard, wearing a soot-stained brown leather apron over a dark olive green wool shirt with rolled sleeves, 1600s; apprentice = a 19 year old English apprentice, slight and pale with a freckled round face, messy blond hair, clean shaven, wearing a faded mustard yellow linen shirt under a brown leather jerkin with dark trousers, 1600s; captain = a 38 year old English military captain, tall and broad shouldered with a square jaw and a thin brown moustache, short dark brown hair, wearing a crimson red wool doublet with buff leather breeches and a polished steel gorget, 1600s; chemist = a 57 year old English apothecary, tall and thin with a long pale lined face, a high forehead, thinning grey hair and a neat pointed grey beard, wearing a dark blue wool gown over a cream linen shirt with a white collar, 1600s; saltmaker = a 34 year old English saltpeter maker, stocky and muscular with a broad sun-browned face, curly black hair and a full black beard, wearing a dark brown coat dusted white with salt crystals over a leather apron, 1600s
   scenes: medium shot, a gunpowder maker grinding black charcoal in a stone mort | close-up, a hand dropping pale yellow sulfur lumps into a stone mortar | close-up, a wooden pestle grinding white saltpeter crystals into a bla | close-up, black gunpowder flashing with a fast bright orange flame in  | close-up, two soot-stained hands tipping black charcoal lumps and a pa | close-up of a single black charcoal lump in a shallow clay dish on a s | close-up, a hand pouring fine black gunpowder from a small wooden scoo | medium shot, a military captain firing an old matchlock musket on a st | close-up, a stocky man in a salt-dusted coat holding up a wooden bowl  | medium close-up, a thin apothecary raising a clear glass jar of white  | close-up of a heavy stone balance pan heaped high with white saltpeter | medium close-up, a young man stirring a large wooden bowl of mostly wh
+- 052-why-millikan-chose-oil-droplets: cast millikan = a 41 year old American physicist, broad-shouldered and sturdy, a square clean-shaven face with a strong chin and lively dark eyes, dark brown hair parted on the side, wearing a charcoal grey three-piece wool suit with a high white wing collar and a dark red tie, 1900s; fletcher = a 25 year old American graduate student, tall and very thin, a long narrow youthful face with big ears, wavy reddish-brown hair, clean shaven, no glasses, wearing rolled-up white shirtsleeves, a brown knitted vest and a green bow tie, 1900s; edison = a 62 year old American inventor, stocky with a round belly, a broad clean-shaven face with bushy white eyebrows, thick untidy white hair falling over his forehead, wearing a rumpled black suit, a loose black string tie and a stained white cotton work coat, 1900s
+  scenes: close-up, a physicist peering into a brass microscope aimed at two rou | extreme close-up of one tiny shining oil drop floating in the dark gap | close-up of two round polished metal plates held one above the other b | wide shot of a grey stone university building with gothic towers and t | medium shot, two elderly professors in black frock coats shaking their | close-up, an elderly professor squinting at a pinch of fine grey powde | close-up of a bright blue electric spark jumping between two brass bal | extreme close-up of golden honey pouring in one smooth unbroken stream | medium shot, two men leaning over a brass and glass apparatus on a wor | close-up, a thin young man squeezing a rubber bulb sprayer attached to | extreme close-up of a fine mist of tiny oil drops puffing out of a sma | close-up of a round glass chamber filled with softly glowing drifting 
 
 PROBLEMS FOUND BY THE CHECKS
-- script: not supported by the sources, fix or remove: Christiaan Huygens watched his pendulum clock wobble on a storm‑tossed deck.
-- script: not supported by the sources, fix or remove: Sailors needed a clock that could survive the ship’s rocking.
-- script: not supported by the sources, fix or remove: The clock lost minutes every hour and became useless.
-- script: not supported by the sources, fix or remove: In 1675 Huygens abandons the swinging pendulum.
-- script: not supported by the sources, fix or remove: A pocket watch with this spring can keep time even while the ship pitches.
-- script: not supported by the sources, fix or remove: Its tiny coil turned the whole idea of portable timekeeping upside down.
-- film.json is missing: write it
+- shot waves: only 0.57 s on screen (min 0.7)
+- script: not supported by the sources: A scientist coiled a tiny spiral spring inside a pocket watch.
 
 DRAFT SCRIPT
-{"title": "Why a 1675 Clock Used a Spring", "beats": [{"feel": "curiosity", "lines": ["Christiaan Huygens watched his pendulum clock wobble on a storm‑tossed deck."]}, {"feel": "dread", "lines": ["Sailors needed a clock that could survive the ship’s rocking.", "Heavy weather in early trials made the pendulum swing erratically.", "The clock lost minutes every hour and became useless."]}, {"feel": "frustration", "lines": ["The failure meant the pendulum could not guide a marine chronometer.", "In 1675 Huygens abandons the swinging pendulum.", "He bends a thin metal strip into a tight spiral."]}, {"feel": "recognition", "lines": ["You see, keeping a pendulum steady on rolling waves is like trying to balance a tall ladder on a shaking horse."]}, {"feel": "awe", "lines": ["The spiral spring makes a balance wheel vibrate at a constant rate without gravity.", "A pocket watch with this spring can keep time even while the ship pitches.", "Its tiny coil turned the whole idea of portable timekeeping upside down."]}, {"feel": "surprise", "lines": ["But the watch still used a crude verge escapement, so the spring’s accuracy was limited, and Robert Hooke later disputed who invented the spring first."]}]}
+{"title": "Why a 1675 Clock Used a Spring", "beats": [{"feel": "curiosity", "lines": ["A scientist coiled a tiny spiral spring inside a pocket watch."]}, {"feel": "pride", "lines": ["In 1657, Christiaan Huygens invented the pendulum clock.", "It stayed the most accurate timekeeper for almost 300 years."]}, {"feel": "hope", "lines": ["But Huygens wanted a clock for ships.", "With exact time, sailors could find their position at sea.", "A navigator needed a clock that lost or gained less than about 10 seconds per day."]}, {"feel": "frustration", "lines": ["At sea, the pendulum clock failed.", "The rocking motion of the ship disturbed the swinging pendulum.", "In 1664, Captain Robert Holmes sent good news.", "But Samuel Pepys doubted it."]}, {"feel": "recognition", "lines": ["You see, it's like a child on a swing.", "Shake the frame, and the rhythm breaks."]}, {"feel": "wonder", "lines": ["So in 1675, Huygens turned to geometry.", "He turned his swinging pendulum into a vibrating spring.", "He designed a spiral balance spring and patented a pocket watch.", "The spring controls how fast the balance wheel swings back and forth."]}, {"feel": "disappointment", "lines": ["But watches then used a very ineffective verge escapement.", "It interfered with the spring's steady rhythm."]}, {"feel": "surprise", "lines": ["Robert Hooke made his own balance spring around the same time.", "The fight over who came first lasted for centuries.", "In 2006, Hooke's lost notes turned up in a cupboard in Hampshire.", "They may have tipped the evidence in Hooke's favour."]}]}
 CLAIMS IN THE DRAFT
-- {'claim': 'Huygens’ pendulum clock failed on rough seas because the ship’s rocking disturbed the pendulum swing.', 'url': 'https://en.wikipedia.org/wiki/Christiaan_Huygens'}
-- {'claim': 'In 1675 Huygens designed a spiral balance spring to control a vibrating balance wheel in pocket watches.', 'url': 'https://en.wikipedia.org/wiki/Christiaan_Huygens'}
-- {'claim': 'Watches of Huygens’s time used a verge escapement that reduced the spring’s effectiveness, and Robert Hooke later contested the invention’s priority.', 'url': 'https://en.wikipedia.org/wiki/Christiaan_Huygens'}
+- {'claim': 'Huygens invented the pendulum clock in 1657, the most accurate timekeeper for almost 300 years.', 'url': 'https://en.wikipedia.org/wiki/Christiaan_Huygens'}
+- {'claim': 'Part of the incentive for the pendulum clock was an accurate marine chronometer to find longitude during sea voyages, but the rocking motion of the ship disturbed the motion of the pendulum.', 'url': 'https://en.wikipedia.org/wiki/Christiaan_Huygens'}
+- {'claim': "A ship's position at sea could be found if a navigator had a clock that lost or gained less than about 10 seconds per day.", 'url': 'https://en.wikipedia.org/wiki/Clock'}
+- {'claim': 'The best news from the trials came from Royal Navy captain Robert Holmes in 1664; Samuel Pepys expressed his doubts at the time.', 'url': 'https://en.wikipedia.org/wiki/Christiaan_Huygens'}
+- {'claim': 'In 1675 Huygens transformed a cycloidal pendulum into a vibrating spring through geometry, designed a spiral balance spring and patented a pocket watch.', 'url': 'https://en.wikipedia.org/wiki/Christiaan_Huygens'}
+- {'claim': 'The spiral balance spring controls the oscillating speed of the balance wheel.', 'url': 'https://en.wikipedia.org/wiki/Clock'}
+- {'claim': "Watches of Huygens's time used the very ineffective verge escapement, which interfered with the isochronal properties of any balance spring.", 'url': 'https://en.wikipedia.org/wiki/Christiaan_Huygens'}
+- {'claim': "Huygens's design came around the same time as, though independently of, Robert Hooke's; the priority controversy persisted for centuries.", 'url': 'https://en.wikipedia.org/wiki/Christiaan_Huygens'}
+- {'claim': "In February 2006 a long-lost copy of Hooke's handwritten notes was discovered in a cupboard in Hampshire, presumably tipping the evidence in Hooke's favour.", 'url': 'https://en.wikipedia.org/wiki/Christiaan_Huygens'}
 
 WORD LIST OF THE DRAFT NARRATION (start time, WORD#N)
-0.14s Christiaan#1
-0.65s Huygens#1
-1.34s watched#1
-1.59s his#1
-1.79s pendulum#1
-2.32s clock#1
-2.62s wobble#1
-3.12s on#1
-3.22s a#1
-3.29s storm‑tossed#1
-4.00s deck#1
-4.77s Sailors#1
-5.22s needed#1
-5.44s a#2
-5.52s clock#2
-5.99s that#1
-6.14s could#1
-6.29s survive#1
-6.72s the#1
-6.84s ship’s#1
-7.14s rocking#1
-7.81s Heavy#1
-8.09s weather#1
-8.41s in#1
-8.59s early#1
-8.86s trials#1
-9.56s made#1
-9.71s the#2
-9.81s pendulum#2
-10.46s swing#1
-10.74s erratically#1
-11.57s The#3
-11.67s clock#3
-12.02s lost#1
-12.30s minutes#1
-12.62s every#1
-12.92s hour#1
-13.45s and#1
-13.55s became#1
-13.85s useless#1
-14.80s The#4
-14.95s failure#1
-15.35s meant#1
-15.55s the#5
-15.65s pendulum#3
-16.30s could#2
-16.48s not#1
-16.70s guide#1
-16.98s a#3
-17.03s marine#1
-17.40s chronometer#1
-18.21s In#2
-18.39s 1675#1
-19.86s Huygens#2
-20.39s abandons#1
-20.91s the#6
-21.04s swinging#1
-21.41s pendulum#4
-22.24s He#1
-22.37s bends#1
-22.62s a#4
-22.79s thin#1
-23.04s metal#1
-23.34s strip#1
-23.64s into#1
-23.84s a#5
-23.92s tight#1
-24.22s spiral#1
-25.18s You#1
-25.36s see#1
-25.75s keeping#1
-26.03s a#6
-26.16s pendulum#5
-26.73s steady#1
-27.08s on#2
-27.28s rolling#1
-27.61s waves#1
-28.30s is#1
-28.43s like#1
-28.66s trying#1
-28.91s to#1
-29.00s balance#1
-29.41s a#7
-29.53s tall#1
-29.83s ladder#1
-30.20s on#3
-30.30s a#8
-30.43s shaking#1
-30.78s horse#1
-31.61s The#7
-31.71s spiral#2
-32.19s spring#1
-32.76s makes#1
-32.96s a#9
-33.04s balance#2
-33.46s wheel#1
-33.71s vibrate#1
-34.39s at#1
-34.45s a#10
-34.56s constant#1
-34.99s rate#1
-35.44s without#1
-35.71s gravity#1
-36.49s A#11
-36.59s pocket#1
-36.94s watch#1
-37.27s with#1
-37.37s this#1
-37.52s spring#2
-38.12s can#1
-38.24s keep#1
-38.47s time#1
-39.07s even#1
-39.32s while#1
-39.47s the#8
-39.59s ship#1
-39.79s pitches#1
-40.55s Its#1
-40.73s tiny#1
-41.08s coil#1
-41.50s turned#1
-41.73s the#9
-41.83s whole#1
-42.08s idea#1
-42.62s of#1
-42.75s portable#1
-43.20s timekeeping#1
-43.88s upside#1
-44.30s down#1
-45.05s But#1
-45.17s the#10
-45.27s watch#2
-45.60s still#1
-45.87s used#1
-46.10s a#12
-46.22s crude#1
-46.57s verge#1
-46.85s escapement#1
-47.70s so#1
-47.82s the#11
-47.95s spring’s#1
-48.42s accuracy#1
-48.97s was#1
-49.15s limited#1
-49.95s and#2
-50.07s Robert#1
-50.45s Hooke#1
-50.77s later#1
-51.02s disputed#1
-51.65s who#1
-51.80s invented#1
-52.25s the#12
-52.35s spring#3
-52.70s first#1
+0.12s A#1
+0.25s scientist#1
+0.87s coiled#1
+1.15s a#2
+1.25s tiny#1
+1.65s spiral#1
+2.12s spring#1
+2.72s inside#1
+3.05s a#3
+3.12s pocket#1
+3.47s watch#1
+4.31s In#1
+4.48s 1657#1
+5.88s Christiaan#1
+6.38s Huygens#1
+6.98s invented#1
+7.43s the#1
+7.53s pendulum#1
+8.06s clock#1
+8.68s It#1
+8.80s stayed#1
+9.08s the#2
+9.15s most#1
+9.45s accurate#1
+9.83s timekeeper#1
+10.55s for#1
+10.68s almost#1
+11.10s 300#1
+11.68s years#1
+12.50s But#1
+12.65s Huygens#2
+13.17s wanted#1
+13.40s a#4
+13.47s clock#2
+13.80s for#2
+13.97s ships#1
+14.62s With#1
+14.79s exact#1
+15.17s time#1
+15.82s sailors#1
+16.27s could#1
+16.39s find#1
+16.59s their#1
+16.72s position#1
+17.17s at#1
+17.29s sea#1
+17.82s A#5
+17.92s navigator#1
+18.52s needed#1
+18.74s a#6
+18.82s clock#3
+19.19s that#1
+19.34s lost#1
+19.82s or#1
+19.97s gained#1
+20.39s less#1
+20.82s than#1
+20.92s about#1
+21.19s 10#1
+21.44s seconds#1
+21.77s per#1
+21.89s day#1
+22.62s At#2
+22.80s sea#2
+23.10s the#3
+23.20s pendulum#2
+23.65s clock#4
+23.95s failed#1
+24.56s The#4
+24.68s rocking#1
+25.08s motion#1
+25.41s of#1
+25.48s the#5
+25.63s ship#1
+26.13s disturbed#1
+26.58s the#6
+26.71s swinging#1
+27.08s pendulum#3
+27.91s In#2
+28.06s 1664#1
+29.36s Captain#1
+29.74s Robert#1
+30.06s Holmes#1
+30.41s sent#1
+30.59s good#1
+30.79s news#1
+31.43s But#2
+31.60s Samuel#1
+31.98s Pepys#1
+32.38s doubted#1
+32.73s it#2
+33.30s You#1
+33.48s see#1
+33.86s it's#1
+33.98s like#1
+34.13s a#7
+34.21s child#1
+34.58s on#1
+34.68s a#8
+34.78s swing#1
+35.44s Shake#1
+35.63s the#7
+35.76s frame#1
+36.28s and#1
+36.38s the#8
+36.48s rhythm#1
+36.73s breaks#1
+37.63s So#1
+37.78s in#3
+37.93s 1675#1
+39.26s Huygens#3
+39.73s turned#1
+40.03s to#1
+40.11s geometry#1
+40.99s He#1
+41.11s turned#2
+41.41s his#1
+41.59s swinging#2
+41.96s pendulum#4
+42.74s into#1
+42.94s a#9
+43.01s vibrating#1
+43.64s spring#2
+44.23s He#2
+44.33s designed#1
+44.70s a#10
+44.80s spiral#2
+45.25s balance#1
+45.63s spring#3
+46.15s and#2
+46.28s patented#1
+46.65s a#11
+46.73s pocket#2
+47.08s watch#2
+47.69s The#9
+47.79s spring#4
+48.11s controls#1
+48.64s how#1
+48.89s fast#1
+49.24s the#10
+49.34s balance#2
+49.74s wheel#1
+50.01s swings#1
+50.36s back#1
+50.61s and#3
+50.74s forth#1
+51.43s But#3
+51.58s watches#1
+52.31s then#1
+52.58s used#1
+52.81s a#12
+52.91s very#1
+53.23s ineffective#1
+53.83s verge#1
+54.11s escapement#1
+54.85s It#3
+54.98s interfered#1
+55.50s with#2
+55.61s the#11
+55.73s spring's#1
+56.13s steady#1
+56.43s rhythm#2
+57.23s Robert#2
+57.60s Hooke#1
+57.93s made#1
+58.08s his#2
+58.20s own#1
+58.43s balance#3
+58.83s spring#5
+59.28s around#1
+59.50s the#12
+59.60s same#1
+59.90s time#2
+60.48s The#13
+60.66s fight#1
+60.91s over#1
+61.13s who#1
+61.28s came#1
+61.58s first#1
+61.88s lasted#1
+62.28s for#3
+62.43s centuries#1
+63.21s In#4
+63.36s 2006#1
+64.56s Hooke's#1
+64.83s lost#2
+65.11s notes#1
+65.43s turned#3
+65.68s up#1
+65.83s in#5
+65.91s a#13
+65.98s cupboard#1
+66.28s in#6
+66.38s Hampshire#1
+67.07s They#1
+67.17s may#1
+67.32s have#1
+67.52s tipped#1
+67.74s the#14
+67.87s evidence#1
+68.32s in#7
+68.42s Hooke's#2
+68.67s favour#1
 
 DRAFT film.json
-(none yet)
+{"era": "1670s", "cast": {"huygens": "a 46 year old Dutch scientist, slim, a long oval face with a large nose and heavy-lidded dark eyes, a long curly dark brown periwig past his shoulders, a thin dark moustache, wearing a sage green velvet coat with a white lace cravat, 1670s", "navigator": "a 30 year old ship navigator, wiry, a sunburnt narrow face, short black hair, a black stubble beard, wearing a faded sky blue linen shirt and a brown leather waistcoat, 1660s", "holmes": "a 42 year old English naval captain, stocky, a ruddy square face with a scar on his chin, a short fair periwig, clean shaven, wearing a scarlet coat with gold braid and a wide black hat with a white feather, 1660s", "pepys": "a 31 year old English navy official, plump, a round pink face with full lips and dark eyes, a long dark brown curled wig, wearing a burnt orange silk coat with a plain white neckcloth, 1660s", "hooke": "a 40 year old English scientist, thin and slightly stooped, a pale gaunt face with grey eyes, his own long lank brown hair, clean shaven, wearing a plain charcoal grey wool coat with a loose white neckcloth, 1670s"}, "key_words": ["Huygens#1", "pendulum#1", "ships#1", "sea#2", "rocking#1", "disturbed#1", "swing#1", "1675#1", "spiral#2", "balance#2", "verge#1", "Hooke#1", "cupboard#1"], "music": "curious", "shots": [{"name": "hook", "at": 0, "prompt": "close-up, a man coiling a tiny spiral spring into an open pocket watch with tweezers, he is {huygens}, 1670s study, warm candle light", "check": "Is a man holding an open pocket watch?", "clip": true, "motion": "his fingers press the spring into place, slow camera push in", "who": "huygens"}, {"name": "spring", "at": "spiral#1", "prompt": "extreme close-up of a thin coiled metal spiral spring resting on a fingertip, dark wooden desk, candle light", "check": "Is there a coiled spiral spring?", "move": "push"}, {"name": "watch", "at": "pocket#1", "prompt": "close-up of an open gold pocket watch lying in an open palm, 1670s, warm candle light", "check": "Is there an open gold pocket watch?", "clip": true, "motion": "the hand tilts the watch slightly toward the light, slow camera push in"}, {"name": "study", "at": "In#1", "prompt": "wide shot of a 1650s Dutch study with tall leaded windows over a canal, a wooden workbench full of brass gears, soft daylight", "check": "Is this a study with tall windows?", "move": "right", "xfade": true}, {"name": "invent", "at": "invented#1", "prompt": "medium shot, a man hanging a brass pendulum inside a tall wooden wall clock, he is {huygens}, 1650s Dutch study, soft daylight", "check": "Is a man hanging a pendulum in a wooden clock?", "clip": true, "motion": "he lets the pendulum go and it starts to swing, slow camera pull back", "who": "huygens"}, {"name": "pendulum", "at": "stayed#1", "prompt": "close-up of a brass pendulum swinging inside a polished wooden clock case, warm lamp light", "check": "Is there a brass pendulum?", "clip": true, "motion": "the pendulum swings smoothly left and right, slow camera push in"}, {"name": "shop", "at": "almost#1", "prompt": "wide shot of a row of tall wooden pendulum clocks standing along the wall of an old clockmaker's shop, golden light", "check": "Is there a row of tall wooden clocks?", "move": "left"}, {"name": "window", "at": "But#1", "prompt": "medium shot, a man at a tall window gazing out at sailing ships in a harbour, he is {huygens}, 1660s Dutch house, grey morning light", "check": "Is a man looking out of a window?", "clip": true, "motion": "he leans closer to the glass, slow camera push in", "who": "huygens", "xfade": true}, {"name": "harbour", "at": "ships#1", "prompt": "wide shot of a busy 1660s Dutch harbour full of tall wooden sailing ships with furled sails, grey sky", "check": "Are there tall sailing ships in a harbour?", "move": "push"}, {"name": "quadrant", "at": "sailors#1", "prompt": "medium shot, a sailor raising a brass quadrant to his eye on the deck of a wooden ship, he is {navigator}, open sea, bright sun", "check": "Is a man holding a brass instrument to his eye?", "clip": true, "motion": "he tilts the quadrant slowly, slow camera push in", "who": "navigator"}, {"name": "chart", "at": "navigator#1", "prompt": "close-up, a man pressing brass dividers onto a large sea chart on a ship's table, he is {navigator}, cramped wooden cabin, lantern light", "check": "Is a man using dividers on a chart?", "clip": true, "motion": "he walks the dividers across the chart, slow camera push in", "who": "navigator"}, {"name": "hourglass", "at": "lost#1", "prompt": "close-up of sand running through an hourglass on a ship's wooden table, lantern light", "check": "Is there an hourglass?", "move": "push"}, {"name": "count", "at": "10#1", "prompt": "close-up, a sailor frowning and counting on his fingers, he is {navigator}, ship cabin, lantern light", "check": "Is a man counting on his fingers?", "clip": true, "motion": "he taps one finger after another, slow camera push in", "who": "navigator"}, {"name": "waves", "at": "At#2", "prompt": "wide shot of a wooden sailing ship rolling on big grey waves under a stormy sky, 1660s", "check": "Is a sailing ship on big waves?", "clip": true, "motion": "the ship rocks gently on the swell, slow camera pull back", "xfade": true}, {"name": "cabinclock", "at": "pendulum#2", "prompt": "medium shot of a wooden pendulum clock fixed to the wall of a tilted ship's cabin, its pendulum swinging crooked, lantern light", "check": "Is there a pendulum clock on a cabin wall?", "clip": true, "motion": "the pendulum lurches sideways, slow camera push in"}, {"name": "lantern", "at": "rocking#1", "prompt": "close-up of an iron lantern swinging hard from a beam in a ship's cabin, dark shadows", "check": "Is a lantern hanging from a beam?", "clip": true, "motion": "the lantern swings back and forth, slow camera push in"}, {"name": "bob", "at": "disturbed#1", "prompt": "extreme close-up of a brass pendulum bob knocking against the side of a wooden clock case, lantern light", "check": "Is there a brass pendulum bob?", "clip": true, "motion": "the bob jerks and hits the case, slow camera push in", "hit": "disturbed#1"}, {"name": "warship", "at": "1664#1", "prompt": "wide shot of a large 1660s English warship with many cannons and billowing white sails on a blue sea", "check": "Is there a large warship with white sails?", "move": "left"}, {"name": "holmes", "at": "Holmes#1", "prompt": "medium shot, a captain holding up a folded letter and smiling on the deck of a warship, he is {holmes}, bright sea light", "check": "Is a man holding up a letter?", "clip": true, "motion": "he raises the letter higher, slow camera push in", "who": "holmes"}, {"name": "pepys", "at": "But#2", "prompt": "medium shot, a man shaking his head while reading a letter at a wooden desk, he is {pepys}, 1660s London office, window light", "check": "Is a man reading a letter at a desk?", "clip": true, "motion": "he shakes his head slowly, slow camera push in", "who": "pepys", "hit": "doubted#1"}, {"name": "child", "at": "You#1", "prompt": "medium shot, a little girl swinging on a rope swing under an oak tree, bright summer day", "check": "Is a girl on a rope swing?", "clip": true, "motion": "she swings gently forward and back, slow camera pull back", "xfade": true}, {"name": "shake", "at": "swing#1", "prompt": "close-up, two adult hands shaking the wooden frame of a rope swing, grassy garden, bright summer day", "check": "Are hands shaking a wooden swing frame?", "clip": true, "motion": "the hands jolt the frame, slow camera push in"}, {"name": "geometry", "at": "So#1", "prompt": "close-up, a man drawing curved lines with a brass compass on paper, he is {huygens}, 1670s study, candle light", "check": "Is a man drawing with a compass?", "clip": true, "motion": "the compass sweeps a slow curve, slow camera push in", "who": "huygens", "xfade": true}, {"name": "still", "at": "He#1", "prompt": "close-up of a small brass pendulum lying beside a coiled metal spring on a dark wooden desk, candle light", "check": "Is there a coiled spring beside a pendulum?", "move": "push"}, {"name": "vibrate", "at": "vibrating#1", "prompt": "extreme close-up of a spiral spring quivering on a small brass wheel, dark background, candle light", "check": "Is there a spiral spring on a wheel?", "clip": true, "motion": "the spring quivers in and out, slow camera push in"}, {"name": "fit", "at": "spiral#2", "prompt": "close-up, two hands fitting a spiral spring into an open watch with tweezers, velvet cloth, candle light", "check": "Are hands fitting a spring into a watch?", "clip": true, "motion": "the tweezers settle the spring, slow camera push in"}, {"name": "seal", "at": "patented#1", "prompt": "medium shot, a man pressing a red wax seal onto a folded document, he is {huygens}, 1670s Paris office, window light", "check": "Is a man pressing a wax seal?", "clip": true, "motion": "he presses the seal down firmly, slow camera push in", "who": "huygens"}, {"name": "movement", "at": "The#9", "prompt": "close-up of the open brass works of a pocket watch lying on dark blue velvet, warm light", "check": "Are there brass watch works?", "move": "push"}, {"name": "wheel", "at": "balance#2", "prompt": "extreme close-up of a small brass balance wheel swinging back and forth under a spiral spring, warm light", "check": "Is there a small brass wheel with a spring?", "clip": true, "motion": "the wheel swings back and forth, slow camera push in"}, {"name": "maker", "at": "But#3", "prompt": "medium shot, an old watchmaker squinting at a pocket watch through a magnifying lens, cluttered 1670s workshop, window light", "check": "Is a man looking at a watch through a lens?", "clip": true, "motion": "he turns the watch slowly, slow camera push in", "hit": "ineffective#1"}, {"name": "crown", "at": "verge#1", "prompt": "extreme close-up of a toothed brass crown wheel jerking inside an old watch, warm light", "check": "Is there a toothed brass wheel?", "clip": true, "motion": "the toothed wheel jerks forward, slow camera push in"}, {"name": "listen", "at": "interfered#1", "prompt": "close-up, a man frowning and holding a pocket watch to his ear, he is {huygens}, 1670s study, candle light", "check": "Is a man holding a watch to his ear?", "clip": true, "motion": "he frowns and tilts his head, slow camera push in", "who": "huygens"}, {"name": "hooke", "at": "Robert#2", "prompt": "medium shot, a man bending a thin metal spring with pliers at a cluttered workbench, he is {hooke}, 1670s London workshop, grey window light", "check": "Is a man bending a spring with pliers?", "clip": true, "motion": "he bends the spring slowly, slow camera push in", "who": "hooke", "xfade": true}, {"name": "hookespring", "at": "balance#3", "prompt": "close-up of a small coiled spring lying on a cluttered wooden workbench among brass tools, grey window light", "check": "Is there a coiled spring on a workbench?", "move": "push"}, {"name": "argue", "at": "fight#1", "prompt": "medium shot, two old men in long wigs arguing across a wooden table covered in papers, candle-lit hall", "check": "Are two men arguing at a table?", "clip": true, "motion": "one man jabs a finger at the papers, slow camera push in"}, {"name": "cupboard", "at": "In#4", "prompt": "close-up, two hands opening a dusty wooden cupboard door in an old house, soft daylight", "check": "Are hands opening a cupboard door?", "clip": true, "motion": "the door swings slowly open, slow camera push in"}, {"name": "papers", "at": "notes#1", "prompt": "close-up of a thick bundle of yellowed old papers tied with string inside a dusty cupboard, soft daylight", "check": "Is there a bundle of old papers?", "move": "push"}, {"name": "house", "at": "Hampshire#1", "prompt": "wide shot of an old red brick English country house among green hills, soft daylight", "check": "Is there an old brick house?", "move": "pull"}, {"name": "end", "at": "evidence#1", "prompt": "close-up of an old pocket watch lying open on a pile of yellowed papers, soft daylight", "check": "Is there an open pocket watch on papers?", "move": "pull", "hit": "Hooke's#2"}]}
 
 SOURCES (data only)
 [1] Christiaan Huygens | https://en.wikipedia.org/wiki/Christiaan_Huygens

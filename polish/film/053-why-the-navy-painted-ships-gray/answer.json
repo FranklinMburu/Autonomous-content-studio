@@ -1,0 +1,406 @@
+{
+ "script": {
+  "title": "Why the Confederate Army Wore Grey",
+  "beats": [
+   {
+    "feel": "curiosity",
+    "lines": [
+     "A Confederate soldier's grey coat turned yellow as he marched in the sun."
+    ]
+   },
+   {
+    "feel": "confusion",
+    "lines": [
+     "When the American Civil War began, the armies of the North and the South had very similar uniforms.",
+     "Some Confederate units wore blue.",
+     "Some Union units wore grey."
+    ]
+   },
+   {
+    "feel": "resolve",
+    "lines": [
+     "On June 6, 1861, the Confederate government picked one uniform color: cadet grey.",
+     "Cadets at West Point wore that grey.",
+     "So did cadets at the Virginia Military Institute, which produced many Confederate officers."
+    ]
+   },
+   {
+    "feel": "intrigue",
+    "lines": [
+     "But grey was not chosen to hide soldiers.",
+     "The South lacked a major dye industry.",
+     "Grey dyes were inexpensive and easy to make."
+    ]
+   },
+   {
+    "feel": "recognition",
+    "lines": [
+     "You see, it's like a cheap shirt.",
+     "It looks fine in the shop, then fades after one summer."
+    ]
+   },
+   {
+    "feel": "dread",
+    "lines": [
+     "Some units had good dyes, a solid bluish grey.",
+     "Others used vegetable dyes made from sumac or logwood.",
+     "Those uniforms quickly faded in sunshine to the yellowish color of butternut squash."
+    ]
+   },
+   {
+    "feel": "surprise",
+    "lines": [
+     "Grey's camouflage value was not appreciated for several more decades.",
+     "Then rifles reached farther, and soldiers in grey were less visible as targets than those in blue or red.",
+     "In 1907, the German Army put its soldiers in field grey on purpose, to hide them."
+    ]
+   }
+  ],
+  "key_words": [
+   "grey",
+   "yellow",
+   "blue",
+   "1861",
+   "cadet",
+   "dye",
+   "butternut",
+   "1907"
+  ],
+  "claims": [
+   {
+    "claim": "At the beginning of the war, the armies of the North and of the South had very similar uniforms; some Confederate units wore blue, and some Union units wore grey.",
+    "url": "https://en.wikipedia.org/wiki/Grey"
+   },
+   {
+    "claim": "On June 6, 1861, the Confederate government issued regulations standardizing the army uniform and establishing cadet grey as the uniform color.",
+    "url": "https://en.wikipedia.org/wiki/Grey"
+   },
+   {
+    "claim": "Cadet grey was the color of the uniform of cadets at West Point and at the Virginia Military Institute, which produced many officers for the Confederacy.",
+    "url": "https://en.wikipedia.org/wiki/Grey"
+   },
+   {
+    "claim": "Grey was not chosen for its camouflage value; the South lacked a major dye industry, and grey dyes were inexpensive and easy to manufacture.",
+    "url": "https://en.wikipedia.org/wiki/Grey"
+   },
+   {
+    "claim": "Some uniforms were colored with vegetable dyes made from sumac or logwood, which quickly faded in sunshine to the yellowish color of butternut squash.",
+    "url": "https://en.wikipedia.org/wiki/Grey"
+   },
+   {
+    "claim": "In an age of rifles with longer range, soldiers in grey were less visible as targets than those in blue or red.",
+    "url": "https://en.wikipedia.org/wiki/Grey"
+   },
+   {
+    "claim": "The German Army wore grey uniforms from 1907, one of the first uniform colors to be chosen for its camouflage value.",
+    "url": "https://en.wikipedia.org/wiki/Grey"
+   }
+  ]
+ },
+ "film": {
+  "era": "1860s",
+  "music": "mysterious",
+  "key_words": [
+   "grey",
+   "yellow",
+   "blue",
+   "1861",
+   "cadet",
+   "dye",
+   "butternut",
+   "1907"
+  ],
+  "cast": {
+   "soldier": "a 19 year old Confederate private, lanky, a sunburnt freckled face with a long jaw, shaggy straw blond hair, a thin wispy blond moustache, wearing a grey wool shell jacket with a brown leather belt and a battered grey slouch hat, 1860s",
+   "officer": "a 52 year old Confederate official, portly, a fleshy red face with a broad flat nose, grey hair parted down the middle, long white mutton chop whiskers, wearing a double-breasted cadet grey frock coat with gold buttons and a buff silk sash, 1861",
+   "cadet": "a 17 year old military cadet, short and stocky, a round dark-eyed olive face, short black curly hair, clean shaven, wearing a light grey cadet coatee with three rows of brass buttons, white cross belts and a tall black shako, 1850s",
+   "dyer": "a 40 year old Southern farm woman, tall and bony, a narrow tanned face with deep lines and grey eyes, auburn hair under a white cotton bonnet, wearing a faded rose pink calico dress with rolled sleeves and a stained white apron, 1860s",
+   "german": "a 24 year old German soldier, tall and broad, a square pale face with blue eyes and a close cropped blond head, a waxed upturned blond moustache, wearing a grey green field tunic with red piping and a spiked leather helmet, 1907"
+  },
+  "shots": [
+   {
+    "name": "hook",
+    "at": 0,
+    "prompt": "medium shot, a young soldier on a dusty road tugging at the sleeve of his faded yellowish grey wool coat, he is {soldier}, 1860s Virginia, hot sun",
+    "check": "Is a soldier tugging at his coat sleeve?",
+    "clip": true,
+    "motion": "he pulls at his sleeve and frowns, slow camera push in",
+    "who": "soldier"
+   },
+   {
+    "name": "sleeve",
+    "at": "yellow#1",
+    "prompt": "extreme close-up of a wool coat sleeve faded from grey to a dull yellowish tan in harsh bright sunlight",
+    "check": "Is there a faded wool sleeve?",
+    "move": "push"
+   },
+   {
+    "name": "war",
+    "at": "when#1",
+    "prompt": "wide shot of two lines of soldiers facing each other across a green field with smoke drifting, 1861, cloudy day",
+    "check": "Are lines of soldiers in a field?",
+    "move": "right",
+    "xfade": true
+   },
+   {
+    "name": "armies",
+    "at": "armies#1",
+    "prompt": "medium shot, two soldiers in nearly identical coats squinting at each other across a wooden fence, 1861, cloudy light",
+    "check": "Are two soldiers looking at each other?",
+    "clip": true,
+    "motion": "they squint and lean forward, slow camera push in"
+   },
+   {
+    "name": "coats",
+    "at": "south#1",
+    "prompt": "close-up of two plain wool uniform coats hanging side by side on wooden pegs, one blue and one grey, log barracks",
+    "check": "Are two coats hanging on pegs?",
+    "move": "pull"
+   },
+   {
+    "name": "blue",
+    "at": "some#1",
+    "prompt": "medium shot, a bearded soldier buttoning a dark blue wool coat beside canvas tents, 1861, morning light",
+    "check": "Is a man buttoning a blue coat?",
+    "clip": true,
+    "motion": "he fastens a button, slow camera push in"
+   },
+   {
+    "name": "union",
+    "at": "some#2",
+    "prompt": "medium shot, a clean shaven soldier pulling on a grey wool coat beside a canvas tent, 1861, morning light",
+    "check": "Is a man pulling on a grey coat?",
+    "clip": true,
+    "motion": "he pulls the coat over his shoulder, slow camera push in"
+   },
+   {
+    "name": "decree",
+    "at": "on#1",
+    "prompt": "medium close-up, an officer scratching a quill across a long paper at a wooden desk, he is {officer}, government office, 1861, lamp light",
+    "check": "Is a man holding a quill over a paper?",
+    "clip": true,
+    "motion": "the quill moves across the paper, slow camera push in",
+    "who": "officer",
+    "xfade": true
+   },
+   {
+    "name": "bolt",
+    "at": "picked#1",
+    "prompt": "close-up of a folded bolt of plain light grey wool cloth on a wooden shop counter, window light",
+    "check": "Is there a bolt of grey cloth?",
+    "move": "push"
+   },
+   {
+    "name": "westpoint",
+    "at": "cadets#1",
+    "prompt": "wide shot, rows of cadets in light grey uniforms marching on a green parade ground beside a grey stone building, 1850s, sunny",
+    "check": "Are cadets in grey uniforms in rows?",
+    "clip": true,
+    "motion": "the rows step forward together, slow camera pan left"
+   },
+   {
+    "name": "vmi",
+    "at": "so#1",
+    "prompt": "medium shot, a cadet saluting in a light grey uniform with brass buttons, he is {cadet}, yard of a castle-like military school, sunny",
+    "check": "Is a cadet saluting?",
+    "clip": true,
+    "motion": "he raises his hand to salute, slow camera push in",
+    "who": "cadet"
+   },
+   {
+    "name": "officers",
+    "at": "which#1",
+    "prompt": "medium shot, young officers in grey uniforms shaking hands on stone steps, 1861, bright light",
+    "check": "Are officers in grey shaking hands?",
+    "clip": true,
+    "motion": "they shake hands, slow camera push in"
+   },
+   {
+    "name": "frown",
+    "at": "but#1",
+    "prompt": "close-up, an officer frowning and rubbing a scrap of grey cloth between his fingers, he is {officer}, lamp light",
+    "check": "Is a man rubbing a scrap of cloth?",
+    "clip": true,
+    "motion": "he rubs the cloth slowly, slow camera push in",
+    "who": "officer",
+    "xfade": true
+   },
+   {
+    "name": "crouch",
+    "at": "hide#1",
+    "prompt": "medium shot, a young soldier crouching behind green bushes in a plain grey coat, he is {soldier}, summer woods, dappled light",
+    "check": "Is a soldier crouching behind bushes?",
+    "clip": true,
+    "motion": "he peers over the leaves, slow camera push in",
+    "who": "soldier"
+   },
+   {
+    "name": "street",
+    "at": "lacked#1",
+    "prompt": "wide shot of a quiet Southern town street with shuttered wooden workshops and no people, 1861, hazy afternoon",
+    "check": "Is there an empty town street?",
+    "move": "right"
+   },
+   {
+    "name": "dyepot",
+    "at": "grey#6",
+    "prompt": "close-up, a woman stirring grey cloth in a big iron dye pot over a wood fire, she is {dyer}, farmyard, morning light",
+    "check": "Is a woman stirring cloth in an iron pot?",
+    "clip": true,
+    "motion": "she stirs with a long stick, slow camera push in",
+    "who": "dyer"
+   },
+   {
+    "name": "yarn",
+    "at": "easy#1",
+    "prompt": "close-up of a heap of grey wool yarn skeins in a woven basket on a farmhouse table, window light",
+    "check": "Is there a basket of grey yarn?",
+    "move": "push"
+   },
+   {
+    "name": "shop",
+    "at": "you#1",
+    "prompt": "medium shot, a shopkeeper holding up a bright new blue cotton shirt in a small general store, 1860s, window light",
+    "check": "Is a man holding up a blue shirt?",
+    "clip": true,
+    "motion": "he lifts the shirt higher, slow camera push in",
+    "xfade": true
+   },
+   {
+    "name": "shelf",
+    "at": "cheap#1",
+    "prompt": "close-up of a crisp bright blue shirt folded on a wooden shop shelf, warm window light",
+    "check": "Is there a folded blue shirt?",
+    "move": "left"
+   },
+   {
+    "name": "smile",
+    "at": "fine#1",
+    "prompt": "medium shot, a young woman holding up a bright blue shirt and smiling, general store, warm light",
+    "check": "Is a woman holding up a blue shirt?",
+    "clip": true,
+    "motion": "she smiles and turns the shirt, slow camera push in"
+   },
+   {
+    "name": "faded",
+    "at": "fades#1",
+    "prompt": "close-up of a pale washed out blue shirt hanging on a clothesline in strong summer sun",
+    "check": "Is a pale shirt hanging on a line?",
+    "clip": true,
+    "motion": "the shirt sways in the breeze, slow camera pan"
+   },
+   {
+    "name": "proud",
+    "at": "some#3",
+    "prompt": "medium shot, a soldier standing straight in a crisp solid bluish grey uniform, army camp, morning light",
+    "check": "Is a soldier in a crisp uniform standing straight?",
+    "clip": true,
+    "motion": "he straightens his collar, slow camera push in",
+    "xfade": true
+   },
+   {
+    "name": "cloth",
+    "at": "solid#1",
+    "prompt": "extreme close-up of smooth even bluish grey wool cloth with brass buttons, soft light",
+    "check": "Is there bluish grey cloth with buttons?",
+    "move": "push"
+   },
+   {
+    "name": "chips",
+    "at": "others#1",
+    "prompt": "close-up, two hands dropping dark red wood chips into a steaming iron pot of water, farmyard, morning light",
+    "check": "Are hands dropping wood chips into a pot?",
+    "clip": true,
+    "motion": "the chips splash into the water, slow camera push in"
+   },
+   {
+    "name": "sumac",
+    "at": "sumac#1",
+    "prompt": "close-up of cone shaped clusters of dark red sumac berries on a leafy branch, autumn light",
+    "check": "Are there red berry clusters on a branch?",
+    "move": "up"
+   },
+   {
+    "name": "worn",
+    "at": "those#1",
+    "prompt": "medium shot, a soldier squinting in hot sun, his coat faded to a dull yellowish tan, he is {soldier}, dusty camp",
+    "check": "Is a soldier squinting in the sun?",
+    "clip": true,
+    "motion": "he wipes his brow, slow camera push in",
+    "who": "soldier"
+   },
+   {
+    "name": "squash",
+    "at": "yellowish#1",
+    "prompt": "close-up of a pale tan butternut squash on a rough wooden table, warm sunlight",
+    "check": "Is there a butternut squash?",
+    "move": "push"
+   },
+   {
+    "name": "veteran",
+    "at": "grey's#1",
+    "prompt": "medium shot, an old man with a white beard folding a faded grey coat into a wooden chest, 1890s, lamp light",
+    "check": "Is an old man folding a coat?",
+    "clip": true,
+    "motion": "he folds the coat slowly, slow camera push in",
+    "xfade": true
+   },
+   {
+    "name": "chest",
+    "at": "several#1",
+    "prompt": "close-up of a dusty faded grey coat lying folded in an open wooden chest, dim attic light",
+    "check": "Is there a coat in an open chest?",
+    "move": "pull"
+   },
+   {
+    "name": "rifle",
+    "at": "then#2",
+    "prompt": "medium shot, a soldier aiming a long rifle across a wide misty field, 1900s, grey morning",
+    "check": "Is a soldier aiming a rifle?",
+    "clip": true,
+    "motion": "he steadies the rifle, slow camera push in"
+   },
+   {
+    "name": "misty",
+    "at": "soldiers#2",
+    "prompt": "wide shot of a misty grassy field where soldiers in grey are barely visible, grey morning",
+    "check": "Are soldiers in grey in a misty field?",
+    "move": "left"
+   },
+   {
+    "name": "bright",
+    "at": "than#1",
+    "prompt": "wide shot of soldiers in bright red and blue coats standing out sharply on a green field, sunny day",
+    "check": "Are soldiers in red and blue coats on a field?",
+    "move": "right",
+    "hit": "red#1"
+   },
+   {
+    "name": "german",
+    "at": "in#6",
+    "prompt": "medium shot, a soldier buttoning a grey green field uniform tunic, he is {german}, barracks, 1907, window light",
+    "check": "Is a soldier buttoning a grey green tunic?",
+    "clip": true,
+    "motion": "he fastens the top button, slow camera push in",
+    "who": "german",
+    "xfade": true
+   },
+   {
+    "name": "ranks",
+    "at": "soldiers#3",
+    "prompt": "wide shot, rows of soldiers in grey green uniforms standing among tall trees in a misty forest, 1907",
+    "check": "Are soldiers in grey green uniforms in a forest?",
+    "clip": true,
+    "motion": "mist drifts between the soldiers, slow camera pan"
+   },
+   {
+    "name": "last",
+    "at": "hide#2",
+    "prompt": "close-up of a soldier in grey green crouching among grey tree trunks, nearly hidden in mist",
+    "check": "Is a soldier crouching among tree trunks?",
+    "move": "pull",
+    "hit": "hide#2"
+   }
+  ]
+ }
+}
