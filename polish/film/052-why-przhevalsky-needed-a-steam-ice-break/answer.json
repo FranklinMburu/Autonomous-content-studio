@@ -1,0 +1,442 @@
+{
+ "script": {
+  "title": "Why Przhevalsky Carried 72,000 Rounds Toward Lhasa",
+  "beats": [
+   {
+    "feel": "curiosity",
+    "lines": [
+     "An explorer loaded his camels with 72,000 rounds of ammunition and Turkish delight."
+    ]
+   },
+   {
+    "feel": "wonder",
+    "lines": [
+     "Nikolay Przhevalsky was a Russian explorer of Central Asia.",
+     "His ultimate goal was the city of Lhasa, in Tibet.",
+     "On one journey, he crossed the Gobi Desert.",
+     "He brought back 5000 plants and 1000 birds.",
+     "His lecture got thunderous applause."
+    ]
+   },
+   {
+    "feel": "frustration",
+    "lines": [
+     "In 1876, he set out with ten men and twenty-four camels.",
+     "Disease and poor camels slowed the caravan.",
+     "So in September 1877, he restocked.",
+     "Better camels. Brandy, tea, Turkish delight.",
+     "And 72,000 rounds of ammunition.",
+     "He still did not reach Lhasa."
+    ]
+   },
+   {
+    "feel": "unease",
+    "lines": [
+     "Przhevalsky said Asia should be explored with a carbine in one hand and a whip in the other.",
+     "Writer Detlef Brennecke says his arrogance toward local people led to their hostility."
+    ]
+   },
+   {
+    "feel": "recognition",
+    "lines": [
+     "You see, it's like knocking on a stranger's door with your fists up.",
+     "The door stays shut."
+    ]
+   },
+   {
+    "feel": "tension",
+    "lines": [
+     "On his next journey, he came within 260 km of Lhasa.",
+     "Tibetan officials turned him back."
+    ]
+   },
+   {
+    "feel": "irony",
+    "lines": [
+     "He caught typhoid from the Chu River and died before his fifth journey.",
+     "He never reached Lhasa.",
+     "But a horse he described still carries his name."
+    ]
+   }
+  ],
+  "key_words": [
+   "explorer",
+   "ammunition",
+   "Lhasa",
+   "Tibet",
+   "Gobi",
+   "camels",
+   "carbine",
+   "whip",
+   "arrogance",
+   "door",
+   "typhoid",
+   "horse"
+  ],
+  "claims": [
+   {
+    "claim": "In September 1877 the caravan was refurbished with better camels and horses, 72,000 rounds of ammunition and large quantities of brandy, tea and Turkish delight and set out for Lhasa, but did not reach its goal.",
+    "url": "https://en.wikipedia.org/wiki/Nikolay_Przhevalsky"
+   },
+   {
+    "claim": "Przhevalsky was a Russian explorer of Central and East Asia whose ultimate goal was the city of Lhasa in Tibet.",
+    "url": "https://en.wikipedia.org/wiki/Nikolay_Przhevalsky"
+   },
+   {
+    "claim": "On his 1870-1873 journey he crossed the Gobi Desert and brought back 5000 plants and 1000 birds; his lecture was received with thunderous applause.",
+    "url": "https://en.wikipedia.org/wiki/Nikolay_Przhevalsky"
+   },
+   {
+    "claim": "The 1876-1877 expedition consisted of ten men and twenty-four camels and was beset by disease and poor quality camels.",
+    "url": "https://en.wikipedia.org/wiki/Nikolay_Przhevalsky"
+   },
+   {
+    "claim": "Przhevalsky said one should explore Asia 'with a carbine in one hand, a whip in the other.'",
+    "url": "https://en.wikipedia.org/wiki/Nikolay_Przhevalsky"
+   },
+   {
+    "claim": "According to Detlef Brennecke, Przhevalsky exhibited an arrogance towards the locals that led to their hostility.",
+    "url": "https://en.wikipedia.org/wiki/Nikolay_Przhevalsky"
+   },
+   {
+    "claim": "The 1879-1880 expedition came within 260 km of Lhasa before being turned back by Tibetan officials.",
+    "url": "https://en.wikipedia.org/wiki/Nikolay_Przhevalsky"
+   },
+   {
+    "claim": "He contracted typhoid from the Chu River and died not long before the beginning of his fifth journey, never reaching Lhasa.",
+    "url": "https://en.wikipedia.org/wiki/Nikolay_Przhevalsky"
+   },
+   {
+    "claim": "He described Przewalski's horse, which was named after him.",
+    "url": "https://en.wikipedia.org/wiki/Nikolay_Przhevalsky"
+   }
+  ]
+ },
+ "film": {
+  "era": "1870s",
+  "music": "epic",
+  "cast": {
+   "prz": "a 38 year old Russian explorer, tall and broad, a heavy square face with a thick dark walrus moustache, short dark hair with a white streak at one temple, wearing a khaki military field tunic with brass buttons, a white peaked cap and tall black boots, 1870s",
+   "official": "a 50 year old Tibetan official, lean, a long weathered brown face, a thin grey moustache, black hair in a long braid wound on top, wearing a maroon silk robe with a yellow sash and a round fur hat, 1870s",
+   "driver": "a 25 year old Mongolian camel driver, stocky, a round wind burnt face with narrow eyes, clean shaven, wearing a blue padded robe with an orange sash and a pointed felt hat, 1870s"
+  },
+  "key_words": [
+   "ammunition",
+   "Lhasa",
+   "carbine",
+   "whip",
+   "door",
+   "horse"
+  ],
+  "shots": [
+   {
+    "name": "hook",
+    "at": 0,
+    "prompt": "medium shot, an explorer lashing heavy wooden crates onto a kneeling camel, he is {prz}, desert camp, golden morning",
+    "check": "Is a man loading crates onto a camel?",
+    "clip": true,
+    "motion": "he pulls the rope tight, slow camera push in",
+    "who": "prz"
+   },
+   {
+    "name": "ammo",
+    "at": "72,000#1",
+    "prompt": "close-up, hands packing brass rifle cartridges into a wooden crate, warm desert light",
+    "check": "Are brass cartridges in a crate?",
+    "clip": true,
+    "motion": "the hands pack more cartridges, slow camera push in",
+    "hit": "ammunition#1"
+   },
+   {
+    "name": "delight",
+    "at": "and#1",
+    "prompt": "close-up, cubes of pink powdered Turkish delight spilling from a small wooden box onto a camel saddle, warm desert light",
+    "check": "Are there pink sweet cubes in a box?",
+    "clip": true,
+    "motion": "powder sifts off the cubes, slow camera push in"
+   },
+   {
+    "name": "map",
+    "at": "Nikolay#1",
+    "prompt": "medium close-up, a moustached explorer studying a large map spread on a camp table, he is {prz}, lantern light, 1870s",
+    "check": "Is a man studying a map?",
+    "clip": true,
+    "motion": "he traces a route with his finger, slow camera push in",
+    "who": "prz",
+    "xfade": true
+   },
+   {
+    "name": "caravan",
+    "at": "Russian#1",
+    "prompt": "wide shot, a long camel caravan crossing vast golden steppe under a huge sky, 1870s Central Asia",
+    "check": "Is there a camel caravan?",
+    "move": "left"
+   },
+   {
+    "name": "telescope",
+    "at": "His#2",
+    "prompt": "close-up, a moustached explorer gazing through a brass telescope toward distant mountains, he is {prz}, cold wind",
+    "check": "Is a man looking through a telescope?",
+    "clip": true,
+    "motion": "he lowers the telescope slightly, slow camera push in",
+    "who": "prz"
+   },
+   {
+    "name": "palace",
+    "at": "city#1",
+    "prompt": "wide shot, a white and red palace rising on a hill above a distant mountain city, snowy peaks, thin clouds",
+    "check": "Is there a palace on a hill?",
+    "move": "push",
+    "hit": "Lhasa#1"
+   },
+   {
+    "name": "dunes",
+    "at": "On#1",
+    "prompt": "wide shot, endless rippled sand dunes of the Gobi desert under a blazing sun",
+    "check": "Are there sand dunes?",
+    "move": "right"
+   },
+   {
+    "name": "sandstorm",
+    "at": "crossed#1",
+    "prompt": "medium shot, camels plodding through blowing sand, riders wrapped in scarves, Gobi desert, hazy sun",
+    "check": "Are camels walking through blowing sand?",
+    "clip": true,
+    "motion": "the camels plod forward as sand blows, slow camera push in"
+   },
+   {
+    "name": "specimens",
+    "at": "He#2",
+    "prompt": "close-up, rows of dried plants and pressed flowers laid out on canvas inside a tent, soft lamp light",
+    "check": "Are dried plants laid out on canvas?",
+    "move": "push"
+   },
+   {
+    "name": "bird",
+    "at": "plants#1",
+    "prompt": "close-up, a hand laying a small stuffed songbird into a wooden specimen box, lamp light",
+    "check": "Is a hand holding a small bird?",
+    "clip": true,
+    "motion": "the hand sets the bird down gently, slow camera push in"
+   },
+   {
+    "name": "applause",
+    "at": "His#3",
+    "prompt": "wide shot, a packed lecture hall of men in dark coats on their feet applauding, Saint Petersburg, gaslight, 1870s",
+    "check": "Are rows of men applauding?",
+    "clip": true,
+    "motion": "they clap their hands, slow camera pull back",
+    "hit": "applause#1"
+   },
+   {
+    "name": "leave",
+    "at": "In#2",
+    "prompt": "wide shot, a caravan of camels and riders leaving a dusty frontier town at dawn, 1870s",
+    "check": "Is a caravan leaving a town?",
+    "move": "left",
+    "xfade": true
+   },
+   {
+    "name": "driver",
+    "at": "ten#1",
+    "prompt": "medium shot, a camel driver leading a line of loaded camels by a rope, he is {driver}, dusty plain, dawn light",
+    "check": "Is a man leading camels by a rope?",
+    "clip": true,
+    "motion": "he tugs the rope forward, slow camera push in",
+    "who": "driver"
+   },
+   {
+    "name": "sick",
+    "at": "Disease#1",
+    "prompt": "medium shot, a feverish man lying under a blanket in a felt tent, a lantern beside him, 1870s",
+    "check": "Is a man lying sick in a tent?",
+    "clip": true,
+    "motion": "he shivers under the blanket, slow camera push in"
+   },
+   {
+    "name": "camel",
+    "at": "slowed#1",
+    "prompt": "close-up, a thin exhausted camel lying down in the sand, refusing to rise, dusty light",
+    "check": "Is a camel lying down?",
+    "clip": true,
+    "motion": "the camel lowers its head, slow camera push in"
+   },
+   {
+    "name": "crates",
+    "at": "So#1",
+    "prompt": "medium shot, a moustached explorer counting crates stacked outside a trading post, he is {prz}, autumn light",
+    "check": "Is a man beside stacked crates?",
+    "clip": true,
+    "motion": "he taps each crate as he counts, slow camera push in",
+    "who": "prz"
+   },
+   {
+    "name": "camels",
+    "at": "Better#1",
+    "prompt": "medium shot, strong healthy camels kneeling in a row wearing new saddles, autumn light",
+    "check": "Are camels kneeling in a row?",
+    "move": "push"
+   },
+   {
+    "name": "sweets",
+    "at": "Turkish#2",
+    "prompt": "close-up, an open wooden box of powdered pink sweet cubes beside a brass teapot and a dark bottle",
+    "check": "Is there a box of sweet cubes?",
+    "move": "push",
+    "hit": "delight#2"
+   },
+   {
+    "name": "ammocrates",
+    "at": "72,000#2",
+    "prompt": "low angle close-up, wooden ammunition crates piled high on camel saddles, harsh sunlight",
+    "check": "Are crates piled on camels?",
+    "move": "up"
+   },
+   {
+    "name": "fail",
+    "at": "He#5",
+    "prompt": "medium shot, a moustached explorer bowing his head on a windy mountain pass, he is {prz}, grey sky",
+    "check": "Is a man bowing his head on a mountain?",
+    "clip": true,
+    "motion": "he bows his head slowly, slow camera push in",
+    "who": "prz"
+   },
+   {
+    "name": "point",
+    "at": "Przhevalsky#2",
+    "prompt": "medium shot, a moustached explorer jabbing his finger toward distant hills, he is {prz}, desert camp, harsh noon light",
+    "check": "Is a man pointing?",
+    "clip": true,
+    "motion": "he jabs his finger forward, slow camera push in",
+    "who": "prz",
+    "xfade": true
+   },
+   {
+    "name": "carbine",
+    "at": "carbine#1",
+    "prompt": "close-up, a hand gripping a long carbine rifle by its wooden stock, desert light",
+    "check": "Is a hand gripping a rifle?",
+    "clip": true,
+    "motion": "the hand lifts the rifle, slow camera push in"
+   },
+   {
+    "name": "whip",
+    "at": "whip#1",
+    "prompt": "close-up, a hand gripping a braided leather riding whip, desert light",
+    "check": "Is a hand holding a whip?",
+    "clip": true,
+    "motion": "the hand tightens on the whip, slow camera push in",
+    "hit": "whip#1"
+   },
+   {
+    "name": "book",
+    "at": "Writer#1",
+    "prompt": "close-up, an old leather book lying open on a wooden desk beside a burning candle",
+    "check": "Is there an open book by a candle?",
+    "move": "push"
+   },
+   {
+    "name": "villagers",
+    "at": "local#1",
+    "prompt": "medium shot, villagers in felt hats folding their arms and glaring outside a mud brick village, dusty light",
+    "check": "Are villagers folding their arms?",
+    "clip": true,
+    "motion": "they fold their arms and glare, slow camera push in",
+    "hit": "hostility#1"
+   },
+   {
+    "name": "lane",
+    "at": "You#1",
+    "prompt": "wide shot, a quiet village lane of wooden houses at dusk, warm window glow",
+    "check": "Is there a village lane?",
+    "move": "right",
+    "xfade": true
+   },
+   {
+    "name": "fist",
+    "at": "knocking#1",
+    "prompt": "close-up, a clenched fist pounding on a heavy wooden door, dusk light",
+    "check": "Is a fist pounding on a door?",
+    "clip": true,
+    "motion": "the fist pounds the door, slow camera push in"
+   },
+   {
+    "name": "fists",
+    "at": "door#1",
+    "prompt": "medium shot, a man with both fists raised standing at a closed wooden door, dusk",
+    "check": "Is a man with raised fists at a door?",
+    "clip": true,
+    "motion": "he raises his fists higher, slow camera push in"
+   },
+   {
+    "name": "bolt",
+    "at": "The#5",
+    "prompt": "close-up, a heavy iron bolt sliding shut across a wooden door, dim light",
+    "check": "Is a bolt sliding across a door?",
+    "clip": true,
+    "motion": "the bolt slides shut, slow camera push in",
+    "hit": "shut#1"
+   },
+   {
+    "name": "pass",
+    "at": "On#3",
+    "prompt": "wide shot, a small caravan climbing a snowy mountain pass in Tibet under grey clouds, 1870s",
+    "check": "Is a caravan on a snowy pass?",
+    "move": "up",
+    "xfade": true
+   },
+   {
+    "name": "far",
+    "at": "within#1",
+    "prompt": "wide shot, a distant red and white palace on a hill seen across a wide snowy valley",
+    "check": "Is there a distant palace?",
+    "move": "push",
+    "hit": "Lhasa#3"
+   },
+   {
+    "name": "official",
+    "at": "Tibetan#1",
+    "prompt": "medium shot, a Tibetan official in a maroon robe raising his palm to block the way, he is {official}, snowy mountain pass",
+    "check": "Is a man raising his palm?",
+    "clip": true,
+    "motion": "he raises his palm firmly, slow camera push in",
+    "who": "official",
+    "hit": "back#2"
+   },
+   {
+    "name": "drink",
+    "at": "He#7",
+    "prompt": "medium shot, a moustached explorer kneeling to drink from a cold river with cupped hands, he is {prz}, grey evening",
+    "check": "Is a man drinking from a river?",
+    "clip": true,
+    "motion": "he lifts water to his mouth, slow camera push in",
+    "who": "prz"
+   },
+   {
+    "name": "sickbed",
+    "at": "died#1",
+    "prompt": "close-up, a pale sick man lying in a camp bed under a fur blanket, he is {prz}, lamp light",
+    "check": "Is a man lying sick in bed?",
+    "clip": true,
+    "motion": "his eyes slowly close, slow camera push in",
+    "who": "prz"
+   },
+   {
+    "name": "lake",
+    "at": "He#8",
+    "prompt": "wide shot, a vast blue mountain lake with snowy peaks, a small town on its shore, evening",
+    "check": "Is there a blue lake below snowy peaks?",
+    "move": "pull"
+   },
+   {
+    "name": "horse",
+    "at": "horse#1",
+    "prompt": "close-up, a stocky dun horse with an upright dark mane lifting its head, golden steppe light",
+    "check": "Is there a horse with a dark mane?",
+    "clip": true,
+    "motion": "the horse lifts its head and flicks its ears, slow camera push in",
+    "hit": "name#1"
+   }
+  ]
+ }
+}
