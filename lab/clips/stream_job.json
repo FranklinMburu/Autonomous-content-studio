@@ -2,6 +2,7 @@
  "platform": "twitch",
  "twitch_channel": "kaicenat",
  "url": "https://www.twitch.tv/videos/0",
+ "slug": "kaicenat",
  "streamer": "Kai Cenat",
  "lane": "SC",
  "top": 6,
