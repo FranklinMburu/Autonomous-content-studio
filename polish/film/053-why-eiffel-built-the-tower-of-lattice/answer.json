@@ -1,0 +1,462 @@
+{
+ "script": {
+  "title": "Why Eiffel Built the Tower of Lattice",
+  "beats": [
+   {
+    "feel": "curiosity",
+    "lines": [
+     "Gustave Eiffel built the world's tallest tower out of iron lattice."
+    ]
+   },
+   {
+    "feel": "scorn",
+    "lines": [
+     "In 1887, leading artists protested with all their strength.",
+     "They called it a useless and monstrous tower.",
+     "No structure had ever reached 300 metres, and many people believed it was impossible."
+    ]
+   },
+   {
+    "feel": "dread",
+    "lines": [
+     "Halfway to the first level, work paused for a timber scaffold.",
+     "Headlines claimed Gustave Eiffel had gone mad and been confined in an asylum."
+    ]
+   },
+   {
+    "feel": "determination",
+    "lines": [
+     "But Eiffel said his first concern in designing the tower was wind resistance.",
+     "Years before, he was picked for the Statue of Liberty because of his experience with wind stresses.",
+     "His engineers drew four lattice girders, apart at the base and coming together at the top."
+    ]
+   },
+   {
+    "feel": "recognition",
+    "lines": [
+     "You see, it's like a fence in a storm.",
+     "Wind slams into a wall, but slips through the gaps of a fence."
+    ]
+   },
+   {
+    "feel": "awe",
+    "lines": [
+     "The tower became the tallest human-made structure in the world.",
+     "Its iron weighs 7,300 tonnes.",
+     "And it sways by up to 9 cm in the wind."
+    ]
+   },
+   {
+    "feel": "surprise",
+    "lines": [
+     "Later, Eiffel dropped test surfaces down a cable from the tower to measure air resistance.",
+     "At its foot, he built a wind tunnel.",
+     "It tested wing shapes used by the Wright Brothers.",
+     "Eiffel found that wings lift because air pressure drops above them."
+    ]
+   }
+  ],
+  "key_words": [
+   "Eiffel",
+   "tower",
+   "lattice",
+   "monstrous",
+   "impossible",
+   "asylum",
+   "wind",
+   "Liberty",
+   "girders",
+   "fence",
+   "sways",
+   "tunnel",
+   "wings"
+  ],
+  "claims": [
+   {
+    "claim": "The Eiffel Tower is a lattice tower of wrought iron that became by far the tallest human-made structure in the world during its construction.",
+    "url": "https://en.wikipedia.org/wiki/Eiffel_Tower"
+   },
+   {
+    "claim": "A petition of artists published in Le Temps on 14 February 1887 protested 'with all our strength' against 'this useless and monstrous Eiffel Tower'.",
+    "url": "https://en.wikipedia.org/wiki/Eiffel_Tower"
+   },
+   {
+    "claim": "No structure had ever been constructed to a height of 300 m, and many people believed it was impossible.",
+    "url": "https://en.wikipedia.org/wiki/Eiffel_Tower"
+   },
+   {
+    "claim": "About halfway to the first level construction was paused to create a substantial timber scaffold, and headlines such as 'Gustave Eiffel Has Gone Mad: He Has Been Confined in an Asylum' appeared.",
+    "url": "https://en.wikipedia.org/wiki/Eiffel_Tower"
+   },
+   {
+    "claim": "Eiffel said the phenomenon he had to give primary concern in designing the Tower was wind resistance.",
+    "url": "https://en.wikipedia.org/wiki/Eiffel_Tower"
+   },
+   {
+    "claim": "Eiffel was selected for the Statue of Liberty because of his experience with wind stresses.",
+    "url": "https://en.wikipedia.org/wiki/Gustave_Eiffel"
+   },
+   {
+    "claim": "Koechlin's sketch showed a great pylon of four lattice girders standing apart at the base and coming together at the top.",
+    "url": "https://en.wikipedia.org/wiki/Eiffel_Tower"
+   },
+   {
+    "claim": "The puddle iron of the Eiffel Tower weighs 7,300 tonnes, and the tower sways by up to 9 cm in the wind.",
+    "url": "https://en.wikipedia.org/wiki/Eiffel_Tower"
+   },
+   {
+    "claim": "Eiffel investigated air resistance by dropping surfaces with a measuring apparatus down a cable from the second level of the tower, and built a wind tunnel at the foot of the tower.",
+    "url": "https://en.wikipedia.org/wiki/Gustave_Eiffel"
+   },
+   {
+    "claim": "The wind tunnel investigated airfoil sections used by pioneers such as the Wright Brothers; Eiffel established that lift results from a reduction of air pressure above the wing.",
+    "url": "https://en.wikipedia.org/wiki/Gustave_Eiffel"
+   }
+  ]
+ },
+ "film": {
+  "era": "1880s",
+  "music": "epic",
+  "cast": {
+   "koechlin": "a 28 year old French structural engineer, slim and neat, a pale oval face with dark thoughtful eyes, short dark brown hair parted on the side, a thin dark brown moustache, wearing a charcoal grey tweed suit with a stiff white collar and a dark bow tie, 1880s",
+   "eiffel": "a 52 year old French engineer, tall and robust, a broad weathered face with deep-set grey eyes, thinning grey hair, a thick white beard and moustache, wearing a dark navy wool frock coat over a buff waistcoat and a gold pocket watch chain, 1880s",
+   "critic": "an aging French art critic, heavy-set and stern, a round puffed-up face with bushy grey sideburns, a bald shiny head, wearing an expensive black velvet smoking jacket over a pleated white shirt, 1880s",
+   "worker": "a 30 year old French ironworker, muscular and stocky, a sunburnt face with a thick reddish-brown beard, sandy hair under a flat blue cap, wearing a sweat-stained grey cotton shirt with rolled sleeves and heavy leather gloves, 1880s"
+  },
+  "key_words": [
+   "tower",
+   "lattice",
+   "asylum",
+   "wind",
+   "fence",
+   "sways",
+   "wings"
+  ],
+  "shots": [
+   {
+    "name": "hook",
+    "at": 0,
+    "prompt": "low angle medium shot, a bearded engineer pointing up at a soaring iron lattice tower, he is {eiffel}, Paris, bright morning",
+    "check": "Is a man pointing up at an iron tower?",
+    "clip": true,
+    "motion": "he raises his arm higher, slow camera tilt up",
+    "who": "eiffel"
+   },
+   {
+    "name": "tower",
+    "at": "tallest#1",
+    "prompt": "low angle wide shot, a giant iron lattice tower rising into a blue sky above Paris rooftops, 1889",
+    "check": "Is there a tall iron lattice tower?",
+    "move": "up",
+    "hit": "lattice#1"
+   },
+   {
+    "name": "salon",
+    "at": "In#1",
+    "prompt": "wide shot, a crowd of well dressed artists in top hats gathering in a grand Paris salon, gaslight, 1880s",
+    "check": "Is there a crowd in top hats?",
+    "move": "push",
+    "xfade": true
+   },
+   {
+    "name": "fist",
+    "at": "protested#1",
+    "prompt": "medium shot, a heavy art critic in a top hat shaking his fist angrily, he is {critic}, grand Paris salon, gaslight",
+    "check": "Is a man shaking his fist?",
+    "clip": true,
+    "motion": "he shakes his fist in the air, slow camera push in",
+    "who": "critic"
+   },
+   {
+    "name": "crumple",
+    "at": "called#1",
+    "prompt": "close-up, a gloved hand crumpling a sheet of paper with a tower sketch on a wooden table, gaslight",
+    "check": "Is a hand crumpling paper?",
+    "clip": true,
+    "motion": "the hand crushes the paper, slow camera push in",
+    "hit": "monstrous#1"
+   },
+   {
+    "name": "site",
+    "at": "No#1",
+    "prompt": "wide shot, a huge muddy construction site on a flat Paris field with four giant stone blocks, grey sky, 1887",
+    "check": "Is there a construction site with stone blocks?",
+    "move": "pull"
+   },
+   {
+    "name": "doubt",
+    "at": "many#1",
+    "prompt": "medium shot, Parisian gentlemen in bowler hats shaking their heads on a street corner, overcast, 1880s",
+    "check": "Are men shaking their heads?",
+    "clip": true,
+    "motion": "they shake their heads slowly, slow camera push in",
+    "hit": "impossible#1"
+   },
+   {
+    "name": "legs",
+    "at": "Halfway#1",
+    "prompt": "low angle wide shot, four curved unfinished iron tower legs rising from the ground, cloudy sky, 1887",
+    "check": "Are there unfinished iron tower legs?",
+    "move": "up",
+    "xfade": true
+   },
+   {
+    "name": "scaffold",
+    "at": "work#1",
+    "prompt": "medium shot, a construction worker hammering a thick wooden beam into a tall timber scaffold, he is {worker}, grey daylight",
+    "check": "Is a man hammering a wooden beam?",
+    "clip": true,
+    "motion": "he swings the hammer down, slow camera push in",
+    "who": "worker"
+   },
+   {
+    "name": "paperboy",
+    "at": "Headlines#1",
+    "prompt": "medium shot, a young newspaper boy in a flat cap waving a newspaper on a cobblestone Paris street, 1880s",
+    "check": "Is a boy waving a newspaper?",
+    "clip": true,
+    "motion": "he waves the paper above his head, slow camera push in"
+   },
+   {
+    "name": "reads",
+    "at": "gone#1",
+    "prompt": "medium close-up, a bearded engineer frowning at a newspaper in his hands, he is {eiffel}, lamp lit office, 1880s",
+    "check": "Is a man frowning at a newspaper?",
+    "clip": true,
+    "motion": "he lowers the paper slowly, slow camera push in",
+    "who": "eiffel"
+   },
+   {
+    "name": "asylum",
+    "at": "confined#1",
+    "prompt": "wide shot, a gloomy grey stone asylum building with iron barred windows under a dark sky, 1880s",
+    "check": "Is there a stone building with barred windows?",
+    "move": "push",
+    "hit": "asylum#1"
+   },
+   {
+    "name": "window",
+    "at": "But#1",
+    "prompt": "medium shot, a bearded engineer standing at a tall window watching trees bend in a strong wind, he is {eiffel}, grey daylight",
+    "check": "Is a man standing at a window?",
+    "clip": true,
+    "motion": "he leans closer to the glass, slow camera push in",
+    "who": "eiffel",
+    "xfade": true
+   },
+   {
+    "name": "branches",
+    "at": "designing#1",
+    "prompt": "close-up, tree branches bending hard in a strong wind against a grey sky, 1880s Paris",
+    "check": "Are branches bending in the wind?",
+    "clip": true,
+    "motion": "the branches whip in the wind, slow camera push in",
+    "hit": "wind#1"
+   },
+   {
+    "name": "handshake",
+    "at": "Years#1",
+    "prompt": "close-up, two men in frock coats shaking hands over a table of rolled plans, lamp light, 1880s",
+    "check": "Are two men shaking hands?",
+    "clip": true,
+    "motion": "they shake hands firmly, slow camera push in"
+   },
+   {
+    "name": "statue",
+    "at": "picked#1",
+    "prompt": "low angle wide shot, a giant copper statue of a robed woman holding a torch, half built inside wooden scaffolding, Paris yard, 1880s",
+    "check": "Is there a giant statue in scaffolding?",
+    "move": "up"
+   },
+   {
+    "name": "frame",
+    "at": "because#1",
+    "prompt": "close-up, a skeleton of crossed iron beams inside a huge hollow copper shell, warm workshop light",
+    "check": "Is there an iron frame inside a copper shell?",
+    "move": "push"
+   },
+   {
+    "name": "koechlin",
+    "at": "His#3",
+    "prompt": "medium close-up, a young engineer drawing with a pencil at a desk by lamplight, he is {koechlin}, 1880s office",
+    "check": "Is a young man drawing with a pencil?",
+    "clip": true,
+    "motion": "his pencil moves across the paper, slow camera push in",
+    "who": "koechlin"
+   },
+   {
+    "name": "sketch",
+    "at": "apart#1",
+    "prompt": "close-up, a pencil sketching four long crossed iron beams spreading wide at the bottom, lamp light",
+    "check": "Is a pencil sketching on paper?",
+    "clip": true,
+    "motion": "the pencil draws a long line, slow camera push in"
+   },
+   {
+    "name": "meet",
+    "at": "coming#1",
+    "prompt": "low angle wide shot, four iron lattice legs curving up and meeting high above, blue sky, 1889",
+    "check": "Do four iron legs meet high above?",
+    "move": "up"
+   },
+   {
+    "name": "storm",
+    "at": "You#1",
+    "prompt": "wide shot, a stormy green field under dark rushing clouds, grey light",
+    "check": "Is there a field under storm clouds?",
+    "move": "left",
+    "xfade": true
+   },
+   {
+    "name": "fence",
+    "at": "fence#1",
+    "prompt": "medium shot, a wooden picket fence standing firm as long grass whips around it in a storm",
+    "check": "Is there a wooden fence in a storm?",
+    "clip": true,
+    "motion": "the grass whips in the wind, slow camera push in"
+   },
+   {
+    "name": "wall",
+    "at": "Wind#3",
+    "prompt": "close-up, heavy rain and wind slamming against a solid red brick wall",
+    "check": "Is rain hitting a brick wall?",
+    "clip": true,
+    "motion": "rain lashes the wall, slow camera push in"
+   },
+   {
+    "name": "grass",
+    "at": "but#2",
+    "prompt": "close-up, long grass blowing straight through the gaps of a wooden fence in a storm",
+    "check": "Is grass blowing through a fence?",
+    "clip": true,
+    "motion": "the grass streams through the gaps, slow camera push in"
+   },
+   {
+    "name": "girder",
+    "at": "gaps#1",
+    "prompt": "close-up, a criss-cross iron lattice girder with storm clouds rushing past behind it, grey sky",
+    "check": "Is there a criss-cross iron girder?",
+    "clip": true,
+    "motion": "clouds race past behind the beams, slow camera push in"
+   },
+   {
+    "name": "fair",
+    "at": "The#8",
+    "prompt": "wide shot, crowds in long dresses and top hats strolling below a giant iron tower at a world's fair, 1889",
+    "check": "Are crowds below an iron tower?",
+    "clip": true,
+    "motion": "the crowd strolls slowly, slow camera tilt up",
+    "xfade": true
+   },
+   {
+    "name": "clouds",
+    "at": "human-made#1",
+    "prompt": "low angle extreme wide shot, the finished iron lattice tower piercing the clouds above Paris, golden light, 1889",
+    "check": "Is there an iron tower above the clouds?",
+    "move": "up",
+    "hit": "world#1"
+   },
+   {
+    "name": "rivet",
+    "at": "Its#1",
+    "prompt": "medium shot, a worker hammering a glowing red rivet into a thick iron beam, he is {worker}, bright daylight high above Paris",
+    "check": "Is a man hammering a rivet?",
+    "clip": true,
+    "motion": "he strikes the rivet, sparks fly, slow camera push in",
+    "who": "worker",
+    "hit": "tonnes#1"
+   },
+   {
+    "name": "beam",
+    "at": "And#5",
+    "prompt": "close-up, a thin iron lattice beam high in the sky with clouds rushing past behind it",
+    "check": "Is there an iron beam against clouds?",
+    "clip": true,
+    "motion": "the clouds race past the beam, slow camera push in"
+   },
+   {
+    "name": "flag",
+    "at": "9#1",
+    "prompt": "low angle medium shot, a French flag snapping in the wind on top of an iron tower, windy sky, 1889",
+    "check": "Is a flag flying on an iron tower?",
+    "clip": true,
+    "motion": "the flag snaps in the wind, slow camera tilt up",
+    "hit": "sways#1"
+   },
+   {
+    "name": "drop",
+    "at": "Later#1",
+    "prompt": "medium shot, an older bearded engineer leaning over an iron railing high on a tower, letting go of a flat metal plate, he is {eiffel}, windy daylight",
+    "check": "Is a man leaning over an iron railing?",
+    "clip": true,
+    "motion": "he lets go of the plate, slow camera push in",
+    "who": "eiffel",
+    "xfade": true
+   },
+   {
+    "name": "plate",
+    "at": "down#1",
+    "prompt": "close-up, a flat metal plate sliding down a long taut steel cable toward the ground far below, blue sky",
+    "check": "Is there a metal plate on a cable?",
+    "move": "down"
+   },
+   {
+    "name": "notebook",
+    "at": "measure#1",
+    "prompt": "close-up, a hand jotting with a pencil in a small leather notebook on a windy iron platform",
+    "check": "Is a hand holding a pencil over a notebook?",
+    "clip": true,
+    "motion": "the pencil moves quickly, slow camera push in"
+   },
+   {
+    "name": "lab",
+    "at": "At#3",
+    "prompt": "wide shot, a low brick laboratory building at the foot of a giant iron tower leg, soft morning light, 1900s",
+    "check": "Is there a brick building under an iron tower?",
+    "move": "right"
+   },
+   {
+    "name": "fan",
+    "at": "built#2",
+    "prompt": "medium shot, a huge wooden fan spinning at the end of a long wooden wind tunnel in a workshop, 1900s",
+    "check": "Is there a large spinning fan?",
+    "clip": true,
+    "motion": "the fan blades spin fast, slow camera push in"
+   },
+   {
+    "name": "wing",
+    "at": "It#4",
+    "prompt": "close-up, a small wooden aircraft wing held on a thin stand while white smoke streams past, workshop light",
+    "check": "Is there a small wooden wing on a stand?",
+    "clip": true,
+    "motion": "smoke streams past the wing, slow camera push in"
+   },
+   {
+    "name": "biplane",
+    "at": "used#1",
+    "prompt": "wide shot, an early wooden biplane with white cloth wings lifting off a grassy field, morning light, 1900s",
+    "check": "Is there an early biplane?",
+    "clip": true,
+    "motion": "the biplane rises just off the grass, slow camera pan"
+   },
+   {
+    "name": "holdwing",
+    "at": "Eiffel#5",
+    "prompt": "close-up, an old bearded engineer smiling and holding a small wooden wing up to the light, he is {eiffel}, workshop window light",
+    "check": "Is a man holding a small wooden wing?",
+    "clip": true,
+    "motion": "he tilts the wing in the light, slow camera push in",
+    "who": "eiffel",
+    "hit": "lift#1"
+   },
+   {
+    "name": "smoke",
+    "at": "air#2",
+    "prompt": "close-up, white smoke curving smoothly over the top of a wooden wing in a dark wind tunnel",
+    "check": "Is smoke flowing over a wing?",
+    "clip": true,
+    "motion": "smoke flows over the wing, slow camera push in"
+   }
+  ]
+ }
+}
