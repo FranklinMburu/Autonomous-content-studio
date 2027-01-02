@@ -58,12 +58,28 @@ def resolve(a):
         for v in vods[:8]:
             print(f"  VOD {v.get('start_time')} {v['duration']/3.6e6:.1f} h  {(v.get('video') or {}).get('uuid')}  "
                   f"{(v.get('session_title') or '')[:50]!r} [{cats(v)}] {why_not(v) and 'SKIP: ' + why_not(v)}")
+        def source(v):                       # 31 Dec: Kick's VOD list now gives "source": "" for every VOD and its
+            if v.get("source"):              # /api/v1/video/<uuid> answers 404, so every Kick run died at the download
+                return v["source"]           # ("'' is not a valid URL"). yt-dlp's Kick extractor still finds the playlist.
+            u = (v.get("video") or {}).get("uuid")
+            try:                             # each format's manifest_url is the full playlist (every quality, subtitles)
+                p = subprocess.run(["yt-dlp", "-J", "--skip-download", "--no-warnings", f"https://kick.com/{a.slug}/videos/{u}"],
+                                   capture_output=True, text=True, timeout=120)
+                d = json.loads(p.stdout)
+                s = next((f["manifest_url"] for f in d.get("formats") or [] if f.get("manifest_url")), None) or d.get("url")
+            except Exception as e:  # noqa: BLE001  (a hung or failed probe skips this VOD, never the run)
+                print(f"  no source for {u}: {type(e).__name__}")
+                s = None
+            v["source"] = s
+            return s
         if a.uuid:
             v = next((v for v in vods if a.uuid in json.dumps(v)), None)
+            if v and not source(v):
+                sys.exit(f"VOD {a.uuid} has no playable source")
         else:
-            v = next((v for v in vods if not why_not(v)), None)
+            v = next((v for v in vods if not why_not(v) and source(v)), None)
             if not v:
-                sys.exit(f"no recent {a.slug} VOD passes the niche filter (no gambling, at least {a.min_hours} h)")
+                sys.exit(f"no recent {a.slug} VOD passes the niche filter (no gambling, at least {a.min_hours} h) with a playable source")
         if not v:
             sys.exit(f"VOD {a.uuid} not in {a.slug}'s list ({len(vods)} VODs)")
         uuid = a.uuid or (v.get("video") or {}).get("uuid") or ""
@@ -97,7 +113,7 @@ def subs(a):
     for the speech-cue signal and the judge's 'what was said'; shorts.py re-transcribes each section with Whisper)."""
     vod = json.loads(Path(a.stream).read_text())["vod"]
     master = get(vod["source"], raw=True)
-    tracks = [dict(re.findall(r'([A-Z-]+)="?([^",]*)"?', ln)) for ln in master.splitlines() if ln.startswith("#EXT-X-MEDIA:TYPE=SUBTITLES")]
+    tracks = [dict(re.findall(r'([A-Z-]+)="?([^",]*)"?', ln)) for ln in master.splitlines() if ln.startswith("#EXT-X-MEDIA:") and "TYPE=SUBTITLES" in ln]
     print("subtitle tracks:", [(t.get("LANGUAGE"), t.get("NAME")) for t in tracks])
     tr = next((t for t in tracks if (t.get("LANGUAGE") or "").startswith("en")), None)
     if not tr:
@@ -160,6 +176,23 @@ def pick(a):
         print(f"judge answered {len(given) - len(lost)} of {len(given)} candidates; {len(lost)} unanswered kept at {fill:.2f}")
         ok += [(fill - 1e-6, float(t), {"t": t, "title": "", "kind": "unjudged", "why": "no judge answer; strong signal", "unjudged": True})
                for t in lost]
+    elif getattr(a, "cands", None) and Path(a.cands).exists():
+        # 27 Dec (Clipping Lab #6): the judge answered NOTHING (every model out of quota). The p25 fill above needs at
+        # least one answer, so this day used to choose 0 moments and make no Shorts. Keep the candidates instead, all
+        # tagged unjudged. 28 Dec: recall.py writes them in TIME order (an even grid), so the file order picked the
+        # stream's opening minutes. Follow each candidate's "rank" and "pick" second (recall.fallback_rank: chat burst,
+        # else the fused signals) when the file has them; an older file without them keeps its own order.
+        cs = json.loads(Path(a.cands).read_text())
+        if cs and all("rank" in c for c in cs):
+            cs = sorted(cs, key=lambda c: c["rank"])
+            by = cs[0].get("by") or "rank"
+        else:
+            by = "file order"
+        given = [int(float(c.get("pick", c["t"]))) for c in cs]
+        print(f"judge answered 0 of {len(given)} candidates: keeping them in their quota-out order, by {by} (unjudged)")
+        n = max(1, len(given))
+        ok += [(round(5 * (1 - i / n), 4), float(t), {"t": t, "title": "", "kind": "unjudged", "why": f"no judge answer; ranked by {by}", "unjudged": True})
+               for i, t in enumerate(given)]
     ok.sort(key=lambda x: (-x[0], x[1]))
     keep = []
     for sc, t, m in ok:
