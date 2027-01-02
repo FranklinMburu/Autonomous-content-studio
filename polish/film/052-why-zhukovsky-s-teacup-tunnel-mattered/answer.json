@@ -1,0 +1,437 @@
+{
+ "script": {
+  "title": "Why Germany Sealed Caves Full of Air",
+  "beats": [
+   {
+    "feel": "curiosity",
+    "lines": [
+     "Engineers dug caves bigger, then sealed them shut to store air."
+    ]
+   },
+   {
+    "feel": "intrigue",
+    "lines": [
+     "During World War Two, Germany built large wind tunnels to learn more about flight.",
+     "A wind tunnel holds a model plane still.",
+     "A fan moves the air around it."
+    ]
+   },
+   {
+    "feel": "tension",
+    "lines": [
+     "At Peenemünde, a new tunnel design allowed research on high-speed airflow.",
+     "But building a high-speed tunnel that big brought several design challenges."
+    ]
+   },
+   {
+    "feel": "determination",
+    "lines": [
+     "So the engineers used some large natural caves.",
+     "Workers dug the caves bigger.",
+     "Then they sealed them shut, to store huge amounts of air.",
+     "That air was routed through the wind tunnels."
+    ]
+   },
+   {
+    "feel": "recognition",
+    "lines": [
+     "You see, it's like blowing up a balloon, then letting go.",
+     "The stored air rushes out all at once."
+    ]
+   },
+   {
+    "feel": "awe",
+    "lines": [
+     "By the end of the war, Germany had at least three supersonic wind tunnels.",
+     "Supersonic means faster than sound.",
+     "One blew heated air at Mach 4.4."
+    ]
+   },
+   {
+    "feel": "irony",
+    "lines": [
+     "A giant tunnel in Austria was unfinished when the war ended.",
+     "In 1946, its parts were shipped to France, where it is still operated.",
+     "And America worried its research lagged behind the German tunnels.",
+     "So some German tunnels were taken apart.",
+     "They were shipped to America."
+    ]
+   }
+  ],
+  "key_words": [
+   "caves",
+   "sealed",
+   "air",
+   "Peenemünde",
+   "wind",
+   "tunnel",
+   "supersonic",
+   "Mach",
+   "shipped"
+  ],
+  "claims": [
+   {
+    "claim": "During WWII, Germany developed different designs of large wind tunnels to further their knowledge of aeronautics.",
+    "url": "https://en.wikipedia.org/wiki/Wind_tunnel"
+   },
+   {
+    "claim": "The wind tunnel at Peenemünde was a novel wind tunnel design that allowed for high-speed airflow research, but brought several design challenges regarding constructing a high-speed wind tunnel at scale.",
+    "url": "https://en.wikipedia.org/wiki/Wind_tunnel"
+   },
+   {
+    "claim": "It successfully used some large natural caves which were increased in size by excavation and then sealed to store large volumes of air which could then be routed through the wind tunnels.",
+    "url": "https://en.wikipedia.org/wiki/Wind_tunnel"
+   },
+   {
+    "claim": "By the end of the war, Germany had at least three different supersonic wind tunnels, with one capable of Mach 4.4 heated airflows.",
+    "url": "https://en.wikipedia.org/wiki/Wind_tunnel"
+   },
+   {
+    "claim": "An object would be held still and the air moved around it; a complete tunnel includes a device for keeping the air in motion, such as a fan.",
+    "url": "https://en.wikipedia.org/wiki/Wind_tunnel"
+   },
+   {
+    "claim": "A large wind tunnel under construction near Oetztal, Austria was not completed by the end of the war; the dismantled equipment was shipped to Modane, France in 1946 where it was re-erected and is still operated.",
+    "url": "https://en.wikipedia.org/wiki/Wind_tunnel"
+   },
+   {
+    "claim": "Concern over the lagging of American research facilities compared to those built by the Germans led to the Unitary Wind Tunnel Plan Act of 1949; some German war-time wind tunnels were dismantled for shipment to the United States.",
+    "url": "https://en.wikipedia.org/wiki/Wind_tunnel"
+   },
+   {
+    "claim": "Metal pressure chambers were used to store high-pressure air which was then accelerated through a nozzle designed to provide supersonic flow.",
+    "url": "https://en.wikipedia.org/wiki/Wind_tunnel"
+   }
+  ]
+ },
+ "film": {
+  "era": "1940s",
+  "music": "mysterious",
+  "cast": {
+   "engineer": "a 45 year old German aeronautical engineer, tall and gaunt, a narrow pale face with hollow cheeks and sharp cheekbones, pale grey eyes behind round horn-rimmed glasses, short ash blond hair combed flat, clean shaven, wearing a long white laboratory coat over a dark brown three-piece suit and a maroon tie, 1940s",
+   "worker": "a 30 year old German labourer, short and barrel chested, a wide sunburnt face with a flattened nose and a thick red-brown moustache, shaved head under a dusty grey knitted cap, wearing a torn ochre canvas work jacket and dark green corduroy trousers with braces, 1940s",
+   "child": "an 8 year old boy, small and skinny, a freckled round face with big green eyes and a gap-toothed grin, messy copper red hair, wearing a cream knitted sweater with a blue stripe over grey short trousers, 1940s",
+   "french": "a 35 year old French wind tunnel technician, slim and wiry, an oval tanned face with dark brown eyes and a thin pencil moustache, wavy jet black hair under a navy blue beret, wearing a sky blue work overall with rolled sleeves, 1946",
+   "american": "a 55 year old American government official, heavy and broad, a square pink face with a double chin and small blue eyes, thinning white hair slicked back, clean shaven, wearing a light tan double-breasted suit with a wide red patterned tie, 1949"
+  },
+  "key_words": [
+   "caves#1",
+   "sealed#1",
+   "tunnel#1",
+   "fan#1",
+   "caves#2",
+   "sealed#2",
+   "balloon#1",
+   "supersonic#1",
+   "mach#1",
+   "1946#1",
+   "shipped#2"
+  ],
+  "shots": [
+   {
+    "name": "hook",
+    "at": 0,
+    "who": "worker",
+    "prompt": "medium shot, a labourer swinging a pickaxe into a rough rock wall deep inside a dark cave, he is {worker}, lantern light and flying dust",
+    "check": "Is a man swinging a pickaxe?",
+    "clip": true,
+    "motion": "he swings the pickaxe into the rock, slow camera push in",
+    "hit": "dug#1"
+   },
+   {
+    "name": "seal",
+    "at": "sealed#1",
+    "prompt": "wide shot, a huge round steel door closing over a cave mouth in a grey rock cliff, cold overcast daylight",
+    "check": "Is there a huge steel door in a cliff?",
+    "move": "push"
+   },
+   {
+    "name": "war",
+    "at": "during#1",
+    "prompt": "wide shot, dark propeller warplanes parked in a row on a grey wartime airfield under a heavy cloudy sky, 1940s",
+    "check": "Are there warplanes on an airfield?",
+    "move": "right",
+    "xfade": true
+   },
+   {
+    "name": "hall",
+    "at": "germany#1",
+    "prompt": "wide shot, a giant round steel wind tunnel tube stretching across a vast concrete hall, engineers in white coats walking beside it, cold light",
+    "check": "Is there a giant steel tube in a hall?",
+    "move": "left"
+   },
+   {
+    "name": "learn",
+    "at": "learn#1",
+    "who": "engineer",
+    "prompt": "medium shot, an engineer lifting a small silver model airplane up to the light and studying its wings, he is {engineer}, workshop, window light",
+    "check": "Is a man holding up a model airplane?",
+    "clip": true,
+    "motion": "he turns the model plane slowly in his hands, slow camera push in"
+   },
+   {
+    "name": "held",
+    "at": "a#1",
+    "prompt": "medium shot, a silver model airplane fixed on thin steel rods in the middle of an empty round tunnel, bright lamps",
+    "check": "Is there a model airplane on rods?",
+    "move": "push"
+   },
+   {
+    "name": "model",
+    "at": "model#1",
+    "prompt": "close-up, a silver model airplane wing held perfectly still on a thin steel rod, tiny white yarn tufts fluttering on it, lamp light",
+    "check": "Is there a model airplane wing?",
+    "clip": true,
+    "motion": "the yarn tufts flutter in the wind, slow camera push in"
+   },
+   {
+    "name": "fan",
+    "at": "a#3",
+    "prompt": "close-up, huge wooden fan blades spinning inside a round steel housing, a blur of motion, industrial lamp light",
+    "check": "Are there big fan blades?",
+    "clip": true,
+    "motion": "the fan blades spin fast, slow camera pull back"
+   },
+   {
+    "name": "site",
+    "at": "at#1",
+    "prompt": "wide shot, low concrete research buildings among tall pine trees beside a grey sea, 1940s, misty morning",
+    "check": "Are there concrete buildings among pine trees?",
+    "move": "right",
+    "xfade": true
+   },
+   {
+    "name": "design",
+    "at": "research#1",
+    "who": "engineer",
+    "prompt": "medium shot, an engineer leaning over a drafting table drawing a long tunnel with a pencil, he is {engineer}, drawing office, desk lamp",
+    "check": "Is a man drawing at a drafting table?",
+    "clip": true,
+    "motion": "his pencil moves along the ruler, slow camera push in"
+   },
+   {
+    "name": "big",
+    "at": "but#1",
+    "prompt": "low angle wide shot, a half built giant steel tube on scaffolding towering over tiny workers, concrete hall, harsh lamps",
+    "check": "Is there a giant steel tube on scaffolding?",
+    "move": "up"
+   },
+   {
+    "name": "worry",
+    "at": "brought#1",
+    "who": "engineer",
+    "prompt": "close-up, an engineer rubbing his forehead over crumpled drawings, he is {engineer}, dim drawing office, single desk lamp",
+    "check": "Is a man rubbing his forehead?",
+    "clip": true,
+    "motion": "he rubs his forehead and sighs, slow camera push in"
+   },
+   {
+    "name": "cavemouth",
+    "at": "so#1",
+    "who": "engineer",
+    "prompt": "medium shot, an engineer raising a lantern at the dark mouth of a huge rock cave, he is {engineer}, dusk, cold blue light",
+    "check": "Is a man holding up a lantern at a cave?",
+    "clip": true,
+    "motion": "he lifts the lantern higher, slow camera push in",
+    "xfade": true
+   },
+   {
+    "name": "cavern",
+    "at": "large#2",
+    "prompt": "wide shot, a vast natural limestone cavern with a high rocky ceiling, lantern light glowing on wet rock walls",
+    "check": "Is there a vast rocky cavern?",
+    "move": "pull"
+   },
+   {
+    "name": "dig",
+    "at": "workers#1",
+    "prompt": "medium shot, labourers shovelling broken rock into a wooden cart inside a cave tunnel, one is {worker}, lantern light and dust",
+    "check": "Are men shovelling rock into a cart?",
+    "clip": true,
+    "motion": "they shovel rock into the cart, slow camera pan right"
+   },
+   {
+    "name": "door",
+    "at": "then#2",
+    "who": "worker",
+    "prompt": "medium shot, a labourer pushing a massive round steel door shut inside a rock tunnel, he is {worker}, lantern light",
+    "check": "Is a man pushing a steel door shut?",
+    "clip": true,
+    "motion": "he leans and pushes the heavy door, slow camera push in"
+   },
+   {
+    "name": "store",
+    "at": "store#2",
+    "prompt": "wide shot, a huge dark sealed cavern with thick steel pipes running along its rock walls, faint lamp glow",
+    "check": "Are there thick steel pipes in a cavern?",
+    "move": "left"
+   },
+   {
+    "name": "pipe",
+    "at": "that#2",
+    "prompt": "close-up, a giant riveted steel pipe leading out of a rock wall, a valve wheel turning, lamp light",
+    "check": "Is there a giant steel pipe?",
+    "clip": true,
+    "motion": "the valve wheel turns slowly, slow camera push in",
+    "hit": "routed#1"
+   },
+   {
+    "name": "rush",
+    "at": "through#1",
+    "prompt": "medium shot, a silver model airplane on a rod inside a steel tunnel with streaks of white mist racing past it, bright lamps",
+    "check": "Is there a model airplane with mist racing past?",
+    "clip": true,
+    "motion": "the mist streaks rush past the model, slow camera push in"
+   },
+   {
+    "name": "balloon",
+    "at": "you#1",
+    "who": "child",
+    "prompt": "medium close-up, a boy blowing up a big red balloon with puffed cheeks, he is {child}, sunny kitchen, warm light",
+    "check": "Is a boy blowing up a balloon?",
+    "clip": true,
+    "motion": "his cheeks puff as the balloon grows, slow camera push in",
+    "xfade": true
+   },
+   {
+    "name": "letgo",
+    "at": "balloon#1",
+    "prompt": "close-up, a red balloon flying away from a boy's open hands, warm sunny kitchen",
+    "check": "Is a red balloon flying from open hands?",
+    "clip": true,
+    "motion": "the balloon zips away from the hands, slow camera tilt up"
+   },
+   {
+    "name": "hiss",
+    "at": "the#5",
+    "prompt": "close-up, white air blasting out of an open steel valve with dust swirling around it, cold lamp light",
+    "check": "Is air blasting out of a steel valve?",
+    "clip": true,
+    "motion": "the air blasts out and dust swirls, slow camera push in"
+   },
+   {
+    "name": "stream",
+    "at": "out#1",
+    "prompt": "wide shot, a long round steel tunnel with a storm of white mist racing down its length, bright lamps",
+    "check": "Is there a long steel tunnel with white mist?",
+    "move": "push"
+   },
+   {
+    "name": "warend",
+    "at": "by#1",
+    "prompt": "wide shot, a bombed hangar with a broken roof under a smoky orange sky, rubble on the ground, 1945",
+    "check": "Is there a bombed hangar with a broken roof?",
+    "move": "left"
+   },
+   {
+    "name": "tunnels",
+    "at": "germany#2",
+    "who": "engineer",
+    "prompt": "medium shot, an engineer walking beside a huge riveted steel wind tunnel, running one hand along it, he is {engineer}, concrete hall, cold light",
+    "check": "Is a man walking beside a huge steel tube?",
+    "clip": true,
+    "motion": "his hand slides along the steel, slow camera track left"
+   },
+   {
+    "name": "three",
+    "at": "three#1",
+    "prompt": "wide shot, three giant round steel wind tunnels side by side in a long concrete hall, cold lamps",
+    "check": "Are there three giant steel tubes?",
+    "move": "right",
+    "hit": "three#1"
+   },
+   {
+    "name": "sound",
+    "at": "supersonic#2",
+    "prompt": "close-up, a pointed silver model plane in a narrow steel tunnel with sharp white shock streaks spreading from its nose, bright light",
+    "check": "Is there a pointed model plane?",
+    "clip": true,
+    "motion": "the white streaks shimmer, slow camera push in"
+   },
+   {
+    "name": "mach",
+    "at": "one#1",
+    "who": "engineer",
+    "prompt": "close-up, an engineer watching a brass pressure gauge needle swing hard right, he is {engineer}, heat haze glowing behind, orange light",
+    "check": "Is a man watching a brass gauge?",
+    "clip": true,
+    "motion": "the gauge needle swings and he leans closer, slow camera push in",
+    "hit": "blew#1"
+   },
+   {
+    "name": "austria",
+    "at": "a#7",
+    "prompt": "wide shot, a giant half built concrete tunnel in a snowy alpine valley, abandoned cranes, grey winter light",
+    "check": "Is there a half built concrete tunnel in a snowy valley?",
+    "move": "pull",
+    "xfade": true
+   },
+   {
+    "name": "abandoned",
+    "at": "unfinished#1",
+    "prompt": "medium shot, a huge rusting steel ring lying in deep snow beside empty scaffolding, grey winter light",
+    "check": "Is there a rusting steel ring in snow?",
+    "move": "push"
+   },
+   {
+    "name": "crates",
+    "at": "in#2",
+    "prompt": "medium shot, wooden crates and giant steel parts chained onto a railway flatcar, steam rising, grey morning",
+    "check": "Are there crates on a railway flatcar?",
+    "clip": true,
+    "motion": "steam drifts past the flatcar, slow camera pan right"
+   },
+   {
+    "name": "train",
+    "at": "were#1",
+    "prompt": "wide shot, a steam train pulling flatcars loaded with huge steel parts through a green French valley, soft daylight",
+    "check": "Is there a steam train pulling flatcars?",
+    "clip": true,
+    "motion": "the train rolls slowly forward, slow camera pan left"
+   },
+   {
+    "name": "france",
+    "at": "where#1",
+    "who": "french",
+    "prompt": "medium shot, a technician turning a large control wheel beside a giant steel wind tunnel, he is {french}, concrete hall, warm lamps",
+    "check": "Is a man turning a control wheel?",
+    "clip": true,
+    "motion": "he turns the wheel slowly, slow camera push in"
+   },
+   {
+    "name": "america",
+    "at": "and#1",
+    "who": "american",
+    "prompt": "medium shot, an official frowning while reading a thick report at a wooden desk, he is {american}, government office, window light",
+    "check": "Is a man reading a report at a desk?",
+    "clip": true,
+    "motion": "he turns a page and frowns, slow camera push in"
+   },
+   {
+    "name": "lag",
+    "at": "lagged#1",
+    "who": "american",
+    "prompt": "medium shot, an official tossing a thick report onto a desk beside a small dusty model airplane, he is {american}, office, lamp light",
+    "check": "Is a man tossing a report onto a desk?",
+    "clip": true,
+    "motion": "he drops the report on the desk, slow camera pull back"
+   },
+   {
+    "name": "apart",
+    "at": "so#2",
+    "prompt": "medium shot, workers unbolting a huge steel tunnel section hanging from a crane hook, concrete hall, harsh lamps",
+    "check": "Are workers unbolting a steel section?",
+    "clip": true,
+    "motion": "a wrench turns a big bolt, slow camera push in"
+   },
+   {
+    "name": "ship",
+    "at": "they#2",
+    "prompt": "wide shot, a cargo ship at a harbour with a crane lowering a giant steel tube into its hold, grey sky",
+    "check": "Is a crane lowering a steel tube into a ship?",
+    "clip": true,
+    "motion": "the crane lowers the tube slowly, slow camera pull back"
+   }
+  ]
+ }
+}
