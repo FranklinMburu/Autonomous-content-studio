@@ -210,6 +210,144 @@ def test_bar_cites_evidence():
     check(abs(sum(v["weight"] for v in b["rubric"].values()) - 1.0) < 1e-6, "rubric weights sum to 1")
 
 
+# --- An unreviewed Short still ships (24 Dec 2026) -------------------------------------------------------------------
+# 17 Dec (run 49987611843): the reviewer timed out on Lacy Short 3, its scores were None, `f"{v:g}"` crashed the
+# publish step, and Franklin got 0 of 3 Shorts. These are that run's three post.json files, rebuilt from its log
+# (Shorts 1-2 as printed there; Short 3 exactly as lab/clips/shorts.py writes an unreviewed Short).
+SCORE_KEYS = ["moment", "hook", "title", "framing", "captions", "audio", "pacing", "ending", "originality", "overall"]
+
+
+def _post(i, title, scores, checks, dur, fix):
+    reviewed = scores is not None
+    sc = dict(zip(SCORE_KEYS, scores)) if reviewed else {k: None for k in SCORE_KEYS}
+    band = ("250K+" if sc["overall"] >= 9 else "50K-250K" if sc["overall"] >= 8 else "10K-50K" if sc["overall"] >= 6.5
+            else "under 10K") if reviewed else ""
+    return {"id": f"SC-20261217-0{i}", "title": title, "hook": title, "description": title, "hashtags": ["lacy"],
+            "duration_s": dur, "layout": "band" if i < 3 else "speaker", "gates_failed": [], "checks": [],
+            "checks_passed": checks, "scores": sc, "reviewed": reviewed, "fix": fix, "predicted_views": band,
+            "viewer": {"score": None, "passed": "", "failed": [], "angle": "", "answers": {}}, "angle": "",
+            "before_you_post": "Rights NOT verified." + ("" if reviewed else " NOT REVIEWED by the AI (its free quota ran out): judge it yourself."),
+            "source": {"vod": "https://www.twitch.tv/videos/0", "start": 23350.4, "peak": 23365.0, "end": 23371.0}}
+
+
+LACY_17DEC = [
+    _post(1, "The moment Lacy saw Lucia in GTA 6 😳🔥", [4, 2, 6, 5, 6, 5, 3, 4, 2, 4], "3/7", 23.4,
+          "Start the clip at second 12 right before Lucia appears so the screaming reaction hits immediately."),
+    _post(2, "No way Lacy got CAUGHT doing this in GTA 😳😭", [3, 3, 2, 5, 6, 4, 3, 3, 2, 3], "2/7", 20.5,
+          "Feature an actual confrontation where another player catches and calls him out."),
+    _post(3, "No way Lacy was SHOCKED by GTA 6 😳😭", None, "0/7", 20.5, ""),
+]
+
+
+def heredocs(workflow_text, step):
+    """The python heredoc(s) of one named step of a workflow, dedented, in order."""
+    body = workflow_text.split(f"- name: {step}", 1)[1].split("\n      - ", 1)[0]
+    out = []
+    for m in re.finditer(r"<<'PY'\n(.*?)\n\s*PY\n", body, re.S):
+        lines = m.group(1).split("\n")
+        ind = min(len(l) - len(l.lstrip()) for l in lines if l.strip())
+        out.append("\n".join(l[ind:] for l in lines))
+    return out
+
+
+def replay(workflow_text, posts, job_cfg, root=ROOT):
+    """Run a workflow's publish + board-card python on saved posts, offline: `python -m studio.clips.board` is faked
+    and only logged. Returns (ok, stdout+stderr, number of board cards, posts.json written)."""
+    import os
+    with tempfile.TemporaryDirectory() as td:
+        td = Path(td)
+        for p in posts:
+            (td / "shorts" / p["id"]).mkdir(parents=True)
+            (td / "shorts" / p["id"] / "post.json").write_text(json.dumps(p, ensure_ascii=False))
+        for rel in ("lab/clips/clips_shorts.json", "f/shorts_job.json"):
+            (td / rel).parent.mkdir(parents=True, exist_ok=True)
+            (td / rel).write_text(json.dumps(job_cfg))
+        fake = td / "bin"; fake.mkdir()
+        (fake / "python").write_text(f"#!/bin/sh\necho \"$@\" >> {td}/cards.log\n"); (fake / "python").chmod(0o755)
+        env = {k: v for k, v in os.environ.items() if k not in ("NOTION_TOKEN", "GH_TOKEN", "GITHUB_TOKEN")}  # never a real card
+        env.update(PYTHONPATH=str(root), PATH=f"{fake}:{os.environ['PATH']}", GITHUB_RUN_ID="49987611843",
+                   TAG="shorts-replay", GITHUB_REPOSITORY="FranklinMburu/Autonomous-content-studio")
+        log, ok = "", True
+        for step in ("Publish for review (GitHub pre-release, not YouTube)", "Cards on the Studio Board (Review)"):
+            for code in heredocs(workflow_text, step):
+                r = subprocess.run([sys.executable, "-"], input=code, text=True, capture_output=True, cwd=td, env=env)
+                log += r.stdout + r.stderr
+                ok = ok and r.returncode == 0
+            if not ok:
+                break
+        cards = (td / "cards.log").read_text().count(" add ") if (td / "cards.log").exists() else 0
+        pj = json.loads((td / "shorts/posts.json").read_text()) if (td / "shorts/posts.json").exists() else []
+        return ok, log, cards, pj
+
+
+def test_unreviewed_short_still_ships():
+    from studio.clips.fmt import score, scores_line
+    check(score(None) == "n/a" and score(8.0) == "8" and score(7.5, ".1f") == "7.5" and score(0.0) == "0",
+          "score() prints n/a for a missing score and the old :g text otherwise")
+    check(scores_line({"hook": 2.0, "overall": None}, ", ") == "hook 2, overall n/a", "scores_line() survives None")
+    cfg = {"streamer": "Lacy", "lane": "SC", "page": "https://www.twitch.tv/videos/0", "tag": "lacy"}
+    for wf in ("clips-shorts.yml", "clips-stream.yml"):
+        ok, log, cards, pj = replay((ROOT / ".github/workflows" / wf).read_text(), LACY_17DEC, cfg)
+        check(ok and cards == 3 and len(pj) == 3, f"{wf}: the 17 Dec run (Short 3 unreviewed) publishes 3/3 Shorts and 3 cards"
+              + ("" if ok else f" | {log[-300:]}"))
+        check("SC-20261217-03  overall n/a" in log, f"{wf}: the unreviewed Short is listed as n/a, not 0")
+    raw = re.compile(r"""(\bv:g\}|\[['"]\w+['"]\]:g\}|\[['"]overall['"]\] or 0:\.1f\})""")
+    for f in [*(ROOT / ".github/workflows").glob("clips-*.yml"), *(ROOT / "lab/clips").glob("*.py"), *(ROOT / "studio/clips").glob("*.py")]:
+        hits = [i + 1 for i, l in enumerate(f.read_text().splitlines()) if raw.search(l)]
+        check(not hits, f"{f.name}: no raw score format that crashes on None {hits or ''}")
+
+
+def test_quota_out_still_picks():
+    """27 Dec: a day when the judge gets no answer at all (every model out of quota) used to choose 0 moments."""
+    import argparse
+    sys.path.insert(0, str(ROOT / "lab" / "clips"))
+    import find as F
+    with tempfile.TemporaryDirectory() as tmp:
+        tmp = Path(tmp)
+        (tmp / "judged.json").write_text(json.dumps({"model": "x", "judged": []}))
+        (tmp / "cands.json").write_text(json.dumps([{"t": t} for t in (900, 120, 4000, 130, 2500)]))
+        a = argparse.Namespace(judged=str(tmp / "judged.json"), cands=str(tmp / "cands.json"), out=str(tmp / "m.json"),
+                               top=3, gap=60, min_score=0, fill_pct=25)
+        F.pick(a)
+        ms = json.loads((tmp / "m.json").read_text())
+        check([m["t"] for m in ms] == [900, 120, 4000] and all(m.get("unjudged") for m in ms),
+              f"judge answered nothing: the signals' candidates are kept in their order, tagged unjudged ({[m['t'] for m in ms]})")
+
+
+def test_quota_out_editor_still_cuts():
+    """27 Dec: an editor call with no answer (quota) used to drop the moment; it now cuts around the chosen second.
+    An editor that watched and said 'not usable' is still honoured."""
+    import argparse
+    sys.path.insert(0, str(ROOT / "lab" / "clips"))
+    import ai_pass as AI
+    import shorts as SH
+    real = AI.call
+    try:
+        for answer, want in ((None, True), ({"usable": False, "why": "nothing visible"}, False)):
+            AI.call = lambda *x, **k: answer  # noqa: E731
+            with tempfile.TemporaryDirectory() as tmp:
+                out = Path(tmp)
+                fixture(out / "SC-TEST-01")
+                a = argparse.Namespace(streamer="Test", stream_title="test stream", fmt="b", vod="none", page="none", style="reference")
+                p = SH.one({"id": "SC-TEST-01", "t": 60, "title": "Test pressed the button after forty minutes"}, a, "m", bar(), out)
+                if want:
+                    ok = bool(p) and (out / "SC-TEST-01/short.mp4").exists() and p["editor"].get("fallback") is True
+                    check(ok and 15 <= p["duration_s"] <= 25 and p["source"]["start"] <= 60 <= p["source"]["end"] and not p["reviewed"]
+                          and "NO AI EDITOR" in p["before_you_post"] and p["title"].startswith("Test pressed"),
+                          "editor gave no answer: a Short is still cut around the chosen second, flagged NO AI EDITOR, unreviewed"
+                          + (f" ({p['duration_s']} s, {p['source']})" if p else " (no Short)"))
+                else:
+                    check(p is None, "an editor that watched and said 'not usable' still drops the moment")
+            if want:   # no finder title either (judge out too): each Short still gets its own title (board cards match by title)
+                with tempfile.TemporaryDirectory() as tmp:
+                    out = Path(tmp)
+                    fixture(out / "SC-TEST-02")
+                    p2 = SH.one({"id": "SC-TEST-02", "t": 61, "title": ""}, a, "m", bar(), out)
+                    check(bool(p2) and p2["title"] == "Test live at 0:01:01", f"fallback title is unique per moment ({p2 and p2['title']!r})")
+    finally:
+        AI.call = real
+
+
 if __name__ == "__main__":
     for name, fn in list(globals().items()):
         if name.startswith("test_") and callable(fn):
