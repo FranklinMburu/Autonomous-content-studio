@@ -3,8 +3,9 @@
  "draft": "draft-052-why-zhukovsky-s-teacup-tunnel-mattered-run283",
  "episode": "episodes/hidden_reasons/052-why-zhukovsky-s-teacup-tunnel-mattered",
  "opened": "2026-12-29T01:12:05+00:00",
- "status": "accepted",
- "checked": "2027-01-02T10:05:12+00:00",
+ "status": "making",
+ "checked": "2027-01-02T17:35:59+00:00",
  "last_answer_by": "pull request #434 by FranklinMburu",
- "tries": 0
+ "tries": 1,
+ "started": "2027-01-02T17:35:59+00:00"
 }
