@@ -1,0 +1,360 @@
+{
+ "script": {
+  "title": "Why a King Lit the War Beacons for Fun",
+  "beats": [
+   {
+    "feel": "curiosity",
+    "lines": [
+     "A king ordered the beacon towers lit, just to amuse his gloomy concubine."
+    ]
+   },
+   {
+    "feel": "tension",
+    "lines": [
+     "Long ago, beacons were fires lit on hills and high places.",
+     "They warned that enemy troops were coming.",
+     "In China, guards sent signals along long chains of beacon towers.",
+     "Smoke by day.",
+     "Flame by night."
+    ]
+   },
+   {
+    "feel": "mischief",
+    "lines": [
+     "But the legend says King You of Zhou played a trick.",
+     "He ordered the towers lit when no enemy was coming.",
+     "He did it to amuse his often melancholy concubine.",
+     "And he did it multiple times.",
+     "Each time, the fires fooled his own lords and soldiers."
+    ]
+   },
+   {
+    "feel": "recognition",
+    "lines": [
+     "You see, it's like a fire alarm that keeps ringing for nothing.",
+     "Soon, nobody gets up."
+    ]
+   },
+   {
+    "feel": "dread",
+    "lines": [
+     "Then enemies really arrived at the wall.",
+     "The Marquess of Shen led them.",
+     "The towers were lit.",
+     "But no defenders came."
+    ]
+   },
+   {
+    "feel": "shock",
+    "lines": [
+     "King You died.",
+     "And the Western Zhou dynasty collapsed."
+    ]
+   },
+   {
+    "feel": "surprise",
+    "lines": [
+     "But in reality, there was no wall.",
+     "The Great Wall did not exist until long after King You's death."
+    ]
+   }
+  ],
+  "key_words": [
+   "king",
+   "beacon",
+   "towers",
+   "concubine",
+   "trick",
+   "enemies",
+   "Shen",
+   "wall"
+  ],
+  "claims": [
+   {
+    "claim": "Legend has it that King You of Zhou played a trick multiple times in order to amuse his often melancholy concubine, ordering beacon towers lit to fool his vassals and soldiers.",
+    "url": "https://en.wikipedia.org/wiki/Beacon"
+   },
+   {
+    "claim": "When enemies, led by the Marquess of Shen, really arrived at the wall, although the towers were lit, no defenders came, leading to King You's death and the collapse of the Western Zhou dynasty.",
+    "url": "https://en.wikipedia.org/wiki/Beacon"
+   },
+   {
+    "claim": "In reality the Great Wall did not exist until long after King You's death.",
+    "url": "https://en.wikipedia.org/wiki/Beacon"
+   },
+   {
+    "claim": "Historically, beacons were fires lit at well-known locations on hills or high places, used for signalling over land that enemy troops were approaching, in order to alert defenses.",
+    "url": "https://en.wikipedia.org/wiki/Beacon"
+   },
+   {
+    "claim": "In imperial China, sentinels on and near the Great Wall of China used a system of daytime smoke and nighttime flame to send signals along long chains of beacon towers.",
+    "url": "https://en.wikipedia.org/wiki/Beacon"
+   }
+  ]
+ },
+ "film": {
+  "era": "700s BC",
+  "cast": {
+   "king": "a 30 year old Chinese Zhou dynasty king, slim, a long pale oval face with narrow dark eyes, a thin drooping black moustache and a small chin tuft, long black hair under a tall flat-topped black crown hung with strings of jade beads, wearing a black and gold silk robe with wide sleeves, ancient China",
+   "concubine": "a 20 year old Chinese royal consort, slender, a small pale heart-shaped face with sad downturned dark eyes, glossy black hair in a high looped bun with jade pins, wearing a flowing pale jade green silk robe with a pink sash, ancient China",
+   "guard": "a 25 year old Chinese beacon tower guard, stocky and broad, a round sun-browned face with a flat nose and thick black eyebrows, short black hair tied in a small knot, clean shaven, wearing brown leather lamellar armour over a dark blue tunic, ancient China",
+   "marquess": "a 55 year old Chinese marquess, tall and gaunt, a long weathered face with a hooked nose and a long thin white beard, grey hair in a topknot under a bronze helmet, wearing bronze scale armour over a deep orange robe, ancient China"
+  },
+  "key_words": [
+   "king",
+   "beacon",
+   "concubine",
+   "trick",
+   "towers",
+   "Shen",
+   "wall"
+  ],
+  "music": "mysterious",
+  "shots": [
+   {
+    "name": "hook",
+    "at": 0,
+    "prompt": "medium shot, a king pointing up at a blazing beacon fire on a hilltop stone tower at night, he is {king}, orange firelight",
+    "check": "Is a man pointing at a fire?",
+    "clip": true,
+    "motion": "he points up at the flames, slow camera push in",
+    "who": "king"
+   },
+   {
+    "name": "gloomy",
+    "at": "just#1",
+    "prompt": "close-up, a young woman lowering her sad eyes inside a dim palace hall, she is {concubine}, soft lantern light",
+    "check": "Is a woman looking sad?",
+    "clip": true,
+    "motion": "she slowly lowers her eyes, slow camera push in",
+    "who": "concubine"
+   },
+   {
+    "name": "hillfire",
+    "at": "long#1",
+    "prompt": "wide shot, a huge bonfire burning on top of a grassy hill at dusk, dark mountains behind",
+    "check": "Is there a bonfire on a hill?",
+    "move": "push",
+    "xfade": true
+   },
+   {
+    "name": "peaks",
+    "at": "on#1",
+    "prompt": "wide shot, small fires burning on distant high rocky peaks at night under a starry sky",
+    "check": "Are there fires on mountain peaks?",
+    "move": "right"
+   },
+   {
+    "name": "troops",
+    "at": "they#1",
+    "prompt": "wide shot, armoured foot soldiers marching on a dusty valley road carrying spears, dust clouds, hot afternoon sun",
+    "check": "Are soldiers marching?",
+    "clip": true,
+    "motion": "the soldiers step forward slowly, slow camera pan right"
+   },
+   {
+    "name": "guard",
+    "at": "in#1",
+    "prompt": "medium shot, a guard lowering a burning torch to a pile of dry branches on a stone tower top, he is {guard}, grey dawn light",
+    "check": "Is a man holding a torch?",
+    "clip": true,
+    "motion": "he lowers the torch to the branches, slow camera push in",
+    "who": "guard"
+   },
+   {
+    "name": "chain",
+    "at": "along#1",
+    "prompt": "wide shot, a long line of square stone watchtowers along a mountain ridge, a fire on each one, twilight",
+    "check": "Is there a line of stone towers?",
+    "move": "left"
+   },
+   {
+    "name": "smoke",
+    "at": "smoke#1",
+    "prompt": "close-up, a thick column of grey smoke rising from a stone tower top into a bright blue daytime sky",
+    "check": "Is grey smoke rising?",
+    "clip": true,
+    "motion": "the smoke curls upward, slow camera tilt up"
+   },
+   {
+    "name": "flame",
+    "at": "flame#1",
+    "prompt": "close-up, tall orange flames roaring from an iron fire basket on a tower top at night",
+    "check": "Are there orange flames?",
+    "clip": true,
+    "motion": "the flames flicker and leap, slow camera push in"
+   },
+   {
+    "name": "sly",
+    "at": "but#1",
+    "prompt": "medium close-up, a king smiling slyly and raising one finger in a torch-lit red lacquered palace hall, he is {king}",
+    "check": "Is a man smiling?",
+    "clip": true,
+    "motion": "he raises one finger and smiles, slow camera push in",
+    "who": "king",
+    "xfade": true
+   },
+   {
+    "name": "throne",
+    "at": "king#2",
+    "prompt": "medium shot, a king laughing with his head thrown back on a carved wooden throne, he is {king}, red palace hall, lamp light",
+    "check": "Is a man laughing on a throne?",
+    "clip": true,
+    "motion": "he laughs and leans back, slow camera pull back",
+    "who": "king"
+   },
+   {
+    "name": "torch",
+    "at": "he#1",
+    "prompt": "close-up, a hand thrusting a burning torch into a heap of dry straw, sparks flying, night",
+    "check": "Is a hand holding a burning torch?",
+    "clip": true,
+    "motion": "the straw catches fire, slow camera push in"
+   },
+   {
+    "name": "emptyroad",
+    "at": "when#1",
+    "prompt": "wide shot, an empty quiet valley road in moonlight with no people, dark pine trees on both sides",
+    "check": "Is there an empty road?",
+    "move": "push"
+   },
+   {
+    "name": "balcony",
+    "at": "he#2",
+    "prompt": "medium shot, a king and a young woman in silk robes standing on a palace balcony watching distant hill fires at night",
+    "check": "Are two people standing on a balcony?",
+    "clip": true,
+    "motion": "the woman turns her head toward the fires, slow camera push in"
+   },
+   {
+    "name": "bored",
+    "at": "his#2",
+    "prompt": "close-up, a young woman resting her chin on her hand with a sad, bored look by a palace window, she is {concubine}, pale moonlight",
+    "check": "Is a woman resting her chin on her hand?",
+    "clip": true,
+    "motion": "she sighs and blinks slowly, slow camera push in",
+    "who": "concubine"
+   },
+   {
+    "name": "again",
+    "at": "and#2",
+    "prompt": "high angle wide shot, several beacon fires burning on a row of hilltops above a dark river valley at night",
+    "check": "Are there several fires on hilltops?",
+    "move": "down"
+   },
+   {
+    "name": "helmet",
+    "at": "each#1",
+    "prompt": "medium shot, a lord pulling on a bronze helmet in a torch-lit courtyard, a broad middle-aged man with a short black beard in dark red armour, night",
+    "check": "Is a man putting on a helmet?",
+    "clip": true,
+    "motion": "he pulls the helmet down onto his head, slow camera push in"
+   },
+   {
+    "name": "confused",
+    "at": "his#3",
+    "prompt": "wide shot, soldiers with spears looking around in confusion at the foot of an earthen wall at night, torchlight",
+    "check": "Are soldiers holding spears?",
+    "clip": true,
+    "motion": "the soldiers turn their heads, slow camera pan right"
+   },
+   {
+    "name": "bell",
+    "at": "you#2",
+    "prompt": "close-up, a hand shaking a small bronze bell, warm lamp light, dark background",
+    "check": "Is a hand shaking a bell?",
+    "clip": true,
+    "motion": "the hand shakes the bell, slow camera push in",
+    "xfade": true
+   },
+   {
+    "name": "ears",
+    "at": "that#2",
+    "prompt": "medium shot, a man in a plain brown robe covering his ears with both hands and frowning, simple wooden room, lamp light",
+    "check": "Is a man covering his ears?",
+    "clip": true,
+    "motion": "he presses his hands to his ears, slow camera push in"
+   },
+   {
+    "name": "blanket",
+    "at": "soon#1",
+    "prompt": "medium shot, a man pulling a blanket over his head on a straw sleeping mat in a dark room",
+    "check": "Is a man pulling a blanket over his head?",
+    "clip": true,
+    "motion": "he tugs the blanket up, slow camera pull back"
+   },
+   {
+    "name": "army",
+    "at": "then#1",
+    "prompt": "wide shot, an army of horsemen with red banners riding toward a long earthen wall at dawn, dust rising",
+    "check": "Is there an army of horsemen?",
+    "move": "push",
+    "xfade": true,
+    "hit": "enemies#1"
+   },
+   {
+    "name": "marquess",
+    "at": "the#6",
+    "prompt": "medium shot, an old general on horseback raising a bronze spear, he is {marquess}, dusty dawn light",
+    "check": "Is a man raising a spear?",
+    "clip": true,
+    "motion": "he raises the spear high, slow camera push in",
+    "who": "marquess"
+   },
+   {
+    "name": "lit",
+    "at": "the#7",
+    "prompt": "wide shot, a beacon fire blazing on a stone tower at dawn with nobody around it",
+    "check": "Is there a fire on a stone tower?",
+    "clip": true,
+    "motion": "the flames flicker, slow camera tilt up"
+   },
+   {
+    "name": "nodefenders",
+    "at": "but#2",
+    "prompt": "wide shot, an empty stone fortress courtyard at dawn, its wooden gate hanging open, no people",
+    "check": "Is there an empty courtyard?",
+    "move": "pull",
+    "hit": "no#2"
+   },
+   {
+    "name": "crown",
+    "at": "king#3",
+    "prompt": "close-up, a black crown hung with jade beads lying on dusty ground, smoke drifting past, dim light",
+    "check": "Is there a crown on the ground?",
+    "move": "push",
+    "hit": "died#1"
+   },
+   {
+    "name": "burning",
+    "at": "and#4",
+    "prompt": "wide shot, a wooden palace burning with tall flames and black smoke at dusk",
+    "check": "Is a palace burning?",
+    "clip": true,
+    "motion": "the flames rise and smoke billows, slow camera pull back"
+   },
+   {
+    "name": "hills",
+    "at": "but#3",
+    "prompt": "wide shot, bare green rolling hills with no buildings at all, morning mist",
+    "check": "Are there bare green hills?",
+    "move": "right",
+    "xfade": true
+   },
+   {
+    "name": "wall",
+    "at": "the#9",
+    "prompt": "wide shot, a long stone wall winding over green mountain ridges under a clear sky",
+    "check": "Is there a long stone wall?",
+    "move": "left"
+   },
+   {
+    "name": "throneempty",
+    "at": "long#3",
+    "prompt": "close-up, an empty carved wooden throne covered in dust in a dark abandoned hall",
+    "check": "Is there an empty throne?",
+    "move": "push"
+   }
+  ]
+ }
+}
