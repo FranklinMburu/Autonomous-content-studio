@@ -61,11 +61,12 @@ jobs:
             gh release upload "$t" -R "$R" --clobber "$d/posts.json"
             python3 - "$d/posts.json" <<'PY'
           import json, os, subprocess, sys
+          from studio.clips.fmt import score, scores_line
           for p in json.load(open(sys.argv[1])):
               if not p.get("rereviewed"):
                   continue
               s = p["scores"]
-              why = (f"Reviewer (again): overall {s['overall']:g}/10, checks {p['checks_passed']}. Scores: " + ", ".join(f"{k} {v:g}" for k, v in s.items())
+              why = (f"Reviewer (again): overall {score(s['overall'])}/10, checks {p['checks_passed']}. Scores: " + scores_line(s, ", ")
                      + f". Fix next: {p['fix']}")
               args = ["python", "-m", "studio.clips.board", "move", "--video-id", p["id"], "--why", why[:1900], "--score", str(s["overall"]),
                       "--views-band", p["predicted_views"], "--note", p["before_you_post"][:1900]]
