@@ -1,0 +1,433 @@
+{
+ "script": {
+  "title": "Why Dollywood Put Steel on Its Wooden Coaster",
+  "beats": [
+   {
+    "feel": "shock",
+    "lines": [
+     "Builders swapped wooden track on the world's fastest wooden coaster for steel."
+    ]
+   },
+   {
+    "feel": "wonder",
+    "lines": [
+     "It started at Dollywood, in Tennessee.",
+     "In 2015, Dolly Parton announced a new wooden coaster called Lightning Rod."
+    ]
+   },
+   {
+    "feel": "excitement",
+    "lines": [
+     "Lightning Rod was the first wooden coaster in the world to use a launch.",
+     "A magnetic launch catapulted each train up the first hill.",
+     "At 73 miles per hour, it became the world's fastest wooden coaster."
+    ]
+   },
+   {
+    "feel": "frustration",
+    "lines": [
+     "But the launch could not perform at the level required.",
+     "The opening slipped to June 13, 2016.",
+     "Then the ride kept closing.",
+     "Guests noticed new wood along the ride's structure."
+    ]
+   },
+   {
+    "feel": "recognition",
+    "lines": [
+     "You see, it's like a wooden chair that someone keeps dropping into hard. Sooner or later, the joints give."
+    ]
+   },
+   {
+    "feel": "realization",
+    "lines": [
+     "The real reason was the trains.",
+     "The trains put too much stress on the wooden track, including at the launch.",
+     "So in 2020, the builders replaced a portion of the wooden track with steel.",
+     "In all, 57 percent of the track was converted to steel."
+    ]
+   },
+   {
+    "feel": "irony",
+    "lines": [
+     "In 2024, even the launch was replaced by a chain lift.",
+     "Its top speed stayed the same: 73 miles per hour."
+    ]
+   }
+  ],
+  "key_words": [
+   "Dollywood",
+   "Lightning Rod",
+   "wooden coaster",
+   "launch",
+   "73 miles per hour",
+   "stress",
+   "steel",
+   "57 percent",
+   "chain lift"
+  ],
+  "claims": [
+   {
+    "claim": "Lightning Rod is a hybrid roller coaster located at Dollywood theme park in Pigeon Forge, Tennessee.",
+    "url": "https://en.wikipedia.org/wiki/Lightning_Rod_%28roller_coaster%29"
+   },
+   {
+    "claim": "Dolly Parton herself publicly announced the plans for the roller coaster during a press conference on August 7, 2015.",
+    "url": "https://en.wikipedia.org/wiki/Lightning_Rod_%28roller_coaster%29"
+   },
+   {
+    "claim": "Upon opening, Lightning Rod became the first wooden roller coaster in the world to use a launch system instead of a traditional chain lift hill.",
+    "url": "https://en.wikipedia.org/wiki/Lightning_Rod_%28roller_coaster%29"
+   },
+   {
+    "claim": "The linear synchronous motors would require 1,500 horsepower to catapult each train; it originally launched up the first hill.",
+    "url": "https://en.wikipedia.org/wiki/Lightning_Rod_%28roller_coaster%29"
+   },
+   {
+    "claim": "Featuring a peak speed of 73 mph, it also became the world's fastest wooden coaster.",
+    "url": "https://en.wikipedia.org/wiki/Lightning_Rod_%28roller_coaster%29"
+   },
+   {
+    "claim": "The magnetic launch system would not be able to perform at the level required; the ride officially opened to the public on June 13, 2016.",
+    "url": "https://en.wikipedia.org/wiki/Lightning_Rod_%28roller_coaster%29"
+   },
+   {
+    "claim": "By 2017 the ride had gained a reputation for unreliability; after it reopened in 2018, guests noticed new wood along portions of the ride's structure.",
+    "url": "https://en.wikipedia.org/wiki/Lightning_Rod_%28roller_coaster%29"
+   },
+   {
+    "claim": "In late September 2020 a portion of Lightning Rod's wooden Topper Track was replaced with steel I-Box Track; the trains had put too much stress on the wooden track in several sections, including the launch.",
+    "url": "https://en.wikipedia.org/wiki/Lightning_Rod_%28roller_coaster%29"
+   },
+   {
+    "claim": "RCDB updated the roller coaster's classification from wood to steel, reporting that 57 percent of the track had been converted.",
+    "url": "https://en.wikipedia.org/wiki/Lightning_Rod_%28roller_coaster%29"
+   },
+   {
+    "claim": "The launch was replaced with a high-speed chain lift hill, reopening on 8 March 2024, and the ride would retain its maximum speed of 73 mph.",
+    "url": "https://en.wikipedia.org/wiki/Lightning_Rod_%28roller_coaster%29"
+   }
+  ]
+ },
+ "film": {
+  "era": "2010s",
+  "cast": {
+   "builder": "a 42 year old American construction worker, tall and broad, a sunburned square face with a thick ginger beard, short ginger hair under a white hard hat, wearing a bright orange safety vest over a grey t-shirt and tan work trousers, 2020",
+   "engineer": "a 31 year old American ride engineer, slim, a narrow brown face with round black glasses, black hair in a tight bun, wearing a navy polo shirt, khaki trousers and a yellow hard hat, 2010s",
+   "rider": "a 24 year old American woman, short and sporty, a round tanned face with freckles, curly black hair in a high ponytail, wearing a bright teal t-shirt and denim shorts, 2010s"
+  },
+  "key_words": [
+   "Dollywood",
+   "Lightning Rod",
+   "launch",
+   "steel",
+   "wooden track"
+  ],
+  "music": "curious",
+  "shots": [
+   {
+    "name": "hook",
+    "who": "builder",
+    "clip": true,
+    "prompt": "medium shot, a construction worker bolting a shiny steel track piece onto a tall wooden roller coaster frame, he is {builder}, wooded hills, bright morning sun",
+    "motion": "he tightens a bolt with a long wrench, slow camera push in",
+    "check": "Is a man working on a roller coaster track?",
+    "at": 0
+   },
+   {
+    "name": "coaster",
+    "prompt": "low angle wide shot, a huge wooden roller coaster with a towering hill rising over green wooded hills, blue sky",
+    "move": "up",
+    "check": "Is there a wooden roller coaster?",
+    "hit": "fastest#1",
+    "at": "world's#1"
+   },
+   {
+    "name": "park",
+    "prompt": "wide shot, a busy sunny theme park nestled in green Smoky Mountain hills, families walking past log cabins",
+    "move": "push",
+    "check": "Is there a theme park in the hills?",
+    "xfade": true,
+    "at": "it#1"
+   },
+   {
+    "name": "press",
+    "prompt": "medium shot, reporters raising cameras toward a wooden stage at a sunny theme park, bunting on the stage",
+    "clip": true,
+    "motion": "cameras lift and flash, slow camera pan right",
+    "check": "Are reporters holding cameras?",
+    "at": "in#2"
+   },
+   {
+    "name": "plans",
+    "who": "engineer",
+    "prompt": "close-up, a woman unrolling a large blueprint of a roller coaster on a table, she is {engineer}, bright site office",
+    "clip": true,
+    "motion": "she smooths the blueprint flat with both hands, slow camera push in",
+    "check": "Is a woman unrolling a blueprint?",
+    "at": "announced#1"
+   },
+   {
+    "name": "hotrod",
+    "prompt": "close-up, a shiny red hot rod roller coaster car with flame paint parked at a wooden station",
+    "move": "left",
+    "check": "Is there a red roller coaster car?",
+    "at": "called#1"
+   },
+   {
+    "name": "frame",
+    "prompt": "wide shot, workers lifting a long wooden beam onto a rising wooden coaster frame on a wooded hillside, sunny",
+    "clip": true,
+    "motion": "the beam swings slowly into place, slow camera pull back",
+    "check": "Are workers lifting a wooden beam?",
+    "xfade": true,
+    "at": "lightning#2"
+   },
+   {
+    "name": "world",
+    "prompt": "high angle wide shot, a giant wooden roller coaster twisting through a forest, tiny trains on its track, golden light",
+    "move": "down",
+    "check": "Is there a wooden roller coaster in a forest?",
+    "at": "wooden#4"
+   },
+   {
+    "name": "magnets",
+    "prompt": "extreme close-up, a row of heavy dark metal magnet plates along a coaster track, sparks of light glinting",
+    "move": "right",
+    "check": "Are there metal plates along a track?",
+    "at": "to#1"
+   },
+   {
+    "name": "launch",
+    "prompt": "medium shot, a coaster train full of screaming riders shooting forward out of a wooden station",
+    "clip": true,
+    "motion": "riders lean back as the train surges, slow camera push in",
+    "check": "Is a roller coaster train full of riders?",
+    "at": "a#3"
+   },
+   {
+    "name": "hill",
+    "prompt": "low angle wide shot, a coaster train climbing a steep wooden hill toward a blue sky",
+    "clip": true,
+    "motion": "the train creeps up the hill, slow camera tilt up",
+    "check": "Is a train climbing a steep hill?",
+    "at": "up#1"
+   },
+   {
+    "name": "speed",
+    "who": "rider",
+    "prompt": "close-up, a young woman screaming with joy on a fast roller coaster, wind blowing her ponytail, she is {rider}, bright sun",
+    "clip": true,
+    "motion": "her ponytail whips in the wind, slow camera push in",
+    "check": "Is a woman screaming on a roller coaster?",
+    "at": "at#2"
+   },
+   {
+    "name": "blur",
+    "prompt": "wide shot, a coaster train racing down a huge wooden drop, a motion blur of trees behind it",
+    "clip": true,
+    "motion": "the train rushes down the drop, slow camera pan left",
+    "check": "Is a train racing down a drop?",
+    "at": "it#2"
+   },
+   {
+    "name": "cheer",
+    "prompt": "medium shot, a crowd of park visitors cheering and pointing up at a wooden roller coaster, sunny afternoon",
+    "clip": true,
+    "motion": "they raise their arms and cheer, slow camera pull back",
+    "check": "Are people cheering and pointing?",
+    "at": "fastest#2"
+   },
+   {
+    "name": "fail",
+    "who": "engineer",
+    "prompt": "medium shot, a woman frowning at a control panel with red warning lamps in a station booth, she is {engineer}, dim light",
+    "clip": true,
+    "motion": "she rubs her forehead, slow camera push in",
+    "check": "Is a woman frowning at a control panel?",
+    "xfade": true,
+    "hit": "not#1",
+    "at": "but#1"
+   },
+   {
+    "name": "stuck",
+    "prompt": "medium shot, an empty coaster train standing still in a wooden station, chains across the entrance, grey overcast day",
+    "move": "pull",
+    "check": "Is an empty roller coaster train standing still?",
+    "at": "at#3"
+   },
+   {
+    "name": "wait",
+    "prompt": "wide shot, a long line of disappointed visitors turning away from a closed wooden ride entrance, cloudy day",
+    "clip": true,
+    "motion": "people shake their heads and walk slowly, slow camera pan right",
+    "check": "Are people turning away from a gate?",
+    "at": "the#8"
+   },
+   {
+    "name": "summer",
+    "prompt": "wide shot, a packed theme park queue in bright early summer sunshine, a wooden coaster behind",
+    "move": "push",
+    "check": "Is there a crowd in a queue?",
+    "at": "june#1"
+   },
+   {
+    "name": "closing",
+    "who": "engineer",
+    "prompt": "medium shot, a woman pulling a metal gate shut across a roller coaster entrance, she is {engineer}, grey evening light",
+    "clip": true,
+    "motion": "she slides the gate closed, slow camera push in",
+    "check": "Is a woman closing a metal gate?",
+    "at": "then#1"
+   },
+   {
+    "name": "wood",
+    "prompt": "close-up, pale fresh wooden planks bolted beside old dark weathered planks on a coaster frame, afternoon light",
+    "move": "up",
+    "check": "Are there pale new planks beside dark old planks?",
+    "at": "guests#1"
+   },
+   {
+    "name": "look",
+    "who": "rider",
+    "prompt": "medium shot, a young woman pointing up at a wooden coaster frame from a park path, she is {rider}, afternoon light",
+    "clip": true,
+    "motion": "she lifts her arm and points, slow camera push in",
+    "check": "Is a woman pointing up?",
+    "at": "along#1"
+   },
+   {
+    "name": "chair",
+    "prompt": "medium shot, a heavy man dropping hard into an old wooden kitchen chair in a cosy kitchen, warm light",
+    "clip": true,
+    "motion": "he thumps down into the chair, slow camera push in",
+    "check": "Is a man sitting down hard on a wooden chair?",
+    "xfade": true,
+    "at": "you#1"
+   },
+   {
+    "name": "again",
+    "prompt": "close-up, the legs of an old wooden chair wobbling on a kitchen floor, warm light",
+    "clip": true,
+    "motion": "the chair legs wobble, slow camera push in",
+    "check": "Is there a wooden chair?",
+    "at": "that#1"
+   },
+   {
+    "name": "crack",
+    "prompt": "extreme close-up, a wooden chair joint splitting apart with a long crack, warm kitchen light",
+    "move": "push",
+    "check": "Is a wooden joint cracked?",
+    "hit": "give#1",
+    "at": "sooner#1"
+   },
+   {
+    "name": "trains",
+    "prompt": "medium shot, a heavy coaster train slamming into a dip on a wooden track, dust rising off the beams",
+    "clip": true,
+    "motion": "the track shudders under the train, slow camera push in",
+    "check": "Is a train on a wooden track?",
+    "xfade": true,
+    "at": "the#12"
+   },
+   {
+    "name": "stress",
+    "who": "engineer",
+    "prompt": "close-up, a woman pressing her palm to a cracked wooden track beam, she is {engineer}, shaded light under the coaster",
+    "clip": true,
+    "motion": "she runs her hand along the crack, slow camera push in",
+    "check": "Is a woman touching a cracked beam?",
+    "hit": "stress#1",
+    "at": "the#14"
+   },
+   {
+    "name": "splinter",
+    "prompt": "extreme close-up, splintered wood under a worn metal track plate on a coaster, harsh sunlight",
+    "move": "left",
+    "check": "Is there splintered wood?",
+    "at": "on#2"
+   },
+   {
+    "name": "launchzone",
+    "prompt": "wide shot, the long flat launch section of a wooden coaster leaving a station, closed and empty, grey sky",
+    "move": "right",
+    "check": "Is there an empty coaster track?",
+    "at": "including#1"
+   },
+   {
+    "name": "crane",
+    "prompt": "wide shot, a tall crane lifting a long curved steel track piece over a wooden coaster in the hills, autumn trees",
+    "clip": true,
+    "motion": "the steel piece swings slowly, slow camera pull back",
+    "check": "Is a crane lifting a steel track piece?",
+    "at": "so#1"
+   },
+   {
+    "name": "swap",
+    "who": "builder",
+    "prompt": "medium shot, a construction worker cutting away an old wooden track section with a power saw, he is {builder}, autumn light",
+    "clip": true,
+    "motion": "sawdust sprays from the saw, slow camera push in",
+    "check": "Is a man cutting wood with a saw?",
+    "at": "the#17"
+   },
+   {
+    "name": "steel",
+    "who": "builder",
+    "prompt": "medium shot, a construction worker guiding a grey steel track beam into place on a coaster, he is {builder}, autumn sun",
+    "clip": true,
+    "motion": "he pushes the beam into place, slow camera pan left",
+    "check": "Is a man guiding a steel beam?",
+    "at": "of#1"
+   },
+   {
+    "name": "hybrid",
+    "prompt": "wide shot, a roller coaster that is half grey steel track and half brown wooden frame winding through hills",
+    "move": "left",
+    "check": "Is there a roller coaster in the hills?",
+    "at": "in#5"
+   },
+   {
+    "name": "gleam",
+    "prompt": "close-up, a gleaming grey steel track curving over dark wooden beams, sunset glow",
+    "move": "push",
+    "check": "Is there a steel track over wooden beams?",
+    "at": "was#3"
+   },
+   {
+    "name": "chain",
+    "prompt": "close-up, a heavy chain clanking up the middle of a steep coaster lift hill, bright morning",
+    "clip": true,
+    "motion": "the chain rattles upward, slow camera tilt up",
+    "check": "Is there a chain on a track?",
+    "xfade": true,
+    "at": "in#6"
+   },
+   {
+    "name": "lifthill",
+    "prompt": "low angle wide shot, a coaster train slowly climbing a steep chain lift hill toward the sky",
+    "clip": true,
+    "motion": "the train inches upward, slow camera tilt up",
+    "check": "Is a train climbing a hill?",
+    "at": "was#4"
+   },
+   {
+    "name": "drop",
+    "who": "rider",
+    "prompt": "close-up, a young woman shrieking with joy on a plunging roller coaster, her ponytail flying, she is {rider}, golden sun",
+    "clip": true,
+    "motion": "her hair whips in the wind, slow camera push in",
+    "check": "Is a woman on a roller coaster?",
+    "at": "its#1"
+   },
+   {
+    "name": "end",
+    "prompt": "wide shot, a coaster train rocketing down a giant drop over green hills at sunset",
+    "clip": true,
+    "motion": "the train rushes down, slow camera pull back",
+    "check": "Is a train going down a drop?",
+    "at": "73#2"
+   }
+  ]
+ }
+}
