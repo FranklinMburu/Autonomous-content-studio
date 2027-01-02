@@ -1,0 +1,461 @@
+{
+ "script": {
+  "title": "Why Britain Built Coal Stations Around the World",
+  "beats": [
+   {
+    "feel": "curiosity",
+    "lines": [
+     "British sailors loaded coal onto a warship, far from home."
+    ]
+   },
+   {
+    "feel": "pride",
+    "lines": [
+     "From the early 18th century, the Royal Navy was the world's most powerful navy.",
+     "It helped build and defend the British Empire."
+    ]
+   },
+   {
+    "feel": "unease",
+    "lines": [
+     "Then steam engines and metal ships transformed naval warfare.",
+     "The Navy had to replace its entire war fleet."
+    ]
+   },
+   {
+    "feel": "dread",
+    "lines": [
+     "But steam made every warship utterly dependent on coal.",
+     "Ship boilers burned it and poured out black soot."
+    ]
+   },
+   {
+    "feel": "recognition",
+    "lines": [
+     "You see, it's like a campfire with no more wood.",
+     "However big it is, it soon goes out."
+    ]
+   },
+   {
+    "feel": "determination",
+    "lines": [
+     "So Britain built coaling stations that spanned the globe.",
+     "It relied on four fortress colonies.",
+     "Bermuda, Gibraltar, Halifax and Malta.",
+     "After 1869, ships from Malta reached the Indian Ocean through the Suez Canal.",
+     "After 1880, the Admiralty made the stations cope with bigger ships, and more of them.",
+     "The Navy tested coal, bought coal and loaded it onto warships."
+    ]
+   },
+   {
+    "feel": "wonder",
+    "lines": [
+     "At these far ports, British sailors met local people from all over the world."
+    ]
+   },
+   {
+    "feel": "irony",
+    "lines": [
+     "Then the boilers switched from coal to oil.",
+     "That pushed Britain to expand into the Middle East, especially Iraq."
+    ]
+   }
+  ],
+  "key_words": [
+   "coal",
+   "steam",
+   "warship",
+   "soot",
+   "coaling stations",
+   "Bermuda",
+   "Gibraltar",
+   "Halifax",
+   "Malta",
+   "Suez Canal",
+   "Admiralty",
+   "oil",
+   "Iraq"
+  ],
+  "claims": [
+   {
+    "claim": "From the early 18th century until the Second World War, the Royal Navy was the world's most powerful navy.",
+    "url": "https://en.wikipedia.org/wiki/Royal_Navy"
+   },
+   {
+    "claim": "The Royal Navy played a key part in establishing and defending the British Empire.",
+    "url": "https://en.wikipedia.org/wiki/Royal_Navy"
+   },
+   {
+    "claim": "Naval warfare underwent a comprehensive transformation brought about by steam propulsion and metal ship construction; the Navy had to completely replace its war fleet.",
+    "url": "https://en.wikipedia.org/wiki/Royal_Navy"
+   },
+   {
+    "claim": "Steam propulsion made vessels utterly dependent on coal and its distribution around the world.",
+    "url": "https://doi.org/10.82444/warw.33648259"
+   },
+   {
+    "claim": "Soot comes from sources including coal burning and ship boilers, and soot is black.",
+    "url": "https://en.wikipedia.org/wiki/Soot"
+   },
+   {
+    "claim": "The coal question required the creation of infrastructures that spanned the globe; imperial bases and coaling stations secured naval superiority.",
+    "url": "https://doi.org/10.82444/warw.33648259"
+   },
+   {
+    "claim": "Britain relied on imperial fortress colonies, originally Bermuda, Gibraltar, Halifax and Malta; four Imperial fortress colonies.",
+    "url": "https://en.wikipedia.org/wiki/Royal_Navy"
+   },
+   {
+    "claim": "Britain relied on Malta to project power to the Indian Ocean via the Suez Canal after its completion in 1869.",
+    "url": "https://en.wikipedia.org/wiki/Royal_Navy"
+   },
+   {
+    "claim": "The Admiralty ensured the coaling infrastructure, particularly after 1880, could cope with increases in ship size and number.",
+    "url": "https://doi.org/10.82444/warw.33648259"
+   },
+   {
+    "claim": "The thesis covers testing and purchasing coal and the methods and labour used to load it on warships.",
+    "url": "https://doi.org/10.82444/warw.33648259"
+   },
+   {
+    "claim": "Coaling in foreign stations fostered new interactions between naval personnel and local populations.",
+    "url": "https://doi.org/10.82444/warw.33648259"
+   },
+   {
+    "claim": "The transition from coal to fuel-oil for boiler firing encouraged Britain to expand its foothold in former Ottoman territories in the Middle East, especially Iraq.",
+    "url": "https://en.wikipedia.org/wiki/Royal_Navy"
+   }
+  ]
+ },
+ "film": {
+  "era": "1880s",
+  "cast": {
+   "sailor": "a 24 year old English sailor, lanky, a long freckled face with a big grin, shaggy straw blond hair, clean shaven, wearing a white cotton sailor's frock with a wide pale blue square collar, a black neckerchief and white trousers, 1880s",
+   "stoker": "a 35 year old Welsh ship stoker, short and broad with bare muscular arms, a coal smudged round face, a shaved head, a thick black handlebar moustache, wearing a sleeveless grey wool vest and dark canvas trousers, 1890s",
+   "admiral": "a 60 year old British admiral, portly, a florid round face with a bald crown, bushy white mutton chop whiskers, wearing a black double breasted naval frock coat with broad gold sleeve rings and gold epaulettes, 1880s",
+   "officer": "a 40 year old British naval supply officer, thin, a long sallow face with round gold spectacles, side parted auburn hair, a neat auburn beard, wearing a cream white tropical uniform jacket with brass buttons and a white pith helmet, 1890s",
+   "merchant": "a 50 year old Maltese merchant, stout, a round olive face, curly grey hair, a thick grey moustache, wearing a wine red waistcoat over a white shirt with a black sash at the waist, 1890s"
+  },
+  "key_words": [
+   "coal",
+   "steam",
+   "warship",
+   "soot",
+   "coaling stations",
+   "Bermuda",
+   "Gibraltar",
+   "Halifax",
+   "Malta",
+   "Suez Canal",
+   "Admiralty",
+   "oil",
+   "Iraq"
+  ],
+  "music": "epic",
+  "shots": [
+   {
+    "name": "hook",
+    "at": 0,
+    "prompt": "medium shot, a sailor carrying a heavy basket of coal up a wooden gangplank onto a black steam warship, he is {sailor}, palm trees behind, hot tropical sun",
+    "check": "Is a sailor carrying a basket of coal?",
+    "who": "sailor",
+    "clip": true,
+    "motion": "he heaves the basket onto his shoulder, slow camera push in"
+   },
+   {
+    "name": "faraway",
+    "at": "far#1",
+    "prompt": "wide shot, a black steam warship anchored off a lonely rocky island in a vast turquoise sea, white clouds, bright sun",
+    "check": "Is a warship anchored near an island?",
+    "move": "right"
+   },
+   {
+    "name": "sail_fleet",
+    "at": "from#2",
+    "prompt": "wide shot, a fleet of tall three-masted wooden warships sailing in a line across a grey sea, white sails full, 1700s, golden light",
+    "check": "Is there a line of sailing warships?",
+    "clip": true,
+    "motion": "the sails ripple in the wind, slow camera pan right"
+   },
+   {
+    "name": "navy",
+    "at": "the#2",
+    "prompt": "medium shot, an admiral standing on a ship's deck and pointing out to sea, he is {admiral}, wind in his whiskers, bright morning light",
+    "check": "Is a man pointing out to sea?",
+    "who": "admiral",
+    "clip": true,
+    "motion": "he points firmly ahead, slow camera push in"
+   },
+   {
+    "name": "broadside",
+    "at": "most#1",
+    "prompt": "wide shot, a wooden warship firing a broadside of cannons, white smoke bursting from its side, calm blue sea",
+    "check": "Is a warship firing cannons?",
+    "clip": true,
+    "motion": "smoke bursts from the cannons, slow camera push in"
+   },
+   {
+    "name": "build",
+    "at": "it#1",
+    "prompt": "wide shot, workers hauling stone blocks to build the walls of a fort above a tropical harbour, dusty golden light",
+    "check": "Are workers building stone walls?",
+    "clip": true,
+    "motion": "the workers haul a block into place, slow camera pan right"
+   },
+   {
+    "name": "harbour",
+    "at": "defend#1",
+    "prompt": "wide shot, a British warship guarding a harbour below a stone fort on a hill, small boats on the water, warm afternoon light",
+    "check": "Is a warship in a harbour below a fort?",
+    "move": "left"
+   },
+   {
+    "name": "engine",
+    "at": "then#1",
+    "prompt": "close-up, huge steel pistons of a ship's steam engine pumping up and down, brass fittings, glowing lamp light",
+    "check": "Are there steam engine pistons?",
+    "clip": true,
+    "motion": "the pistons pump up and down, slow camera push in",
+    "xfade": true
+   },
+   {
+    "name": "iron_hull",
+    "at": "metal#1",
+    "prompt": "low angle wide shot, workers hammering rivets into the towering iron hull of a new warship in a dry dock, sparks, grey sky",
+    "check": "Is there a huge iron ship hull?",
+    "clip": true,
+    "motion": "a worker swings a hammer at a rivet, slow camera tilt up"
+   },
+   {
+    "name": "old_ships",
+    "at": "the#5",
+    "prompt": "wide shot, old wooden warships with bare masts lying idle in a misty river, rotting hulls, grey dawn",
+    "check": "Are there old wooden ships with bare masts?",
+    "move": "pull"
+   },
+   {
+    "name": "shipyard",
+    "at": "replace#1",
+    "prompt": "wide shot, a busy shipyard with three grey steel warships being built side by side, cranes and smoke, overcast light",
+    "check": "Are warships being built in a shipyard?",
+    "move": "right"
+   },
+   {
+    "name": "funnels",
+    "at": "but#1",
+    "prompt": "medium shot, a steam warship at sea with thick black smoke pouring from its two tall funnels, grey sky",
+    "check": "Is black smoke coming from a ship's funnels?",
+    "clip": true,
+    "motion": "smoke billows from the funnels, slow camera push in",
+    "xfade": true
+   },
+   {
+    "name": "shovel",
+    "at": "utterly#1",
+    "prompt": "medium shot, a stoker shovelling coal into a roaring boiler furnace, he is {stoker}, orange firelight, dark engine room",
+    "check": "Is a man shovelling coal into a furnace?",
+    "who": "stoker",
+    "clip": true,
+    "motion": "he swings the shovel into the fire, slow camera push in",
+    "hit": "coal#2"
+   },
+   {
+    "name": "furnace",
+    "at": "ship#1",
+    "prompt": "extreme close-up, coal burning white hot inside an open iron boiler furnace door, flames leaping",
+    "check": "Is coal burning in a furnace?",
+    "clip": true,
+    "motion": "the flames leap and flicker, slow camera push in"
+   },
+   {
+    "name": "soot",
+    "at": "poured#1",
+    "prompt": "close-up, black soot falling like dark snow onto the white painted deck of a warship, smoky grey light",
+    "check": "Is black soot falling on a white deck?",
+    "clip": true,
+    "motion": "soot drifts down onto the deck, slow camera pan left",
+    "hit": "soot#1"
+   },
+   {
+    "name": "campfire",
+    "at": "you#1",
+    "prompt": "medium shot, a sailor crouching and feeding a stick into a small campfire on a beach at dusk, he is {sailor}",
+    "check": "Is a sailor feeding a campfire?",
+    "who": "sailor",
+    "clip": true,
+    "motion": "he pushes the stick into the flames, slow camera push in",
+    "xfade": true
+   },
+   {
+    "name": "no_wood",
+    "at": "campfire#1",
+    "prompt": "close-up, an empty patch of sand beside a small campfire, no sticks left, evening light",
+    "check": "Is there a small campfire on sand?",
+    "move": "push"
+   },
+   {
+    "name": "big_fire",
+    "at": "however#1",
+    "prompt": "close-up, a big campfire blazing high with tall orange flames against a dark night sky",
+    "check": "Is a big campfire blazing?",
+    "clip": true,
+    "motion": "the flames roar upward, slow camera push in"
+   },
+   {
+    "name": "fire_out",
+    "at": "it#4",
+    "prompt": "close-up, the last grey embers of a campfire going out, a thin wisp of smoke rising in the dark",
+    "check": "Is a campfire dying out into embers?",
+    "clip": true,
+    "motion": "a wisp of smoke curls up, slow camera pull back"
+   },
+   {
+    "name": "globe",
+    "at": "so#1",
+    "prompt": "medium shot, an admiral spinning a large world globe in a wood panelled office, he is {admiral}, warm lamp light",
+    "check": "Is a man spinning a globe?",
+    "who": "admiral",
+    "clip": true,
+    "motion": "he spins the globe slowly, slow camera push in",
+    "xfade": true
+   },
+   {
+    "name": "globe_close",
+    "at": "spanned#1",
+    "prompt": "close-up, a large antique world globe turning slowly on a wooden stand, warm lamp light",
+    "check": "Is there a world globe?",
+    "move": "push"
+   },
+   {
+    "name": "fortress",
+    "at": "it#5",
+    "prompt": "wide shot, a huge stone fortress on top of a rocky cliff above a grey sea, cannons on the walls, stormy light",
+    "check": "Is there a stone fortress on a cliff?",
+    "move": "up"
+   },
+   {
+    "name": "colonies",
+    "at": "bermuda#1",
+    "prompt": "wide shot, a warship steaming into a harbour ringed by white stone forts and turquoise water, bright sun",
+    "check": "Is a warship entering a harbour?",
+    "clip": true,
+    "motion": "the ship glides forward, slow camera pan right"
+   },
+   {
+    "name": "malta",
+    "at": "after#1",
+    "prompt": "wide shot, a steam warship leaving a deep harbour lined with honey coloured stone walls and domes, morning light",
+    "check": "Is a warship leaving a stone harbour?",
+    "clip": true,
+    "motion": "the warship moves out of the harbour, slow camera pull back"
+   },
+   {
+    "name": "indian",
+    "at": "reached#1",
+    "prompt": "wide shot, a steam warship cutting through bright blue tropical waves, flying fish leaping, hot sun",
+    "check": "Is a warship sailing through blue waves?",
+    "clip": true,
+    "motion": "the bow cuts through a wave, slow camera pan left"
+   },
+   {
+    "name": "canal",
+    "at": "through#1",
+    "prompt": "high angle wide shot, a steamship gliding along a narrow canal through flat yellow desert sand, clear sky",
+    "check": "Is a ship in a narrow desert canal?",
+    "move": "down"
+   },
+   {
+    "name": "admiralty",
+    "at": "after#2",
+    "prompt": "medium shot, an admiral bending over a large ship drawing on a desk and tapping it, he is {admiral}, grey daylight through tall windows",
+    "check": "Is a man bending over a drawing on a desk?",
+    "who": "admiral",
+    "clip": true,
+    "motion": "he taps the drawing with one finger, slow camera push in"
+   },
+   {
+    "name": "coal_wharf",
+    "at": "made#2",
+    "prompt": "wide shot, huge black mountains of coal on a harbour wharf with cranes and workers, hazy tropical light",
+    "check": "Are there huge heaps of coal on a wharf?",
+    "move": "left"
+   },
+   {
+    "name": "battleship",
+    "at": "bigger#1",
+    "prompt": "low angle wide shot, an enormous grey steel battleship towering over a small coaling wharf, tiny workers below, bright sky",
+    "check": "Is a huge battleship beside a wharf?",
+    "move": "up"
+   },
+   {
+    "name": "testing",
+    "at": "the#11",
+    "prompt": "close-up, a supply officer crumbling a lump of coal in his palm and inspecting it, he is {officer}, bright sun",
+    "check": "Is a man holding a lump of coal?",
+    "who": "officer",
+    "clip": true,
+    "motion": "he crumbles the coal between his fingers, slow camera push in"
+   },
+   {
+    "name": "loading",
+    "at": "and#6",
+    "prompt": "medium shot, a long line of workers carrying baskets of coal up a gangplank onto a warship, black dust in the air, hot sun",
+    "check": "Are workers carrying baskets of coal?",
+    "clip": true,
+    "motion": "the workers climb the gangplank, slow camera pan right"
+   },
+   {
+    "name": "port",
+    "at": "at#1",
+    "prompt": "medium shot, a sailor stepping off a rowing boat onto a busy foreign quay, he is {sailor}, market stalls behind, bright colourful light",
+    "check": "Is a sailor stepping onto a quay?",
+    "who": "sailor",
+    "clip": true,
+    "motion": "he steps onto the stones, slow camera push in",
+    "xfade": true
+   },
+   {
+    "name": "market",
+    "at": "local#1",
+    "prompt": "medium shot, a merchant handing a basket of oranges across a market stall, he is {merchant}, busy harbour market, warm sun",
+    "check": "Is a man handing over a basket of oranges?",
+    "who": "merchant",
+    "clip": true,
+    "motion": "he holds out the basket with a smile, slow camera push in"
+   },
+   {
+    "name": "cold_coal",
+    "at": "then#2",
+    "prompt": "close-up, a cold abandoned heap of coal beside a dark unlit boiler furnace, dusty grey light",
+    "check": "Is there a heap of coal by a cold furnace?",
+    "move": "pull",
+    "xfade": true
+   },
+   {
+    "name": "oil",
+    "at": "coal#5",
+    "prompt": "close-up, thick black oil pouring from a pipe into a steel tank, glossy and shining, engine room lamp light",
+    "check": "Is black oil pouring from a pipe?",
+    "clip": true,
+    "motion": "the oil pours in a thick stream, slow camera push in",
+    "hit": "oil#1"
+   },
+   {
+    "name": "gulf",
+    "at": "that#2",
+    "prompt": "wide shot, a grey British warship steaming up a wide brown river between palm trees and desert, hot hazy light, 1910s",
+    "check": "Is a warship on a desert river?",
+    "clip": true,
+    "motion": "the ship moves slowly upriver, slow camera pan left"
+   },
+   {
+    "name": "iraq",
+    "at": "middle#1",
+    "prompt": "wide shot, tall wooden oil derricks standing in a vast desert at sunset, orange sky, 1910s",
+    "check": "Are there oil derricks in a desert?",
+    "move": "pull",
+    "hit": "iraq#1"
+   }
+  ]
+ }
+}

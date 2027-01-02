@@ -3,5 +3,8 @@
  "draft": "draft-052-why-the-navy-painted-its-hulls-black-run279",
  "episode": "episodes/hidden_reasons/052-why-the-navy-painted-its-hulls-black",
  "opened": "2026-12-28T06:07:14+00:00",
- "status": "waiting"
+ "status": "accepted",
+ "checked": "2027-01-02T10:03:33+00:00",
+ "last_answer_by": "pull request #434 by FranklinMburu",
+ "tries": 0
 }
